@@ -62,6 +62,16 @@ impl BatchLeafLayout {
             .sum()
     }
 
+    fn checked_leaf_len(&self) -> Option<usize> {
+        self.groups
+            .iter()
+            .try_fold(0usize, |acc, &(num_polys, salt)| {
+                num_polys
+                    .checked_add(salt)
+                    .and_then(|group_len| acc.checked_add(group_len))
+            })
+    }
+
     /// The leaf slice holding each instance's group, salt included.
     pub fn group_ranges(&self) -> impl Iterator<Item = core::ops::Range<usize>> + '_ {
         self.groups()
@@ -130,6 +140,12 @@ pub fn checked_leaf_layouts<'a>(
             );
             layout.groups.push((oracle.num_polys, salt));
         }
+    }
+    for layout in &layouts {
+        ensure!(
+            layout.checked_leaf_len().is_some(),
+            "FRI leaf length overflows usize"
+        );
     }
     for polynomial in opened_polynomials {
         ensure!(
@@ -210,22 +226,25 @@ where
         for ((leaf, merkle_proof), layout) in initial_trees_proof.evals_proofs.iter().zip(&layouts)
         {
             ensure!(leaf.len() == layout.leaf_len());
-            ensure!(merkle_proof.len() + cap_height == params.lde_bits());
+            ensure!(merkle_proof.len().checked_add(cap_height) == Some(params.lde_bits()));
         }
 
         ensure!(steps.len() == params.reduction_arity_bits.len());
         let mut codeword_len_bits = params.lde_bits();
-        for (step, arity_bits) in steps.iter().zip(&params.reduction_arity_bits) {
+        for (step, &arity_bits) in steps.iter().zip(&params.reduction_arity_bits) {
             let FriQueryStep {
                 evals,
                 merkle_proof,
             } = step;
 
-            let arity = 1 << arity_bits;
-            codeword_len_bits -= arity_bits;
+            ensure!(arity_bits > 0 && arity_bits < usize::BITS as usize);
+            let arity = 1usize << arity_bits;
+            codeword_len_bits = codeword_len_bits
+                .checked_sub(arity_bits)
+                .ok_or_else(|| anyhow::anyhow!("FRI reductions exceed LDE size"))?;
 
             ensure!(evals.len() == arity);
-            ensure!(merkle_proof.len() + cap_height == codeword_len_bits);
+            ensure!(merkle_proof.len().checked_add(cap_height) == Some(codeword_len_bits));
         }
     }
 
@@ -242,6 +261,9 @@ pub fn check_fri_proof_counts(
     query_round_count: usize,
     params: &FriParams,
 ) -> Result<(), &'static str> {
+    if params.config.num_query_rounds == 0 {
+        return Err("FRI num_query_rounds must be non-zero.");
+    }
     if commit_cap_count != params.reduction_arity_bits.len() {
         return Err("Number of commit-phase caps does not match the reduction schedule.");
     }
@@ -314,6 +336,9 @@ pub fn check_fri_verifier_input_counts(
     claimed_opening_counts: &[Vec<usize>],
     params: &FriParams,
 ) -> Result<(), &'static str> {
+    if params.config.num_query_rounds == 0 {
+        return Err("FRI num_query_rounds must be non-zero.");
+    }
     if initial_cap_count != oracle_count {
         return Err("Number of initial Merkle caps does not match the oracle count.");
     }
@@ -521,6 +546,26 @@ mod tests {
         assert_eq!(
             check_fri_proof_counts(2, 2, &params),
             Err("Number of query rounds does not match config.")
+        );
+
+        let mut zero_queries = params;
+        zero_queries.config.num_query_rounds = 0;
+        assert_eq!(
+            check_fri_proof_counts(2, 0, &zero_queries),
+            Err("FRI num_query_rounds must be non-zero.")
+        );
+    }
+
+    #[test]
+    fn checked_leaf_layouts_rejects_overflowing_leaf_len() {
+        let oracles = [FriOracleInfo {
+            num_polys: usize::MAX,
+            blinding: true,
+        }];
+        let err = checked_leaf_layouts(&[&oracles], core::iter::empty(), true).unwrap_err();
+        assert_eq!(
+            err.downcast_ref::<&str>(),
+            Some(&"FRI leaf length overflows usize")
         );
     }
 

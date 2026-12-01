@@ -57,9 +57,12 @@ pub fn fri_verify_proof_of_work<F: RichField + Extendable<D>, const D: usize>(
     fri_pow_response: F,
     config: &crate::fri::FriConfig,
 ) -> Result<()> {
+    let required_leading_zeros = config
+        .proof_of_work_bits
+        .checked_add((64 - F::order().bits()) as u32)
+        .ok_or_else(|| anyhow::anyhow!("Invalid proof_of_work_bits."))?;
     ensure!(
-        fri_pow_response.to_canonical_u64().leading_zeros()
-            >= config.proof_of_work_bits + (64 - F::order().bits()) as u32,
+        fri_pow_response.to_canonical_u64().leading_zeros() >= required_leading_zeros,
         "Invalid proof of work witness."
     );
 
@@ -141,7 +144,7 @@ pub fn fri_combine_initial<
     subgroup_x: F,
     precomputed_reduced_evals: &PrecomputedReducedOpenings<F, D>,
     params: &FriParams,
-) -> F::Extension {
+) -> Result<F::Extension> {
     assert!(D > 1, "Not implemented for D=1.");
     let subgroup_x = F::Extension::from_basefield(subgroup_x);
     let mut alpha = ReducingFactor::new(alpha);
@@ -167,11 +170,14 @@ pub fn fri_combine_initial<
         let reduced_evals = alpha.reduce(evals);
         let numerator = reduced_evals - *reduced_openings;
         let denominator = subgroup_x - *point;
+        let inv_denominator = denominator
+            .try_inverse()
+            .ok_or_else(|| anyhow::anyhow!("FRI opening point lies in the LDE domain."))?;
         sum = alpha.shift(sum);
-        sum += numerator / denominator;
+        sum += numerator * inv_denominator;
     }
 
-    sum
+    Ok(sum)
 }
 
 pub fn eval_opening_expression<F, H, const D: usize>(
@@ -266,7 +272,7 @@ fn fri_verifier_query_round<
         subgroup_x,
         precomputed_reduced_evals,
         params,
-    );
+    )?;
 
     for (i, &arity_bits) in params.reduction_arity_bits.iter().enumerate() {
         let arity = 1 << arity_bits;
@@ -328,5 +334,88 @@ impl<F: RichField + Extendable<D>, const D: usize> PrecomputedReducedOpenings<F,
         Self {
             reduced_openings_at_point,
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    #[cfg(not(feature = "std"))]
+    use alloc::vec;
+
+    use super::*;
+    use crate::config::{GenericConfig, PoseidonGoldilocksConfig};
+    use crate::fri::{FriConfig, FriReductionStrategy};
+    use crate::fri_proof::FriInitialTreeProof;
+    use crate::fri_structure::{
+        FriBatchInfo, FriOpeningExpression, FriOracleInfo, FriPolynomialInfo,
+    };
+    use crate::merkle_proofs::MerkleProof;
+
+    const D: usize = 2;
+    type C = PoseidonGoldilocksConfig;
+    type F = <C as GenericConfig<D>>::F;
+    type H = <C as GenericConfig<D>>::Hasher;
+
+    #[test]
+    fn fri_combine_initial_rejects_point_in_lde_domain() {
+        let subgroup_x = F::from_canonical_u64(7);
+        let instance = FriInstanceInfo::<F, D> {
+            oracles: vec![FriOracleInfo {
+                num_polys: 1,
+                blinding: false,
+            }],
+            batches: vec![FriBatchInfo {
+                point: subgroup_x.into(),
+                openings: vec![FriOpeningExpression::raw(FriPolynomialInfo {
+                    oracle_index: 0,
+                    polynomial_index: 0,
+                })],
+            }],
+        };
+        let proof = FriInitialTreeProof::<F, H> {
+            evals_proofs: vec![(
+                vec![F::ONE],
+                MerkleProof {
+                    siblings: Vec::new(),
+                },
+            )],
+        };
+        let precomputed = PrecomputedReducedOpenings::<F, D> {
+            reduced_openings_at_point: vec![<F as Extendable<D>>::Extension::ZERO],
+        };
+        let params = FriParams {
+            config: FriConfig {
+                rate_bits: 1,
+                cap_height: 0,
+                proof_of_work_bits: 0,
+                reduction_strategy: FriReductionStrategy::Fixed(vec![1]),
+                num_query_rounds: 1,
+            },
+            leaf_hiding: false,
+            degree_bits: 2,
+            reduction_arity_bits: vec![1],
+        };
+
+        let result = fri_combine_initial::<F, C, D>(
+            &instance,
+            &proof,
+            <F as Extendable<D>>::Extension::ONE,
+            subgroup_x,
+            &precomputed,
+            &params,
+        );
+        assert!(result.is_err());
+    }
+
+    #[test]
+    fn fri_verify_proof_of_work_rejects_u32_max_bits() {
+        let config = FriConfig {
+            rate_bits: 1,
+            cap_height: 0,
+            proof_of_work_bits: u32::MAX,
+            reduction_strategy: FriReductionStrategy::Fixed(vec![1]),
+            num_query_rounds: 1,
+        };
+        assert!(fri_verify_proof_of_work::<F, D>(F::ZERO, &config).is_err());
     }
 }

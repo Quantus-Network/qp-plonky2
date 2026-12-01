@@ -1,4 +1,5 @@
 use anyhow::ensure;
+use qp_plonky2_core::fri_validate_shape::check_fri_proof_counts;
 
 use crate::field::extension::Extendable;
 use crate::hash::hash_types::RichField;
@@ -40,9 +41,7 @@ where
         plonk_zs_partial_products_cap,
         quotient_polys_cap,
         openings,
-        // The shape of the opening proof will be checked in the FRI verifier (see
-        // validate_fri_proof_shape), so we ignore it here.
-        opening_proof: _,
+        opening_proof,
     } = proof;
     let OpeningSet {
         constants,
@@ -53,7 +52,8 @@ where
         partial_products,
         quotient_polys,
     } = openings;
-    let cap_height = common_data.fri_params.config.cap_height;
+    let fri_params = &common_data.fri_params;
+    let cap_height = fri_params.config.cap_height;
     ensure!(wires_cap.has_height(cap_height));
     ensure!(plonk_zs_partial_products_cap.has_height(cap_height));
     ensure!(quotient_polys_cap.has_height(cap_height));
@@ -64,5 +64,18 @@ where
     ensure!(plonk_zs_next.len() == config.num_challenges);
     ensure!(partial_products.len() == config.num_challenges * common_data.num_partial_products);
     ensure!(quotient_polys.len() == common_data.num_quotient_polys());
+
+    // Validate the parts of the FRI opening proof absorbed into the Fiat-Shamir transcript before
+    // `get_challenges` hashes them; full per-query shape validation runs in `verify_fri_proof`.
+    check_fri_proof_counts(
+        opening_proof.commit_phase_merkle_caps.len(),
+        opening_proof.query_round_proofs.len(),
+        fri_params,
+    )
+    .map_err(anyhow::Error::msg)?;
+    for cap in &opening_proof.commit_phase_merkle_caps {
+        ensure!(cap.has_height(cap_height));
+    }
+    ensure!(opening_proof.final_poly.coeffs.len() == fri_params.final_poly_len());
     Ok(())
 }
