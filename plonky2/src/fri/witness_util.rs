@@ -1,10 +1,8 @@
-use anyhow::{anyhow, Result};
-use itertools::Itertools;
-use plonky2_field::types::Field;
+use anyhow::{ensure, Result};
 
 use crate::field::extension::Extendable;
 use crate::fri::proof::{FriProof, FriProofTarget};
-use crate::hash::hash_types::{HashOut, RichField};
+use crate::hash::hash_types::RichField;
 use crate::iop::witness::WitnessWrite;
 use crate::plonk::config::AlgebraicHasher;
 
@@ -21,133 +19,127 @@ where
 {
     witness.set_target(fri_proof_target.pow_witness, fri_proof.pow_witness)?;
 
-    // Set final polynomial coefficients
-    let target_len = fri_proof_target.final_poly.0.len();
-    let coeffs_len = fri_proof.final_poly.coeffs.len();
-    if target_len < coeffs_len {
-        return Err(anyhow!(
-            "fri_proof->final_poly target length is less than the proof length"
-        ));
-    }
-    for i in 0..coeffs_len {
-        witness.set_extension_target(
-            fri_proof_target.final_poly.0[i],
-            fri_proof.final_poly.coeffs[i],
-        )?;
-    }
-    for i in coeffs_len..target_len {
-        witness.set_extension_target(fri_proof_target.final_poly.0[i], F::Extension::ZERO)?;
-    }
+    witness.set_extension_targets(&fri_proof_target.final_poly.0, &fri_proof.final_poly.coeffs)?;
 
     let target_caps = &fri_proof_target.commit_phase_merkle_caps;
     let proof_caps = &fri_proof.commit_phase_merkle_caps;
-
-    if target_caps.len() < proof_caps.len() {
-        return Err(anyhow!(
-            "fri_proof->commit_phase_merkle_caps's target length is less than the proof length"
-        ));
-    }
-
-    // Set matching elements in both proof and target caps
+    ensure!(
+        target_caps.len() == proof_caps.len(),
+        "fri_proof->commit_phase_merkle_caps target length ({}) does not match proof length ({})",
+        target_caps.len(),
+        proof_caps.len()
+    );
     for (target_cap, proof_cap) in target_caps.iter().zip(proof_caps) {
         witness.set_cap_target(target_cap, proof_cap)?;
     }
 
-    // Set remaining elements in target caps to ZERO if target is longer
-    for target_cap in target_caps.iter().skip(proof_caps.len()) {
-        for hash in target_cap.0.iter() {
-            witness.set_hash_target(*hash, HashOut::ZERO)?;
-        }
-    }
-
+    ensure!(
+        fri_proof_target.query_round_proofs.len() == fri_proof.query_round_proofs.len(),
+        "fri_proof->query_round_proofs target length ({}) does not match proof length ({})",
+        fri_proof_target.query_round_proofs.len(),
+        fri_proof.query_round_proofs.len()
+    );
     for (query_round_index, (qt, q)) in fri_proof_target
         .query_round_proofs
         .iter()
-        .zip_eq(&fri_proof.query_round_proofs)
+        .zip(&fri_proof.query_round_proofs)
         .enumerate()
     {
+        ensure!(
+            qt.initial_trees_proof.evals_proofs.len() == q.initial_trees_proof.evals_proofs.len(),
+            "fri_proof->query_round_proofs[{query_round_index}]->initial_trees_proof target length ({}) does not match proof length ({})",
+            qt.initial_trees_proof.evals_proofs.len(),
+            q.initial_trees_proof.evals_proofs.len()
+        );
         for (oracle_index, (at, a)) in qt
             .initial_trees_proof
             .evals_proofs
             .iter()
-            .zip_eq(&q.initial_trees_proof.evals_proofs)
+            .zip(&q.initial_trees_proof.evals_proofs)
             .enumerate()
         {
-            let target_len = at.0.len();
-            let evals_len = a.0.len();
-            if target_len < evals_len {
-                return Err(anyhow!(
-                    "fri_proof->query_round_proofs[{query_round_index}]->initial_trees_proof->evals_proofs[{oracle_index}] target length {target_len} is less than the proof length {evals_len}"
-                ));
-            }
-            for i in 0..evals_len {
-                witness.set_target(at.0[i], a.0[i])?;
-            }
-            for i in evals_len..target_len {
-                witness.set_target(at.0[i], F::ZERO)?;
-            }
-            let target_len = at.1.siblings.len();
-            let siblings_len = a.1.siblings.len();
+            ensure!(
+                at.0.len() == a.0.len(),
+                "fri_proof->query_round_proofs[{query_round_index}]->initial_trees_proof->evals_proofs[{oracle_index}] target length ({}) does not match proof length ({})",
+                at.0.len(),
+                a.0.len()
+            );
+            witness.set_target_arr(&at.0, &a.0)?;
 
-            if target_len < siblings_len {
-                return Err(anyhow!("fri_proof->query_round_proofs->initial_trees_proof->evals_proofs->siblings' target length is less than the proof length"));
-            }
-
-            // Set overlapping elements
-            for i in 0..siblings_len {
-                witness.set_hash_target(at.1.siblings[i], a.1.siblings[i])?;
-            }
-
-            // Set remaining elements in target to ZERO if target is longer
-            for i in siblings_len..target_len {
-                witness.set_hash_target(at.1.siblings[i], HashOut::ZERO)?;
+            ensure!(
+                at.1.siblings.len() == a.1.siblings.len(),
+                "fri_proof->query_round_proofs[{query_round_index}]->initial_trees_proof->evals_proofs[{oracle_index}]->siblings target length ({}) does not match proof length ({})",
+                at.1.siblings.len(),
+                a.1.siblings.len()
+            );
+            for (&target, &sibling) in at.1.siblings.iter().zip(&a.1.siblings) {
+                witness.set_hash_target(target, sibling)?;
             }
         }
 
-        for (st, s) in qt.steps.iter().zip(&q.steps) {
-            let target_len = st.evals.len();
-            let evals_len = s.evals.len();
-            if target_len < evals_len {
-                return Err(anyhow!(
-                    "fri_proof->query_round_proofs->steps->evals target length is less than the proof length"
-                ));
-            }
-            for i in 0..evals_len {
-                witness.set_extension_target(st.evals[i], s.evals[i])?;
-            }
-            for i in evals_len..target_len {
-                witness.set_extension_target(st.evals[i], F::Extension::ZERO)?;
-            }
+        ensure!(
+            qt.steps.len() == q.steps.len(),
+            "fri_proof->query_round_proofs[{query_round_index}]->steps target length ({}) does not match proof length ({})",
+            qt.steps.len(),
+            q.steps.len()
+        );
+        for (step_index, (st, s)) in qt.steps.iter().zip(&q.steps).enumerate() {
+            ensure!(
+                st.evals.len() == s.evals.len(),
+                "fri_proof->query_round_proofs[{query_round_index}]->steps[{step_index}]->evals target length ({}) does not match proof length ({})",
+                st.evals.len(),
+                s.evals.len()
+            );
+            witness.set_extension_targets(&st.evals, &s.evals)?;
 
-            let target_len = st.merkle_proof.siblings.len();
-            let siblings_len = s.merkle_proof.siblings.len();
-
-            if target_len < siblings_len {
-                return Err(anyhow!("fri_proof->query_round_proofs->steps->merkle_proof->siblings' target length is less than the proof length"));
-            }
-
-            // Set overlapping elements
-            for i in 0..siblings_len {
-                witness.set_hash_target(st.merkle_proof.siblings[i], s.merkle_proof.siblings[i])?;
-            }
-
-            // Set remaining elements in target to ZERO if target is longer
-            for i in siblings_len..target_len {
-                witness.set_hash_target(st.merkle_proof.siblings[i], HashOut::ZERO)?;
-            }
-        }
-
-        // Set remaining steps in qt to ZERO if qt.steps is longer
-        for st in qt.steps.iter().skip(q.steps.len()) {
-            for &eval in &st.evals {
-                witness.set_extension_target(eval, F::Extension::ZERO)?;
-            }
-
-            for &sibling in &st.merkle_proof.siblings {
-                witness.set_hash_target(sibling, HashOut::ZERO)?;
+            ensure!(
+                st.merkle_proof.siblings.len() == s.merkle_proof.siblings.len(),
+                "fri_proof->query_round_proofs[{query_round_index}]->steps[{step_index}]->merkle_proof->siblings target length ({}) does not match proof length ({})",
+                st.merkle_proof.siblings.len(),
+                s.merkle_proof.siblings.len()
+            );
+            for (&target, &sibling) in st
+                .merkle_proof
+                .siblings
+                .iter()
+                .zip(&s.merkle_proof.siblings)
+            {
+                witness.set_hash_target(target, sibling)?;
             }
         }
     }
 
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::field::goldilocks_field::GoldilocksField;
+    use crate::field::types::Field;
+    use crate::hash::hash_types::{HashOut, HashOutTarget, MerkleCapTarget};
+    use crate::hash::merkle_tree::MerkleCap;
+    use crate::hash::poseidon::PoseidonHash;
+    use crate::iop::ext_target::ExtensionTarget;
+    use crate::iop::target::Target;
+    use crate::iop::witness::PartialWitness;
+
+    type F = GoldilocksField;
+    type H = PoseidonHash;
+
+    #[test]
+    fn witness_setters_reject_length_mismatches() {
+        let mut pw = PartialWitness::<F>::new();
+        let cap_target = MerkleCapTarget(vec![HashOutTarget {
+            elements: [Target::VirtualTarget { index: 0 }; 4],
+        }]);
+        let wrong_cap = MerkleCap::<F, H>(vec![HashOut::ZERO; 2]);
+        assert!(pw.set_cap_target(&cap_target, &wrong_cap).is_err());
+
+        let ext_targets = vec![ExtensionTarget([
+            Target::VirtualTarget { index: 0 },
+            Target::VirtualTarget { index: 1 },
+        ])];
+        assert!(pw.set_extension_targets(&ext_targets, &[]).is_err());
+    }
 }

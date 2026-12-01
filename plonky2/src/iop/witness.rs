@@ -4,9 +4,8 @@ use core::iter::zip;
 #[cfg(target_has_atomic = "64")]
 use core::sync::atomic::{AtomicU64, AtomicU8};
 
-use anyhow::{anyhow, Result};
+use anyhow::{anyhow, ensure, Result};
 use hashbrown::HashMap;
-use itertools::{zip_eq, Itertools};
 
 use crate::field::extension::{Extendable, FieldExtension};
 use crate::field::types::{Field, PrimeField64};
@@ -41,6 +40,12 @@ pub trait WitnessWrite<F: Field> {
     where
         F: RichField,
     {
+        ensure!(
+            ct.0.len() == value.0.len(),
+            "Merkle cap target length ({}) does not match value length ({})",
+            ct.0.len(),
+            value.0.len()
+        );
         for (ht, h) in ct.0.iter().zip(&value.0) {
             self.set_hash_target(*ht, *h)?;
         }
@@ -60,7 +65,13 @@ pub trait WitnessWrite<F: Field> {
     }
 
     fn set_target_arr(&mut self, targets: &[Target], values: &[F]) -> Result<()> {
-        for (&target, &value) in zip_eq(targets, values) {
+        ensure!(
+            targets.len() == values.len(),
+            "Target slice length ({}) does not match value slice length ({})",
+            targets.len(),
+            values.len()
+        );
+        for (&target, &value) in zip(targets, values) {
             self.set_target(target, value)?;
         }
 
@@ -75,7 +86,12 @@ pub trait WitnessWrite<F: Field> {
     where
         F: RichField + Extendable<D>,
     {
-        debug_assert_eq!(ets.len(), values.len());
+        ensure!(
+            ets.len() == values.len(),
+            "ExtensionTarget slice length ({}) does not match value slice length ({})",
+            ets.len(),
+            values.len()
+        );
         for (&et, &v) in zip(ets, values) {
             self.set_extension_target(et, v)?;
         }
@@ -108,7 +124,13 @@ pub trait WitnessWrite<F: Field> {
         } = proof_with_pis_target;
 
         // Set public inputs.
-        for (&pi_t, &pi) in pi_targets.iter().zip_eq(public_inputs) {
+        ensure!(
+            pi_targets.len() == public_inputs.len(),
+            "Public input target length ({}) does not match proof public input length ({})",
+            pi_targets.len(),
+            public_inputs.len()
+        );
+        for (&pi_t, &pi) in pi_targets.iter().zip(public_inputs) {
             self.set_target(pi_t, pi)?;
         }
 
@@ -148,10 +170,16 @@ pub trait WitnessWrite<F: Field> {
     where
         F: RichField + Extendable<D>,
     {
+        ensure!(
+            fri_openings_target.batches.len() == fri_openings.batches.len(),
+            "FRI opening batch target count ({}) does not match proof batch count ({})",
+            fri_openings_target.batches.len(),
+            fri_openings.batches.len()
+        );
         for (batch_target, batch) in fri_openings_target
             .batches
             .iter()
-            .zip_eq(&fri_openings.batches)
+            .zip(&fri_openings.batches)
         {
             self.set_extension_targets(&batch_target.values, &batch.values)?;
         }

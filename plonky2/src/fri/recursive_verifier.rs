@@ -59,11 +59,47 @@ pub(crate) fn assert_fri_verifier_target_shape<F: RichField + Extendable<D>, con
         params.leaf_hiding,
     )
     .unwrap_or_else(|error| panic!("{error}"));
+    let cap_height = params.config.cap_height;
+    let expected_cap_len = params.config.num_cap_elements();
+    for cap in initial_merkle_caps {
+        assert_eq!(
+            cap.0.len(),
+            expected_cap_len,
+            "FRI initial cap length mismatch"
+        );
+    }
+    for cap in &proof.commit_phase_merkle_caps {
+        assert_eq!(
+            cap.0.len(),
+            expected_cap_len,
+            "FRI commit cap length mismatch"
+        );
+    }
     for query_round in &proof.query_round_proofs {
         let leaves = &query_round.initial_trees_proof.evals_proofs;
         assert_eq!(leaves.len(), layouts.len(), "FRI oracle count mismatch");
-        for ((leaf, _merkle_proof), layout) in leaves.iter().zip(&layouts) {
+        for ((leaf, merkle_proof), layout) in leaves.iter().zip(&layouts) {
             assert_eq!(leaf.len(), layout.leaf_len(), "FRI leaf length mismatch");
+            assert_eq!(
+                merkle_proof.siblings.len() + cap_height,
+                params.lde_bits(),
+                "FRI initial Merkle proof depth mismatch"
+            );
+        }
+        assert_eq!(
+            query_round.steps.len(),
+            params.reduction_arity_bits.len(),
+            "FRI query step count mismatch"
+        );
+        let mut codeword_len_bits = params.lde_bits();
+        for (step, &arity_bits) in query_round.steps.iter().zip(&params.reduction_arity_bits) {
+            codeword_len_bits -= arity_bits;
+            assert_eq!(step.evals.len(), 1 << arity_bits, "FRI step arity mismatch");
+            assert_eq!(
+                step.merkle_proof.siblings.len() + cap_height,
+                codeword_len_bits,
+                "FRI step Merkle proof depth mismatch"
+            );
         }
     }
 
