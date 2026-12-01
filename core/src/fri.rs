@@ -17,6 +17,12 @@ use crate::fri_structure::{FriChallenges, FriOpenings};
 use crate::hash_types::RichField;
 use crate::merkle_tree::MerkleCap;
 
+/// Maximum Merkle cap height accepted by FRI parameter validation.
+pub const MAX_CAP_HEIGHT: usize = 20;
+
+/// Maximum number of FRI query rounds accepted by FRI parameter validation.
+pub const MAX_NUM_QUERY_ROUNDS: usize = 1024;
+
 /// A method for deciding what arity to use at each reduction layer.
 #[derive(Debug, Clone, Eq, PartialEq, Serialize, Deserialize)]
 pub enum FriReductionStrategy {
@@ -44,7 +50,7 @@ impl FriReductionStrategy {
         match self {
             FriReductionStrategy::Fixed(arity_bits) => arity_bits.contains(&0),
             FriReductionStrategy::ConstantArityBits(arity_bits, _) => *arity_bits == 0,
-            FriReductionStrategy::MinSize(_) => false,
+            FriReductionStrategy::MinSize(opt_max_arity_bits) => *opt_max_arity_bits == Some(0),
         }
     }
 
@@ -59,6 +65,7 @@ impl FriReductionStrategy {
         match self {
             FriReductionStrategy::Fixed(reduction_arity_bits) => reduction_arity_bits.to_vec(),
             &FriReductionStrategy::ConstantArityBits(arity_bits, final_poly_bits) => {
+                assert!(arity_bits > 0, "FRI reduction arity bits must be non-zero");
                 let mut result = Vec::new();
                 while degree_bits > final_poly_bits
                     && degree_bits >= arity_bits
@@ -248,8 +255,33 @@ impl FriConfig {
         degree_bits: usize,
         leaf_hiding: bool,
     ) -> Result<FriParams, &'static str> {
+        if self.rate_bits == 0 {
+            return Err("FRI rate_bits must be non-zero");
+        }
+        if self.num_query_rounds == 0 {
+            return Err("FRI num_query_rounds must be non-zero");
+        }
+        if self.num_query_rounds > MAX_NUM_QUERY_ROUNDS {
+            return Err("FRI num_query_rounds exceeds maximum");
+        }
+        if self.proof_of_work_bits as u64 > F::order().bits() {
+            return Err("FRI proof_of_work_bits exceeds field bit width");
+        }
         if self.reduction_strategy.has_zero_arity() {
             return Err("FRI reduction arity bits must be non-zero");
+        }
+        match &self.reduction_strategy {
+            FriReductionStrategy::ConstantArityBits(arity_bits, final_poly_bits)
+                if *arity_bits > F::TWO_ADICITY || *final_poly_bits > F::TWO_ADICITY =>
+            {
+                return Err("FRI reduction strategy parameters exceed the field's two-adicity");
+            }
+            FriReductionStrategy::MinSize(Some(max_arity_bits))
+                if *max_arity_bits > F::TWO_ADICITY =>
+            {
+                return Err("FRI reduction strategy parameters exceed the field's two-adicity");
+            }
+            _ => {}
         }
         if degree_bits > F::TWO_ADICITY || self.rate_bits > F::TWO_ADICITY - degree_bits {
             return Err("FRI LDE domain exceeds the field's two-adicity");
@@ -257,6 +289,9 @@ impl FriConfig {
         let lde_bits = degree_bits + self.rate_bits;
         if lde_bits >= usize::BITS as usize {
             return Err("FRI LDE domain exceeds the address space");
+        }
+        if self.cap_height > MAX_CAP_HEIGHT {
+            return Err("FRI cap height exceeds maximum");
         }
         if self.cap_height > lde_bits {
             return Err("FRI cap height exceeds the LDE size");
