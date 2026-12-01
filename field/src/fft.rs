@@ -21,6 +21,7 @@ pub fn fft_root_table<F: Field>(n: usize) -> FftRootTable<F> {
 /// of unity, and at least two of them. Rows are generated one at a time so that a reader can
 /// check a serialized table against them without materializing the whole table first.
 pub fn fft_root_table_row<F: Field>(lg_m: usize) -> impl Iterator<Item = F> {
+    assert!(lg_m >= 1, "fft_root_table_row requires lg_m >= 1");
     let half_m = 1 << (lg_m - 1);
     F::primitive_root_of_unity(lg_m)
         .powers()
@@ -274,5 +275,11 @@ mod tests {
             point_power *= point;
         }
         sum
+    }
+
+    #[test]
+    #[should_panic(expected = "fft_root_table_row requires lg_m >= 1")]
+    fn fft_root_table_row_rejects_zero() {
+        let _ = super::fft_root_table_row::<GoldilocksField>(0);
     }
 }

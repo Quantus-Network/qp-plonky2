@@ -86,7 +86,25 @@ impl<F: Field> ZeroPolyOnCoset<F> {
 
     /// Returns `L_0(x) = Z_H(x)/(n * (x - 1))` with `x = w^i`.
     pub fn eval_l_0(&self, i: usize, x: F) -> F {
+        if x.is_one() {
+            return F::ONE;
+        }
         // Could also precompute the inverses using Montgomery.
         self.eval(i) * (self.n * (x - F::ONE)).inverse()
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::goldilocks_field::GoldilocksField;
+
+    #[test]
+    fn eval_l_0_at_one_returns_one() {
+        let zero_poly = ZeroPolyOnCoset::<GoldilocksField>::new(4, 2);
+        assert_eq!(
+            zero_poly.eval_l_0(0, GoldilocksField::ONE),
+            GoldilocksField::ONE
+        );
     }
 }

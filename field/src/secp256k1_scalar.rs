@@ -143,8 +143,10 @@ impl Field for Secp256K1Scalar {
     }
 
     fn from_noncanonical_biguint(val: BigUint) -> Self {
+        let reduced = val % Self::order();
         Self(
-            val.to_u64_digits()
+            reduced
+                .to_u64_digits()
                 .into_iter()
                 .pad_using(4, |_| 0)
                 .collect::<Vec<_>>()[..]
@@ -290,7 +292,20 @@ impl DivAssign for Secp256K1Scalar {
 
 #[cfg(test)]
 mod tests {
+    use num::BigUint;
+
+    use crate::secp256k1_scalar::Secp256K1Scalar;
     use crate::test_field_arithmetic;
+    use crate::types::Field;
 
     test_field_arithmetic!(crate::secp256k1_scalar::Secp256K1Scalar);
+
+    #[test]
+    fn from_noncanonical_biguint_reduces_mod_order() {
+        let big = Secp256K1Scalar::order() * BigUint::from(3u32) + BigUint::from(7u32);
+        assert_eq!(
+            Secp256K1Scalar::from_noncanonical_biguint(big),
+            Secp256K1Scalar::from_canonical_u64(7)
+        );
+    }
 }
