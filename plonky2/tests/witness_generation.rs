@@ -21,9 +21,9 @@ use plonky2::plonk::prover::prove_with_partition_witness;
 use plonky2::util::timing::TimingTree;
 use plonky2::{C, D, F};
 
-#[cfg(feature = "parallel")]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 const EXECUTION_MODES: &[Option<usize>] = &[None, Some(1), Some(4)];
-#[cfg(not(feature = "parallel"))]
+#[cfg(not(all(feature = "std", feature = "parallel", target_has_atomic = "64")))]
 const EXECUTION_MODES: &[Option<usize>] = &[None];
 
 fn execute_stage(
@@ -32,10 +32,10 @@ fn execute_stage(
 ) -> Result<()> {
     match num_workers {
         None => execution.execute(),
-        #[cfg(feature = "parallel")]
+        #[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
         Some(num_workers) => execution.execute_parallel(num_workers),
-        #[cfg(not(feature = "parallel"))]
-        Some(_) => unreachable!("parallel execution requires the parallel feature"),
+        #[cfg(not(all(feature = "std", feature = "parallel", target_has_atomic = "64")))]
+        Some(_) => unreachable!("parallel execution requires std, parallel, and 64-bit atomics"),
     }
 }
 
@@ -52,12 +52,12 @@ fn generate<'a>(
     }
     match num_workers {
         None => executor.execute(data, &mut witness)?,
-        #[cfg(feature = "parallel")]
+        #[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
         Some(num_workers) => {
             executor.execute_parallel(data, &mut witness, num_workers)?;
         }
-        #[cfg(not(feature = "parallel"))]
-        Some(_) => unreachable!("parallel execution requires the parallel feature"),
+        #[cfg(not(all(feature = "std", feature = "parallel", target_has_atomic = "64")))]
+        Some(_) => unreachable!("parallel execution requires std, parallel, and 64-bit atomics"),
     }
     Ok(witness)
 }
@@ -279,6 +279,7 @@ fn staged_plans_validate_inputs_and_support_reset_and_reuse() -> Result<()> {
     for &num_workers in EXECUTION_MODES {
         let mut executor = Executor::new(Arc::clone(&plan));
         let mut witness = executor.new_witness(&data);
+        #[cfg(target_has_atomic = "64")]
         let values_pointer = witness.dense_values_and_assignment_flags()?.0.as_ptr();
         let execution = executor.bind(&data, &mut witness)?;
         let mut execution = execution.finish().expect_err("no stages have run");
@@ -324,6 +325,7 @@ fn staged_plans_validate_inputs_and_support_reset_and_reuse() -> Result<()> {
             }
         }
         execution.finish().unwrap();
+        #[cfg(target_has_atomic = "64")]
         assert_eq!(
             witness.dense_values_and_assignment_flags()?.0.as_ptr(),
             values_pointer
@@ -339,7 +341,7 @@ fn staged_plans_validate_inputs_and_support_reset_and_reuse() -> Result<()> {
     let mut execution = executor.bind(&data, &mut witness)?;
     execution.set_target(alias, F::from_canonical_u64(3))?;
     execution.set_target(b, F::from_canonical_u64(5))?;
-    #[cfg(feature = "parallel")]
+    #[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
     {
         let before = execution.witness().values.clone();
         let error = execution.execute_parallel(4).unwrap_err();
