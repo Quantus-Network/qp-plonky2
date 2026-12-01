@@ -19,7 +19,10 @@ use crate::iop::target::{BoolTarget, Target};
 use crate::iop::wire::Wire;
 use crate::plonk::circuit_data::{VerifierCircuitTarget, VerifierOnlyCircuitData};
 use crate::plonk::config::{AlgebraicHasher, GenericConfig};
-use crate::plonk::proof::{Proof, ProofTarget, ProofWithPublicInputs, ProofWithPublicInputsTarget};
+use crate::plonk::proof::{
+    OpeningSet, OpeningSetTarget, Proof, ProofTarget, ProofWithPublicInputs,
+    ProofWithPublicInputsTarget,
+};
 
 pub trait WitnessWrite<F: Field> {
     fn set_target(&mut self, target: Target, value: F) -> Result<()>;
@@ -154,10 +157,31 @@ pub trait WitnessWrite<F: Field> {
         )?;
         self.set_cap_target(&proof_target.quotient_polys_cap, &proof.quotient_polys_cap)?;
 
-        self.set_fri_openings(
-            &proof_target.openings.to_fri_openings(),
-            &proof.openings.to_fri_openings(),
-        )?;
+        let OpeningSetTarget {
+            constants: constants_targets,
+            plonk_sigmas: plonk_sigmas_targets,
+            wires: wires_targets,
+            plonk_zs: plonk_zs_targets,
+            plonk_zs_next: plonk_zs_next_targets,
+            partial_products: partial_products_targets,
+            quotient_polys: quotient_polys_targets,
+        } = &proof_target.openings;
+        let OpeningSet {
+            constants,
+            plonk_sigmas,
+            wires,
+            plonk_zs,
+            plonk_zs_next,
+            partial_products,
+            quotient_polys,
+        } = &proof.openings;
+        self.set_extension_targets(constants_targets, constants)?;
+        self.set_extension_targets(plonk_sigmas_targets, plonk_sigmas)?;
+        self.set_extension_targets(wires_targets, wires)?;
+        self.set_extension_targets(plonk_zs_targets, plonk_zs)?;
+        self.set_extension_targets(plonk_zs_next_targets, plonk_zs_next)?;
+        self.set_extension_targets(partial_products_targets, partial_products)?;
+        self.set_extension_targets(quotient_polys_targets, quotient_polys)?;
 
         set_fri_proof_target(self, &proof_target.opening_proof, &proof.opening_proof)
     }

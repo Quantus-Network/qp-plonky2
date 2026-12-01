@@ -123,9 +123,14 @@ mod tests {
     use crate::iop::ext_target::ExtensionTarget;
     use crate::iop::target::Target;
     use crate::iop::witness::PartialWitness;
+    use crate::plonk::circuit_builder::CircuitBuilder;
+    use crate::plonk::circuit_data::CircuitConfig;
+    use crate::plonk::config::PoseidonGoldilocksConfig;
 
     type F = GoldilocksField;
     type H = PoseidonHash;
+    type C = PoseidonGoldilocksConfig;
+    const D: usize = 2;
 
     #[test]
     fn witness_setters_reject_length_mismatches() {
@@ -141,5 +146,43 @@ mod tests {
             Target::VirtualTarget { index: 1 },
         ])];
         assert!(pw.set_extension_targets(&ext_targets, &[]).is_err());
+    }
+
+    #[test]
+    fn set_proof_target_rejects_compensating_opening_length_changes() {
+        let config = CircuitConfig::standard_recursion_config();
+        let mut inner_builder = CircuitBuilder::<F, D>::new(config.clone());
+        let x = inner_builder.add_virtual_target();
+        let y = inner_builder.mul(x, x);
+        inner_builder.register_public_input(y);
+        let inner_data = inner_builder.build::<C>();
+
+        let mut inner_pw = PartialWitness::new();
+        inner_pw.set_target(x, F::from_canonical_u64(7)).unwrap();
+        let honest_proof = inner_data.prove(inner_pw).unwrap();
+        inner_data.verify(honest_proof.clone()).unwrap();
+
+        let mut outer_builder = CircuitBuilder::<F, D>::new(config);
+        let proof_target = outer_builder.add_virtual_proof_with_pis(&inner_data.common);
+
+        let mut valid_pw = PartialWitness::new();
+        valid_pw
+            .set_proof_with_pis_target(&proof_target, &honest_proof)
+            .unwrap();
+
+        let mut malformed = honest_proof.clone();
+        let moved = malformed
+            .proof
+            .openings
+            .constants
+            .pop()
+            .expect("circuit has constant openings");
+        malformed.proof.openings.plonk_sigmas.insert(0, moved);
+        assert!(inner_data.verify(malformed.clone()).is_err());
+
+        let mut malformed_pw = PartialWitness::new();
+        assert!(malformed_pw
+            .set_proof_with_pis_target(&proof_target, &malformed)
+            .is_err());
     }
 }
