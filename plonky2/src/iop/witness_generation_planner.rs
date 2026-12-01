@@ -200,6 +200,34 @@ impl<'a, F: RichField + Extendable<D>, C: GenericConfig<D, F = F>, const D: usiz
     }
 }
 
+fn checked_target_index(
+    target: Target,
+    num_wires: usize,
+    degree: usize,
+    total_targets: usize,
+) -> Result<usize> {
+    let wire_count = degree
+        .checked_mul(num_wires)
+        .ok_or_else(|| anyhow!("witness wire count overflows usize"))?;
+    let target_index = match target {
+        Target::Wire(wire) => {
+            ensure!(
+                wire.row < degree && wire.column < num_wires,
+                "target {target:?} is outside the {degree}x{num_wires} wire grid"
+            );
+            wire.row * num_wires + wire.column
+        }
+        Target::VirtualTarget { index } => wire_count
+            .checked_add(index)
+            .ok_or_else(|| anyhow!("target {target:?} index overflows usize"))?,
+    };
+    ensure!(
+        target_index < total_targets,
+        "target {target:?} is outside the witness"
+    );
+    Ok(target_index)
+}
+
 fn resolve_target<F, C, const D: usize>(
     circuit: &CircuitData<F, C, D>,
     target: Target,
@@ -208,11 +236,14 @@ where
     F: RichField + Extendable<D>,
     C: GenericConfig<D, F = F>,
 {
-    let target_index = target.index(circuit.common.config.num_wires, circuit.common.degree());
     let representative_map = &circuit.prover_only.representative_map;
-    let rep_index = *representative_map
-        .get(target_index)
-        .ok_or_else(|| anyhow!("target {target:?} is outside the witness"))?;
+    let target_index = checked_target_index(
+        target,
+        circuit.common.config.num_wires,
+        circuit.common.degree(),
+        representative_map.len(),
+    )?;
+    let rep_index = representative_map[target_index];
     ensure!(
         rep_index < representative_map.len(),
         "representative index {rep_index} is out of bounds for {} targets",
@@ -259,11 +290,13 @@ fn discover_outputs<F: RichField + Extendable<D>, const D: usize>(
         )),
     };
     let rep_index_of = |target: Target| -> Result<usize> {
-        let target_index = target.index(probe_witness.num_wires, probe_witness.degree);
-        let rep_index = *probe_witness
-            .representative_map
-            .get(target_index)
-            .ok_or_else(|| anyhow!("target {target:?} is outside the witness"))?;
+        let target_index = checked_target_index(
+            target,
+            probe_witness.num_wires,
+            probe_witness.degree,
+            probe_witness.representative_map.len(),
+        )?;
+        let rep_index = probe_witness.representative_map[target_index];
         ensure!(
             rep_index < probe_witness.representative_map.len(),
             "representative index {rep_index} is out of bounds for {} targets",
@@ -673,5 +706,31 @@ mod tests {
                 .expect("invalid base should be rejected");
             assert!(error.to_string().contains("base"), "{error}");
         }
+    }
+
+    #[test]
+    fn checked_target_index_rejects_wire_column_and_row_aliasing() {
+        let num_wires = 8;
+        let degree = 4;
+        let total_targets = degree * num_wires + 4;
+        assert_eq!(
+            checked_target_index(Target::wire(1, 0), num_wires, degree, total_targets).unwrap(),
+            8
+        );
+        // Would alias wire (1, 0) via row * num_wires + column without component bounds.
+        assert!(
+            checked_target_index(Target::wire(0, 8), num_wires, degree, total_targets).is_err()
+        );
+        // Would alias VirtualTarget { index: 0 } without row < degree.
+        assert!(
+            checked_target_index(Target::wire(4, 0), num_wires, degree, total_targets).is_err()
+        );
+        assert!(checked_target_index(
+            Target::VirtualTarget { index: 4 },
+            num_wires,
+            degree,
+            total_targets
+        )
+        .is_err());
     }
 }

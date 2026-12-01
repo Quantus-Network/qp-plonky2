@@ -395,12 +395,23 @@ impl<F: RichField + Extendable<D>, const D: usize> CircuitBuilder<F, D> {
     }
 }
 
-#[derive(Debug, Default)]
+#[derive(Debug)]
 pub struct EqualityGenerator {
     x: Target,
     y: Target,
     equal: BoolTarget,
     inv: Target,
+}
+
+impl Default for EqualityGenerator {
+    fn default() -> Self {
+        Self {
+            x: Target::default(),
+            y: Target::default(),
+            equal: BoolTarget::new_unsafe(Target::default()),
+            inv: Target::default(),
+        }
+    }
 }
 
 impl<F: RichField + Extendable<D>, const D: usize> SimpleGenerator<F, D> for EqualityGenerator {
