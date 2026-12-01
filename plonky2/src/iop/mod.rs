@@ -11,5 +11,5 @@ pub mod witness_generation_executor;
 pub mod witness_generation_plan;
 pub mod witness_generation_planner;
 pub mod witness_generation_schedule;
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 mod worker_coordinator;

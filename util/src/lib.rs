@@ -82,7 +82,7 @@ fn reverse_index_bits_large<T: Copy>(arr: &[T], n_power: usize) -> Vec<T> {
     // LLVM does not know that it does not need to reverse src at each iteration (which is expensive
     // on x86). We take advantage of the fact that the low bits of dst change rarely and the high
     // bits of dst are dependent only on the low bits of src.
-    let src_lo_shr_amt = 64 - (n_power - 6);
+    let src_lo_shr_amt = usize::BITS as usize - (n_power - 6);
     let src_hi_shl_amt = n_power - 6;
     let mut result = Vec::with_capacity(n);
     for i_chunk in 0..(n >> 6) {
@@ -374,7 +374,7 @@ mod tests {
 
         let mut out = vec![None; n];
         for (i, v) in arr.iter().enumerate() {
-            let dst = i.reverse_bits() >> (64 - n_power);
+            let dst = i.reverse_bits().wrapping_shr(usize::BITS - n_power as u32);
             out[dst] = Some(*v);
         }
 
