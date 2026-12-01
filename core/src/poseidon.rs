@@ -677,9 +677,9 @@ impl<T: Copy + Debug + Default + Eq + Permuter + Send + Sync> PlonkyPermutation<
     }
 
     fn set_from_slice(&mut self, elts: &[T], start_idx: usize) {
-        let begin = start_idx;
-        let end = start_idx + elts.len();
-        self.state[begin..end].copy_from_slice(elts);
+        let dst = &mut self.state[start_idx..];
+        let len = elts.len().min(dst.len());
+        dst[..len].copy_from_slice(&elts[..len]);
     }
 
     fn set_from_iter<I: IntoIterator<Item = T>>(&mut self, elts: I, start_idx: usize) {

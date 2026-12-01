@@ -69,6 +69,10 @@ pub fn hash_n_to_m_no_pad<F: RichField, P: PlonkyPermutation<F>>(
     inputs: &[F],
     num_outputs: usize,
 ) -> Vec<F> {
+    if num_outputs == 0 {
+        return Vec::new();
+    }
+
     let mut perm = P::new(core::iter::repeat(F::ZERO));
 
     // Absorb all input chunks.
@@ -196,4 +200,37 @@ pub fn hash_leaf_p2<F: RichField, P: PlonkyPermutation<F>>(inputs: &[F]) -> Hash
     // Same additive absorb / squeeze as the plain sponge (the capacity separator aside).
     absorb_msg(&mut perm, &msg);
     squeeze4(&perm)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::field::goldilocks_field::GoldilocksField;
+    use crate::keccak::KeccakPermutation;
+    use crate::poseidon::PoseidonPermutation;
+
+    type F = GoldilocksField;
+
+    #[test]
+    fn hash_n_to_m_no_pad_zero_outputs_returns_empty() {
+        let out = hash_n_to_m_no_pad::<F, PoseidonPermutation<F>>(&[F::ONE, F::TWO], 0);
+        assert!(out.is_empty());
+    }
+
+    #[test]
+    fn set_from_slice_clamps_to_remaining_width() {
+        let values: Vec<F> = (1..=20).map(F::from_canonical_u64).collect();
+
+        let mut p_slice = PoseidonPermutation::<F>::default();
+        let mut p_iter = PoseidonPermutation::<F>::default();
+        p_slice.set_from_slice(&values, 9);
+        p_iter.set_from_iter(values.iter().copied(), 9);
+        assert_eq!(p_slice, p_iter);
+
+        let mut k_slice = KeccakPermutation::<F>::default();
+        let mut k_iter = KeccakPermutation::<F>::default();
+        k_slice.set_from_slice(&values, 9);
+        k_iter.set_from_iter(values.iter().copied(), 9);
+        assert_eq!(k_slice, k_iter);
+    }
 }

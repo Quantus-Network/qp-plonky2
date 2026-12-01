@@ -110,8 +110,9 @@ impl<T: Copy + core::fmt::Debug + Default + Eq + P2Permuter + Send + Sync> Plonk
     }
 
     fn set_from_slice(&mut self, elts: &[T], start_idx: usize) {
-        let end = start_idx + elts.len();
-        self.state[start_idx..end].copy_from_slice(elts);
+        let dst = &mut self.state[start_idx..];
+        let len = elts.len().min(dst.len());
+        dst[..len].copy_from_slice(&elts[..len]);
     }
 
     fn permute(&mut self) {

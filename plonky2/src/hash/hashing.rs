@@ -12,7 +12,6 @@ pub use qp_plonky2_core::hashing::{
 };
 
 use crate::field::extension::Extendable;
-use crate::gates::poseidon2::SPONGE_RATE;
 use crate::hash::hash_types::{HashOutTarget, RichField, NUM_HASH_OUT_ELTS};
 use crate::iop::target::{BoolTarget, Target};
 use crate::plonk::circuit_builder::CircuitBuilder;
@@ -35,6 +34,10 @@ impl<F: RichField + Extendable<D>, const D: usize> CircuitBuilder<F, D> {
         inputs: Vec<Target>,
         num_outputs: usize,
     ) -> Vec<Target> {
+        if num_outputs == 0 {
+            return Vec::new();
+        }
+
         let zero = self.zero();
         let mut state = H::AlgebraicPermutation::new(core::iter::repeat(zero));
 
@@ -67,35 +70,34 @@ impl<F: RichField + Extendable<D>, const D: usize> CircuitBuilder<F, D> {
     ) -> HashOutTarget {
         let zero = self.zero();
         let one = self.one();
+        let rate = H::AlgebraicPermutation::RATE;
 
         // Start from all-zero state.
         let mut st = H::AlgebraicPermutation::new(core::iter::repeat(zero));
 
-        if SPONGE_RATE == 0 {
-            // Defensive
+        if rate == 0 {
             return HashOutTarget::from_vec(vec![zero; NUM_HASH_OUT_ELTS]);
         }
 
-        // Absorb input in SPONGE_RATE-sized chunks with additive absorption.
+        // Absorb input in rate-sized chunks with additive absorption.
         let mut idx = 0usize;
         while idx < inputs.len() {
             let remaining = inputs.len() - idx;
-            let take = remaining.min(SPONGE_RATE);
+            let take = remaining.min(rate);
 
-            // Build one block of length SPONGE_RATE.
-            let mut blk = vec![zero; SPONGE_RATE];
+            let mut blk = vec![zero; rate];
             for i in 0..take {
                 blk[i] = inputs[idx + i];
             }
 
             // If this is the final (possibly partial) block and it's not full,
             // append the single '1' delimiter then zero-fill the rest.
-            if idx + take == inputs.len() && take < SPONGE_RATE {
+            if idx + take == inputs.len() && take < rate {
                 blk[take] = one;
             }
 
             // Additive absorption then permute.
-            for i in 0..SPONGE_RATE {
+            for i in 0..rate {
                 let sum = self.add(st.as_ref()[i], blk[i]);
                 st.set_elt(sum, i);
             }
@@ -104,12 +106,12 @@ impl<F: RichField + Extendable<D>, const D: usize> CircuitBuilder<F, D> {
             idx += take;
         }
 
-        // If inputs were an exact multiple of SPONGE_RATE (including empty),
-        // absorb one full padding block [1, 0, 0, 0].
-        if inputs.len() % SPONGE_RATE == 0 {
-            let mut blk = vec![zero; SPONGE_RATE];
+        // If inputs were an exact multiple of rate (including empty),
+        // absorb one full padding block [1, 0, 0, ...].
+        if inputs.len() % rate == 0 {
+            let mut blk = vec![zero; rate];
             blk[0] = one;
-            for i in 0..SPONGE_RATE {
+            for i in 0..rate {
                 let sum = self.add(st.as_ref()[i], blk[i]);
                 st.set_elt(sum, i);
             }
@@ -145,33 +147,34 @@ impl<F: RichField + Extendable<D>, const D: usize> CircuitBuilder<F, D> {
     pub fn hash_leaf_p2<H: AlgebraicHasher<F>>(&mut self, inputs: Vec<Target>) -> HashOutTarget {
         let zero = self.zero();
         let one = self.one();
+        let rate = H::AlgebraicPermutation::RATE;
 
-        // Domain separator in capacity region (index = RATE)
-        let mut st = H::AlgebraicPermutation::new(core::iter::repeat(zero));
-        st.set_elt(one, SPONGE_RATE);
-
-        if SPONGE_RATE == 0 {
+        if rate == 0 {
             return HashOutTarget::from_vec(vec![zero; NUM_HASH_OUT_ELTS]);
         }
 
-        // Absorb input in SPONGE_RATE-sized chunks with additive absorption
+        // Domain separator in capacity region (index = RATE)
+        let mut st = H::AlgebraicPermutation::new(core::iter::repeat(zero));
+        st.set_elt(one, rate);
+
+        // Absorb input in rate-sized chunks with additive absorption
         let mut idx = 0usize;
         while idx < inputs.len() {
             let remaining = inputs.len() - idx;
-            let take = remaining.min(SPONGE_RATE);
+            let take = remaining.min(rate);
 
-            let mut blk = vec![zero; SPONGE_RATE];
+            let mut blk = vec![zero; rate];
             for i in 0..take {
                 blk[i] = inputs[idx + i];
             }
 
             // Append '1' delimiter if this is the final partial block
-            if idx + take == inputs.len() && take < SPONGE_RATE {
+            if idx + take == inputs.len() && take < rate {
                 blk[take] = one;
             }
 
             // Additive absorption then permute
-            for i in 0..SPONGE_RATE {
+            for i in 0..rate {
                 let sum = self.add(st.as_ref()[i], blk[i]);
                 st.set_elt(sum, i);
             }
@@ -180,12 +183,12 @@ impl<F: RichField + Extendable<D>, const D: usize> CircuitBuilder<F, D> {
             idx += take;
         }
 
-        // If inputs were an exact multiple of SPONGE_RATE (including empty),
+        // If inputs were an exact multiple of rate (including empty),
         // absorb one full padding block [1, 0, 0, ...]
-        if inputs.len() % SPONGE_RATE == 0 {
-            let mut blk = vec![zero; SPONGE_RATE];
+        if inputs.len() % rate == 0 {
+            let mut blk = vec![zero; rate];
             blk[0] = one;
-            for i in 0..SPONGE_RATE {
+            for i in 0..rate {
                 let sum = self.add(st.as_ref()[i], blk[i]);
                 st.set_elt(sum, i);
             }
