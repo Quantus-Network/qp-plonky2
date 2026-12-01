@@ -46,10 +46,20 @@ fn rejected(reason: &'static str) -> IoError {
     IoError
 }
 
-/// Creates a Vec with the requested capacity, returning IoError if allocation fails.
-/// This prevents panics from malicious/malformed input specifying huge lengths.
+/// Creates a Vec with the requested capacity, returning IoError if allocation fails
+/// or if `remaining` cannot hold `capacity` items of at least `min_bytes_per_item` bytes each.
 #[inline]
-fn try_with_capacity<T>(capacity: usize) -> IoResult<Vec<T>> {
+fn try_with_bounded_capacity<T>(
+    remaining: Option<usize>,
+    capacity: usize,
+    min_bytes_per_item: usize,
+) -> IoResult<Vec<T>> {
+    if let Some(remaining) = remaining {
+        let min_bytes = capacity.checked_mul(min_bytes_per_item).ok_or(IoError)?;
+        if min_bytes > remaining {
+            return Err(IoError);
+        }
+    }
     let mut vec = Vec::new();
     vec.try_reserve(capacity).map_err(|_| IoError)?;
     Ok(vec)
@@ -70,6 +80,13 @@ pub trait Remaining: Read {
 pub trait Read {
     /// Reads exactly the length of `bytes` from `self` and writes it to `bytes`.
     fn read_exact(&mut self, bytes: &mut [u8]) -> IoResult<()>;
+
+    /// Returns the number of unread bytes if known, allowing length-prefixed reads to reject
+    /// impossible allocations before reserving memory.
+    #[inline]
+    fn remaining_bytes(&self) -> Option<usize> {
+        None
+    }
 
     /// Reads a `bool` value from `self`.
     #[inline]
@@ -130,7 +147,7 @@ pub trait Read {
     #[inline]
     fn read_usize_vec(&mut self) -> IoResult<Vec<usize>> {
         let len = self.read_usize()?;
-        let mut res = try_with_capacity(len)?;
+        let mut res = try_with_bounded_capacity(self.remaining_bytes(), len, size_of::<u64>())?;
         for _ in 0..len {
             res.push(self.read_usize()?);
         }
@@ -156,7 +173,8 @@ pub trait Read {
     where
         F: Field64,
     {
-        let mut result = try_with_capacity(length)?;
+        let mut result =
+            try_with_bounded_capacity(self.remaining_bytes(), length, size_of::<u64>())?;
         for _ in 0..length {
             result.push(self.read_field()?);
         }
@@ -187,7 +205,8 @@ pub trait Read {
     where
         F: RichField + Extendable<D>,
     {
-        let mut result = try_with_capacity(length)?;
+        let mut result =
+            try_with_bounded_capacity(self.remaining_bytes(), length, D * size_of::<u64>())?;
         for _ in 0..length {
             result.push(self.read_field_ext::<F, D>()?);
         }
@@ -221,7 +240,8 @@ pub trait Read {
             return Err(IoError);
         }
         let cap_length = 1 << cap_height;
-        let mut result = try_with_capacity(cap_length)?;
+        let mut result =
+            try_with_bounded_capacity(self.remaining_bytes(), cap_length, H::HASH_SIZE)?;
         for _ in 0..cap_length {
             result.push(self.read_hash::<F, H>()?);
         }
@@ -267,12 +287,33 @@ pub trait Read {
         F: RichField,
         H: Hasher<F>,
     {
-        let length = self.read_u8()?;
-        Ok(MerkleProof {
-            siblings: (0..length)
-                .map(|_| self.read_hash::<F, H>())
-                .collect::<Result<_, _>>()?,
-        })
+        let length = usize::from(self.read_u8()?);
+        let mut siblings = try_with_bounded_capacity(self.remaining_bytes(), length, H::HASH_SIZE)?;
+        for _ in 0..length {
+            siblings.push(self.read_hash::<F, H>()?);
+        }
+        Ok(MerkleProof { siblings })
+    }
+
+    /// Reads a [`MerkleProof`] from `self` and checks that its sibling count matches `expected_len`.
+    #[inline]
+    fn read_merkle_proof_with_len<F, H>(
+        &mut self,
+        expected_len: usize,
+    ) -> IoResult<MerkleProof<F, H>>
+    where
+        F: RichField,
+        H: Hasher<F>,
+    {
+        let length = usize::from(self.read_u8()?);
+        if length != expected_len {
+            return Err(rejected("unexpected Merkle proof length"));
+        }
+        let mut siblings = try_with_bounded_capacity(self.remaining_bytes(), length, H::HASH_SIZE)?;
+        for _ in 0..length {
+            siblings.push(self.read_hash::<F, H>()?);
+        }
+        Ok(MerkleProof { siblings })
     }
 
     /// Reads a value of type [`FriInitialTreeProof`] from `self` with the given `common_data`.
@@ -287,30 +328,35 @@ pub trait Read {
     {
         let salt = salt_size(common_data.fri_params.leaf_hiding);
         let config = &common_data.config;
+        let expected_proof_len = common_data
+            .fri_params
+            .lde_bits()
+            .checked_sub(common_data.fri_params.config.cap_height)
+            .ok_or(IoError)?;
 
         let mut evals_proofs = Vec::with_capacity(4);
 
         // CONSTANTS_SIGMAS: num_constants + num_routed_wires (no salt)
         let constants_sigmas_v =
             self.read_field_vec(common_data.num_constants + config.num_routed_wires)?;
-        let constants_sigmas_p = self.read_merkle_proof()?;
+        let constants_sigmas_p = self.read_merkle_proof_with_len(expected_proof_len)?;
         evals_proofs.push((constants_sigmas_v, constants_sigmas_p));
 
         // WIRES: num_wires + salt
         let wires_v = self.read_field_vec(config.num_wires + salt)?;
-        let wires_p = self.read_merkle_proof()?;
+        let wires_p = self.read_merkle_proof_with_len(expected_proof_len)?;
         evals_proofs.push((wires_v, wires_p));
 
         // ZS_PARTIAL_PRODUCTS: num_challenges * (1 + num_partial_products) + salt
         let zs_partial_count = config.num_challenges * (1 + common_data.num_partial_products);
         let zs_partial_v = self.read_field_vec(zs_partial_count + salt)?;
-        let zs_partial_p = self.read_merkle_proof()?;
+        let zs_partial_p = self.read_merkle_proof_with_len(expected_proof_len)?;
         evals_proofs.push((zs_partial_v, zs_partial_p));
 
         // QUOTIENT: quotient_degree_factor * num_challenges + salt
         let quotient_v = self
             .read_field_vec(common_data.quotient_degree_factor() * config.num_challenges + salt)?;
-        let quotient_p = self.read_merkle_proof()?;
+        let quotient_p = self.read_merkle_proof_with_len(expected_proof_len)?;
         evals_proofs.push((quotient_v, quotient_p));
 
         Ok(FriInitialTreeProof { evals_proofs })
@@ -346,15 +392,32 @@ pub trait Read {
         C: GenericConfig<D, F = F>,
     {
         let config = &common_data.config;
-        let mut fqrs = try_with_capacity(config.fri_config.num_query_rounds)?;
+        let cap_height = config.fri_config.cap_height;
+        let mut fqrs = try_with_bounded_capacity(
+            self.remaining_bytes(),
+            config.fri_config.num_query_rounds,
+            4,
+        )?;
         for _ in 0..config.fri_config.num_query_rounds {
             let initial_trees_proof = self.read_fri_initial_proof::<F, C, D>(common_data)?;
-            let steps = common_data
-                .fri_params
-                .reduction_arity_bits
-                .iter()
-                .map(|&ar| self.read_fri_query_step::<F, C, D>(1 << ar))
-                .collect::<Result<_, _>>()?;
+            let mut codeword_len_bits = common_data.fri_params.lde_bits();
+            let mut steps = try_with_bounded_capacity(
+                self.remaining_bytes(),
+                common_data.fri_params.reduction_arity_bits.len(),
+                1,
+            )?;
+            for &arity_bits in &common_data.fri_params.reduction_arity_bits {
+                codeword_len_bits = codeword_len_bits.checked_sub(arity_bits).ok_or(IoError)?;
+                let expected_proof_len =
+                    codeword_len_bits.checked_sub(cap_height).ok_or(IoError)?;
+                let arity = 1usize.checked_shl(arity_bits as u32).ok_or(IoError)?;
+                let evals = self.read_field_ext_vec::<F, D>(arity)?;
+                let merkle_proof = self.read_merkle_proof_with_len(expected_proof_len)?;
+                steps.push(FriQueryStep {
+                    evals,
+                    merkle_proof,
+                });
+            }
             fqrs.push(FriQueryRound {
                 initial_trees_proof,
                 steps,
@@ -477,7 +540,7 @@ pub trait Read {
         let num_public_inputs = self.read_usize()?;
         let shell = CommonCircuitData::<F, D>::config_only(config);
         let gates_len = self.read_usize()?;
-        let mut gates = try_with_capacity(gates_len)?;
+        let mut gates = try_with_bounded_capacity(self.remaining_bytes(), gates_len, 1)?;
         for _ in 0..gates_len {
             gates.push(self.read_gate::<F, D>(gate_serializer, &shell)?);
         }
@@ -709,12 +772,8 @@ pub trait Write {
         F: RichField,
         H: Hasher<F>,
     {
-        let length = p.siblings.len();
-        self.write_u8(
-            length
-                .try_into()
-                .expect("Merkle proof length must fit in u8."),
-        )?;
+        let length = u8::try_from(p.siblings.len()).map_err(|_| IoError)?;
+        self.write_u8(length)?;
         for &h in &p.siblings {
             self.write_hash::<F, H>(h)?;
         }
@@ -1048,11 +1107,59 @@ impl Read for Buffer<'_> {
         }
     }
 
+    #[inline]
+    fn remaining_bytes(&self) -> Option<usize> {
+        Some(self.remaining())
+    }
+
     fn read_gate<F: RichField + Extendable<D>, const D: usize>(
         &mut self,
         gate_serializer: &dyn GateSerializer<F, D>,
         common_data: &CommonCircuitData<F, D>,
     ) -> IoResult<GateRef<F, D>> {
         gate_serializer.read_gate(self, common_data)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use qp_plonky2_core::poseidon::PoseidonHash;
+
+    use super::*;
+    use crate::field::goldilocks_field::GoldilocksField;
+    use crate::hash::hash_types::HashOut;
+
+    type F = GoldilocksField;
+    type H = PoseidonHash;
+
+    #[test]
+    fn read_merkle_cap_rejects_short_buffer_before_allocating() {
+        let mut buffer = Buffer::new(&[0u8; 8]);
+        assert!(buffer.read_merkle_cap::<F, H>(20).is_err());
+    }
+
+    #[test]
+    fn read_merkle_proof_with_len_rejects_mismatch() {
+        let proof = MerkleProof::<F, H> {
+            siblings: vec![HashOut::ZERO; 3],
+        };
+        let mut bytes = Vec::new();
+        bytes.write_merkle_proof(&proof).unwrap();
+
+        let mut buffer = Buffer::new(&bytes);
+        assert!(buffer.read_merkle_proof_with_len::<F, H>(2).is_err());
+
+        let mut buffer = Buffer::new(&bytes);
+        let decoded = buffer.read_merkle_proof_with_len::<F, H>(3).unwrap();
+        assert_eq!(decoded.siblings.len(), 3);
+    }
+
+    #[test]
+    fn write_merkle_proof_rejects_length_exceeding_u8() {
+        let proof = MerkleProof::<F, H> {
+            siblings: vec![HashOut::ZERO; 256],
+        };
+        let mut bytes = Vec::new();
+        assert!(bytes.write_merkle_proof(&proof).is_err());
     }
 }
