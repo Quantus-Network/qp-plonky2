@@ -49,9 +49,9 @@ impl<F: RichField> PlonkyPermutation<F> for KeccakPermutation<F> {
     }
 
     fn set_from_slice(&mut self, elts: &[F], start_idx: usize) {
-        let begin = start_idx;
-        let end = start_idx + elts.len();
-        self.state[begin..end].copy_from_slice(elts);
+        let dst = &mut self.state[start_idx..];
+        let len = elts.len().min(dst.len());
+        dst[..len].copy_from_slice(&elts[..len]);
     }
 
     fn set_from_iter<I: IntoIterator<Item = F>>(&mut self, elts: I, start_idx: usize) {
@@ -102,12 +102,24 @@ impl<F: RichField> PlonkyPermutation<F> for KeccakPermutation<F> {
 #[derive(Copy, Clone, Debug, Eq, PartialEq)]
 pub struct KeccakHash<const N: usize>;
 impl<F: RichField, const N: usize> Hasher<F> for KeccakHash<N> {
-    const HASH_SIZE: usize = N;
+    const HASH_SIZE: usize = {
+        assert!(
+            N > 0 && N <= 32,
+            "KeccakHash output size N must be in 1..=32"
+        );
+        N
+    };
     type Hash = BytesHash<N>;
     type Permutation = KeccakPermutation<F>;
 
     fn hash_no_pad(input: &[F]) -> Self::Hash {
-        let mut buffer = Vec::with_capacity(input.len());
+        const {
+            assert!(
+                N > 0 && N <= 32,
+                "KeccakHash output size N must be in 1..=32"
+            );
+        }
+        let mut buffer = Vec::with_capacity(input.len() * 8);
         buffer.write_field_vec(input).unwrap();
         let mut arr = [0; N];
         let hash_bytes = keccak256(&buffer);
@@ -116,6 +128,12 @@ impl<F: RichField, const N: usize> Hasher<F> for KeccakHash<N> {
     }
 
     fn hash_leaf(input: &[F]) -> Self::Hash {
+        const {
+            assert!(
+                N > 0 && N <= 32,
+                "KeccakHash output size N must be in 1..=32"
+            );
+        }
         // Domain-separated leaf hash: prefix with 0x00 byte to distinguish from
         // internal nodes (two_to_one concatenates raw hash bytes without prefix).
         let mut buffer = Vec::with_capacity(1 + input.len() * 8);
@@ -128,6 +146,12 @@ impl<F: RichField, const N: usize> Hasher<F> for KeccakHash<N> {
     }
 
     fn two_to_one(left: Self::Hash, right: Self::Hash) -> Self::Hash {
+        const {
+            assert!(
+                N > 0 && N <= 32,
+                "KeccakHash output size N must be in 1..=32"
+            );
+        }
         let mut v = vec![0; N * 2];
         v[0..N].copy_from_slice(&left.0);
         v[N..].copy_from_slice(&right.0);
