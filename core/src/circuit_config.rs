@@ -8,7 +8,9 @@ use serde::{Deserialize, Serialize};
 use crate::field::cosets::get_unique_coset_shifts;
 use crate::field::extension::Extendable;
 use crate::field::types::Field;
-use crate::fri::{FriConfig, FriParams, FriReductionStrategy};
+use crate::fri::{
+    FriConfig, FriParams, FriReductionStrategy, MAX_CAP_HEIGHT, MAX_NUM_QUERY_ROUNDS,
+};
 use crate::plonk_common::num_partial_products;
 use crate::selectors::SelectorsInfo;
 
@@ -53,6 +55,9 @@ impl Default for CircuitConfig {
 impl CircuitConfig {
     /// The widest row `check_valid` accepts, for `num_wires` and `num_constants`.
     pub const MAX_WIDTH: usize = 1 << 16;
+
+    /// The maximum number of parallel challenges `check_valid` accepts.
+    pub const MAX_NUM_CHALLENGES: usize = 1024;
 
     pub const fn num_advice_wires(&self) -> usize {
         self.num_wires - self.num_routed_wires
@@ -108,6 +113,9 @@ impl CircuitConfig {
         if self.num_challenges == 0 {
             return Err("num_challenges must not be 0 (zero challenges means no verification)");
         }
+        if self.num_challenges > Self::MAX_NUM_CHALLENGES {
+            return Err("num_challenges must not exceed 1024");
+        }
 
         if self.num_constants == 0 {
             return Err("num_constants must not be 0 (causes infinite loop in circuit build)");
@@ -117,6 +125,15 @@ impl CircuitConfig {
         // parameters. (A rate of 1 is rejected below, since no quotient factor fits in it.)
         if self.fri_config.num_query_rounds == 0 {
             return Err("fri_config.num_query_rounds must not be 0 (FRI is never queried)");
+        }
+        if self.fri_config.num_query_rounds > MAX_NUM_QUERY_ROUNDS {
+            return Err("FRI num_query_rounds exceeds maximum");
+        }
+        if self.fri_config.cap_height > MAX_CAP_HEIGHT {
+            return Err("FRI cap height exceeds maximum");
+        }
+        if self.fri_config.proof_of_work_bits > 64 {
+            return Err("FRI proof_of_work_bits exceeds 64");
         }
 
         if self.num_routed_wires > self.num_wires {
@@ -156,15 +173,31 @@ impl CircuitConfig {
     /// that domain can hold. The builder's blinding estimates shift and multiply by these before
     /// any trace degree is known, so they are bounded up front rather than per degree.
     pub fn check_fits_field<F: Field>(&self) -> Result<(), &'static str> {
+        if self.fri_config.proof_of_work_bits as u64 > F::order().bits() {
+            return Err("FRI proof_of_work_bits exceeds field bit width");
+        }
         let largest_degree_bits = F::TWO_ADICITY
             .checked_sub(self.fri_config.rate_bits)
             .ok_or("FRI rate_bits exceed the field's two-adicity")?;
-        if let FriReductionStrategy::Fixed(arity_bits) = &self.fri_config.reduction_strategy {
-            arity_bits
-                .iter()
-                .try_fold(0usize, |total, &bits| total.checked_add(bits))
-                .filter(|&total| total <= largest_degree_bits)
-                .ok_or("FRI total reduction arity exceeds the field's largest domain")?;
+        match &self.fri_config.reduction_strategy {
+            FriReductionStrategy::Fixed(arity_bits) => {
+                arity_bits
+                    .iter()
+                    .try_fold(0usize, |total, &bits| total.checked_add(bits))
+                    .filter(|&total| total <= largest_degree_bits)
+                    .ok_or("FRI total reduction arity exceeds the field's largest domain")?;
+            }
+            FriReductionStrategy::ConstantArityBits(arity_bits, final_poly_bits)
+                if *arity_bits > F::TWO_ADICITY || *final_poly_bits > F::TWO_ADICITY =>
+            {
+                return Err("FRI reduction strategy parameters exceed the field's two-adicity");
+            }
+            FriReductionStrategy::MinSize(Some(max_arity_bits))
+                if *max_arity_bits > F::TWO_ADICITY =>
+            {
+                return Err("FRI reduction strategy parameters exceed the field's two-adicity");
+            }
+            _ => {}
         }
         Ok(())
     }
@@ -547,6 +580,78 @@ mod tests {
             fixed(vec![usize::MAX, 1], 4),
             Err("FRI reductions exceed the degree")
         );
+
+        let base = CircuitConfig::standard_recursion_config().fri_config;
+        assert_eq!(
+            FriConfig {
+                rate_bits: 0,
+                ..base.clone()
+            }
+            .checked_fri_params::<GoldilocksField>(12, false),
+            Err("FRI rate_bits must be non-zero")
+        );
+        assert_eq!(
+            FriConfig {
+                num_query_rounds: 0,
+                ..base.clone()
+            }
+            .checked_fri_params::<GoldilocksField>(12, false),
+            Err("FRI num_query_rounds must be non-zero")
+        );
+        assert_eq!(
+            FriConfig {
+                num_query_rounds: MAX_NUM_QUERY_ROUNDS + 1,
+                ..base.clone()
+            }
+            .checked_fri_params::<GoldilocksField>(12, false),
+            Err("FRI num_query_rounds exceeds maximum")
+        );
+        assert_eq!(
+            FriConfig {
+                cap_height: MAX_CAP_HEIGHT + 1,
+                ..base.clone()
+            }
+            .checked_fri_params::<GoldilocksField>(22, false),
+            Err("FRI cap height exceeds maximum")
+        );
+        assert_eq!(
+            FriConfig {
+                proof_of_work_bits: 65,
+                ..base.clone()
+            }
+            .checked_fri_params::<GoldilocksField>(12, false),
+            Err("FRI proof_of_work_bits exceeds field bit width")
+        );
+        assert_eq!(
+            FriConfig {
+                reduction_strategy: FriReductionStrategy::ConstantArityBits(4, usize::MAX),
+                ..base.clone()
+            }
+            .checked_fri_params::<GoldilocksField>(12, false),
+            Err("FRI reduction strategy parameters exceed the field's two-adicity")
+        );
+        assert_eq!(
+            FriConfig {
+                reduction_strategy: FriReductionStrategy::MinSize(Some(0)),
+                ..base.clone()
+            }
+            .checked_fri_params::<GoldilocksField>(12, false),
+            Err("FRI reduction arity bits must be non-zero")
+        );
+        assert_eq!(
+            FriConfig {
+                reduction_strategy: FriReductionStrategy::MinSize(Some(usize::MAX)),
+                ..base
+            }
+            .checked_fri_params::<GoldilocksField>(12, false),
+            Err("FRI reduction strategy parameters exceed the field's two-adicity")
+        );
+    }
+
+    #[test]
+    #[should_panic(expected = "FRI reduction arity bits must be non-zero")]
+    fn constant_arity_zero_panics_instead_of_looping() {
+        let _ = FriReductionStrategy::ConstantArityBits(0, 0).reduction_arity_bits(12, 3, 4, 28);
     }
 
     #[test]

@@ -164,6 +164,15 @@ mod tests {
             &data.common.fri_params,
         )
         .is_err());
+
+        let mut bad_opening_proof = proof.clone();
+        bad_opening_proof
+            .proof
+            .opening_proof
+            .final_poly
+            .coeffs
+            .push(<F as Extendable<D>>::Extension::ZERO);
+        assert!(validate_proof_with_pis_shape(&bad_opening_proof, &data.common).is_err());
         Ok(())
     }
 }

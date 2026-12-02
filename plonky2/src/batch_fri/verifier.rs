@@ -113,7 +113,7 @@ fn batch_fri_combine_initial<
     subgroup_x: F,
     precomputed_reduced_evals: &PrecomputedReducedOpenings<F, D>,
     params: &FriParams,
-) -> F::Extension {
+) -> anyhow::Result<F::Extension> {
     assert!(D > 1, "Not implemented for D=1.");
     let subgroup_x = F::Extension::from_basefield(subgroup_x);
     let mut alpha = ReducingFactor::new(alpha);
@@ -132,11 +132,14 @@ fn batch_fri_combine_initial<
         let reduced_evals = alpha.reduce(evals);
         let numerator = reduced_evals - *reduced_openings;
         let denominator = subgroup_x - *point;
+        let inv_denominator = denominator
+            .try_inverse()
+            .ok_or_else(|| anyhow::anyhow!("FRI opening point lies in the LDE domain."))?;
         sum = alpha.shift(sum);
-        sum += numerator / denominator;
+        sum += numerator * inv_denominator;
     }
 
-    sum
+    Ok(sum)
 }
 
 fn batch_fri_verifier_query_round<
@@ -179,7 +182,7 @@ fn batch_fri_verifier_query_round<
         subgroup_x,
         &precomputed_reduced_evals[batch_index],
         params,
-    );
+    )?;
     batch_index += 1;
 
     for (i, &arity_bits) in params.reduction_arity_bits.iter().enumerate() {
@@ -224,7 +227,7 @@ fn batch_fri_verifier_query_round<
                 subgroup_x_init,
                 &precomputed_reduced_evals[batch_index],
                 params,
-            );
+            )?;
             old_eval = old_eval * challenges.fri_betas[i] + eval;
             batch_index += 1;
         }
