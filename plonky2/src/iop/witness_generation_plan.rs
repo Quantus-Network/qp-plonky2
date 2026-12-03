@@ -306,9 +306,9 @@ mod tests {
     use crate::util::serialization::{Buffer, IoError, IoResult};
     use crate::{C, D, F};
 
-    #[cfg(feature = "parallel")]
+    #[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
     const EXECUTION_MODES: &[Option<usize>] = &[None, Some(1), Some(4)];
-    #[cfg(not(feature = "parallel"))]
+    #[cfg(not(all(feature = "std", feature = "parallel", target_has_atomic = "64")))]
     const EXECUTION_MODES: &[Option<usize>] = &[None];
 
     #[derive(Debug)]
@@ -348,10 +348,12 @@ mod tests {
     ) -> Result<()> {
         match num_workers {
             None => execution.execute(),
-            #[cfg(feature = "parallel")]
+            #[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
             Some(workers) => execution.execute_parallel(workers),
-            #[cfg(not(feature = "parallel"))]
-            Some(_) => unreachable!("parallel execution requires the parallel feature"),
+            #[cfg(not(all(feature = "std", feature = "parallel", target_has_atomic = "64")))]
+            Some(_) => {
+                unreachable!("parallel execution requires std, parallel, and 64-bit atomics")
+            }
         }
     }
 

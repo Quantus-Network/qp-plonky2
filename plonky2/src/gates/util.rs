@@ -1,4 +1,5 @@
 use core::marker::PhantomData;
+use core::slice::ChunksExactMut;
 
 use crate::field::packed::PackedField;
 
@@ -8,51 +9,37 @@ use crate::field::packed::PackedField;
 /// the matrix stored in row-contiguous form.
 #[derive(Debug)]
 pub struct StridedConstraintConsumer<'a, P: PackedField> {
-    // This is a particularly neat way of doing this, more so than a slice. We increase start by
-    // stride at every step and terminate when it equals end.
-    start: *mut P::Scalar,
-    end: *mut P::Scalar,
-    stride: usize,
-    _phantom: PhantomData<&'a mut [P::Scalar]>,
+    chunks: ChunksExactMut<'a, P::Scalar>,
+    offset: usize,
+    _phantom: PhantomData<P>,
 }
 
 impl<'a, P: PackedField> StridedConstraintConsumer<'a, P> {
     pub fn new(buffer: &'a mut [P::Scalar], stride: usize, offset: usize) -> Self {
         assert!(stride >= P::WIDTH);
-        assert!(offset < stride);
+        let offset_end = offset
+            .checked_add(P::WIDTH)
+            .expect("offset + P::WIDTH overflow");
+        assert!(
+            offset_end <= stride,
+            "offset (got {offset}) + P::WIDTH ({}) cannot be greater than stride (got {stride})",
+            P::WIDTH,
+        );
         assert_eq!(buffer.len() % stride, 0);
-        let ptr_range = buffer.as_mut_ptr_range();
-        // `wrapping_add` is needed to avoid undefined behavior. Plain `add` causes UB if 'the ...
-        // resulting pointer [is neither] in bounds or one byte past the end of the same allocated
-        // object'; the UB results even if the pointer is not dereferenced. `end` will be more than
-        // one byte past the buffer unless `offset` is 0. The same applies to `start` if the buffer
-        // has length 0 and the offset is not 0.
-        // We _could_ do pointer arithmetic without `wrapping_add`, but the logic would be
-        // unnecessarily complicated.
-        let start = ptr_range.start.wrapping_add(offset);
-        let end = ptr_range.end.wrapping_add(offset);
         Self {
-            start,
-            end,
-            stride,
+            chunks: buffer.chunks_exact_mut(stride),
+            offset,
             _phantom: PhantomData,
         }
     }
 
     /// Emit one constraint.
     pub fn one(&mut self, constraint: P) {
-        if !core::ptr::eq(self.start, self.end) {
-            // # Safety
-            // The checks in `new` guarantee that this points to valid space.
-            unsafe {
-                *self.start.cast() = constraint;
-            }
-            // See the comment in `new`. `wrapping_add` is needed to avoid UB if we've just
-            // exhausted our buffer (and hence we're setting `self.start` to point past the end).
-            self.start = self.start.wrapping_add(self.stride);
-        } else {
-            panic!("gate produced too many constraints");
-        }
+        let row = self
+            .chunks
+            .next()
+            .expect("gate produced too many constraints");
+        row[self.offset..self.offset + P::WIDTH].copy_from_slice(constraint.as_slice());
     }
 
     /// Convenience method that calls `.one()` multiple times.
@@ -60,5 +47,36 @@ impl<'a, P: PackedField> StridedConstraintConsumer<'a, P> {
         constraints
             .into_iter()
             .for_each(|constraint| self.one(constraint));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::field::goldilocks_field::GoldilocksField;
+    use crate::field::types::Field;
+
+    #[test]
+    #[should_panic(expected = "offset + P::WIDTH overflow")]
+    fn new_rejects_offset_overflow() {
+        let mut buffer = [GoldilocksField::ZERO; 4];
+        let _ = StridedConstraintConsumer::<GoldilocksField>::new(&mut buffer, 4, usize::MAX);
+    }
+
+    #[test]
+    #[should_panic(expected = "cannot be greater than stride")]
+    fn new_rejects_offset_at_stride() {
+        let mut buffer = [GoldilocksField::ZERO; 4];
+        let _ = StridedConstraintConsumer::<GoldilocksField>::new(&mut buffer, 4, 4);
+    }
+
+    #[cfg(target_feature = "avx2")]
+    #[test]
+    #[should_panic(expected = "cannot be greater than stride")]
+    fn new_rejects_packed_write_past_stride() {
+        use crate::field::arch::x86_64::avx2_goldilocks_field::Avx2GoldilocksField;
+
+        let mut buffer = [GoldilocksField::ZERO; 4];
+        let _ = StridedConstraintConsumer::<Avx2GoldilocksField>::new(&mut buffer, 4, 1);
     }
 }

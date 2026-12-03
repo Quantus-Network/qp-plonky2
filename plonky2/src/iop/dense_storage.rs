@@ -25,6 +25,7 @@ mod slot {
         slot.load(Ordering::Relaxed)
     }
 
+    #[cfg(all(feature = "std", feature = "parallel"))]
     #[inline]
     pub(super) fn store(slot: &ValueSlot, value: u64) {
         slot.store(value, Ordering::Relaxed);
@@ -40,11 +41,6 @@ mod slot {
     #[inline]
     pub(super) fn load(slot: &ValueSlot) -> u64 {
         slot.get()
-    }
-
-    #[inline]
-    pub(super) fn store(slot: &ValueSlot, value: u64) {
-        slot.set(value);
     }
 }
 
@@ -114,6 +110,7 @@ impl<F: Field> DenseStorage<F> {
     /// violated, concurrent writers could publish different values for one slot,
     /// which a later comparison or the prover's constraint checks would reject;
     /// no memory unsafety is possible either way.
+    #[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
     pub(super) fn set_shared_encoded(
         &self,
         rep_index: usize,
