@@ -537,7 +537,7 @@ impl<'a, F: Field> PartitionWitness<'a, F> {
     }
 }
 
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 impl<F: Field> PartitionWitness<'_, F> {
     pub(super) fn require_dense(&self) -> Result<()> {
         anyhow::ensure!(self.dense.is_some(), "dense witness storage is required");

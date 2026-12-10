@@ -187,7 +187,7 @@ impl<'a, P: PackedField> EvaluationVarsBaseBatchIterPacked<'a, P> {
 impl<'a, P: PackedField> Iterator for EvaluationVarsBaseBatchIterPacked<'a, P> {
     type Item = EvaluationVarsBasePacked<'a, P>;
     fn next(&mut self) -> Option<Self::Item> {
-        if self.i + P::WIDTH <= self.vars_batch.len() {
+        if self.vars_batch.len() - self.i >= P::WIDTH {
             let local_constants = PackedStridedView::new(
                 self.vars_batch.local_constants,
                 self.vars_batch.len(),
@@ -236,5 +236,21 @@ impl<const D: usize> EvaluationTargets<'_, D> {
         debug_assert_eq!(wire_range.len(), D);
         let arr = self.local_wires[wire_range].try_into().unwrap();
         ExtensionAlgebraTarget(arr)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::field::goldilocks_field::GoldilocksField;
+
+    #[test]
+    fn packed_iter_at_usize_max_does_not_overflow() {
+        let hash = HashOut::ZERO;
+        let batch = EvaluationVarsBaseBatch::<GoldilocksField>::new(usize::MAX, &[], &[], &hash);
+        let mut iter =
+            EvaluationVarsBaseBatchIterPacked::<GoldilocksField>::new_with_start(batch, usize::MAX);
+        assert_eq!(iter.len(), 0);
+        assert!(iter.next().is_none());
     }
 }

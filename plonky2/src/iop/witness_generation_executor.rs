@@ -2,18 +2,18 @@
 
 #[cfg(not(feature = "std"))]
 use alloc::sync::Arc;
-#[cfg(not(all(feature = "std", feature = "parallel")))]
+#[cfg(not(all(feature = "std", feature = "parallel", target_has_atomic = "64")))]
 use core::marker::PhantomData;
 #[cfg(feature = "std")]
 use std::sync::Arc;
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 use std::{
     panic::{catch_unwind, resume_unwind, AssertUnwindSafe},
     sync::atomic::{AtomicUsize, Ordering},
 };
 
 use anyhow::{anyhow, ensure, Result};
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 use crossbeam_deque::Worker;
 
 use crate::field::extension::Extendable;
@@ -25,7 +25,7 @@ use crate::iop::witness_generation_plan::WitnessGenerationPlan;
 use crate::iop::witness_generation_planner::WitnessGenerationPlanner;
 use crate::plonk::circuit_data::CircuitData;
 use crate::plonk::config::GenericConfig;
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 use crate::{
     field::types::Field,
     iop::{
@@ -38,9 +38,9 @@ use crate::{
 pub struct WitnessGenerationExecutor<F: RichField> {
     plan: Arc<WitnessGenerationPlan>,
     verified_circuit: Option<CircuitIdentity>,
-    #[cfg(all(feature = "std", feature = "parallel"))]
+    #[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
     scratch: GenerationScratch<F>,
-    #[cfg(not(all(feature = "std", feature = "parallel")))]
+    #[cfg(not(all(feature = "std", feature = "parallel", target_has_atomic = "64")))]
     _phantom: PhantomData<F>,
 }
 
@@ -69,9 +69,9 @@ impl<F: RichField> WitnessGenerationExecutor<F> {
         Self {
             plan,
             verified_circuit: None,
-            #[cfg(all(feature = "std", feature = "parallel"))]
+            #[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
             scratch: GenerationScratch::new(),
-            #[cfg(not(all(feature = "std", feature = "parallel")))]
+            #[cfg(not(all(feature = "std", feature = "parallel", target_has_atomic = "64")))]
             _phantom: PhantomData,
         }
     }
@@ -236,7 +236,7 @@ impl<F: RichField> WitnessGenerationExecutor<F> {
     }
 }
 
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 impl<F: RichField> WitnessGenerationExecutor<F> {
     /// Executes the entire plan with one OS thread per worker in each stage.
     /// Use the unchanged circuit from which the plan was prepared; see
@@ -450,7 +450,7 @@ impl<F: RichField> core::fmt::Debug for WitnessGenerationExecutor<F> {
     fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
         let mut debug = f.debug_struct("WitnessGenerationExecutor");
         debug.field("plan", &self.plan);
-        #[cfg(all(feature = "std", feature = "parallel"))]
+        #[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
         debug.field("scratch", &self.scratch);
         debug.finish_non_exhaustive()
     }
@@ -551,7 +551,7 @@ impl<'b, 'a, F: RichField + Extendable<D>, C: GenericConfig<D, F = F>, const D: 
     }
 }
 
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 impl<'b, 'a, F: RichField + Extendable<D>, C: GenericConfig<D, F = F>, const D: usize>
     WitnessGenerationExecution<'b, 'a, F, C, D>
 {
@@ -602,14 +602,14 @@ impl<'b, 'a, F: RichField + Extendable<D>, C: GenericConfig<D, F = F>, const D: 
     }
 }
 
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 /// Reusable dependency counters, work queues and generator output buffers.
 struct GenerationScratch<F: Field> {
     pending_dependencies: Vec<AtomicUsize>,
     workers: Vec<WorkerScratch<F>>,
 }
 
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 impl<F: Field> GenerationScratch<F> {
     fn new() -> Self {
         Self {
@@ -660,7 +660,7 @@ impl<F: Field> GenerationScratch<F> {
     }
 }
 
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 impl<F: Field> core::fmt::Debug for GenerationScratch<F> {
     fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
         f.debug_struct("GenerationScratch")
@@ -670,13 +670,13 @@ impl<F: Field> core::fmt::Debug for GenerationScratch<F> {
     }
 }
 
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 struct WorkerScratch<F: Field> {
     output_buffer: GeneratedValues<F>,
     ready: Worker<usize>,
 }
 
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 impl<F: Field> WorkerScratch<F> {
     fn new() -> Self {
         Self {
@@ -686,7 +686,7 @@ impl<F: Field> WorkerScratch<F> {
     }
 }
 
-#[cfg(all(feature = "std", feature = "parallel"))]
+#[cfg(all(feature = "std", feature = "parallel", target_has_atomic = "64"))]
 impl<F: Field> core::fmt::Debug for WorkerScratch<F> {
     fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
         f.debug_struct("WorkerScratch")
