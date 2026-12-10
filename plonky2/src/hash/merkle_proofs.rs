@@ -18,6 +18,7 @@ use crate::iop::target::{BoolTarget, Target};
 use crate::plonk::circuit_builder::CircuitBuilder;
 use crate::plonk::circuit_data::VerifierCircuitTarget;
 use crate::plonk::config::AlgebraicHasher;
+use crate::util::log2_strict;
 
 /// Circuit representation of a Merkle proof.
 #[derive(Clone, Debug, Eq, PartialEq)]
@@ -49,6 +50,16 @@ impl<F: RichField + Extendable<D>, const D: usize> CircuitBuilder<F, D> {
         merkle_cap: &MerkleCapTarget,
         proof: &MerkleProofTarget,
     ) {
+        assert!(
+            !merkle_cap.0.is_empty() && merkle_cap.0.len().is_power_of_two(),
+            "Merkle cap length must be a non-zero power of two"
+        );
+        let cap_height = log2_strict(merkle_cap.0.len());
+        assert_eq!(
+            leaf_index_bits.len(),
+            proof.siblings.len() + cap_height,
+            "Merkle proof sibling count does not match tree depth and cap height"
+        );
         let cap_index = self.le_sum(leaf_index_bits[proof.siblings.len()..].iter().copied());
         self.verify_merkle_proof_to_cap_with_cap_index::<H>(
             leaf_data,
@@ -69,6 +80,16 @@ impl<F: RichField + Extendable<D>, const D: usize> CircuitBuilder<F, D> {
         merkle_cap: &MerkleCapTarget,
         proof: &MerkleProofTarget,
     ) {
+        assert!(
+            !merkle_cap.0.is_empty() && merkle_cap.0.len().is_power_of_two(),
+            "Merkle cap length must be a non-zero power of two"
+        );
+        let cap_height = log2_strict(merkle_cap.0.len());
+        assert_eq!(
+            leaf_index_bits.len(),
+            proof.siblings.len() + cap_height,
+            "Merkle proof sibling count does not match tree depth and cap height"
+        );
         let mut state = self.hash_leaf::<H>(leaf_data);
 
         for (&bit, &sibling) in leaf_index_bits.iter().zip(&proof.siblings) {
@@ -95,6 +116,16 @@ impl<F: RichField + Extendable<D>, const D: usize> CircuitBuilder<F, D> {
         merkle_cap: &MerkleCapTarget,
         proof: &MerkleProofTarget,
     ) {
+        assert!(
+            !merkle_cap.0.is_empty() && merkle_cap.0.len().is_power_of_two(),
+            "Merkle cap length must be a non-zero power of two"
+        );
+        let cap_height = log2_strict(merkle_cap.0.len());
+        assert_eq!(
+            leaf_index_bits.len(),
+            proof.siblings.len() + cap_height,
+            "Merkle proof sibling count does not match tree depth and cap height"
+        );
         let mut state = self.hash_leaf::<H>(leaf_data[0].clone());
 
         let mut current_height = leaf_heights[0];

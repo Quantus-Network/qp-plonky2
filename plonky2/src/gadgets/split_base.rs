@@ -37,6 +37,16 @@ impl<F: RichField + Extendable<D>, const D: usize> CircuitBuilder<F, D> {
             max_limbs,
             B
         );
+        let max_wire_limbs = self
+            .config
+            .num_wires
+            .saturating_sub(BaseSumGate::<B>::START_LIMBS);
+        ensure!(
+            num_limbs <= max_wire_limbs,
+            "num_limbs ({}) exceeds available wires ({}) for BaseSumGate",
+            num_limbs,
+            max_wire_limbs
+        );
 
         let gate_type = BaseSumGate::<B>::new(num_limbs);
         let gate = self.add_gate(gate_type, vec![]);
@@ -232,5 +242,21 @@ mod tests {
         let result = builder.split_le_base::<2>(xt, 65);
         assert!(result.is_err());
         assert!(result.unwrap_err().to_string().contains("num_limbs"));
+    }
+
+    #[test]
+    fn test_split_le_base_rejects_insufficient_wires() {
+        const D: usize = 2;
+        type C = PoseidonGoldilocksConfig;
+        type F = <C as GenericConfig<D>>::F;
+        let mut config = CircuitConfig::standard_recursion_config();
+        config.num_wires = 10;
+        config.num_routed_wires = 9;
+        let mut builder = CircuitBuilder::<F, D>::new(config);
+
+        let xt = builder.add_virtual_target();
+        let result = builder.split_le_base::<2>(xt, 10);
+        assert!(result.is_err());
+        assert!(result.unwrap_err().to_string().contains("available wires"));
     }
 }
