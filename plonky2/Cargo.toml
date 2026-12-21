@@ -69,7 +69,7 @@ criterion = { version = "=0.8.2", default-features = false, features = [
 env_logger = { version = "=0.11.11", default-features = false }
 rand = { version = "=0.10.3", features = ["std_rng", "thread_rng"] }
 ciborium = { version = "=0.2.2" }
-serde_json = { version = "=1.0.154" }
+serde_json = { version = "=1.0.157" }
 clap = { version = "=4.6.7", features = ["derive", "env"] }
 tynm = { version = "=0.2.0", default-features = false }
 
