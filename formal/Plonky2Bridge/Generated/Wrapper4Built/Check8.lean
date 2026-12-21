@@ -306,9 +306,6 @@ theorem checks_copies_8091 : buildCert.copiesOk privateBatchWrapper4.copies8091 
 theorem checks_copies_8092 : buildCert.copiesOk privateBatchWrapper4.copies8092 copyWits8092 = true := by
   decide +kernel
 
-theorem checks_copies_8093 : buildCert.copiesOk privateBatchWrapper4.copies8093 copyWits8093 = true := by
-  decide +kernel
-
 /-- Every constant target of the export is pinned in the certificate. -/
 theorem checks_constants : buildCert.constsOk 0 constTargets constWits = true := by
   decide +kernel

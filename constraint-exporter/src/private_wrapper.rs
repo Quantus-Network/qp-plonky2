@@ -5,8 +5,8 @@
 //! the shape `(n leaves, m exit slots)`: the per-leaf dummy checks, the first-real block
 //! scan, the per-leaf consistency checks, the masked input total, the exit-amount range
 //! checks with the output total, the fee comparator on the witnessed `volume_fee_bps`, the
-//! pairwise nullifier-uniqueness constraints, and the dummy-nullifier hashes with the
-//! nullifier selects. [`Shape::read`] walks the recorded calls with a cursor and checks each
+//! dummy-nullifier hashes with the nullifier selects, and the pairwise emitted-nullifier
+//! uniqueness constraints. [`Shape::read`] walks the recorded calls with a cursor and checks each
 //! one against the role it must play (which named targets it reads, which constants, how
 //! the outputs chain), so a change in the wrapper's structure is a generator error rather
 //! than a proof that quietly talks about different wires — a free witness that lost its
@@ -80,16 +80,12 @@ struct Leaf {
     null_sel: [usize; 4],
 }
 
-/// One `(i, j)` nullifier-uniqueness constraint.
+/// One `(i, j)` emitted-nullifier uniqueness constraint.
 #[derive(Debug, Clone, Copy)]
 struct Pair {
     i: usize,
     j: usize,
-    not_i: usize,
-    not_j: usize,
-    both: usize,
     eq: DigestEq,
-    col: usize,
     pin: usize,
 }
 
@@ -573,36 +569,7 @@ impl Shape {
         let k_diff_rc = c.range_check(diff, layout::FEE_DIFF_BITS, "fee difference")?;
         let fee = [k_fee_rc, k_comp, k_comp_rc, k_rhs, k_lhs, k_diff, k_diff_rc];
 
-        // G. Nullifier uniqueness.
-        let mut pairs = Vec::new();
-        for i in 0..n {
-            let (k_not_i, nr_i) =
-                c.not(dummies[i], &format!("not(is_dummy_{i}) for uniqueness"))?;
-            for j in i + 1..n {
-                let (k_not_j, nr_j) =
-                    c.not(dummies[j], &format!("not(is_dummy_{j}) against leaf {i}"))?;
-                let (k_both, both) = c.and(nr_i, nr_j, &format!("both_real({i}, {j})"))?;
-                let (eq, m) = c.digest_eq(
-                    limbs(&pis[i], layout::NULLIFIER),
-                    limbs(&pis[j], layout::NULLIFIER),
-                    &format!("nullifier equality ({i}, {j})"),
-                )?;
-                let (k_col, col) = c.and(both, m, &format!("collision({i}, {j})"))?;
-                let k_pin = c.connect(col, zero, &format!("connect(collision({i}, {j}), zero)"))?;
-                pairs.push(Pair {
-                    i,
-                    j,
-                    not_i: k_not_i,
-                    not_j: k_not_j,
-                    both: k_both,
-                    eq,
-                    col: k_col,
-                    pin: k_pin,
-                });
-            }
-        }
-
-        // H. Dummy nullifiers and the nullifier selects.
+        // G. Dummy nullifiers and the nullifier selects.
         let mut current: Vec<[Target; 4]> = Vec::with_capacity(n);
         for i in 0..n {
             let pre: [Target; 4] = pres[i].clone().try_into().unwrap();
@@ -632,9 +599,32 @@ impl Shape {
             current.push(outs);
         }
 
+        // H. Pairwise emitted-nullifier uniqueness.
+        let mut pairs = Vec::new();
+        for i in 0..n {
+            for j in i + 1..n {
+                let (eq, m) = c.digest_eq(
+                    current[i],
+                    current[j],
+                    &format!("emitted nullifier equality ({i}, {j})"),
+                )?;
+                let k_pin = c.connect(
+                    m,
+                    zero,
+                    &format!("connect(emitted_collision({i}, {j}), zero)"),
+                )?;
+                pairs.push(Pair {
+                    i,
+                    j,
+                    eq,
+                    pin: k_pin,
+                });
+            }
+        }
+
         if c.k != t.calls.len() {
             return Err(format!(
-                "{} trailing gadget calls after the nullifier selects",
+                "{} trailing gadget calls after the uniqueness checks",
                 t.calls.len() - c.k
             ));
         }
@@ -1055,19 +1045,15 @@ pub fn render(shape: &Shape, exported_constants: usize) -> String {
     proj("fl".into(), shape.fee[4]);
     proj("fd".into(), shape.fee[5]);
     proj("fdr".into(), shape.fee[6]);
-    for pair in &shape.pairs {
-        let (i, j) = (pair.i, pair.j);
-        proj(format!("un{i}_{j}"), pair.not_i);
-        proj(format!("um{i}_{j}"), pair.not_j);
-        proj(format!("ub{i}_{j}"), pair.both);
-        digest_eq_proj(&mut proj, &format!("q{i}_{j}"), &pair.eq);
-        proj(format!("uc{i}_{j}"), pair.col);
-        proj(format!("uz{i}_{j}"), pair.pin);
-    }
     for (i, leaf) in leaves.iter().enumerate() {
         for l in 0..4 {
             proj(format!("s{i}_{l}"), leaf.null_sel[l]);
         }
+    }
+    for pair in &shape.pairs {
+        let (i, j) = (pair.i, pair.j);
+        digest_eq_proj(&mut proj, &format!("q{i}_{j}"), &pair.eq);
+        proj(format!("uz{i}_{j}"), pair.pin);
     }
     for line in &proj_lines {
         w!("{line}");
@@ -1189,6 +1175,14 @@ pub fn render(shape: &Shape, exported_constants: usize) -> String {
     w!("      unfold feeDen; rw [Nat.cast_ofNat, ← kten, ← fc, ← fl, ← fr, ← fd]; exact fdr");
 
     // Nullifiers.
+    for (i, leaf) in leaves.iter().enumerate() {
+        for l in 0..4 {
+            w!(
+                "  have hs{i}_{l} : {} = (row a {i}).slot.sel {l} := by rw [s{i}_{l}, hd{i}]; rfl",
+                a(shape.out(leaf.null_sel[l]))
+            );
+        }
+    }
     let null_lits: Vec<String> = leaves
         .iter()
         .map(|leaf| {
@@ -1209,34 +1203,33 @@ pub fn render(shape: &Shape, exported_constants: usize) -> String {
     let mut rws: Vec<String> = Vec::new();
     for i in 0..n {
         for l in 0..4 {
-            rws.push(format!("s{i}_{l}"));
+            rws.push(format!("hs{i}_{l}"));
         }
     }
-    rws.extend(hds.iter().cloned());
     w!("    rw [{}]", rws.join(", "));
     w!("    rfl");
 
     // Uniqueness.
-    let digest_eq_witness = |shape: &Shape, prefix: &str, de: &DigestEq| -> String {
-        let (eqs, invs): (Vec<Target>, Vec<Target>) =
-            de.eq.iter().map(|&k| shape.is_equal_witness(k)).unzip();
-        format!(
-            "⟨{}, {}, fun j => by fin_cases j <;> assumption, by rw [{prefix}m, {prefix}a, {prefix}b]; rfl⟩",
-            vec4(&eqs),
-            vec4(&invs)
-        )
-    };
     for pair in &shape.pairs {
         let (i, j) = (pair.i, pair.j);
-        w!("  have u{i}_{j} : UniqCheck (row a {i}).nullifier (row a {j}).nullifier (row a {i}).isDummy (row a {j}).isDummy :=");
+        let (eqs, invs): (Vec<Target>, Vec<Target>) = pair
+            .eq
+            .eq
+            .iter()
+            .map(|&k| shape.is_equal_witness(k))
+            .unzip();
+        w!("  have u{i}_{j} : UniqCheck (row a {i}).slot.sel (row a {j}).slot.sel := by");
+        for l in 0..4 {
+            w!("    rw [hs{i}_{l}, hs{j}_{l}] at q{i}_{j}_{l}");
+        }
         w!(
-            "    ⟨{}, {}, by",
+            "    exact ⟨{}, ⟨{}, {}, fun j => by fin_cases j <;> assumption, by rw [q{i}_{j}m, q{i}_{j}a, q{i}_{j}b]; rfl⟩, uz{i}_{j}⟩",
             a(shape.out(pair.eq.and[2])),
-            digest_eq_witness(shape, &format!("q{i}_{j}"), &pair.eq)
+            vec4(&eqs),
+            vec4(&invs)
         );
-        w!("      rw [← hd{i}, ← hd{j}, ← un{i}_{j}, ← um{i}_{j}, ← ub{i}_{j}, ← uc{i}_{j}]; exact uz{i}_{j}⟩");
     }
-    w!("  have hcol : (rows a).Pairwise fun r s => UniqCheck r.nullifier s.nullifier r.isDummy s.isDummy := by");
+    w!("  have hcol : (rows a).Pairwise fun r s => UniqCheck r.slot.sel s.slot.sel := by");
     w!("    unfold rows");
     let mut pw = "List.Pairwise.nil".to_string();
     for _ in 0..n {

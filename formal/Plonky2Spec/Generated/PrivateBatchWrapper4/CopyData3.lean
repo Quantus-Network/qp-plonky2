@@ -30,46 +30,6 @@ variable {p : ℕ} [Fact p.Prime]
 
 /-- `privateBatchWrapper4.copies`, items `80864..80896`. -/
 noncomputable def privateBatchWrapper4.copies2527 : List (Target × Target) := [
-    (.virt 11, .wire 2959 53),
-    (.virt 13, .wire 2957 16),
-    (.virt 11, .wire 2957 17),
-    (.wire 2955 22, .wire 2957 18),
-    (.wire 2955 23, .wire 2957 19),
-    (.virt 10192, .wire 2957 20),
-    (.virt 10193, .wire 2957 21),
-    (.virt 13, .wire 2957 24),
-    (.virt 11, .wire 2957 25),
-    (.wire 2955 30, .wire 2957 26),
-    (.wire 2955 31, .wire 2957 27),
-    (.virt 10194, .wire 2957 28),
-    (.virt 10195, .wire 2957 29),
-    (.virt 13, .wire 2957 32),
-    (.virt 11, .wire 2957 33),
-    (.wire 2955 38, .wire 2957 34),
-    (.wire 2955 39, .wire 2957 35),
-    (.virt 10196, .wire 2957 36),
-    (.virt 10197, .wire 2957 37),
-    (.virt 13, .wire 2957 40),
-    (.virt 11, .wire 2957 41),
-    (.wire 2955 46, .wire 2957 42),
-    (.wire 2955 47, .wire 2957 43),
-    (.virt 10198, .wire 2957 44),
-    (.virt 10199, .wire 2957 45),
-    (.virt 13, .wire 2957 48),
-    (.virt 11, .wire 2957 49),
-    (.wire 2955 54, .wire 2957 50),
-    (.wire 2955 55, .wire 2957 51),
-    (.virt 10200, .wire 2957 52),
-    (.virt 10201, .wire 2957 53),
-    (.virt 13, .wire 2960 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `80896..80928`. -/
-noncomputable def privateBatchWrapper4.copies2528 : List (Target × Target) := [
-    (.virt 11, .wire 2960 1),
-    (.wire 2959 6, .wire 2960 2),
-    (.wire 2959 7, .wire 2960 3),
-    (.virt 10202, .wire 2960 4),
     (.virt 10203, .wire 2960 5),
     (.virt 13, .wire 2960 8),
     (.virt 11, .wire 2960 9),
@@ -97,15 +57,15 @@ noncomputable def privateBatchWrapper4.copies2528 : List (Target × Target) := [
     (.virt 10211, .wire 2960 37),
     (.virt 13, .wire 2960 40),
     (.virt 11, .wire 2960 41),
-    (.wire 2959 46, .wire 2960 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `80928..80960`. -/
-noncomputable def privateBatchWrapper4.copies2529 : List (Target × Target) := [
+    (.wire 2959 46, .wire 2960 42),
     (.wire 2959 47, .wire 2960 43),
     (.virt 10212, .wire 2960 44),
     (.virt 10213, .wire 2960 45),
-    (.virt 13, .wire 2960 48),
+    (.virt 13, .wire 2960 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `80896..80928`. -/
+noncomputable def privateBatchWrapper4.copies2528 : List (Target × Target) := [
     (.virt 11, .wire 2960 49),
     (.wire 2959 54, .wire 2960 50),
     (.wire 2959 55, .wire 2960 51),
@@ -133,15 +93,15 @@ noncomputable def privateBatchWrapper4.copies2529 : List (Target × Target) := [
     (.wire 2849 29, .wire 2961 19),
     (.wire 2849 52, .wire 2961 20),
     (.wire 2849 53, .wire 2961 21),
-    (.wire 2850 16, .wire 2961 22)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `80960..80992`. -/
-noncomputable def privateBatchWrapper4.copies2530 : List (Target × Target) := [
+    (.wire 2850 16, .wire 2961 22),
     (.wire 2850 17, .wire 2961 23),
     (.virt 13, .wire 2962 0),
     (.virt 11, .wire 2962 1),
-    (.wire 2961 24, .wire 2962 2),
+    (.wire 2961 24, .wire 2962 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `80928..80960`. -/
+noncomputable def privateBatchWrapper4.copies2529 : List (Target × Target) := [
     (.wire 2961 25, .wire 2962 3),
     (.virt 8968, .wire 2962 4),
     (.virt 11, .wire 2962 5),
@@ -169,15 +129,15 @@ noncomputable def privateBatchWrapper4.copies2530 : List (Target × Target) := [
     (.wire 2961 33, .wire 2962 35),
     (.virt 8972, .wire 2962 36),
     (.virt 11, .wire 2962 37),
-    (.virt 13, .wire 2962 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `80992..81024`. -/
-noncomputable def privateBatchWrapper4.copies2531 : List (Target × Target) := [
+    (.virt 13, .wire 2962 40),
     (.virt 11, .wire 2962 41),
     (.wire 2961 34, .wire 2962 42),
     (.wire 2961 35, .wire 2962 43),
-    (.virt 8973, .wire 2962 44),
+    (.virt 8973, .wire 2962 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `80960..80992`. -/
+noncomputable def privateBatchWrapper4.copies2530 : List (Target × Target) := [
     (.virt 11, .wire 2962 45),
     (.virt 13, .wire 2962 48),
     (.virt 11, .wire 2962 49),
@@ -205,15 +165,15 @@ noncomputable def privateBatchWrapper4.copies2531 : List (Target × Target) := [
     (.virt 11, .wire 2963 21),
     (.virt 13, .wire 2963 24),
     (.virt 11, .wire 2963 25),
-    (.wire 2961 44, .wire 2963 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81024..81056`. -/
-noncomputable def privateBatchWrapper4.copies2532 : List (Target × Target) := [
+    (.wire 2961 44, .wire 2963 26),
     (.wire 2961 45, .wire 2963 27),
     (.virt 8978, .wire 2963 28),
     (.virt 11, .wire 2963 29),
-    (.virt 13, .wire 2963 32),
+    (.virt 13, .wire 2963 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `80992..81024`. -/
+noncomputable def privateBatchWrapper4.copies2531 : List (Target × Target) := [
     (.virt 11, .wire 2963 33),
     (.wire 2961 46, .wire 2963 34),
     (.wire 2961 47, .wire 2963 35),
@@ -241,15 +201,15 @@ noncomputable def privateBatchWrapper4.copies2532 : List (Target × Target) := [
     (.wire 2962 55, .wire 2965 13),
     (.wire 2963 6, .wire 2965 14),
     (.wire 2963 7, .wire 2965 15),
-    (.wire 2963 14, .wire 2965 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81056..81088`. -/
-noncomputable def privateBatchWrapper4.copies2533 : List (Target × Target) := [
+    (.wire 2963 14, .wire 2965 16),
     (.wire 2963 15, .wire 2965 17),
     (.wire 2963 22, .wire 2965 18),
     (.wire 2963 23, .wire 2965 19),
-    (.wire 2963 30, .wire 2965 20),
+    (.wire 2963 30, .wire 2965 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81024..81056`. -/
+noncomputable def privateBatchWrapper4.copies2532 : List (Target × Target) := [
     (.wire 2963 31, .wire 2965 21),
     (.wire 2963 38, .wire 2965 22),
     (.wire 2963 39, .wire 2965 23),
@@ -277,15 +237,15 @@ noncomputable def privateBatchWrapper4.copies2533 : List (Target × Target) := [
     (.wire 2965 31, .wire 2966 11),
     (.virt 8983, .wire 2966 12),
     (.virt 11, .wire 2966 13),
-    (.virt 13, .wire 2966 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81088..81120`. -/
-noncomputable def privateBatchWrapper4.copies2534 : List (Target × Target) := [
+    (.virt 13, .wire 2966 16),
     (.virt 11, .wire 2966 17),
     (.wire 2965 32, .wire 2966 18),
     (.wire 2965 33, .wire 2966 19),
-    (.virt 8984, .wire 2966 20),
+    (.virt 8984, .wire 2966 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81056..81088`. -/
+noncomputable def privateBatchWrapper4.copies2533 : List (Target × Target) := [
     (.virt 11, .wire 2966 21),
     (.virt 13, .wire 2966 24),
     (.virt 11, .wire 2966 25),
@@ -313,15 +273,15 @@ noncomputable def privateBatchWrapper4.copies2534 : List (Target × Target) := [
     (.virt 11, .wire 2966 53),
     (.virt 13, .wire 2967 0),
     (.virt 11, .wire 2967 1),
-    (.wire 2965 42, .wire 2967 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81120..81152`. -/
-noncomputable def privateBatchWrapper4.copies2535 : List (Target × Target) := [
+    (.wire 2965 42, .wire 2967 2),
     (.wire 2965 43, .wire 2967 3),
     (.virt 8989, .wire 2967 4),
     (.virt 11, .wire 2967 5),
-    (.virt 13, .wire 2967 8),
+    (.virt 13, .wire 2967 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81088..81120`. -/
+noncomputable def privateBatchWrapper4.copies2534 : List (Target × Target) := [
     (.virt 11, .wire 2967 9),
     (.wire 2965 44, .wire 2967 10),
     (.wire 2965 45, .wire 2967 11),
@@ -349,15 +309,15 @@ noncomputable def privateBatchWrapper4.copies2535 : List (Target × Target) := [
     (.wire 2966 15, .wire 2968 7),
     (.wire 2966 22, .wire 2968 8),
     (.wire 2966 23, .wire 2968 9),
-    (.wire 2966 30, .wire 2968 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81152..81184`. -/
-noncomputable def privateBatchWrapper4.copies2536 : List (Target × Target) := [
+    (.wire 2966 30, .wire 2968 10),
     (.wire 2966 31, .wire 2968 11),
     (.wire 2966 38, .wire 2968 12),
     (.wire 2966 39, .wire 2968 13),
-    (.wire 2966 46, .wire 2968 14),
+    (.wire 2966 46, .wire 2968 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81120..81152`. -/
+noncomputable def privateBatchWrapper4.copies2535 : List (Target × Target) := [
     (.wire 2966 47, .wire 2968 15),
     (.wire 2966 54, .wire 2968 16),
     (.wire 2966 55, .wire 2968 17),
@@ -385,15 +345,15 @@ noncomputable def privateBatchWrapper4.copies2536 : List (Target × Target) := [
     (.wire 2968 29, .wire 2967 43),
     (.virt 8994, .wire 2967 44),
     (.virt 11, .wire 2967 45),
-    (.virt 13, .wire 2967 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81184..81216`. -/
-noncomputable def privateBatchWrapper4.copies2537 : List (Target × Target) := [
+    (.virt 13, .wire 2967 48),
     (.virt 11, .wire 2967 49),
     (.wire 2968 30, .wire 2967 50),
     (.wire 2968 31, .wire 2967 51),
-    (.virt 8995, .wire 2967 52),
+    (.virt 8995, .wire 2967 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81152..81184`. -/
+noncomputable def privateBatchWrapper4.copies2536 : List (Target × Target) := [
     (.virt 11, .wire 2967 53),
     (.virt 13, .wire 2969 0),
     (.virt 11, .wire 2969 1),
@@ -421,15 +381,15 @@ noncomputable def privateBatchWrapper4.copies2537 : List (Target × Target) := [
     (.virt 11, .wire 2969 29),
     (.virt 13, .wire 2969 32),
     (.virt 11, .wire 2969 33),
-    (.wire 2968 40, .wire 2969 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81216..81248`. -/
-noncomputable def privateBatchWrapper4.copies2538 : List (Target × Target) := [
+    (.wire 2968 40, .wire 2969 34),
     (.wire 2968 41, .wire 2969 35),
     (.virt 9000, .wire 2969 36),
     (.virt 11, .wire 2969 37),
-    (.virt 13, .wire 2969 40),
+    (.virt 13, .wire 2969 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81184..81216`. -/
+noncomputable def privateBatchWrapper4.copies2537 : List (Target × Target) := [
     (.virt 11, .wire 2969 41),
     (.wire 2968 42, .wire 2969 42),
     (.wire 2968 43, .wire 2969 43),
@@ -457,15 +417,15 @@ noncomputable def privateBatchWrapper4.copies2538 : List (Target × Target) := [
     (.wire 2851 29, .wire 2971 1),
     (.wire 2967 38, .wire 2971 2),
     (.wire 2967 39, .wire 2971 3),
-    (.wire 2967 46, .wire 2971 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81248..81280`. -/
-noncomputable def privateBatchWrapper4.copies2539 : List (Target × Target) := [
+    (.wire 2967 46, .wire 2971 4),
     (.wire 2967 47, .wire 2971 5),
     (.wire 2967 54, .wire 2971 6),
     (.wire 2967 55, .wire 2971 7),
-    (.wire 2969 6, .wire 2971 8),
+    (.wire 2969 6, .wire 2971 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81216..81248`. -/
+noncomputable def privateBatchWrapper4.copies2538 : List (Target × Target) := [
     (.wire 2969 7, .wire 2971 9),
     (.wire 2969 14, .wire 2971 10),
     (.wire 2969 15, .wire 2971 11),
@@ -493,15 +453,15 @@ noncomputable def privateBatchWrapper4.copies2539 : List (Target × Target) := [
     (.wire 2971 27, .wire 2970 19),
     (.virt 9005, .wire 2970 20),
     (.virt 11, .wire 2970 21),
-    (.virt 13, .wire 2970 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81280..81312`. -/
-noncomputable def privateBatchWrapper4.copies2540 : List (Target × Target) := [
+    (.virt 13, .wire 2970 24),
     (.virt 11, .wire 2970 25),
     (.wire 2971 28, .wire 2970 26),
     (.wire 2971 29, .wire 2970 27),
-    (.virt 9006, .wire 2970 28),
+    (.virt 9006, .wire 2970 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81248..81280`. -/
+noncomputable def privateBatchWrapper4.copies2539 : List (Target × Target) := [
     (.virt 11, .wire 2970 29),
     (.virt 13, .wire 2970 32),
     (.virt 11, .wire 2970 33),
@@ -529,15 +489,15 @@ noncomputable def privateBatchWrapper4.copies2540 : List (Target × Target) := [
     (.virt 11, .wire 2972 5),
     (.virt 13, .wire 2972 8),
     (.virt 11, .wire 2972 9),
-    (.wire 2971 38, .wire 2972 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81312..81344`. -/
-noncomputable def privateBatchWrapper4.copies2541 : List (Target × Target) := [
+    (.wire 2971 38, .wire 2972 10),
     (.wire 2971 39, .wire 2972 11),
     (.virt 9011, .wire 2972 12),
     (.virt 11, .wire 2972 13),
-    (.virt 13, .wire 2972 16),
+    (.virt 13, .wire 2972 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81280..81312`. -/
+noncomputable def privateBatchWrapper4.copies2540 : List (Target × Target) := [
     (.virt 11, .wire 2972 17),
     (.wire 2971 40, .wire 2972 18),
     (.wire 2971 41, .wire 2972 19),
@@ -565,15 +525,15 @@ noncomputable def privateBatchWrapper4.copies2541 : List (Target × Target) := [
     (.virt 11, .wire 2964 25),
     (.wire 2970 14, .wire 2964 26),
     (.wire 2970 15, .wire 2964 27),
-    (.virt 10222, .wire 2964 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81344..81376`. -/
-noncomputable def privateBatchWrapper4.copies2542 : List (Target × Target) := [
+    (.virt 10222, .wire 2964 28),
     (.virt 10223, .wire 2964 29),
     (.wire 2851 52, .wire 2973 0),
     (.wire 2851 53, .wire 2973 1),
-    (.wire 2970 22, .wire 2973 2),
+    (.wire 2970 22, .wire 2973 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81312..81344`. -/
+noncomputable def privateBatchWrapper4.copies2541 : List (Target × Target) := [
     (.wire 2970 23, .wire 2973 3),
     (.wire 2970 30, .wire 2973 4),
     (.wire 2970 31, .wire 2973 5),
@@ -601,15 +561,15 @@ noncomputable def privateBatchWrapper4.copies2542 : List (Target × Target) := [
     (.wire 2973 25, .wire 2972 51),
     (.virt 9016, .wire 2972 52),
     (.virt 11, .wire 2972 53),
-    (.virt 13, .wire 2974 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81376..81408`. -/
-noncomputable def privateBatchWrapper4.copies2543 : List (Target × Target) := [
+    (.virt 13, .wire 2974 0),
     (.virt 11, .wire 2974 1),
     (.wire 2973 26, .wire 2974 2),
     (.wire 2973 27, .wire 2974 3),
-    (.virt 9017, .wire 2974 4),
+    (.virt 9017, .wire 2974 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81344..81376`. -/
+noncomputable def privateBatchWrapper4.copies2542 : List (Target × Target) := [
     (.virt 11, .wire 2974 5),
     (.virt 13, .wire 2974 8),
     (.virt 11, .wire 2974 9),
@@ -637,15 +597,15 @@ noncomputable def privateBatchWrapper4.copies2543 : List (Target × Target) := [
     (.virt 11, .wire 2974 37),
     (.virt 13, .wire 2974 40),
     (.virt 11, .wire 2974 41),
-    (.wire 2973 36, .wire 2974 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81408..81440`. -/
-noncomputable def privateBatchWrapper4.copies2544 : List (Target × Target) := [
+    (.wire 2973 36, .wire 2974 42),
     (.wire 2973 37, .wire 2974 43),
     (.virt 9022, .wire 2974 44),
     (.virt 11, .wire 2974 45),
-    (.virt 13, .wire 2974 48),
+    (.virt 13, .wire 2974 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81376..81408`. -/
+noncomputable def privateBatchWrapper4.copies2543 : List (Target × Target) := [
     (.virt 11, .wire 2974 49),
     (.wire 2973 38, .wire 2974 50),
     (.wire 2973 39, .wire 2974 51),
@@ -673,15 +633,15 @@ noncomputable def privateBatchWrapper4.copies2544 : List (Target × Target) := [
     (.virt 11, .wire 2975 25),
     (.wire 2973 46, .wire 2975 26),
     (.wire 2973 47, .wire 2975 27),
-    (.virt 9027, .wire 2975 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81440..81472`. -/
-noncomputable def privateBatchWrapper4.copies2545 : List (Target × Target) := [
+    (.virt 9027, .wire 2975 28),
     (.virt 11, .wire 2975 29),
     (.virt 13, .wire 2964 32),
     (.virt 11, .wire 2964 33),
-    (.wire 2972 54, .wire 2964 34),
+    (.wire 2972 54, .wire 2964 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81408..81440`. -/
+noncomputable def privateBatchWrapper4.copies2544 : List (Target × Target) := [
     (.wire 2972 55, .wire 2964 35),
     (.virt 10224, .wire 2964 36),
     (.virt 10225, .wire 2964 37),
@@ -709,15 +669,15 @@ noncomputable def privateBatchWrapper4.copies2545 : List (Target × Target) := [
     (.wire 2975 23, .wire 2976 21),
     (.wire 2975 30, .wire 2976 22),
     (.wire 2975 31, .wire 2976 23),
-    (.virt 13, .wire 2975 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81472..81504`. -/
-noncomputable def privateBatchWrapper4.copies2546 : List (Target × Target) := [
+    (.virt 13, .wire 2975 32),
     (.virt 11, .wire 2975 33),
     (.wire 2976 24, .wire 2975 34),
     (.wire 2976 25, .wire 2975 35),
-    (.virt 9028, .wire 2975 36),
+    (.virt 9028, .wire 2975 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81440..81472`. -/
+noncomputable def privateBatchWrapper4.copies2545 : List (Target × Target) := [
     (.virt 11, .wire 2975 37),
     (.virt 13, .wire 2975 40),
     (.virt 11, .wire 2975 41),
@@ -745,15 +705,15 @@ noncomputable def privateBatchWrapper4.copies2546 : List (Target × Target) := [
     (.virt 11, .wire 2977 13),
     (.virt 13, .wire 2977 16),
     (.virt 11, .wire 2977 17),
-    (.wire 2976 34, .wire 2977 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81504..81536`. -/
-noncomputable def privateBatchWrapper4.copies2547 : List (Target × Target) := [
+    (.wire 2976 34, .wire 2977 18),
     (.wire 2976 35, .wire 2977 19),
     (.virt 9033, .wire 2977 20),
     (.virt 11, .wire 2977 21),
-    (.virt 13, .wire 2977 24),
+    (.virt 13, .wire 2977 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81472..81504`. -/
+noncomputable def privateBatchWrapper4.copies2546 : List (Target × Target) := [
     (.virt 11, .wire 2977 25),
     (.wire 2976 36, .wire 2977 26),
     (.wire 2976 37, .wire 2977 27),
@@ -781,15 +741,15 @@ noncomputable def privateBatchWrapper4.copies2547 : List (Target × Target) := [
     (.virt 11, .wire 2978 1),
     (.wire 2976 44, .wire 2978 2),
     (.wire 2976 45, .wire 2978 3),
-    (.virt 9038, .wire 2978 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81536..81568`. -/
-noncomputable def privateBatchWrapper4.copies2548 : List (Target × Target) := [
+    (.virt 9038, .wire 2978 4),
     (.virt 11, .wire 2978 5),
     (.virt 13, .wire 2978 8),
     (.virt 11, .wire 2978 9),
-    (.wire 2976 46, .wire 2978 10),
+    (.wire 2976 46, .wire 2978 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81504..81536`. -/
+noncomputable def privateBatchWrapper4.copies2547 : List (Target × Target) := [
     (.wire 2976 47, .wire 2978 11),
     (.virt 9039, .wire 2978 12),
     (.virt 11, .wire 2978 13),
@@ -817,15 +777,15 @@ noncomputable def privateBatchWrapper4.copies2548 : List (Target × Target) := [
     (.wire 2977 39, .wire 2979 15),
     (.wire 2977 46, .wire 2979 16),
     (.wire 2977 47, .wire 2979 17),
-    (.wire 2977 54, .wire 2979 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81568..81600`. -/
-noncomputable def privateBatchWrapper4.copies2549 : List (Target × Target) := [
+    (.wire 2977 54, .wire 2979 18),
     (.wire 2977 55, .wire 2979 19),
     (.wire 2978 6, .wire 2979 20),
     (.wire 2978 7, .wire 2979 21),
-    (.wire 2978 14, .wire 2979 22),
+    (.wire 2978 14, .wire 2979 22)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81536..81568`. -/
+noncomputable def privateBatchWrapper4.copies2548 : List (Target × Target) := [
     (.wire 2978 15, .wire 2979 23),
     (.virt 13, .wire 2978 16),
     (.virt 11, .wire 2978 17),
@@ -853,15 +813,15 @@ noncomputable def privateBatchWrapper4.copies2549 : List (Target × Target) := [
     (.virt 11, .wire 2978 45),
     (.virt 13, .wire 2978 48),
     (.virt 11, .wire 2978 49),
-    (.wire 2979 32, .wire 2978 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81600..81632`. -/
-noncomputable def privateBatchWrapper4.copies2550 : List (Target × Target) := [
+    (.wire 2979 32, .wire 2978 50),
     (.wire 2979 33, .wire 2978 51),
     (.virt 9044, .wire 2978 52),
     (.virt 11, .wire 2978 53),
-    (.virt 13, .wire 2980 0),
+    (.virt 13, .wire 2980 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81568..81600`. -/
+noncomputable def privateBatchWrapper4.copies2549 : List (Target × Target) := [
     (.virt 11, .wire 2980 1),
     (.wire 2979 34, .wire 2980 2),
     (.wire 2979 35, .wire 2980 3),
@@ -889,15 +849,15 @@ noncomputable def privateBatchWrapper4.copies2550 : List (Target × Target) := [
     (.virt 11, .wire 2980 33),
     (.wire 2979 42, .wire 2980 34),
     (.wire 2979 43, .wire 2980 35),
-    (.virt 9049, .wire 2980 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81632..81664`. -/
-noncomputable def privateBatchWrapper4.copies2551 : List (Target × Target) := [
+    (.virt 9049, .wire 2980 36),
     (.virt 11, .wire 2980 37),
     (.virt 13, .wire 2980 40),
     (.virt 11, .wire 2980 41),
-    (.wire 2979 44, .wire 2980 42),
+    (.wire 2979 44, .wire 2980 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81600..81632`. -/
+noncomputable def privateBatchWrapper4.copies2550 : List (Target × Target) := [
     (.wire 2979 45, .wire 2980 43),
     (.virt 9050, .wire 2980 44),
     (.virt 11, .wire 2980 45),
@@ -925,15 +885,15 @@ noncomputable def privateBatchWrapper4.copies2551 : List (Target × Target) := [
     (.wire 2978 55, .wire 2981 9),
     (.wire 2980 6, .wire 2981 10),
     (.wire 2980 7, .wire 2981 11),
-    (.wire 2980 14, .wire 2981 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81664..81696`. -/
-noncomputable def privateBatchWrapper4.copies2552 : List (Target × Target) := [
+    (.wire 2980 14, .wire 2981 12),
     (.wire 2980 15, .wire 2981 13),
     (.wire 2980 22, .wire 2981 14),
     (.wire 2980 23, .wire 2981 15),
-    (.wire 2980 30, .wire 2981 16),
+    (.wire 2980 30, .wire 2981 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81632..81664`. -/
+noncomputable def privateBatchWrapper4.copies2551 : List (Target × Target) := [
     (.wire 2980 31, .wire 2981 17),
     (.wire 2980 38, .wire 2981 18),
     (.wire 2980 39, .wire 2981 19),
@@ -961,15 +921,15 @@ noncomputable def privateBatchWrapper4.copies2552 : List (Target × Target) := [
     (.virt 11, .wire 2982 21),
     (.virt 13, .wire 2982 24),
     (.virt 11, .wire 2982 25),
-    (.wire 2981 30, .wire 2982 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81696..81728`. -/
-noncomputable def privateBatchWrapper4.copies2553 : List (Target × Target) := [
+    (.wire 2981 30, .wire 2982 26),
     (.wire 2981 31, .wire 2982 27),
     (.virt 9055, .wire 2982 28),
     (.virt 11, .wire 2982 29),
-    (.virt 13, .wire 2982 32),
+    (.virt 13, .wire 2982 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81664..81696`. -/
+noncomputable def privateBatchWrapper4.copies2552 : List (Target × Target) := [
     (.virt 11, .wire 2982 33),
     (.wire 2981 32, .wire 2982 34),
     (.wire 2981 33, .wire 2982 35),
@@ -997,15 +957,15 @@ noncomputable def privateBatchWrapper4.copies2553 : List (Target × Target) := [
     (.virt 11, .wire 2983 9),
     (.wire 2981 40, .wire 2983 10),
     (.wire 2981 41, .wire 2983 11),
-    (.virt 9060, .wire 2983 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81728..81760`. -/
-noncomputable def privateBatchWrapper4.copies2554 : List (Target × Target) := [
+    (.virt 9060, .wire 2983 12),
     (.virt 11, .wire 2983 13),
     (.virt 13, .wire 2983 16),
     (.virt 11, .wire 2983 17),
-    (.wire 2981 42, .wire 2983 18),
+    (.wire 2981 42, .wire 2983 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81696..81728`. -/
+noncomputable def privateBatchWrapper4.copies2553 : List (Target × Target) := [
     (.wire 2981 43, .wire 2983 19),
     (.virt 9061, .wire 2983 20),
     (.virt 11, .wire 2983 21),
@@ -1033,15 +993,15 @@ noncomputable def privateBatchWrapper4.copies2554 : List (Target × Target) := [
     (.wire 2982 15, .wire 2985 3),
     (.wire 2982 22, .wire 2985 4),
     (.wire 2982 23, .wire 2985 5),
-    (.wire 2982 30, .wire 2985 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81760..81792`. -/
-noncomputable def privateBatchWrapper4.copies2555 : List (Target × Target) := [
+    (.wire 2982 30, .wire 2985 6),
     (.wire 2982 31, .wire 2985 7),
     (.wire 2982 38, .wire 2985 8),
     (.wire 2982 39, .wire 2985 9),
-    (.wire 2982 46, .wire 2985 10),
+    (.wire 2982 46, .wire 2985 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81728..81760`. -/
+noncomputable def privateBatchWrapper4.copies2554 : List (Target × Target) := [
     (.wire 2982 47, .wire 2985 11),
     (.wire 2982 54, .wire 2985 12),
     (.wire 2982 55, .wire 2985 13),
@@ -1069,15 +1029,15 @@ noncomputable def privateBatchWrapper4.copies2555 : List (Target × Target) := [
     (.virt 11, .wire 2983 53),
     (.virt 13, .wire 2986 0),
     (.virt 11, .wire 2986 1),
-    (.wire 2985 28, .wire 2986 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81792..81824`. -/
-noncomputable def privateBatchWrapper4.copies2556 : List (Target × Target) := [
+    (.wire 2985 28, .wire 2986 2),
     (.wire 2985 29, .wire 2986 3),
     (.virt 9066, .wire 2986 4),
     (.virt 11, .wire 2986 5),
-    (.virt 13, .wire 2986 8),
+    (.virt 13, .wire 2986 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81760..81792`. -/
+noncomputable def privateBatchWrapper4.copies2555 : List (Target × Target) := [
     (.virt 11, .wire 2986 9),
     (.wire 2985 30, .wire 2986 10),
     (.wire 2985 31, .wire 2986 11),
@@ -1105,15 +1065,15 @@ noncomputable def privateBatchWrapper4.copies2556 : List (Target × Target) := [
     (.virt 11, .wire 2986 41),
     (.wire 2985 38, .wire 2986 42),
     (.wire 2985 39, .wire 2986 43),
-    (.virt 9071, .wire 2986 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81824..81856`. -/
-noncomputable def privateBatchWrapper4.copies2557 : List (Target × Target) := [
+    (.virt 9071, .wire 2986 44),
     (.virt 11, .wire 2986 45),
     (.virt 13, .wire 2986 48),
     (.virt 11, .wire 2986 49),
-    (.wire 2985 40, .wire 2986 50),
+    (.wire 2985 40, .wire 2986 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81792..81824`. -/
+noncomputable def privateBatchWrapper4.copies2556 : List (Target × Target) := [
     (.wire 2985 41, .wire 2986 51),
     (.virt 9072, .wire 2986 52),
     (.virt 11, .wire 2986 53),
@@ -1141,15 +1101,15 @@ noncomputable def privateBatchWrapper4.copies2557 : List (Target × Target) := [
     (.wire 2983 47, .wire 2984 11),
     (.virt 10232, .wire 2984 12),
     (.virt 10233, .wire 2984 13),
-    (.wire 2853 52, .wire 2988 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81856..81888`. -/
-noncomputable def privateBatchWrapper4.copies2558 : List (Target × Target) := [
+    (.wire 2853 52, .wire 2988 0),
     (.wire 2853 53, .wire 2988 1),
     (.wire 2983 54, .wire 2988 2),
     (.wire 2983 55, .wire 2988 3),
-    (.wire 2986 6, .wire 2988 4),
+    (.wire 2986 6, .wire 2988 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81824..81856`. -/
+noncomputable def privateBatchWrapper4.copies2557 : List (Target × Target) := [
     (.wire 2986 7, .wire 2988 5),
     (.wire 2986 14, .wire 2988 6),
     (.wire 2986 15, .wire 2988 7),
@@ -1177,15 +1137,15 @@ noncomputable def privateBatchWrapper4.copies2558 : List (Target × Target) := [
     (.virt 11, .wire 2987 29),
     (.virt 13, .wire 2987 32),
     (.virt 11, .wire 2987 33),
-    (.wire 2988 26, .wire 2987 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81888..81920`. -/
-noncomputable def privateBatchWrapper4.copies2559 : List (Target × Target) := [
+    (.wire 2988 26, .wire 2987 34),
     (.wire 2988 27, .wire 2987 35),
     (.virt 9077, .wire 2987 36),
     (.virt 11, .wire 2987 37),
-    (.virt 13, .wire 2987 40),
+    (.virt 13, .wire 2987 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81856..81888`. -/
+noncomputable def privateBatchWrapper4.copies2558 : List (Target × Target) := [
     (.virt 11, .wire 2987 41),
     (.wire 2988 28, .wire 2987 42),
     (.wire 2988 29, .wire 2987 43),
@@ -1213,15 +1173,15 @@ noncomputable def privateBatchWrapper4.copies2559 : List (Target × Target) := [
     (.virt 11, .wire 2989 17),
     (.wire 2988 36, .wire 2989 18),
     (.wire 2988 37, .wire 2989 19),
-    (.virt 9082, .wire 2989 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81920..81952`. -/
-noncomputable def privateBatchWrapper4.copies2560 : List (Target × Target) := [
+    (.virt 9082, .wire 2989 20),
     (.virt 11, .wire 2989 21),
     (.virt 13, .wire 2989 24),
     (.virt 11, .wire 2989 25),
-    (.wire 2988 38, .wire 2989 26),
+    (.wire 2988 38, .wire 2989 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81888..81920`. -/
+noncomputable def privateBatchWrapper4.copies2559 : List (Target × Target) := [
     (.wire 2988 39, .wire 2989 27),
     (.virt 9083, .wire 2989 28),
     (.virt 11, .wire 2989 29),
@@ -1249,15 +1209,15 @@ noncomputable def privateBatchWrapper4.copies2560 : List (Target × Target) := [
     (.wire 2988 47, .wire 2990 3),
     (.virt 9087, .wire 2990 4),
     (.virt 11, .wire 2990 5),
-    (.virt 13, .wire 2984 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81952..81984`. -/
-noncomputable def privateBatchWrapper4.copies2561 : List (Target × Target) := [
+    (.virt 13, .wire 2984 16),
     (.virt 11, .wire 2984 17),
     (.wire 2987 30, .wire 2984 18),
     (.wire 2987 31, .wire 2984 19),
-    (.virt 10234, .wire 2984 20),
+    (.virt 10234, .wire 2984 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81920..81952`. -/
+noncomputable def privateBatchWrapper4.copies2560 : List (Target × Target) := [
     (.virt 10235, .wire 2984 21),
     (.wire 2868 16, .wire 2991 0),
     (.wire 2868 17, .wire 2991 1),
@@ -1285,15 +1245,15 @@ noncomputable def privateBatchWrapper4.copies2561 : List (Target × Target) := [
     (.wire 2990 7, .wire 2991 23),
     (.virt 13, .wire 2990 8),
     (.virt 11, .wire 2990 9),
-    (.wire 2991 24, .wire 2990 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `81984..82016`. -/
-noncomputable def privateBatchWrapper4.copies2562 : List (Target × Target) := [
+    (.wire 2991 24, .wire 2990 10),
     (.wire 2991 25, .wire 2990 11),
     (.virt 9088, .wire 2990 12),
     (.virt 11, .wire 2990 13),
-    (.virt 13, .wire 2990 16),
+    (.virt 13, .wire 2990 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81952..81984`. -/
+noncomputable def privateBatchWrapper4.copies2561 : List (Target × Target) := [
     (.virt 11, .wire 2990 17),
     (.wire 2991 26, .wire 2990 18),
     (.wire 2991 27, .wire 2990 19),
@@ -1321,15 +1281,15 @@ noncomputable def privateBatchWrapper4.copies2562 : List (Target × Target) := [
     (.virt 11, .wire 2990 49),
     (.wire 2991 34, .wire 2990 50),
     (.wire 2991 35, .wire 2990 51),
-    (.virt 9093, .wire 2990 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82016..82048`. -/
-noncomputable def privateBatchWrapper4.copies2563 : List (Target × Target) := [
+    (.virt 9093, .wire 2990 52),
     (.virt 11, .wire 2990 53),
     (.virt 13, .wire 2992 0),
     (.virt 11, .wire 2992 1),
-    (.wire 2991 36, .wire 2992 2),
+    (.wire 2991 36, .wire 2992 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `81984..82016`. -/
+noncomputable def privateBatchWrapper4.copies2562 : List (Target × Target) := [
     (.wire 2991 37, .wire 2992 3),
     (.virt 9094, .wire 2992 4),
     (.virt 11, .wire 2992 5),
@@ -1357,15 +1317,15 @@ noncomputable def privateBatchWrapper4.copies2563 : List (Target × Target) := [
     (.wire 2991 45, .wire 2992 35),
     (.virt 9098, .wire 2992 36),
     (.virt 11, .wire 2992 37),
-    (.virt 13, .wire 2992 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82048..82080`. -/
-noncomputable def privateBatchWrapper4.copies2564 : List (Target × Target) := [
+    (.virt 13, .wire 2992 40),
     (.virt 11, .wire 2992 41),
     (.wire 2991 46, .wire 2992 42),
     (.wire 2991 47, .wire 2992 43),
-    (.virt 9099, .wire 2992 44),
+    (.virt 9099, .wire 2992 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82016..82048`. -/
+noncomputable def privateBatchWrapper4.copies2563 : List (Target × Target) := [
     (.virt 11, .wire 2992 45),
     (.virt 13, .wire 2984 24),
     (.virt 11, .wire 2984 25),
@@ -1393,15 +1353,15 @@ noncomputable def privateBatchWrapper4.copies2564 : List (Target × Target) := [
     (.wire 2992 23, .wire 2993 17),
     (.wire 2992 30, .wire 2993 18),
     (.wire 2992 31, .wire 2993 19),
-    (.wire 2992 38, .wire 2993 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82080..82112`. -/
-noncomputable def privateBatchWrapper4.copies2565 : List (Target × Target) := [
+    (.wire 2992 38, .wire 2993 20),
     (.wire 2992 39, .wire 2993 21),
     (.wire 2992 46, .wire 2993 22),
     (.wire 2992 47, .wire 2993 23),
-    (.virt 13, .wire 2992 48),
+    (.virt 13, .wire 2992 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82048..82080`. -/
+noncomputable def privateBatchWrapper4.copies2564 : List (Target × Target) := [
     (.virt 11, .wire 2992 49),
     (.wire 2993 24, .wire 2992 50),
     (.wire 2993 25, .wire 2992 51),
@@ -1429,15 +1389,15 @@ noncomputable def privateBatchWrapper4.copies2565 : List (Target × Target) := [
     (.virt 11, .wire 2994 25),
     (.wire 2993 32, .wire 2994 26),
     (.wire 2993 33, .wire 2994 27),
-    (.virt 9104, .wire 2994 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82112..82144`. -/
-noncomputable def privateBatchWrapper4.copies2566 : List (Target × Target) := [
+    (.virt 9104, .wire 2994 28),
     (.virt 11, .wire 2994 29),
     (.virt 13, .wire 2994 32),
     (.virt 11, .wire 2994 33),
-    (.wire 2993 34, .wire 2994 34),
+    (.wire 2993 34, .wire 2994 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82080..82112`. -/
+noncomputable def privateBatchWrapper4.copies2565 : List (Target × Target) := [
     (.wire 2993 35, .wire 2994 35),
     (.virt 9105, .wire 2994 36),
     (.virt 11, .wire 2994 37),
@@ -1465,15 +1425,15 @@ noncomputable def privateBatchWrapper4.copies2566 : List (Target × Target) := [
     (.wire 2993 43, .wire 2995 11),
     (.virt 9109, .wire 2995 12),
     (.virt 11, .wire 2995 13),
-    (.virt 13, .wire 2995 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82144..82176`. -/
-noncomputable def privateBatchWrapper4.copies2567 : List (Target × Target) := [
+    (.virt 13, .wire 2995 16),
     (.virt 11, .wire 2995 17),
     (.wire 2993 44, .wire 2995 18),
     (.wire 2993 45, .wire 2995 19),
-    (.virt 9110, .wire 2995 20),
+    (.virt 9110, .wire 2995 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82112..82144`. -/
+noncomputable def privateBatchWrapper4.copies2566 : List (Target × Target) := [
     (.virt 11, .wire 2995 21),
     (.virt 13, .wire 2995 24),
     (.virt 11, .wire 2995 25),
@@ -1501,15 +1461,15 @@ noncomputable def privateBatchWrapper4.copies2567 : List (Target × Target) := [
     (.wire 2994 39, .wire 2996 11),
     (.wire 2994 46, .wire 2996 12),
     (.wire 2994 47, .wire 2996 13),
-    (.wire 2994 54, .wire 2996 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82176..82208`. -/
-noncomputable def privateBatchWrapper4.copies2568 : List (Target × Target) := [
+    (.wire 2994 54, .wire 2996 14),
     (.wire 2994 55, .wire 2996 15),
     (.wire 2995 6, .wire 2996 16),
     (.wire 2995 7, .wire 2996 17),
-    (.wire 2995 14, .wire 2996 18),
+    (.wire 2995 14, .wire 2996 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82144..82176`. -/
+noncomputable def privateBatchWrapper4.copies2567 : List (Target × Target) := [
     (.wire 2995 15, .wire 2996 19),
     (.wire 2995 22, .wire 2996 20),
     (.wire 2995 23, .wire 2996 21),
@@ -1537,15 +1497,15 @@ noncomputable def privateBatchWrapper4.copies2568 : List (Target × Target) := [
     (.virt 11, .wire 2997 1),
     (.wire 2996 30, .wire 2997 2),
     (.wire 2996 31, .wire 2997 3),
-    (.virt 9115, .wire 2997 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82208..82240`. -/
-noncomputable def privateBatchWrapper4.copies2569 : List (Target × Target) := [
+    (.virt 9115, .wire 2997 4),
     (.virt 11, .wire 2997 5),
     (.virt 13, .wire 2997 8),
     (.virt 11, .wire 2997 9),
-    (.wire 2996 32, .wire 2997 10),
+    (.wire 2996 32, .wire 2997 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82176..82208`. -/
+noncomputable def privateBatchWrapper4.copies2568 : List (Target × Target) := [
     (.wire 2996 33, .wire 2997 11),
     (.virt 9116, .wire 2997 12),
     (.virt 11, .wire 2997 13),
@@ -1573,15 +1533,15 @@ noncomputable def privateBatchWrapper4.copies2569 : List (Target × Target) := [
     (.wire 2996 41, .wire 2997 43),
     (.virt 9120, .wire 2997 44),
     (.virt 11, .wire 2997 45),
-    (.virt 13, .wire 2997 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82240..82272`. -/
-noncomputable def privateBatchWrapper4.copies2570 : List (Target × Target) := [
+    (.virt 13, .wire 2997 48),
     (.virt 11, .wire 2997 49),
     (.wire 2996 42, .wire 2997 50),
     (.wire 2996 43, .wire 2997 51),
-    (.virt 9121, .wire 2997 52),
+    (.virt 9121, .wire 2997 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82208..82240`. -/
+noncomputable def privateBatchWrapper4.copies2569 : List (Target × Target) := [
     (.virt 11, .wire 2997 53),
     (.virt 13, .wire 2998 0),
     (.virt 11, .wire 2998 1),
@@ -1609,15 +1569,15 @@ noncomputable def privateBatchWrapper4.copies2570 : List (Target × Target) := [
     (.wire 2995 55, .wire 2999 5),
     (.wire 2997 6, .wire 2999 6),
     (.wire 2997 7, .wire 2999 7),
-    (.wire 2997 14, .wire 2999 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82272..82304`. -/
-noncomputable def privateBatchWrapper4.copies2571 : List (Target × Target) := [
+    (.wire 2997 14, .wire 2999 8),
     (.wire 2997 15, .wire 2999 9),
     (.wire 2997 22, .wire 2999 10),
     (.wire 2997 23, .wire 2999 11),
-    (.wire 2997 30, .wire 2999 12),
+    (.wire 2997 30, .wire 2999 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82240..82272`. -/
+noncomputable def privateBatchWrapper4.copies2570 : List (Target × Target) := [
     (.wire 2997 31, .wire 2999 13),
     (.wire 2997 38, .wire 2999 14),
     (.wire 2997 39, .wire 2999 15),
@@ -1645,15 +1605,15 @@ noncomputable def privateBatchWrapper4.copies2571 : List (Target × Target) := [
     (.virt 11, .wire 2998 33),
     (.wire 2999 28, .wire 2998 34),
     (.wire 2999 29, .wire 2998 35),
-    (.virt 9126, .wire 2998 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82304..82336`. -/
-noncomputable def privateBatchWrapper4.copies2572 : List (Target × Target) := [
+    (.virt 9126, .wire 2998 36),
     (.virt 11, .wire 2998 37),
     (.virt 13, .wire 2998 40),
     (.virt 11, .wire 2998 41),
-    (.wire 2999 30, .wire 2998 42),
+    (.wire 2999 30, .wire 2998 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82272..82304`. -/
+noncomputable def privateBatchWrapper4.copies2571 : List (Target × Target) := [
     (.wire 2999 31, .wire 2998 43),
     (.virt 9127, .wire 2998 44),
     (.virt 11, .wire 2998 45),
@@ -1681,15 +1641,15 @@ noncomputable def privateBatchWrapper4.copies2572 : List (Target × Target) := [
     (.wire 2999 39, .wire 3000 19),
     (.virt 9131, .wire 3000 20),
     (.virt 11, .wire 3000 21),
-    (.virt 13, .wire 3000 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82336..82368`. -/
-noncomputable def privateBatchWrapper4.copies2573 : List (Target × Target) := [
+    (.virt 13, .wire 3000 24),
     (.virt 11, .wire 3000 25),
     (.wire 2999 40, .wire 3000 26),
     (.wire 2999 41, .wire 3000 27),
-    (.virt 9132, .wire 3000 28),
+    (.virt 9132, .wire 3000 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82304..82336`. -/
+noncomputable def privateBatchWrapper4.copies2572 : List (Target × Target) := [
     (.virt 11, .wire 3000 29),
     (.virt 13, .wire 3000 32),
     (.virt 11, .wire 3000 33),
@@ -1717,15 +1677,15 @@ noncomputable def privateBatchWrapper4.copies2573 : List (Target × Target) := [
     (.virt 10243, .wire 2984 53),
     (.wire 2869 52, .wire 3001 0),
     (.wire 2869 53, .wire 3001 1),
-    (.wire 2998 30, .wire 3001 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82368..82400`. -/
-noncomputable def privateBatchWrapper4.copies2574 : List (Target × Target) := [
+    (.wire 2998 30, .wire 3001 2),
     (.wire 2998 31, .wire 3001 3),
     (.wire 2998 38, .wire 3001 4),
     (.wire 2998 39, .wire 3001 5),
-    (.wire 2998 46, .wire 3001 6),
+    (.wire 2998 46, .wire 3001 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82336..82368`. -/
+noncomputable def privateBatchWrapper4.copies2573 : List (Target × Target) := [
     (.wire 2998 47, .wire 3001 7),
     (.wire 2998 54, .wire 3001 8),
     (.wire 2998 55, .wire 3001 9),
@@ -1753,15 +1713,15 @@ noncomputable def privateBatchWrapper4.copies2574 : List (Target × Target) := [
     (.virt 11, .wire 3002 9),
     (.wire 3001 26, .wire 3002 10),
     (.wire 3001 27, .wire 3002 11),
-    (.virt 9137, .wire 3002 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82400..82432`. -/
-noncomputable def privateBatchWrapper4.copies2575 : List (Target × Target) := [
+    (.virt 9137, .wire 3002 12),
     (.virt 11, .wire 3002 13),
     (.virt 13, .wire 3002 16),
     (.virt 11, .wire 3002 17),
-    (.wire 3001 28, .wire 3002 18),
+    (.wire 3001 28, .wire 3002 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82368..82400`. -/
+noncomputable def privateBatchWrapper4.copies2574 : List (Target × Target) := [
     (.wire 3001 29, .wire 3002 19),
     (.virt 9138, .wire 3002 20),
     (.virt 11, .wire 3002 21),
@@ -1789,15 +1749,15 @@ noncomputable def privateBatchWrapper4.copies2575 : List (Target × Target) := [
     (.wire 3001 37, .wire 3002 51),
     (.virt 9142, .wire 3002 52),
     (.virt 11, .wire 3002 53),
-    (.virt 13, .wire 3003 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82432..82464`. -/
-noncomputable def privateBatchWrapper4.copies2576 : List (Target × Target) := [
+    (.virt 13, .wire 3003 0),
     (.virt 11, .wire 3003 1),
     (.wire 3001 38, .wire 3003 2),
     (.wire 3001 39, .wire 3003 3),
-    (.virt 9143, .wire 3003 4),
+    (.virt 9143, .wire 3003 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82400..82432`. -/
+noncomputable def privateBatchWrapper4.copies2575 : List (Target × Target) := [
     (.virt 11, .wire 3003 5),
     (.virt 13, .wire 3003 8),
     (.virt 11, .wire 3003 9),
@@ -1825,15 +1785,15 @@ noncomputable def privateBatchWrapper4.copies2576 : List (Target × Target) := [
     (.virt 11, .wire 3003 37),
     (.virt 13, .wire 3004 0),
     (.virt 11, .wire 3004 1),
-    (.wire 3002 6, .wire 3004 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82464..82496`. -/
-noncomputable def privateBatchWrapper4.copies2577 : List (Target × Target) := [
+    (.wire 3002 6, .wire 3004 2),
     (.wire 3002 7, .wire 3004 3),
     (.virt 10244, .wire 3004 4),
     (.virt 10245, .wire 3004 5),
-    (.wire 2870 16, .wire 3005 0),
+    (.wire 2870 16, .wire 3005 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82432..82464`. -/
+noncomputable def privateBatchWrapper4.copies2576 : List (Target × Target) := [
     (.wire 2870 17, .wire 3005 1),
     (.wire 3002 14, .wire 3005 2),
     (.wire 3002 15, .wire 3005 3),
@@ -1861,15 +1821,15 @@ noncomputable def privateBatchWrapper4.copies2577 : List (Target × Target) := [
     (.virt 11, .wire 3003 41),
     (.wire 3005 24, .wire 3003 42),
     (.wire 3005 25, .wire 3003 43),
-    (.virt 9148, .wire 3003 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82496..82528`. -/
-noncomputable def privateBatchWrapper4.copies2578 : List (Target × Target) := [
+    (.virt 9148, .wire 3003 44),
     (.virt 11, .wire 3003 45),
     (.virt 13, .wire 3003 48),
     (.virt 11, .wire 3003 49),
-    (.wire 3005 26, .wire 3003 50),
+    (.wire 3005 26, .wire 3003 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82464..82496`. -/
+noncomputable def privateBatchWrapper4.copies2577 : List (Target × Target) := [
     (.wire 3005 27, .wire 3003 51),
     (.virt 9149, .wire 3003 52),
     (.virt 11, .wire 3003 53),
@@ -1897,15 +1857,15 @@ noncomputable def privateBatchWrapper4.copies2578 : List (Target × Target) := [
     (.wire 3005 35, .wire 3006 27),
     (.virt 9153, .wire 3006 28),
     (.virt 11, .wire 3006 29),
-    (.virt 13, .wire 3006 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82528..82560`. -/
-noncomputable def privateBatchWrapper4.copies2579 : List (Target × Target) := [
+    (.virt 13, .wire 3006 32),
     (.virt 11, .wire 3006 33),
     (.wire 3005 36, .wire 3006 34),
     (.wire 3005 37, .wire 3006 35),
-    (.virt 9154, .wire 3006 36),
+    (.virt 9154, .wire 3006 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82496..82528`. -/
+noncomputable def privateBatchWrapper4.copies2578 : List (Target × Target) := [
     (.virt 11, .wire 3006 37),
     (.virt 13, .wire 3006 40),
     (.virt 11, .wire 3006 41),
@@ -1933,15 +1893,15 @@ noncomputable def privateBatchWrapper4.copies2579 : List (Target × Target) := [
     (.virt 11, .wire 3007 13),
     (.virt 13, .wire 3007 16),
     (.virt 11, .wire 3007 17),
-    (.wire 3005 46, .wire 3007 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82560..82592`. -/
-noncomputable def privateBatchWrapper4.copies2580 : List (Target × Target) := [
+    (.wire 3005 46, .wire 3007 18),
     (.wire 3005 47, .wire 3007 19),
     (.virt 9159, .wire 3007 20),
     (.virt 11, .wire 3007 21),
-    (.virt 13, .wire 3004 8),
+    (.virt 13, .wire 3004 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82528..82560`. -/
+noncomputable def privateBatchWrapper4.copies2579 : List (Target × Target) := [
     (.virt 11, .wire 3004 9),
     (.wire 3003 46, .wire 3004 10),
     (.wire 3003 47, .wire 3004 11),
@@ -1969,15 +1929,15 @@ noncomputable def privateBatchWrapper4.copies2580 : List (Target × Target) := [
     (.wire 3007 7, .wire 3008 19),
     (.wire 3007 14, .wire 3008 20),
     (.wire 3007 15, .wire 3008 21),
-    (.wire 3007 22, .wire 3008 22)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82592..82624`. -/
-noncomputable def privateBatchWrapper4.copies2581 : List (Target × Target) := [
+    (.wire 3007 22, .wire 3008 22),
     (.wire 3007 23, .wire 3008 23),
     (.virt 13, .wire 3007 24),
     (.virt 11, .wire 3007 25),
-    (.wire 3008 24, .wire 3007 26),
+    (.wire 3008 24, .wire 3007 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82560..82592`. -/
+noncomputable def privateBatchWrapper4.copies2580 : List (Target × Target) := [
     (.wire 3008 25, .wire 3007 27),
     (.virt 9160, .wire 3007 28),
     (.virt 11, .wire 3007 29),
@@ -2005,15 +1965,15 @@ noncomputable def privateBatchWrapper4.copies2581 : List (Target × Target) := [
     (.wire 3008 33, .wire 3009 3),
     (.virt 9164, .wire 3009 4),
     (.virt 11, .wire 3009 5),
-    (.virt 13, .wire 3009 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82624..82656`. -/
-noncomputable def privateBatchWrapper4.copies2582 : List (Target × Target) := [
+    (.virt 13, .wire 3009 8),
     (.virt 11, .wire 3009 9),
     (.wire 3008 34, .wire 3009 10),
     (.wire 3008 35, .wire 3009 11),
-    (.virt 9165, .wire 3009 12),
+    (.virt 9165, .wire 3009 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82592..82624`. -/
+noncomputable def privateBatchWrapper4.copies2581 : List (Target × Target) := [
     (.virt 11, .wire 3009 13),
     (.virt 13, .wire 3009 16),
     (.virt 11, .wire 3009 17),
@@ -2041,15 +2001,15 @@ noncomputable def privateBatchWrapper4.copies2582 : List (Target × Target) := [
     (.virt 11, .wire 3009 45),
     (.virt 13, .wire 3009 48),
     (.virt 11, .wire 3009 49),
-    (.wire 3008 44, .wire 3009 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82656..82688`. -/
-noncomputable def privateBatchWrapper4.copies2583 : List (Target × Target) := [
+    (.wire 3008 44, .wire 3009 50),
     (.wire 3008 45, .wire 3009 51),
     (.virt 9170, .wire 3009 52),
     (.virt 11, .wire 3009 53),
-    (.virt 13, .wire 3010 0),
+    (.virt 13, .wire 3010 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82624..82656`. -/
+noncomputable def privateBatchWrapper4.copies2582 : List (Target × Target) := [
     (.virt 11, .wire 3010 1),
     (.wire 3008 46, .wire 3010 2),
     (.wire 3008 47, .wire 3010 3),
@@ -2077,15 +2037,15 @@ noncomputable def privateBatchWrapper4.copies2583 : List (Target × Target) := [
     (.wire 3009 23, .wire 3011 13),
     (.wire 3009 30, .wire 3011 14),
     (.wire 3009 31, .wire 3011 15),
-    (.wire 3009 38, .wire 3011 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82688..82720`. -/
-noncomputable def privateBatchWrapper4.copies2584 : List (Target × Target) := [
+    (.wire 3009 38, .wire 3011 16),
     (.wire 3009 39, .wire 3011 17),
     (.wire 3009 46, .wire 3011 18),
     (.wire 3009 47, .wire 3011 19),
-    (.wire 3009 54, .wire 3011 20),
+    (.wire 3009 54, .wire 3011 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82656..82688`. -/
+noncomputable def privateBatchWrapper4.copies2583 : List (Target × Target) := [
     (.wire 3009 55, .wire 3011 21),
     (.wire 3010 6, .wire 3011 22),
     (.wire 3010 7, .wire 3011 23),
@@ -2113,15 +2073,15 @@ noncomputable def privateBatchWrapper4.copies2584 : List (Target × Target) := [
     (.wire 3011 31, .wire 3010 35),
     (.virt 9175, .wire 3010 36),
     (.virt 11, .wire 3010 37),
-    (.virt 13, .wire 3010 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82720..82752`. -/
-noncomputable def privateBatchWrapper4.copies2585 : List (Target × Target) := [
+    (.virt 13, .wire 3010 40),
     (.virt 11, .wire 3010 41),
     (.wire 3011 32, .wire 3010 42),
     (.wire 3011 33, .wire 3010 43),
-    (.virt 9176, .wire 3010 44),
+    (.virt 9176, .wire 3010 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82688..82720`. -/
+noncomputable def privateBatchWrapper4.copies2584 : List (Target × Target) := [
     (.virt 11, .wire 3010 45),
     (.virt 13, .wire 3010 48),
     (.virt 11, .wire 3010 49),
@@ -2149,15 +2109,15 @@ noncomputable def privateBatchWrapper4.copies2585 : List (Target × Target) := [
     (.virt 11, .wire 3012 21),
     (.virt 13, .wire 3012 24),
     (.virt 11, .wire 3012 25),
-    (.wire 3011 42, .wire 3012 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82752..82784`. -/
-noncomputable def privateBatchWrapper4.copies2586 : List (Target × Target) := [
+    (.wire 3011 42, .wire 3012 26),
     (.wire 3011 43, .wire 3012 27),
     (.virt 9181, .wire 3012 28),
     (.virt 11, .wire 3012 29),
-    (.virt 13, .wire 3012 32),
+    (.virt 13, .wire 3012 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82720..82752`. -/
+noncomputable def privateBatchWrapper4.copies2585 : List (Target × Target) := [
     (.virt 11, .wire 3012 33),
     (.wire 3011 44, .wire 3012 34),
     (.wire 3011 45, .wire 3012 35),
@@ -2185,15 +2145,15 @@ noncomputable def privateBatchWrapper4.copies2586 : List (Target × Target) := [
     (.wire 3010 39, .wire 3013 7),
     (.wire 3010 46, .wire 3013 8),
     (.wire 3010 47, .wire 3013 9),
-    (.wire 3010 54, .wire 3013 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82784..82816`. -/
-noncomputable def privateBatchWrapper4.copies2587 : List (Target × Target) := [
+    (.wire 3010 54, .wire 3013 10),
     (.wire 3010 55, .wire 3013 11),
     (.wire 3012 6, .wire 3013 12),
     (.wire 3012 7, .wire 3013 13),
-    (.wire 3012 14, .wire 3013 14),
+    (.wire 3012 14, .wire 3013 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82752..82784`. -/
+noncomputable def privateBatchWrapper4.copies2586 : List (Target × Target) := [
     (.wire 3012 15, .wire 3013 15),
     (.wire 3012 22, .wire 3013 16),
     (.wire 3012 23, .wire 3013 17),
@@ -2221,15 +2181,15 @@ noncomputable def privateBatchWrapper4.copies2587 : List (Target × Target) := [
     (.wire 3013 29, .wire 3014 11),
     (.virt 9186, .wire 3014 12),
     (.virt 11, .wire 3014 13),
-    (.virt 13, .wire 3014 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82816..82848`. -/
-noncomputable def privateBatchWrapper4.copies2588 : List (Target × Target) := [
+    (.virt 13, .wire 3014 16),
     (.virt 11, .wire 3014 17),
     (.wire 3013 30, .wire 3014 18),
     (.wire 3013 31, .wire 3014 19),
-    (.virt 9187, .wire 3014 20),
+    (.virt 9187, .wire 3014 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82784..82816`. -/
+noncomputable def privateBatchWrapper4.copies2587 : List (Target × Target) := [
     (.virt 11, .wire 3014 21),
     (.virt 13, .wire 3014 24),
     (.virt 11, .wire 3014 25),
@@ -2257,15 +2217,15 @@ noncomputable def privateBatchWrapper4.copies2588 : List (Target × Target) := [
     (.virt 11, .wire 3014 53),
     (.virt 13, .wire 3015 0),
     (.virt 11, .wire 3015 1),
-    (.wire 3013 40, .wire 3015 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82848..82880`. -/
-noncomputable def privateBatchWrapper4.copies2589 : List (Target × Target) := [
+    (.wire 3013 40, .wire 3015 2),
     (.wire 3013 41, .wire 3015 3),
     (.virt 9192, .wire 3015 4),
     (.virt 11, .wire 3015 5),
-    (.virt 13, .wire 3015 8),
+    (.virt 13, .wire 3015 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82816..82848`. -/
+noncomputable def privateBatchWrapper4.copies2588 : List (Target × Target) := [
     (.virt 11, .wire 3015 9),
     (.wire 3013 42, .wire 3015 10),
     (.wire 3013 43, .wire 3015 11),
@@ -2293,15 +2253,15 @@ noncomputable def privateBatchWrapper4.copies2589 : List (Target × Target) := [
     (.wire 2871 53, .wire 3016 1),
     (.wire 3014 6, .wire 3016 2),
     (.wire 3014 7, .wire 3016 3),
-    (.wire 3014 14, .wire 3016 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82880..82912`. -/
-noncomputable def privateBatchWrapper4.copies2590 : List (Target × Target) := [
+    (.wire 3014 14, .wire 3016 4),
     (.wire 3014 15, .wire 3016 5),
     (.wire 3014 22, .wire 3016 6),
     (.wire 3014 23, .wire 3016 7),
-    (.wire 3014 30, .wire 3016 8),
+    (.wire 3014 30, .wire 3016 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82848..82880`. -/
+noncomputable def privateBatchWrapper4.copies2589 : List (Target × Target) := [
     (.wire 3014 31, .wire 3016 9),
     (.wire 3014 38, .wire 3016 10),
     (.wire 3014 39, .wire 3016 11),
@@ -2329,15 +2289,15 @@ noncomputable def privateBatchWrapper4.copies2590 : List (Target × Target) := [
     (.wire 3016 27, .wire 3015 43),
     (.virt 9197, .wire 3015 44),
     (.virt 11, .wire 3015 45),
-    (.virt 13, .wire 3015 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82912..82944`. -/
-noncomputable def privateBatchWrapper4.copies2591 : List (Target × Target) := [
+    (.virt 13, .wire 3015 48),
     (.virt 11, .wire 3015 49),
     (.wire 3016 28, .wire 3015 50),
     (.wire 3016 29, .wire 3015 51),
-    (.virt 9198, .wire 3015 52),
+    (.virt 9198, .wire 3015 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82880..82912`. -/
+noncomputable def privateBatchWrapper4.copies2590 : List (Target × Target) := [
     (.virt 11, .wire 3015 53),
     (.virt 13, .wire 3017 0),
     (.virt 11, .wire 3017 1),
@@ -2365,15 +2325,15 @@ noncomputable def privateBatchWrapper4.copies2591 : List (Target × Target) := [
     (.virt 11, .wire 3017 29),
     (.virt 13, .wire 3017 32),
     (.virt 11, .wire 3017 33),
-    (.wire 3016 38, .wire 3017 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82944..82976`. -/
-noncomputable def privateBatchWrapper4.copies2592 : List (Target × Target) := [
+    (.wire 3016 38, .wire 3017 34),
     (.wire 3016 39, .wire 3017 35),
     (.virt 9203, .wire 3017 36),
     (.virt 11, .wire 3017 37),
-    (.virt 13, .wire 3017 40),
+    (.virt 13, .wire 3017 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82912..82944`. -/
+noncomputable def privateBatchWrapper4.copies2591 : List (Target × Target) := [
     (.virt 11, .wire 3017 41),
     (.wire 3016 40, .wire 3017 42),
     (.wire 3016 41, .wire 3017 43),
@@ -2401,15 +2361,15 @@ noncomputable def privateBatchWrapper4.copies2592 : List (Target × Target) := [
     (.virt 11, .wire 3004 41),
     (.wire 3015 38, .wire 3004 42),
     (.wire 3015 39, .wire 3004 43),
-    (.virt 10254, .wire 3004 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `82976..83008`. -/
-noncomputable def privateBatchWrapper4.copies2593 : List (Target × Target) := [
+    (.virt 10254, .wire 3004 44),
     (.virt 10255, .wire 3004 45),
     (.wire 2887 16, .wire 3019 0),
     (.wire 2887 17, .wire 3019 1),
-    (.wire 3015 46, .wire 3019 2),
+    (.wire 3015 46, .wire 3019 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82944..82976`. -/
+noncomputable def privateBatchWrapper4.copies2592 : List (Target × Target) := [
     (.wire 3015 47, .wire 3019 3),
     (.wire 3015 54, .wire 3019 4),
     (.wire 3015 55, .wire 3019 5),
@@ -2437,15 +2397,15 @@ noncomputable def privateBatchWrapper4.copies2593 : List (Target × Target) := [
     (.wire 3019 25, .wire 3018 19),
     (.virt 9208, .wire 3018 20),
     (.virt 11, .wire 3018 21),
-    (.virt 13, .wire 3018 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83008..83040`. -/
-noncomputable def privateBatchWrapper4.copies2594 : List (Target × Target) := [
+    (.virt 13, .wire 3018 24),
     (.virt 11, .wire 3018 25),
     (.wire 3019 26, .wire 3018 26),
     (.wire 3019 27, .wire 3018 27),
-    (.virt 9209, .wire 3018 28),
+    (.virt 9209, .wire 3018 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `82976..83008`. -/
+noncomputable def privateBatchWrapper4.copies2593 : List (Target × Target) := [
     (.virt 11, .wire 3018 29),
     (.virt 13, .wire 3018 32),
     (.virt 11, .wire 3018 33),
@@ -2473,15 +2433,15 @@ noncomputable def privateBatchWrapper4.copies2594 : List (Target × Target) := [
     (.virt 11, .wire 3020 5),
     (.virt 13, .wire 3020 8),
     (.virt 11, .wire 3020 9),
-    (.wire 3019 36, .wire 3020 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83040..83072`. -/
-noncomputable def privateBatchWrapper4.copies2595 : List (Target × Target) := [
+    (.wire 3019 36, .wire 3020 10),
     (.wire 3019 37, .wire 3020 11),
     (.virt 9214, .wire 3020 12),
     (.virt 11, .wire 3020 13),
-    (.virt 13, .wire 3020 16),
+    (.virt 13, .wire 3020 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83008..83040`. -/
+noncomputable def privateBatchWrapper4.copies2594 : List (Target × Target) := [
     (.virt 11, .wire 3020 17),
     (.wire 3019 38, .wire 3020 18),
     (.wire 3019 39, .wire 3020 19),
@@ -2509,15 +2469,15 @@ noncomputable def privateBatchWrapper4.copies2595 : List (Target × Target) := [
     (.virt 11, .wire 3020 49),
     (.wire 3019 46, .wire 3020 50),
     (.wire 3019 47, .wire 3020 51),
-    (.virt 9219, .wire 3020 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83072..83104`. -/
-noncomputable def privateBatchWrapper4.copies2596 : List (Target × Target) := [
+    (.virt 9219, .wire 3020 52),
     (.virt 11, .wire 3020 53),
     (.virt 13, .wire 3004 48),
     (.virt 11, .wire 3004 49),
-    (.wire 3018 22, .wire 3004 50),
+    (.wire 3018 22, .wire 3004 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83040..83072`. -/
+noncomputable def privateBatchWrapper4.copies2595 : List (Target × Target) := [
     (.wire 3018 23, .wire 3004 51),
     (.virt 10256, .wire 3004 52),
     (.virt 10257, .wire 3004 53),
@@ -2545,15 +2505,15 @@ noncomputable def privateBatchWrapper4.copies2596 : List (Target × Target) := [
     (.wire 3020 47, .wire 3021 21),
     (.wire 3020 54, .wire 3021 22),
     (.wire 3020 55, .wire 3021 23),
-    (.virt 13, .wire 3022 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83104..83136`. -/
-noncomputable def privateBatchWrapper4.copies2597 : List (Target × Target) := [
+    (.virt 13, .wire 3022 0),
     (.virt 11, .wire 3022 1),
     (.wire 3021 24, .wire 3022 2),
     (.wire 3021 25, .wire 3022 3),
-    (.virt 9220, .wire 3022 4),
+    (.virt 9220, .wire 3022 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83072..83104`. -/
+noncomputable def privateBatchWrapper4.copies2596 : List (Target × Target) := [
     (.virt 11, .wire 3022 5),
     (.virt 13, .wire 3022 8),
     (.virt 11, .wire 3022 9),
@@ -2581,15 +2541,15 @@ noncomputable def privateBatchWrapper4.copies2597 : List (Target × Target) := [
     (.virt 11, .wire 3022 37),
     (.virt 13, .wire 3022 40),
     (.virt 11, .wire 3022 41),
-    (.wire 3021 34, .wire 3022 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83136..83168`. -/
-noncomputable def privateBatchWrapper4.copies2598 : List (Target × Target) := [
+    (.wire 3021 34, .wire 3022 42),
     (.wire 3021 35, .wire 3022 43),
     (.virt 9225, .wire 3022 44),
     (.virt 11, .wire 3022 45),
-    (.virt 13, .wire 3022 48),
+    (.virt 13, .wire 3022 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83104..83136`. -/
+noncomputable def privateBatchWrapper4.copies2597 : List (Target × Target) := [
     (.virt 11, .wire 3022 49),
     (.wire 3021 36, .wire 3022 50),
     (.wire 3021 37, .wire 3022 51),
@@ -2617,15 +2577,15 @@ noncomputable def privateBatchWrapper4.copies2598 : List (Target × Target) := [
     (.virt 11, .wire 3023 25),
     (.wire 3021 44, .wire 3023 26),
     (.wire 3021 45, .wire 3023 27),
-    (.virt 9230, .wire 3023 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83168..83200`. -/
-noncomputable def privateBatchWrapper4.copies2599 : List (Target × Target) := [
+    (.virt 9230, .wire 3023 28),
     (.virt 11, .wire 3023 29),
     (.virt 13, .wire 3023 32),
     (.virt 11, .wire 3023 33),
-    (.wire 3021 46, .wire 3023 34),
+    (.wire 3021 46, .wire 3023 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83136..83168`. -/
+noncomputable def privateBatchWrapper4.copies2598 : List (Target × Target) := [
     (.wire 3021 47, .wire 3023 35),
     (.virt 9231, .wire 3023 36),
     (.virt 11, .wire 3023 37),
@@ -2653,15 +2613,15 @@ noncomputable def privateBatchWrapper4.copies2599 : List (Target × Target) := [
     (.wire 3023 7, .wire 3025 15),
     (.wire 3023 14, .wire 3025 16),
     (.wire 3023 15, .wire 3025 17),
-    (.wire 3023 22, .wire 3025 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83200..83232`. -/
-noncomputable def privateBatchWrapper4.copies2600 : List (Target × Target) := [
+    (.wire 3023 22, .wire 3025 18),
     (.wire 3023 23, .wire 3025 19),
     (.wire 3023 30, .wire 3025 20),
     (.wire 3023 31, .wire 3025 21),
-    (.wire 3023 38, .wire 3025 22),
+    (.wire 3023 38, .wire 3025 22)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83168..83200`. -/
+noncomputable def privateBatchWrapper4.copies2599 : List (Target × Target) := [
     (.wire 3023 39, .wire 3025 23),
     (.virt 13, .wire 3023 40),
     (.virt 11, .wire 3023 41),
@@ -2689,15 +2649,15 @@ noncomputable def privateBatchWrapper4.copies2600 : List (Target × Target) := [
     (.virt 11, .wire 3026 13),
     (.virt 13, .wire 3026 16),
     (.virt 11, .wire 3026 17),
-    (.wire 3025 32, .wire 3026 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83232..83264`. -/
-noncomputable def privateBatchWrapper4.copies2601 : List (Target × Target) := [
+    (.wire 3025 32, .wire 3026 18),
     (.wire 3025 33, .wire 3026 19),
     (.virt 9236, .wire 3026 20),
     (.virt 11, .wire 3026 21),
-    (.virt 13, .wire 3026 24),
+    (.virt 13, .wire 3026 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83200..83232`. -/
+noncomputable def privateBatchWrapper4.copies2600 : List (Target × Target) := [
     (.virt 11, .wire 3026 25),
     (.wire 3025 34, .wire 3026 26),
     (.wire 3025 35, .wire 3026 27),
@@ -2725,15 +2685,15 @@ noncomputable def privateBatchWrapper4.copies2601 : List (Target × Target) := [
     (.virt 11, .wire 3027 1),
     (.wire 3025 42, .wire 3027 2),
     (.wire 3025 43, .wire 3027 3),
-    (.virt 9241, .wire 3027 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83264..83296`. -/
-noncomputable def privateBatchWrapper4.copies2602 : List (Target × Target) := [
+    (.virt 9241, .wire 3027 4),
     (.virt 11, .wire 3027 5),
     (.virt 13, .wire 3027 8),
     (.virt 11, .wire 3027 9),
-    (.wire 3025 44, .wire 3027 10),
+    (.wire 3025 44, .wire 3027 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83232..83264`. -/
+noncomputable def privateBatchWrapper4.copies2601 : List (Target × Target) := [
     (.wire 3025 45, .wire 3027 11),
     (.virt 9242, .wire 3027 12),
     (.virt 11, .wire 3027 13),
@@ -2761,15 +2721,15 @@ noncomputable def privateBatchWrapper4.copies2602 : List (Target × Target) := [
     (.wire 3026 7, .wire 3024 27),
     (.virt 10264, .wire 3024 28),
     (.virt 10265, .wire 3024 29),
-    (.virt 13, .wire 3024 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83296..83328`. -/
-noncomputable def privateBatchWrapper4.copies2603 : List (Target × Target) := [
+    (.virt 13, .wire 3024 32),
     (.virt 11, .wire 3024 33),
     (.wire 3026 14, .wire 3024 34),
     (.wire 3026 15, .wire 3024 35),
-    (.virt 10266, .wire 3024 36),
+    (.virt 10266, .wire 3024 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83264..83296`. -/
+noncomputable def privateBatchWrapper4.copies2602 : List (Target × Target) := [
     (.virt 10267, .wire 3024 37),
     (.virt 13, .wire 3024 40),
     (.virt 11, .wire 3024 41),
@@ -2797,15 +2757,15 @@ noncomputable def privateBatchWrapper4.copies2603 : List (Target × Target) := [
     (.virt 10275, .wire 3028 13),
     (.virt 13, .wire 3028 16),
     (.virt 11, .wire 3028 17),
-    (.wire 3026 54, .wire 3028 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83328..83360`. -/
-noncomputable def privateBatchWrapper4.copies2604 : List (Target × Target) := [
+    (.wire 3026 54, .wire 3028 18),
     (.wire 3026 55, .wire 3028 19),
     (.virt 10276, .wire 3028 20),
     (.virt 10277, .wire 3028 21),
-    (.virt 13, .wire 3028 24),
+    (.virt 13, .wire 3028 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83296..83328`. -/
+noncomputable def privateBatchWrapper4.copies2603 : List (Target × Target) := [
     (.virt 11, .wire 3028 25),
     (.wire 3027 6, .wire 3028 26),
     (.wire 3027 7, .wire 3028 27),
@@ -2833,15 +2793,15 @@ noncomputable def privateBatchWrapper4.copies2604 : List (Target × Target) := [
     (.wire 2889 41, .wire 3029 7),
     (.wire 2890 4, .wire 3029 8),
     (.wire 2890 5, .wire 3029 9),
-    (.wire 2890 28, .wire 3029 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83360..83392`. -/
-noncomputable def privateBatchWrapper4.copies2605 : List (Target × Target) := [
+    (.wire 2890 28, .wire 3029 10),
     (.wire 2890 29, .wire 3029 11),
     (.wire 2890 52, .wire 3029 12),
     (.wire 2890 53, .wire 3029 13),
-    (.wire 2891 16, .wire 3029 14),
+    (.wire 2891 16, .wire 3029 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83328..83360`. -/
+noncomputable def privateBatchWrapper4.copies2604 : List (Target × Target) := [
     (.wire 2891 17, .wire 3029 15),
     (.wire 2891 40, .wire 3029 16),
     (.wire 2891 41, .wire 3029 17),
@@ -2869,15 +2829,15 @@ noncomputable def privateBatchWrapper4.copies2605 : List (Target × Target) := [
     (.wire 3029 29, .wire 3027 43),
     (.virt 9246, .wire 3027 44),
     (.virt 11, .wire 3027 45),
-    (.virt 13, .wire 3027 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83392..83424`. -/
-noncomputable def privateBatchWrapper4.copies2606 : List (Target × Target) := [
+    (.virt 13, .wire 3027 48),
     (.virt 11, .wire 3027 49),
     (.wire 3029 30, .wire 3027 50),
     (.wire 3029 31, .wire 3027 51),
-    (.virt 9247, .wire 3027 52),
+    (.virt 9247, .wire 3027 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83360..83392`. -/
+noncomputable def privateBatchWrapper4.copies2605 : List (Target × Target) := [
     (.virt 11, .wire 3027 53),
     (.virt 13, .wire 3030 0),
     (.virt 11, .wire 3030 1),
@@ -2905,15 +2865,15 @@ noncomputable def privateBatchWrapper4.copies2606 : List (Target × Target) := [
     (.virt 11, .wire 3030 29),
     (.virt 13, .wire 3030 32),
     (.virt 11, .wire 3030 33),
-    (.wire 3029 40, .wire 3030 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83424..83456`. -/
-noncomputable def privateBatchWrapper4.copies2607 : List (Target × Target) := [
+    (.wire 3029 40, .wire 3030 34),
     (.wire 3029 41, .wire 3030 35),
     (.virt 9252, .wire 3030 36),
     (.virt 11, .wire 3030 37),
-    (.virt 13, .wire 3030 40),
+    (.virt 13, .wire 3030 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83392..83424`. -/
+noncomputable def privateBatchWrapper4.copies2606 : List (Target × Target) := [
     (.virt 11, .wire 3030 41),
     (.wire 3029 42, .wire 3030 42),
     (.wire 3029 43, .wire 3030 43),
@@ -2941,15 +2901,15 @@ noncomputable def privateBatchWrapper4.copies2607 : List (Target × Target) := [
     (.virt 11, .wire 3032 1),
     (.wire 3027 38, .wire 3032 2),
     (.wire 3027 39, .wire 3032 3),
-    (.virt 10286, .wire 3032 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83456..83488`. -/
-noncomputable def privateBatchWrapper4.copies2608 : List (Target × Target) := [
+    (.virt 10286, .wire 3032 4),
     (.virt 10287, .wire 3032 5),
     (.virt 13, .wire 3032 8),
     (.virt 11, .wire 3032 9),
-    (.wire 3027 46, .wire 3032 10),
+    (.wire 3027 46, .wire 3032 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83424..83456`. -/
+noncomputable def privateBatchWrapper4.copies2607 : List (Target × Target) := [
     (.wire 3027 47, .wire 3032 11),
     (.virt 10288, .wire 3032 12),
     (.virt 10289, .wire 3032 13),
@@ -2977,15 +2937,15 @@ noncomputable def privateBatchWrapper4.copies2608 : List (Target × Target) := [
     (.wire 3030 23, .wire 3032 43),
     (.virt 10296, .wire 3032 44),
     (.virt 10297, .wire 3032 45),
-    (.virt 13, .wire 3032 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83488..83520`. -/
-noncomputable def privateBatchWrapper4.copies2609 : List (Target × Target) := [
+    (.virt 13, .wire 3032 48),
     (.virt 11, .wire 3032 49),
     (.wire 3030 30, .wire 3032 50),
     (.wire 3030 31, .wire 3032 51),
-    (.virt 10298, .wire 3032 52),
+    (.virt 10298, .wire 3032 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83456..83488`. -/
+noncomputable def privateBatchWrapper4.copies2608 : List (Target × Target) := [
     (.virt 10299, .wire 3032 53),
     (.virt 13, .wire 3033 0),
     (.virt 11, .wire 3033 1),
@@ -3013,15 +2973,15 @@ noncomputable def privateBatchWrapper4.copies2609 : List (Target × Target) := [
     (.virt 10307, .wire 3033 29),
     (.wire 2908 16, .wire 3034 0),
     (.wire 2908 17, .wire 3034 1),
-    (.wire 2908 40, .wire 3034 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83520..83552`. -/
-noncomputable def privateBatchWrapper4.copies2610 : List (Target × Target) := [
+    (.wire 2908 40, .wire 3034 2),
     (.wire 2908 41, .wire 3034 3),
     (.wire 2909 4, .wire 3034 4),
     (.wire 2909 5, .wire 3034 5),
-    (.wire 2909 28, .wire 3034 6),
+    (.wire 2909 28, .wire 3034 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83488..83520`. -/
+noncomputable def privateBatchWrapper4.copies2609 : List (Target × Target) := [
     (.wire 2909 29, .wire 3034 7),
     (.wire 2909 52, .wire 3034 8),
     (.wire 2909 53, .wire 3034 9),
@@ -3049,15 +3009,15 @@ noncomputable def privateBatchWrapper4.copies2610 : List (Target × Target) := [
     (.virt 11, .wire 3031 17),
     (.wire 3034 26, .wire 3031 18),
     (.wire 3034 27, .wire 3031 19),
-    (.virt 9257, .wire 3031 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83552..83584`. -/
-noncomputable def privateBatchWrapper4.copies2611 : List (Target × Target) := [
+    (.virt 9257, .wire 3031 20),
     (.virt 11, .wire 3031 21),
     (.virt 13, .wire 3031 24),
     (.virt 11, .wire 3031 25),
-    (.wire 3034 28, .wire 3031 26),
+    (.wire 3034 28, .wire 3031 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83520..83552`. -/
+noncomputable def privateBatchWrapper4.copies2610 : List (Target × Target) := [
     (.wire 3034 29, .wire 3031 27),
     (.virt 9258, .wire 3031 28),
     (.virt 11, .wire 3031 29),
@@ -3085,15 +3045,15 @@ noncomputable def privateBatchWrapper4.copies2611 : List (Target × Target) := [
     (.wire 3034 37, .wire 3035 3),
     (.virt 9262, .wire 3035 4),
     (.virt 11, .wire 3035 5),
-    (.virt 13, .wire 3035 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83584..83616`. -/
-noncomputable def privateBatchWrapper4.copies2612 : List (Target × Target) := [
+    (.virt 13, .wire 3035 8),
     (.virt 11, .wire 3035 9),
     (.wire 3034 38, .wire 3035 10),
     (.wire 3034 39, .wire 3035 11),
-    (.virt 9263, .wire 3035 12),
+    (.virt 9263, .wire 3035 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83552..83584`. -/
+noncomputable def privateBatchWrapper4.copies2611 : List (Target × Target) := [
     (.virt 11, .wire 3035 13),
     (.virt 13, .wire 3035 16),
     (.virt 11, .wire 3035 17),
@@ -3121,15 +3081,15 @@ noncomputable def privateBatchWrapper4.copies2612 : List (Target × Target) := [
     (.virt 11, .wire 3035 45),
     (.virt 13, .wire 3033 32),
     (.virt 11, .wire 3033 33),
-    (.wire 3031 14, .wire 3033 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83616..83648`. -/
-noncomputable def privateBatchWrapper4.copies2613 : List (Target × Target) := [
+    (.wire 3031 14, .wire 3033 34),
     (.wire 3031 15, .wire 3033 35),
     (.virt 10308, .wire 3033 36),
     (.virt 10309, .wire 3033 37),
-    (.virt 13, .wire 3033 40),
+    (.virt 13, .wire 3033 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83584..83616`. -/
+noncomputable def privateBatchWrapper4.copies2612 : List (Target × Target) := [
     (.virt 11, .wire 3033 41),
     (.wire 3031 22, .wire 3033 42),
     (.wire 3031 23, .wire 3033 43),
@@ -3157,15 +3117,15 @@ noncomputable def privateBatchWrapper4.copies2613 : List (Target × Target) := [
     (.virt 11, .wire 3036 17),
     (.wire 3031 54, .wire 3036 18),
     (.wire 3031 55, .wire 3036 19),
-    (.virt 10318, .wire 3036 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83648..83680`. -/
-noncomputable def privateBatchWrapper4.copies2614 : List (Target × Target) := [
+    (.virt 10318, .wire 3036 20),
     (.virt 10319, .wire 3036 21),
     (.virt 13, .wire 3036 24),
     (.virt 11, .wire 3036 25),
-    (.wire 3035 6, .wire 3036 26),
+    (.wire 3035 6, .wire 3036 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83616..83648`. -/
+noncomputable def privateBatchWrapper4.copies2613 : List (Target × Target) := [
     (.wire 3035 7, .wire 3036 27),
     (.virt 10320, .wire 3036 28),
     (.virt 10321, .wire 3036 29),
@@ -3193,15 +3153,15 @@ noncomputable def privateBatchWrapper4.copies2614 : List (Target × Target) := [
     (.wire 3035 39, .wire 3037 3),
     (.virt 10328, .wire 3037 4),
     (.virt 10329, .wire 3037 5),
-    (.virt 13, .wire 3037 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83680..83712`. -/
-noncomputable def privateBatchWrapper4.copies2615 : List (Target × Target) := [
+    (.virt 13, .wire 3037 8),
     (.virt 11, .wire 3037 9),
     (.wire 3035 46, .wire 3037 10),
     (.wire 3035 47, .wire 3037 11),
-    (.virt 10330, .wire 3037 12),
+    (.virt 10330, .wire 3037 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83648..83680`. -/
+noncomputable def privateBatchWrapper4.copies2614 : List (Target × Target) := [
     (.virt 10331, .wire 3037 13),
     (.wire 2769 4, .wire 3038 0),
     (.wire 2769 5, .wire 3038 1),
@@ -3229,15 +3189,15 @@ noncomputable def privateBatchWrapper4.copies2615 : List (Target × Target) := [
     (.wire 2809 29, .wire 3038 23),
     (.virt 13, .wire 3035 48),
     (.virt 11, .wire 3035 49),
-    (.wire 3038 24, .wire 3035 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83712..83744`. -/
-noncomputable def privateBatchWrapper4.copies2616 : List (Target × Target) := [
+    (.wire 3038 24, .wire 3035 50),
     (.wire 3038 25, .wire 3035 51),
     (.virt 9268, .wire 3035 52),
     (.virt 11, .wire 3035 53),
-    (.virt 13, .wire 3039 0),
+    (.virt 13, .wire 3039 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83680..83712`. -/
+noncomputable def privateBatchWrapper4.copies2615 : List (Target × Target) := [
     (.virt 11, .wire 3039 1),
     (.wire 3038 26, .wire 3039 2),
     (.wire 3038 27, .wire 3039 3),
@@ -3265,15 +3225,15 @@ noncomputable def privateBatchWrapper4.copies2616 : List (Target × Target) := [
     (.virt 11, .wire 3039 33),
     (.wire 3038 34, .wire 3039 34),
     (.wire 3038 35, .wire 3039 35),
-    (.virt 9273, .wire 3039 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83744..83776`. -/
-noncomputable def privateBatchWrapper4.copies2617 : List (Target × Target) := [
+    (.virt 9273, .wire 3039 36),
     (.virt 11, .wire 3039 37),
     (.virt 13, .wire 3039 40),
     (.virt 11, .wire 3039 41),
-    (.wire 3038 36, .wire 3039 42),
+    (.wire 3038 36, .wire 3039 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83712..83744`. -/
+noncomputable def privateBatchWrapper4.copies2616 : List (Target × Target) := [
     (.wire 3038 37, .wire 3039 43),
     (.virt 9274, .wire 3039 44),
     (.virt 11, .wire 3039 45),
@@ -3301,15 +3261,15 @@ noncomputable def privateBatchWrapper4.copies2617 : List (Target × Target) := [
     (.wire 3038 45, .wire 3040 19),
     (.virt 9278, .wire 3040 20),
     (.virt 11, .wire 3040 21),
-    (.virt 13, .wire 3040 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83776..83808`. -/
-noncomputable def privateBatchWrapper4.copies2618 : List (Target × Target) := [
+    (.virt 13, .wire 3040 24),
     (.virt 11, .wire 3040 25),
     (.wire 3038 46, .wire 3040 26),
     (.wire 3038 47, .wire 3040 27),
-    (.virt 9279, .wire 3040 28),
+    (.virt 9279, .wire 3040 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83744..83776`. -/
+noncomputable def privateBatchWrapper4.copies2617 : List (Target × Target) := [
     (.virt 11, .wire 3040 29),
     (.virt 13, .wire 3037 16),
     (.virt 11, .wire 3037 17),
@@ -3337,15 +3297,15 @@ noncomputable def privateBatchWrapper4.copies2618 : List (Target × Target) := [
     (.virt 10339, .wire 3037 45),
     (.virt 13, .wire 3037 48),
     (.virt 11, .wire 3037 49),
-    (.wire 3039 30, .wire 3037 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83808..83840`. -/
-noncomputable def privateBatchWrapper4.copies2619 : List (Target × Target) := [
+    (.wire 3039 30, .wire 3037 50),
     (.wire 3039 31, .wire 3037 51),
     (.virt 10340, .wire 3037 52),
     (.virt 10341, .wire 3037 53),
-    (.virt 13, .wire 3041 0),
+    (.virt 13, .wire 3041 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83776..83808`. -/
+noncomputable def privateBatchWrapper4.copies2618 : List (Target × Target) := [
     (.virt 11, .wire 3041 1),
     (.wire 3039 38, .wire 3041 2),
     (.wire 3039 39, .wire 3041 3),
@@ -3373,15 +3333,15 @@ noncomputable def privateBatchWrapper4.copies2619 : List (Target × Target) := [
     (.virt 11, .wire 3041 33),
     (.wire 3040 14, .wire 3041 34),
     (.wire 3040 15, .wire 3041 35),
-    (.virt 10350, .wire 3041 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83840..83872`. -/
-noncomputable def privateBatchWrapper4.copies2620 : List (Target × Target) := [
+    (.virt 10350, .wire 3041 36),
     (.virt 10351, .wire 3041 37),
     (.virt 13, .wire 3041 40),
     (.virt 11, .wire 3041 41),
-    (.wire 3040 22, .wire 3041 42),
+    (.wire 3040 22, .wire 3041 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83808..83840`. -/
+noncomputable def privateBatchWrapper4.copies2619 : List (Target × Target) := [
     (.wire 3040 23, .wire 3041 43),
     (.virt 10352, .wire 3041 44),
     (.virt 10353, .wire 3041 45),
@@ -3409,15 +3369,15 @@ noncomputable def privateBatchWrapper4.copies2620 : List (Target × Target) := [
     (.wire 2947 29, .wire 2947 33),
     (.virt 10348, .wire 2947 36),
     (.virt 10349, .wire 2947 37),
-    (.virt 10348, .wire 2947 38)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83872..83904`. -/
-noncomputable def privateBatchWrapper4.copies2621 : List (Target × Target) := [
+    (.virt 10348, .wire 2947 38),
     (.virt 10349, .wire 2947 39),
     (.virt 10348, .wire 2947 42),
     (.virt 10349, .wire 2947 43),
-    (.wire 2947 40, .wire 2947 44),
+    (.wire 2947 40, .wire 2947 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83840..83872`. -/
+noncomputable def privateBatchWrapper4.copies2620 : List (Target × Target) := [
     (.wire 2947 41, .wire 2947 45),
     (.wire 2947 40, .wire 2947 48),
     (.wire 2947 41, .wire 2947 49),
@@ -3445,15 +3405,15 @@ noncomputable def privateBatchWrapper4.copies2621 : List (Target × Target) := [
     (.wire 3042 17, .wire 3042 21),
     (.virt 10352, .wire 3042 24),
     (.virt 10353, .wire 3042 25),
-    (.virt 10352, .wire 3042 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83904..83936`. -/
-noncomputable def privateBatchWrapper4.copies2622 : List (Target × Target) := [
+    (.virt 10352, .wire 3042 26),
     (.virt 10353, .wire 3042 27),
     (.virt 10352, .wire 3042 30),
     (.virt 10353, .wire 3042 31),
-    (.wire 3042 28, .wire 3042 32),
+    (.wire 3042 28, .wire 3042 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83872..83904`. -/
+noncomputable def privateBatchWrapper4.copies2621 : List (Target × Target) := [
     (.wire 3042 29, .wire 3042 33),
     (.wire 3042 28, .wire 3042 36),
     (.wire 3042 29, .wire 3042 37),
@@ -3481,15 +3441,15 @@ noncomputable def privateBatchWrapper4.copies2622 : List (Target × Target) := [
     (.wire 3043 5, .wire 3043 9),
     (.wire 2809 52, .wire 3044 0),
     (.wire 2809 53, .wire 3044 1),
-    (.wire 2820 16, .wire 3044 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83936..83968`. -/
-noncomputable def privateBatchWrapper4.copies2623 : List (Target × Target) := [
+    (.wire 2820 16, .wire 3044 2),
     (.wire 2820 17, .wire 3044 3),
     (.wire 2820 40, .wire 3044 4),
     (.wire 2820 41, .wire 3044 5),
-    (.wire 2828 4, .wire 3044 6),
+    (.wire 2828 4, .wire 3044 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83904..83936`. -/
+noncomputable def privateBatchWrapper4.copies2622 : List (Target × Target) := [
     (.wire 2828 5, .wire 3044 7),
     (.wire 2828 28, .wire 3044 8),
     (.wire 2828 29, .wire 3044 9),
@@ -3517,15 +3477,15 @@ noncomputable def privateBatchWrapper4.copies2623 : List (Target × Target) := [
     (.virt 11, .wire 3045 9),
     (.wire 3044 26, .wire 3045 10),
     (.wire 3044 27, .wire 3045 11),
-    (.virt 10112, .wire 3045 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `83968..84000`. -/
-noncomputable def privateBatchWrapper4.copies2624 : List (Target × Target) := [
+    (.virt 10112, .wire 3045 12),
     (.virt 10113, .wire 3045 13),
     (.virt 13, .wire 3045 16),
     (.virt 11, .wire 3045 17),
-    (.wire 3044 28, .wire 3045 18),
+    (.wire 3044 28, .wire 3045 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83936..83968`. -/
+noncomputable def privateBatchWrapper4.copies2623 : List (Target × Target) := [
     (.wire 3044 29, .wire 3045 19),
     (.virt 10114, .wire 3045 20),
     (.virt 10115, .wire 3045 21),
@@ -3553,15 +3513,15 @@ noncomputable def privateBatchWrapper4.copies2624 : List (Target × Target) := [
     (.wire 3044 37, .wire 3045 51),
     (.virt 10122, .wire 3045 52),
     (.virt 10123, .wire 3045 53),
-    (.virt 13, .wire 3046 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84000..84032`. -/
-noncomputable def privateBatchWrapper4.copies2625 : List (Target × Target) := [
+    (.virt 13, .wire 3046 0),
     (.virt 11, .wire 3046 1),
     (.wire 3044 38, .wire 3046 2),
     (.wire 3044 39, .wire 3046 3),
-    (.virt 10124, .wire 3046 4),
+    (.virt 10124, .wire 3046 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `83968..84000`. -/
+noncomputable def privateBatchWrapper4.copies2624 : List (Target × Target) := [
     (.virt 10125, .wire 3046 5),
     (.virt 13, .wire 3046 8),
     (.virt 11, .wire 3046 9),
@@ -3589,15 +3549,15 @@ noncomputable def privateBatchWrapper4.copies2625 : List (Target × Target) := [
     (.virt 10133, .wire 3046 37),
     (.wire 2938 22, .wire 3040 32),
     (.wire 2938 23, .wire 3040 33),
-    (.wire 2647 38, .wire 3040 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84032..84064`. -/
-noncomputable def privateBatchWrapper4.copies2626 : List (Target × Target) := [
+    (.wire 2647 38, .wire 3040 34),
     (.wire 2647 39, .wire 3040 35),
     (.wire 2924 6, .wire 3040 36),
     (.wire 2924 7, .wire 3040 37),
-    (.wire 2938 22, .wire 3040 40),
+    (.wire 2938 22, .wire 3040 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84000..84032`. -/
+noncomputable def privateBatchWrapper4.copies2625 : List (Target × Target) := [
     (.wire 2938 23, .wire 3040 41),
     (.wire 2939 22, .wire 3040 42),
     (.wire 2939 23, .wire 3040 43),
@@ -3625,15 +3585,15 @@ noncomputable def privateBatchWrapper4.copies2626 : List (Target × Target) := [
     (.wire 2938 23, .wire 3047 17),
     (.wire 2940 54, .wire 3047 18),
     (.wire 2940 55, .wire 3047 19),
-    (.wire 2924 46, .wire 3047 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84064..84096`. -/
-noncomputable def privateBatchWrapper4.copies2627 : List (Target × Target) := [
+    (.wire 2924 46, .wire 3047 20),
     (.wire 2924 47, .wire 3047 21),
     (.wire 2938 22, .wire 3047 24),
     (.wire 2938 23, .wire 3047 25),
-    (.wire 2951 6, .wire 3047 26),
+    (.wire 2951 6, .wire 3047 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84032..84064`. -/
+noncomputable def privateBatchWrapper4.copies2626 : List (Target × Target) := [
     (.wire 2951 7, .wire 3047 27),
     (.wire 2924 54, .wire 3047 28),
     (.wire 2924 55, .wire 3047 29),
@@ -3661,15 +3621,15 @@ noncomputable def privateBatchWrapper4.copies2627 : List (Target × Target) := [
     (.wire 2951 39, .wire 3048 3),
     (.wire 2925 30, .wire 3048 4),
     (.wire 2925 31, .wire 3048 5),
-    (.wire 2938 22, .wire 3048 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84096..84128`. -/
-noncomputable def privateBatchWrapper4.copies2628 : List (Target × Target) := [
+    (.wire 2938 22, .wire 3048 8),
     (.wire 2938 23, .wire 3048 9),
     (.wire 2951 46, .wire 3048 10),
     (.wire 2951 47, .wire 3048 11),
-    (.wire 2925 38, .wire 3048 12),
+    (.wire 2925 38, .wire 3048 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84064..84096`. -/
+noncomputable def privateBatchWrapper4.copies2627 : List (Target × Target) := [
     (.wire 2925 39, .wire 3048 13),
     (.wire 2938 22, .wire 3048 16),
     (.wire 2938 23, .wire 3048 17),
@@ -3697,15 +3657,15 @@ noncomputable def privateBatchWrapper4.copies2628 : List (Target × Target) := [
     (.wire 2926 15, .wire 3048 45),
     (.wire 2938 22, .wire 3048 48),
     (.wire 2938 23, .wire 3048 49),
-    (.wire 2952 30, .wire 3048 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84128..84160`. -/
-noncomputable def privateBatchWrapper4.copies2629 : List (Target × Target) := [
+    (.wire 2952 30, .wire 3048 50),
     (.wire 2952 31, .wire 3048 51),
     (.wire 2926 22, .wire 3048 52),
     (.wire 2926 23, .wire 3048 53),
-    (.wire 2938 22, .wire 3049 0),
+    (.wire 2938 22, .wire 3049 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84096..84128`. -/
+noncomputable def privateBatchWrapper4.copies2628 : List (Target × Target) := [
     (.wire 2938 23, .wire 3049 1),
     (.wire 2952 38, .wire 3049 2),
     (.wire 2952 39, .wire 3049 3),
@@ -3733,15 +3693,15 @@ noncomputable def privateBatchWrapper4.copies2629 : List (Target × Target) := [
     (.wire 2938 23, .wire 3049 33),
     (.wire 2956 14, .wire 3049 34),
     (.wire 2956 15, .wire 3049 35),
-    (.wire 2927 6, .wire 3049 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84160..84192`. -/
-noncomputable def privateBatchWrapper4.copies2630 : List (Target × Target) := [
+    (.wire 2927 6, .wire 3049 36),
     (.wire 2927 7, .wire 3049 37),
     (.wire 2938 22, .wire 3049 40),
     (.wire 2938 23, .wire 3049 41),
-    (.wire 2956 22, .wire 3049 42),
+    (.wire 2956 22, .wire 3049 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84128..84160`. -/
+noncomputable def privateBatchWrapper4.copies2629 : List (Target × Target) := [
     (.wire 2956 23, .wire 3049 43),
     (.wire 2927 14, .wire 3049 44),
     (.wire 2927 15, .wire 3049 45),
@@ -3769,15 +3729,15 @@ noncomputable def privateBatchWrapper4.copies2630 : List (Target × Target) := [
     (.wire 2956 55, .wire 3050 19),
     (.wire 2927 46, .wire 3050 20),
     (.wire 2927 47, .wire 3050 21),
-    (.wire 2938 22, .wire 3050 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84192..84224`. -/
-noncomputable def privateBatchWrapper4.copies2631 : List (Target × Target) := [
+    (.wire 2938 22, .wire 3050 24),
     (.wire 2938 23, .wire 3050 25),
     (.wire 2957 6, .wire 3050 26),
     (.wire 2957 7, .wire 3050 27),
-    (.wire 2927 54, .wire 3050 28),
+    (.wire 2927 54, .wire 3050 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84160..84192`. -/
+noncomputable def privateBatchWrapper4.copies2630 : List (Target × Target) := [
     (.wire 2927 55, .wire 3050 29),
     (.wire 2938 22, .wire 3050 32),
     (.wire 2938 23, .wire 3050 33),
@@ -3805,15 +3765,15 @@ noncomputable def privateBatchWrapper4.copies2631 : List (Target × Target) := [
     (.wire 2928 31, .wire 3051 5),
     (.wire 2938 22, .wire 3051 8),
     (.wire 2938 23, .wire 3051 9),
-    (.wire 2957 46, .wire 3051 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84224..84256`. -/
-noncomputable def privateBatchWrapper4.copies2632 : List (Target × Target) := [
+    (.wire 2957 46, .wire 3051 10),
     (.wire 2957 47, .wire 3051 11),
     (.wire 2928 38, .wire 3051 12),
     (.wire 2928 39, .wire 3051 13),
-    (.wire 2938 22, .wire 3051 16),
+    (.wire 2938 22, .wire 3051 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84192..84224`. -/
+noncomputable def privateBatchWrapper4.copies2631 : List (Target × Target) := [
     (.wire 2938 23, .wire 3051 17),
     (.wire 2957 54, .wire 3051 18),
     (.wire 2957 55, .wire 3051 19),
@@ -3841,15 +3801,15 @@ noncomputable def privateBatchWrapper4.copies2632 : List (Target × Target) := [
     (.wire 2938 23, .wire 3051 49),
     (.wire 2960 30, .wire 3051 50),
     (.wire 2960 31, .wire 3051 51),
-    (.wire 2929 22, .wire 3051 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84256..84288`. -/
-noncomputable def privateBatchWrapper4.copies2633 : List (Target × Target) := [
+    (.wire 2929 22, .wire 3051 52),
     (.wire 2929 23, .wire 3051 53),
     (.wire 2938 22, .wire 3052 0),
     (.wire 2938 23, .wire 3052 1),
-    (.wire 2960 38, .wire 3052 2),
+    (.wire 2960 38, .wire 3052 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84224..84256`. -/
+noncomputable def privateBatchWrapper4.copies2632 : List (Target × Target) := [
     (.wire 2960 39, .wire 3052 3),
     (.wire 2929 30, .wire 3052 4),
     (.wire 2929 31, .wire 3052 5),
@@ -3877,15 +3837,15 @@ noncomputable def privateBatchWrapper4.copies2633 : List (Target × Target) := [
     (.wire 2964 15, .wire 3052 35),
     (.wire 2930 6, .wire 3052 36),
     (.wire 2930 7, .wire 3052 37),
-    (.wire 2938 22, .wire 3052 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84288..84320`. -/
-noncomputable def privateBatchWrapper4.copies2634 : List (Target × Target) := [
+    (.wire 2938 22, .wire 3052 40),
     (.wire 2938 23, .wire 3052 41),
     (.wire 2964 22, .wire 3052 42),
     (.wire 2964 23, .wire 3052 43),
-    (.wire 2930 14, .wire 3052 44),
+    (.wire 2930 14, .wire 3052 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84256..84288`. -/
+noncomputable def privateBatchWrapper4.copies2633 : List (Target × Target) := [
     (.wire 2930 15, .wire 3052 45),
     (.wire 2938 22, .wire 3052 48),
     (.wire 2938 23, .wire 3052 49),
@@ -3913,15 +3873,15 @@ noncomputable def privateBatchWrapper4.copies2634 : List (Target × Target) := [
     (.wire 2930 47, .wire 3053 21),
     (.wire 2938 22, .wire 3053 24),
     (.wire 2938 23, .wire 3053 25),
-    (.wire 2984 6, .wire 3053 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84320..84352`. -/
-noncomputable def privateBatchWrapper4.copies2635 : List (Target × Target) := [
+    (.wire 2984 6, .wire 3053 26),
     (.wire 2984 7, .wire 3053 27),
     (.wire 2930 54, .wire 3053 28),
     (.wire 2930 55, .wire 3053 29),
-    (.wire 2938 22, .wire 3053 32),
+    (.wire 2938 22, .wire 3053 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84288..84320`. -/
+noncomputable def privateBatchWrapper4.copies2634 : List (Target × Target) := [
     (.wire 2938 23, .wire 3053 33),
     (.wire 2984 14, .wire 3053 34),
     (.wire 2984 15, .wire 3053 35),
@@ -3949,15 +3909,15 @@ noncomputable def privateBatchWrapper4.copies2635 : List (Target × Target) := [
     (.wire 2938 23, .wire 3054 9),
     (.wire 2984 46, .wire 3054 10),
     (.wire 2984 47, .wire 3054 11),
-    (.wire 2931 38, .wire 3054 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84352..84384`. -/
-noncomputable def privateBatchWrapper4.copies2636 : List (Target × Target) := [
+    (.wire 2931 38, .wire 3054 12),
     (.wire 2931 39, .wire 3054 13),
     (.wire 2938 22, .wire 3054 16),
     (.wire 2938 23, .wire 3054 17),
-    (.wire 2984 54, .wire 3054 18),
+    (.wire 2984 54, .wire 3054 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84320..84352`. -/
+noncomputable def privateBatchWrapper4.copies2635 : List (Target × Target) := [
     (.wire 2984 55, .wire 3054 19),
     (.wire 2931 46, .wire 3054 20),
     (.wire 2931 47, .wire 3054 21),
@@ -3985,15 +3945,15 @@ noncomputable def privateBatchWrapper4.copies2636 : List (Target × Target) := [
     (.wire 3004 31, .wire 3054 51),
     (.wire 2932 22, .wire 3054 52),
     (.wire 2932 23, .wire 3054 53),
-    (.wire 2938 22, .wire 3055 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84384..84416`. -/
-noncomputable def privateBatchWrapper4.copies2637 : List (Target × Target) := [
+    (.wire 2938 22, .wire 3055 0),
     (.wire 2938 23, .wire 3055 1),
     (.wire 3004 38, .wire 3055 2),
     (.wire 3004 39, .wire 3055 3),
-    (.wire 2932 30, .wire 3055 4),
+    (.wire 2932 30, .wire 3055 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84352..84384`. -/
+noncomputable def privateBatchWrapper4.copies2636 : List (Target × Target) := [
     (.wire 2932 31, .wire 3055 5),
     (.wire 2938 22, .wire 3055 8),
     (.wire 2938 23, .wire 3055 9),
@@ -4021,15 +3981,15 @@ noncomputable def privateBatchWrapper4.copies2637 : List (Target × Target) := [
     (.wire 2911 53, .wire 3055 37),
     (.wire 2938 22, .wire 3055 40),
     (.wire 2938 23, .wire 3055 41),
-    (.wire 3024 22, .wire 3055 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84416..84448`. -/
-noncomputable def privateBatchWrapper4.copies2638 : List (Target × Target) := [
+    (.wire 3024 22, .wire 3055 42),
     (.wire 3024 23, .wire 3055 43),
     (.wire 2911 58, .wire 3055 44),
     (.wire 2911 59, .wire 3055 45),
-    (.wire 2938 22, .wire 3055 48),
+    (.wire 2938 22, .wire 3055 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84384..84416`. -/
+noncomputable def privateBatchWrapper4.copies2637 : List (Target × Target) := [
     (.wire 2938 23, .wire 3055 49),
     (.wire 3024 30, .wire 3055 50),
     (.wire 3024 31, .wire 3055 51),
@@ -4057,15 +4017,15 @@ noncomputable def privateBatchWrapper4.copies2638 : List (Target × Target) := [
     (.wire 2938 23, .wire 3056 25),
     (.wire 3028 6, .wire 3056 26),
     (.wire 3028 7, .wire 3056 27),
-    (.wire 2933 28, .wire 3056 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84448..84480`. -/
-noncomputable def privateBatchWrapper4.copies2639 : List (Target × Target) := [
+    (.wire 2933 28, .wire 3056 28),
     (.wire 2933 29, .wire 3056 29),
     (.wire 2938 22, .wire 3056 32),
     (.wire 2938 23, .wire 3056 33),
-    (.wire 3028 14, .wire 3056 34),
+    (.wire 3028 14, .wire 3056 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84416..84448`. -/
+noncomputable def privateBatchWrapper4.copies2638 : List (Target × Target) := [
     (.wire 3028 15, .wire 3056 35),
     (.wire 2933 34, .wire 3056 36),
     (.wire 2933 35, .wire 3056 37),
@@ -4093,15 +4053,15 @@ noncomputable def privateBatchWrapper4.copies2639 : List (Target × Target) := [
     (.wire 3028 47, .wire 3057 11),
     (.wire 2933 58, .wire 3057 12),
     (.wire 2933 59, .wire 3057 13),
-    (.wire 2938 22, .wire 3057 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84480..84512`. -/
-noncomputable def privateBatchWrapper4.copies2640 : List (Target × Target) := [
+    (.wire 2938 22, .wire 3057 16),
     (.wire 2938 23, .wire 3057 17),
     (.wire 3028 54, .wire 3057 18),
     (.wire 3028 55, .wire 3057 19),
-    (.wire 2934 4, .wire 3057 20),
+    (.wire 2934 4, .wire 3057 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84448..84480`. -/
+noncomputable def privateBatchWrapper4.copies2639 : List (Target × Target) := [
     (.wire 2934 5, .wire 3057 21),
     (.wire 2938 22, .wire 3057 24),
     (.wire 2938 23, .wire 3057 25),
@@ -4129,15 +4089,15 @@ noncomputable def privateBatchWrapper4.copies2640 : List (Target × Target) := [
     (.wire 2934 29, .wire 3057 53),
     (.wire 2938 22, .wire 3058 0),
     (.wire 2938 23, .wire 3058 1),
-    (.wire 3032 38, .wire 3058 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84512..84544`. -/
-noncomputable def privateBatchWrapper4.copies2641 : List (Target × Target) := [
+    (.wire 3032 38, .wire 3058 2),
     (.wire 3032 39, .wire 3058 3),
     (.wire 2934 34, .wire 3058 4),
     (.wire 2934 35, .wire 3058 5),
-    (.wire 2938 22, .wire 3058 8),
+    (.wire 2938 22, .wire 3058 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84480..84512`. -/
+noncomputable def privateBatchWrapper4.copies2640 : List (Target × Target) := [
     (.wire 2938 23, .wire 3058 9),
     (.wire 3032 46, .wire 3058 10),
     (.wire 3032 47, .wire 3058 11),
@@ -4165,15 +4125,15 @@ noncomputable def privateBatchWrapper4.copies2641 : List (Target × Target) := [
     (.wire 2938 23, .wire 3058 41),
     (.wire 3033 22, .wire 3058 42),
     (.wire 3033 23, .wire 3058 43),
-    (.wire 2935 4, .wire 3058 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84544..84576`. -/
-noncomputable def privateBatchWrapper4.copies2642 : List (Target × Target) := [
+    (.wire 2935 4, .wire 3058 44),
     (.wire 2935 5, .wire 3058 45),
     (.wire 2938 22, .wire 3058 48),
     (.wire 2938 23, .wire 3058 49),
-    (.wire 3033 30, .wire 3058 50),
+    (.wire 3033 30, .wire 3058 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84512..84544`. -/
+noncomputable def privateBatchWrapper4.copies2641 : List (Target × Target) := [
     (.wire 3033 31, .wire 3058 51),
     (.wire 2935 10, .wire 3058 52),
     (.wire 2935 11, .wire 3058 53),
@@ -4201,15 +4161,15 @@ noncomputable def privateBatchWrapper4.copies2642 : List (Target × Target) := [
     (.wire 3036 7, .wire 3059 27),
     (.wire 2935 34, .wire 3059 28),
     (.wire 2935 35, .wire 3059 29),
-    (.wire 2938 22, .wire 3059 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84576..84608`. -/
-noncomputable def privateBatchWrapper4.copies2643 : List (Target × Target) := [
+    (.wire 2938 22, .wire 3059 32),
     (.wire 2938 23, .wire 3059 33),
     (.wire 3036 14, .wire 3059 34),
     (.wire 3036 15, .wire 3059 35),
-    (.wire 2935 40, .wire 3059 36),
+    (.wire 2935 40, .wire 3059 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84544..84576`. -/
+noncomputable def privateBatchWrapper4.copies2642 : List (Target × Target) := [
     (.wire 2935 41, .wire 3059 37),
     (.wire 2938 22, .wire 3059 40),
     (.wire 2938 23, .wire 3059 41),
@@ -4237,15 +4197,15 @@ noncomputable def privateBatchWrapper4.copies2643 : List (Target × Target) := [
     (.wire 2936 5, .wire 3060 13),
     (.wire 2938 22, .wire 3060 16),
     (.wire 2938 23, .wire 3060 17),
-    (.wire 3036 54, .wire 3060 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84608..84640`. -/
-noncomputable def privateBatchWrapper4.copies2644 : List (Target × Target) := [
+    (.wire 3036 54, .wire 3060 18),
     (.wire 3036 55, .wire 3060 19),
     (.wire 2936 10, .wire 3060 20),
     (.wire 2936 11, .wire 3060 21),
-    (.wire 2938 22, .wire 3060 24),
+    (.wire 2938 22, .wire 3060 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84576..84608`. -/
+noncomputable def privateBatchWrapper4.copies2643 : List (Target × Target) := [
     (.wire 2938 23, .wire 3060 25),
     (.wire 3037 6, .wire 3060 26),
     (.wire 3037 7, .wire 3060 27),
@@ -4273,15 +4233,15 @@ noncomputable def privateBatchWrapper4.copies2644 : List (Target × Target) := [
     (.wire 2938 23, .wire 3061 1),
     (.wire 3037 38, .wire 3061 2),
     (.wire 3037 39, .wire 3061 3),
-    (.wire 2936 40, .wire 3061 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84640..84672`. -/
-noncomputable def privateBatchWrapper4.copies2645 : List (Target × Target) := [
+    (.wire 2936 40, .wire 3061 4),
     (.wire 2936 41, .wire 3061 5),
     (.wire 2938 22, .wire 3061 8),
     (.wire 2938 23, .wire 3061 9),
-    (.wire 3037 46, .wire 3061 10),
+    (.wire 3037 46, .wire 3061 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84608..84640`. -/
+noncomputable def privateBatchWrapper4.copies2644 : List (Target × Target) := [
     (.wire 3037 47, .wire 3061 11),
     (.wire 2936 46, .wire 3061 12),
     (.wire 2936 47, .wire 3061 13),
@@ -4309,15 +4269,15 @@ noncomputable def privateBatchWrapper4.copies2645 : List (Target × Target) := [
     (.wire 3041 23, .wire 3061 43),
     (.wire 2937 10, .wire 3061 44),
     (.wire 2937 11, .wire 3061 45),
-    (.wire 2938 22, .wire 3061 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84672..84704`. -/
-noncomputable def privateBatchWrapper4.copies2646 : List (Target × Target) := [
+    (.wire 2938 22, .wire 3061 48),
     (.wire 2938 23, .wire 3061 49),
     (.wire 3041 30, .wire 3061 50),
     (.wire 3041 31, .wire 3061 51),
-    (.wire 2937 16, .wire 3061 52),
+    (.wire 2937 16, .wire 3061 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84640..84672`. -/
+noncomputable def privateBatchWrapper4.copies2645 : List (Target × Target) := [
     (.wire 2937 17, .wire 3061 53),
     (.wire 2938 22, .wire 3062 0),
     (.wire 2938 23, .wire 3062 1),
@@ -4345,15 +4305,15 @@ noncomputable def privateBatchWrapper4.copies2646 : List (Target × Target) := [
     (.wire 2937 41, .wire 3062 29),
     (.wire 2938 22, .wire 3062 32),
     (.wire 2938 23, .wire 3062 33),
-    (.wire 3045 14, .wire 3062 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84704..84736`. -/
-noncomputable def privateBatchWrapper4.copies2647 : List (Target × Target) := [
+    (.wire 3045 14, .wire 3062 34),
     (.wire 3045 15, .wire 3062 35),
     (.wire 2937 46, .wire 3062 36),
     (.wire 2937 47, .wire 3062 37),
-    (.wire 2938 22, .wire 3062 40),
+    (.wire 2938 22, .wire 3062 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84672..84704`. -/
+noncomputable def privateBatchWrapper4.copies2646 : List (Target × Target) := [
     (.wire 2938 23, .wire 3062 41),
     (.wire 3045 22, .wire 3062 42),
     (.wire 3045 23, .wire 3062 43),
@@ -4381,15 +4341,15 @@ noncomputable def privateBatchWrapper4.copies2647 : List (Target × Target) := [
     (.wire 2938 23, .wire 3063 17),
     (.wire 3045 54, .wire 3063 18),
     (.wire 3045 55, .wire 3063 19),
-    (.wire 2938 16, .wire 3063 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84736..84768`. -/
-noncomputable def privateBatchWrapper4.copies2648 : List (Target × Target) := [
+    (.wire 2938 16, .wire 3063 20),
     (.wire 2938 17, .wire 3063 21),
     (.wire 2938 22, .wire 3043 12),
     (.wire 2938 23, .wire 3043 13),
-    (.wire 3046 6, .wire 3043 14),
+    (.wire 3046 6, .wire 3043 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84704..84736`. -/
+noncomputable def privateBatchWrapper4.copies2647 : List (Target × Target) := [
     (.wire 3046 7, .wire 3043 15),
     (.wire 2938 22, .wire 3043 18),
     (.wire 2938 23, .wire 3043 19),
@@ -4417,15 +4377,15 @@ noncomputable def privateBatchWrapper4.copies2648 : List (Target × Target) := [
     (.wire 2557 18, .wire 582 9),
     (.virt 13, .wire 582 10),
     (.virt 11, .wire 582 11),
-    (.virt 9280, .wire 582 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84768..84800`. -/
-noncomputable def privateBatchWrapper4.copies2649 : List (Target × Target) := [
+    (.virt 9280, .wire 582 12),
     (.virt 11, .wire 582 13),
     (.wire 582 14, .wire 3043 42),
     (.wire 582 15, .wire 3043 43),
-    (.virt 18283, .wire 3043 44),
+    (.virt 18283, .wire 3043 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84736..84768`. -/
+noncomputable def privateBatchWrapper4.copies2648 : List (Target × Target) := [
     (.virt 18284, .wire 3043 45),
     (.wire 3043 46, .virt 13),
     (.wire 3043 47, .virt 11),
@@ -4453,15 +4413,15 @@ noncomputable def privateBatchWrapper4.copies2649 : List (Target × Target) := [
     (.virt 11, .wire 3064 19),
     (.wire 2557 19, .wire 3064 20),
     (.wire 2557 18, .wire 3064 21),
-    (.virt 9288, .wire 3064 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84800..84832`. -/
-noncomputable def privateBatchWrapper4.copies2650 : List (Target × Target) := [
+    (.virt 9288, .wire 3064 24),
     (.virt 11, .wire 3064 25),
     (.wire 2557 19, .wire 3064 26),
     (.wire 2557 18, .wire 3064 27),
-    (.virt 9289, .wire 3064 30),
+    (.virt 9289, .wire 3064 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84768..84800`. -/
+noncomputable def privateBatchWrapper4.copies2649 : List (Target × Target) := [
     (.virt 11, .wire 3064 31),
     (.wire 2557 19, .wire 3064 32),
     (.wire 2557 18, .wire 3064 33),
@@ -4489,15 +4449,15 @@ noncomputable def privateBatchWrapper4.copies2650 : List (Target × Target) := [
     (.virt 11, .wire 3065 7),
     (.wire 2557 19, .wire 3065 8),
     (.wire 2557 18, .wire 3065 9),
-    (.virt 9296, .wire 3065 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84832..84864`. -/
-noncomputable def privateBatchWrapper4.copies2651 : List (Target × Target) := [
+    (.virt 9296, .wire 3065 12),
     (.virt 11, .wire 3065 13),
     (.wire 2557 19, .wire 3065 14),
     (.wire 2557 18, .wire 3065 15),
-    (.virt 9297, .wire 3065 18),
+    (.virt 9297, .wire 3065 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84800..84832`. -/
+noncomputable def privateBatchWrapper4.copies2650 : List (Target × Target) := [
     (.virt 11, .wire 3065 19),
     (.wire 2557 19, .wire 3065 20),
     (.wire 2557 18, .wire 3065 21),
@@ -4525,15 +4485,15 @@ noncomputable def privateBatchWrapper4.copies2651 : List (Target × Target) := [
     (.virt 11, .wire 3065 55),
     (.wire 2557 19, .wire 3065 56),
     (.wire 2557 18, .wire 3065 57),
-    (.virt 9304, .wire 3066 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84864..84896`. -/
-noncomputable def privateBatchWrapper4.copies2652 : List (Target × Target) := [
+    (.virt 9304, .wire 3066 0),
     (.virt 11, .wire 3066 1),
     (.wire 2557 19, .wire 3066 2),
     (.wire 2557 18, .wire 3066 3),
-    (.virt 9305, .wire 3066 6),
+    (.virt 9305, .wire 3066 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84832..84864`. -/
+noncomputable def privateBatchWrapper4.copies2651 : List (Target × Target) := [
     (.virt 11, .wire 3066 7),
     (.wire 2557 19, .wire 3066 8),
     (.wire 2557 18, .wire 3066 9),
@@ -4561,15 +4521,15 @@ noncomputable def privateBatchWrapper4.copies2652 : List (Target × Target) := [
     (.virt 11, .wire 3066 43),
     (.wire 2557 19, .wire 3066 44),
     (.wire 2557 18, .wire 3066 45),
-    (.virt 9312, .wire 3066 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84896..84928`. -/
-noncomputable def privateBatchWrapper4.copies2653 : List (Target × Target) := [
+    (.virt 9312, .wire 3066 48),
     (.virt 11, .wire 3066 49),
     (.wire 2557 19, .wire 3066 50),
     (.wire 2557 18, .wire 3066 51),
-    (.virt 9313, .wire 3066 54),
+    (.virt 9313, .wire 3066 54)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84864..84896`. -/
+noncomputable def privateBatchWrapper4.copies2652 : List (Target × Target) := [
     (.virt 11, .wire 3066 55),
     (.wire 2557 19, .wire 3066 56),
     (.wire 2557 18, .wire 3066 57),
@@ -4597,15 +4557,15 @@ noncomputable def privateBatchWrapper4.copies2653 : List (Target × Target) := [
     (.virt 11, .wire 3067 31),
     (.wire 2557 19, .wire 3067 32),
     (.wire 2557 18, .wire 3067 33),
-    (.virt 9320, .wire 3067 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84928..84960`. -/
-noncomputable def privateBatchWrapper4.copies2654 : List (Target × Target) := [
+    (.virt 9320, .wire 3067 36),
     (.virt 11, .wire 3067 37),
     (.wire 2557 19, .wire 3067 38),
     (.wire 2557 18, .wire 3067 39),
-    (.virt 9321, .wire 3067 42),
+    (.virt 9321, .wire 3067 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84896..84928`. -/
+noncomputable def privateBatchWrapper4.copies2653 : List (Target × Target) := [
     (.virt 11, .wire 3067 43),
     (.wire 2557 19, .wire 3067 44),
     (.wire 2557 18, .wire 3067 45),
@@ -4633,15 +4593,15 @@ noncomputable def privateBatchWrapper4.copies2654 : List (Target × Target) := [
     (.virt 11, .wire 3068 19),
     (.wire 2557 19, .wire 3068 20),
     (.wire 2557 18, .wire 3068 21),
-    (.virt 9328, .wire 3068 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84960..84992`. -/
-noncomputable def privateBatchWrapper4.copies2655 : List (Target × Target) := [
+    (.virt 9328, .wire 3068 24),
     (.virt 11, .wire 3068 25),
     (.wire 2557 19, .wire 3068 26),
     (.wire 2557 18, .wire 3068 27),
-    (.virt 9329, .wire 3068 30),
+    (.virt 9329, .wire 3068 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84928..84960`. -/
+noncomputable def privateBatchWrapper4.copies2654 : List (Target × Target) := [
     (.virt 11, .wire 3068 31),
     (.wire 2557 19, .wire 3068 32),
     (.wire 2557 18, .wire 3068 33),
@@ -4669,15 +4629,15 @@ noncomputable def privateBatchWrapper4.copies2655 : List (Target × Target) := [
     (.virt 11, .wire 3069 7),
     (.wire 2557 19, .wire 3069 8),
     (.wire 2557 18, .wire 3069 9),
-    (.virt 9336, .wire 3069 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `84992..85024`. -/
-noncomputable def privateBatchWrapper4.copies2656 : List (Target × Target) := [
+    (.virt 9336, .wire 3069 12),
     (.virt 11, .wire 3069 13),
     (.wire 2557 19, .wire 3069 14),
     (.wire 2557 18, .wire 3069 15),
-    (.virt 9337, .wire 3069 18),
+    (.virt 9337, .wire 3069 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84960..84992`. -/
+noncomputable def privateBatchWrapper4.copies2655 : List (Target × Target) := [
     (.virt 11, .wire 3069 19),
     (.wire 2557 19, .wire 3069 20),
     (.wire 2557 18, .wire 3069 21),
@@ -4705,15 +4665,15 @@ noncomputable def privateBatchWrapper4.copies2656 : List (Target × Target) := [
     (.wire 3043 53, .wire 3046 53),
     (.virt 13, .wire 3063 24),
     (.virt 11, .wire 3063 25),
-    (.virt 10086, .wire 3063 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85024..85056`. -/
-noncomputable def privateBatchWrapper4.copies2657 : List (Target × Target) := [
+    (.virt 10086, .wire 3063 26),
     (.virt 10087, .wire 3063 27),
     (.wire 2541 16, .wire 3063 28),
     (.virt 11, .wire 3063 29),
-    (.wire 2541 19, .wire 3063 32),
+    (.wire 2541 19, .wire 3063 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `84992..85024`. -/
+noncomputable def privateBatchWrapper4.copies2656 : List (Target × Target) := [
     (.virt 11, .wire 3063 33),
     (.wire 2557 19, .wire 3063 34),
     (.wire 2557 18, .wire 3063 35),
@@ -4741,15 +4701,15 @@ noncomputable def privateBatchWrapper4.copies2657 : List (Target × Target) := [
     (.virt 11, .wire 3070 9),
     (.virt 9968, .wire 3070 10),
     (.virt 9969, .wire 3070 11),
-    (.wire 3063 54, .wire 3070 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85056..85088`. -/
-noncomputable def privateBatchWrapper4.copies2658 : List (Target × Target) := [
+    (.wire 3063 54, .wire 3070 12),
     (.wire 3063 55, .wire 3070 13),
     (.virt 13, .wire 3070 16),
     (.virt 11, .wire 3070 17),
-    (.virt 10090, .wire 3070 18),
+    (.virt 10090, .wire 3070 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85024..85056`. -/
+noncomputable def privateBatchWrapper4.copies2657 : List (Target × Target) := [
     (.virt 10091, .wire 3070 19),
     (.wire 2541 16, .wire 3070 20),
     (.virt 11, .wire 3070 21),
@@ -4777,15 +4737,15 @@ noncomputable def privateBatchWrapper4.copies2658 : List (Target × Target) := [
     (.wire 3064 11, .wire 3070 51),
     (.wire 3070 46, .wire 3070 52),
     (.wire 3070 47, .wire 3070 53),
-    (.wire 2541 19, .wire 3071 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85088..85120`. -/
-noncomputable def privateBatchWrapper4.copies2659 : List (Target × Target) := [
+    (.wire 2541 19, .wire 3071 0),
     (.virt 11, .wire 3071 1),
     (.virt 9972, .wire 3071 2),
     (.virt 9973, .wire 3071 3),
-    (.wire 3070 46, .wire 3071 4),
+    (.wire 3070 46, .wire 3071 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85056..85088`. -/
+noncomputable def privateBatchWrapper4.copies2658 : List (Target × Target) := [
     (.wire 3070 47, .wire 3071 5),
     (.virt 13, .wire 3071 8),
     (.virt 11, .wire 3071 9),
@@ -4813,15 +4773,15 @@ noncomputable def privateBatchWrapper4.copies2659 : List (Target × Target) := [
     (.virt 11, .wire 3071 37),
     (.wire 2541 19, .wire 3071 40),
     (.virt 11, .wire 3071 41),
-    (.wire 3064 22, .wire 3071 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85120..85152`. -/
-noncomputable def privateBatchWrapper4.copies2660 : List (Target × Target) := [
+    (.wire 3064 22, .wire 3071 42),
     (.wire 3064 23, .wire 3071 43),
     (.wire 3071 38, .wire 3071 44),
     (.wire 3071 39, .wire 3071 45),
-    (.wire 2541 19, .wire 3071 48),
+    (.wire 2541 19, .wire 3071 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85088..85120`. -/
+noncomputable def privateBatchWrapper4.copies2659 : List (Target × Target) := [
     (.virt 11, .wire 3071 49),
     (.virt 9976, .wire 3071 50),
     (.virt 9977, .wire 3071 51),
@@ -4849,15 +4809,15 @@ noncomputable def privateBatchWrapper4.copies2660 : List (Target × Target) := [
     (.virt 11, .wire 3072 25),
     (.virt 10100, .wire 3072 26),
     (.virt 10101, .wire 3072 27),
-    (.wire 2541 16, .wire 3072 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85152..85184`. -/
-noncomputable def privateBatchWrapper4.copies2661 : List (Target × Target) := [
+    (.wire 2541 16, .wire 3072 28),
     (.virt 11, .wire 3072 29),
     (.wire 2541 19, .wire 3072 32),
     (.virt 11, .wire 3072 33),
-    (.wire 3064 34, .wire 3072 34),
+    (.wire 3064 34, .wire 3072 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85120..85152`. -/
+noncomputable def privateBatchWrapper4.copies2660 : List (Target × Target) := [
     (.wire 3064 35, .wire 3072 35),
     (.wire 3072 30, .wire 3072 36),
     (.wire 3072 31, .wire 3072 37),
@@ -4885,15 +4845,15 @@ noncomputable def privateBatchWrapper4.copies2661 : List (Target × Target) := [
     (.virt 9983, .wire 3073 11),
     (.wire 3072 54, .wire 3073 12),
     (.wire 3072 55, .wire 3073 13),
-    (.virt 13, .wire 3073 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85184..85216`. -/
-noncomputable def privateBatchWrapper4.copies2662 : List (Target × Target) := [
+    (.virt 13, .wire 3073 16),
     (.virt 11, .wire 3073 17),
     (.virt 10104, .wire 3073 18),
     (.virt 10105, .wire 3073 19),
-    (.wire 2541 16, .wire 3073 20),
+    (.wire 2541 16, .wire 3073 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85152..85184`. -/
+noncomputable def privateBatchWrapper4.copies2661 : List (Target × Target) := [
     (.virt 11, .wire 3073 21),
     (.wire 2541 19, .wire 3073 24),
     (.virt 11, .wire 3073 25),
@@ -4921,15 +4881,15 @@ noncomputable def privateBatchWrapper4.copies2662 : List (Target × Target) := [
     (.wire 3073 47, .wire 3073 53),
     (.wire 2541 19, .wire 3074 0),
     (.virt 11, .wire 3074 1),
-    (.virt 9986, .wire 3074 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85216..85248`. -/
-noncomputable def privateBatchWrapper4.copies2663 : List (Target × Target) := [
+    (.virt 9986, .wire 3074 2),
     (.virt 9987, .wire 3074 3),
     (.wire 3073 46, .wire 3074 4),
     (.wire 3073 47, .wire 3074 5),
-    (.virt 13, .wire 3074 8),
+    (.virt 13, .wire 3074 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85184..85216`. -/
+noncomputable def privateBatchWrapper4.copies2662 : List (Target × Target) := [
     (.virt 11, .wire 3074 9),
     (.virt 10108, .wire 3074 10),
     (.virt 10109, .wire 3074 11),
@@ -4957,15 +4917,15 @@ noncomputable def privateBatchWrapper4.copies2663 : List (Target × Target) := [
     (.virt 11, .wire 3074 41),
     (.wire 3065 4, .wire 3074 42),
     (.wire 3065 5, .wire 3074 43),
-    (.wire 3074 38, .wire 3074 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85248..85280`. -/
-noncomputable def privateBatchWrapper4.copies2664 : List (Target × Target) := [
+    (.wire 3074 38, .wire 3074 44),
     (.wire 3074 39, .wire 3074 45),
     (.wire 2541 19, .wire 3074 48),
     (.virt 11, .wire 3074 49),
-    (.virt 9990, .wire 3074 50),
+    (.virt 9990, .wire 3074 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85216..85248`. -/
+noncomputable def privateBatchWrapper4.copies2663 : List (Target × Target) := [
     (.virt 9991, .wire 3074 51),
     (.wire 3074 38, .wire 3074 52),
     (.wire 3074 39, .wire 3074 53),
@@ -4993,15 +4953,15 @@ noncomputable def privateBatchWrapper4.copies2664 : List (Target × Target) := [
     (.virt 10115, .wire 3075 27),
     (.wire 2541 16, .wire 3075 28),
     (.virt 11, .wire 3075 29),
-    (.wire 2541 19, .wire 3075 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85280..85312`. -/
-noncomputable def privateBatchWrapper4.copies2665 : List (Target × Target) := [
+    (.wire 2541 19, .wire 3075 32),
     (.virt 11, .wire 3075 33),
     (.wire 3065 16, .wire 3075 34),
     (.wire 3065 17, .wire 3075 35),
-    (.wire 3075 30, .wire 3075 36),
+    (.wire 3075 30, .wire 3075 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85248..85280`. -/
+noncomputable def privateBatchWrapper4.copies2664 : List (Target × Target) := [
     (.wire 3075 31, .wire 3075 37),
     (.wire 2541 19, .wire 3075 40),
     (.virt 11, .wire 3075 41),
@@ -5029,15 +4989,15 @@ noncomputable def privateBatchWrapper4.copies2665 : List (Target × Target) := [
     (.wire 3075 55, .wire 3076 13),
     (.virt 13, .wire 3076 16),
     (.virt 11, .wire 3076 17),
-    (.virt 10118, .wire 3076 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85312..85344`. -/
-noncomputable def privateBatchWrapper4.copies2666 : List (Target × Target) := [
+    (.virt 10118, .wire 3076 18),
     (.virt 10119, .wire 3076 19),
     (.wire 2541 16, .wire 3076 20),
     (.virt 11, .wire 3076 21),
-    (.wire 2541 19, .wire 3076 24),
+    (.wire 2541 19, .wire 3076 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85280..85312`. -/
+noncomputable def privateBatchWrapper4.copies2665 : List (Target × Target) := [
     (.virt 11, .wire 3076 25),
     (.wire 3065 28, .wire 3076 26),
     (.wire 3065 29, .wire 3076 27),
@@ -5065,15 +5025,15 @@ noncomputable def privateBatchWrapper4.copies2666 : List (Target × Target) := [
     (.virt 11, .wire 3077 1),
     (.virt 10000, .wire 3077 2),
     (.virt 10001, .wire 3077 3),
-    (.wire 3076 46, .wire 3077 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85344..85376`. -/
-noncomputable def privateBatchWrapper4.copies2667 : List (Target × Target) := [
+    (.wire 3076 46, .wire 3077 4),
     (.wire 3076 47, .wire 3077 5),
     (.virt 13, .wire 3077 8),
     (.virt 11, .wire 3077 9),
-    (.virt 10122, .wire 3077 10),
+    (.virt 10122, .wire 3077 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85312..85344`. -/
+noncomputable def privateBatchWrapper4.copies2666 : List (Target × Target) := [
     (.virt 10123, .wire 3077 11),
     (.wire 2541 16, .wire 3077 12),
     (.virt 11, .wire 3077 13),
@@ -5101,15 +5061,15 @@ noncomputable def privateBatchWrapper4.copies2667 : List (Target × Target) := [
     (.wire 3065 47, .wire 3077 43),
     (.wire 3077 38, .wire 3077 44),
     (.wire 3077 39, .wire 3077 45),
-    (.wire 2541 19, .wire 3077 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85376..85408`. -/
-noncomputable def privateBatchWrapper4.copies2668 : List (Target × Target) := [
+    (.wire 2541 19, .wire 3077 48),
     (.virt 11, .wire 3077 49),
     (.virt 10004, .wire 3077 50),
     (.virt 10005, .wire 3077 51),
-    (.wire 3077 38, .wire 3077 52),
+    (.wire 3077 38, .wire 3077 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85344..85376`. -/
+noncomputable def privateBatchWrapper4.copies2667 : List (Target × Target) := [
     (.wire 3077 39, .wire 3077 53),
     (.virt 13, .wire 3078 0),
     (.virt 11, .wire 3078 1),
@@ -5137,15 +5097,15 @@ noncomputable def privateBatchWrapper4.copies2668 : List (Target × Target) := [
     (.virt 11, .wire 3078 29),
     (.wire 2541 19, .wire 3078 32),
     (.virt 11, .wire 3078 33),
-    (.wire 3065 58, .wire 3078 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85408..85440`. -/
-noncomputable def privateBatchWrapper4.copies2669 : List (Target × Target) := [
+    (.wire 3065 58, .wire 3078 34),
     (.wire 3065 59, .wire 3078 35),
     (.wire 3078 30, .wire 3078 36),
     (.wire 3078 31, .wire 3078 37),
-    (.wire 2541 19, .wire 3078 40),
+    (.wire 2541 19, .wire 3078 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85376..85408`. -/
+noncomputable def privateBatchWrapper4.copies2668 : List (Target × Target) := [
     (.virt 11, .wire 3078 41),
     (.virt 10008, .wire 3078 42),
     (.virt 10009, .wire 3078 43),
@@ -5173,15 +5133,15 @@ noncomputable def privateBatchWrapper4.copies2669 : List (Target × Target) := [
     (.virt 11, .wire 3079 17),
     (.virt 10132, .wire 3079 18),
     (.virt 10133, .wire 3079 19),
-    (.wire 2541 16, .wire 3079 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85440..85472`. -/
-noncomputable def privateBatchWrapper4.copies2670 : List (Target × Target) := [
+    (.wire 2541 16, .wire 3079 20),
     (.virt 11, .wire 3079 21),
     (.wire 2541 19, .wire 3079 24),
     (.virt 11, .wire 3079 25),
-    (.wire 3066 10, .wire 3079 26),
+    (.wire 3066 10, .wire 3079 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85408..85440`. -/
+noncomputable def privateBatchWrapper4.copies2669 : List (Target × Target) := [
     (.wire 3066 11, .wire 3079 27),
     (.wire 3079 22, .wire 3079 28),
     (.wire 3079 23, .wire 3079 29),
@@ -5209,15 +5169,15 @@ noncomputable def privateBatchWrapper4.copies2670 : List (Target × Target) := [
     (.virt 10015, .wire 3080 3),
     (.wire 3079 46, .wire 3080 4),
     (.wire 3079 47, .wire 3080 5),
-    (.virt 13, .wire 3080 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85472..85504`. -/
-noncomputable def privateBatchWrapper4.copies2671 : List (Target × Target) := [
+    (.virt 13, .wire 3080 8),
     (.virt 11, .wire 3080 9),
     (.virt 10136, .wire 3080 10),
     (.virt 10137, .wire 3080 11),
-    (.wire 2541 16, .wire 3080 12),
+    (.wire 2541 16, .wire 3080 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85440..85472`. -/
+noncomputable def privateBatchWrapper4.copies2670 : List (Target × Target) := [
     (.virt 11, .wire 3080 13),
     (.wire 2541 19, .wire 3080 16),
     (.virt 11, .wire 3080 17),
@@ -5245,15 +5205,15 @@ noncomputable def privateBatchWrapper4.copies2671 : List (Target × Target) := [
     (.wire 3080 39, .wire 3080 45),
     (.wire 2541 19, .wire 3080 48),
     (.virt 11, .wire 3080 49),
-    (.virt 10018, .wire 3080 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85504..85536`. -/
-noncomputable def privateBatchWrapper4.copies2672 : List (Target × Target) := [
+    (.virt 10018, .wire 3080 50),
     (.virt 10019, .wire 3080 51),
     (.wire 3080 38, .wire 3080 52),
     (.wire 3080 39, .wire 3080 53),
-    (.virt 13, .wire 3081 0),
+    (.virt 13, .wire 3081 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85472..85504`. -/
+noncomputable def privateBatchWrapper4.copies2671 : List (Target × Target) := [
     (.virt 11, .wire 3081 1),
     (.virt 10140, .wire 3081 2),
     (.virt 10141, .wire 3081 3),
@@ -5281,15 +5241,15 @@ noncomputable def privateBatchWrapper4.copies2672 : List (Target × Target) := [
     (.virt 11, .wire 3081 33),
     (.wire 3066 40, .wire 3081 34),
     (.wire 3066 41, .wire 3081 35),
-    (.wire 3081 30, .wire 3081 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85536..85568`. -/
-noncomputable def privateBatchWrapper4.copies2673 : List (Target × Target) := [
+    (.wire 3081 30, .wire 3081 36),
     (.wire 3081 31, .wire 3081 37),
     (.wire 2541 19, .wire 3081 40),
     (.virt 11, .wire 3081 41),
-    (.virt 10022, .wire 3081 42),
+    (.virt 10022, .wire 3081 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85504..85536`. -/
+noncomputable def privateBatchWrapper4.copies2672 : List (Target × Target) := [
     (.virt 10023, .wire 3081 43),
     (.wire 3081 30, .wire 3081 44),
     (.wire 3081 31, .wire 3081 45),
@@ -5317,15 +5277,15 @@ noncomputable def privateBatchWrapper4.copies2673 : List (Target × Target) := [
     (.virt 10147, .wire 3082 19),
     (.wire 2541 16, .wire 3082 20),
     (.virt 11, .wire 3082 21),
-    (.wire 2541 19, .wire 3082 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85568..85600`. -/
-noncomputable def privateBatchWrapper4.copies2674 : List (Target × Target) := [
+    (.wire 2541 19, .wire 3082 24),
     (.virt 11, .wire 3082 25),
     (.wire 3066 52, .wire 3082 26),
     (.wire 3066 53, .wire 3082 27),
-    (.wire 3082 22, .wire 3082 28),
+    (.wire 3082 22, .wire 3082 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85536..85568`. -/
+noncomputable def privateBatchWrapper4.copies2673 : List (Target × Target) := [
     (.wire 3082 23, .wire 3082 29),
     (.wire 2541 19, .wire 3082 32),
     (.virt 11, .wire 3082 33),
@@ -5353,15 +5313,15 @@ noncomputable def privateBatchWrapper4.copies2674 : List (Target × Target) := [
     (.wire 3082 47, .wire 3083 5),
     (.virt 13, .wire 3083 8),
     (.virt 11, .wire 3083 9),
-    (.virt 10150, .wire 3083 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85600..85632`. -/
-noncomputable def privateBatchWrapper4.copies2675 : List (Target × Target) := [
+    (.virt 10150, .wire 3083 10),
     (.virt 10151, .wire 3083 11),
     (.wire 2541 16, .wire 3083 12),
     (.virt 11, .wire 3083 13),
-    (.wire 2541 19, .wire 3083 16),
+    (.wire 2541 19, .wire 3083 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85568..85600`. -/
+noncomputable def privateBatchWrapper4.copies2674 : List (Target × Target) := [
     (.virt 11, .wire 3083 17),
     (.wire 3067 4, .wire 3083 18),
     (.wire 3067 5, .wire 3083 19),
@@ -5389,15 +5349,15 @@ noncomputable def privateBatchWrapper4.copies2675 : List (Target × Target) := [
     (.virt 11, .wire 3083 49),
     (.virt 10032, .wire 3083 50),
     (.virt 10033, .wire 3083 51),
-    (.wire 3083 38, .wire 3083 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85632..85664`. -/
-noncomputable def privateBatchWrapper4.copies2676 : List (Target × Target) := [
+    (.wire 3083 38, .wire 3083 52),
     (.wire 3083 39, .wire 3083 53),
     (.virt 13, .wire 3084 0),
     (.virt 11, .wire 3084 1),
-    (.virt 10154, .wire 3084 2),
+    (.virt 10154, .wire 3084 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85600..85632`. -/
+noncomputable def privateBatchWrapper4.copies2675 : List (Target × Target) := [
     (.virt 10155, .wire 3084 3),
     (.wire 2541 16, .wire 3084 4),
     (.virt 11, .wire 3084 5),
@@ -5425,15 +5385,15 @@ noncomputable def privateBatchWrapper4.copies2676 : List (Target × Target) := [
     (.wire 3067 23, .wire 3084 35),
     (.wire 3084 30, .wire 3084 36),
     (.wire 3084 31, .wire 3084 37),
-    (.wire 2541 19, .wire 3084 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85664..85696`. -/
-noncomputable def privateBatchWrapper4.copies2677 : List (Target × Target) := [
+    (.wire 2541 19, .wire 3084 40),
     (.virt 11, .wire 3084 41),
     (.virt 10036, .wire 3084 42),
     (.virt 10037, .wire 3084 43),
-    (.wire 3084 30, .wire 3084 44),
+    (.wire 3084 30, .wire 3084 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85632..85664`. -/
+noncomputable def privateBatchWrapper4.copies2676 : List (Target × Target) := [
     (.wire 3084 31, .wire 3084 45),
     (.virt 13, .wire 3084 48),
     (.virt 11, .wire 3084 49),
@@ -5461,15 +5421,15 @@ noncomputable def privateBatchWrapper4.copies2677 : List (Target × Target) := [
     (.virt 11, .wire 3085 21),
     (.wire 2541 19, .wire 3085 24),
     (.virt 11, .wire 3085 25),
-    (.wire 3067 34, .wire 3085 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85696..85728`. -/
-noncomputable def privateBatchWrapper4.copies2678 : List (Target × Target) := [
+    (.wire 3067 34, .wire 3085 26),
     (.wire 3067 35, .wire 3085 27),
     (.wire 3085 22, .wire 3085 28),
     (.wire 3085 23, .wire 3085 29),
-    (.wire 2541 19, .wire 3085 32),
+    (.wire 2541 19, .wire 3085 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85664..85696`. -/
+noncomputable def privateBatchWrapper4.copies2677 : List (Target × Target) := [
     (.virt 11, .wire 3085 33),
     (.virt 10040, .wire 3085 34),
     (.virt 10041, .wire 3085 35),
@@ -5497,15 +5457,15 @@ noncomputable def privateBatchWrapper4.copies2678 : List (Target × Target) := [
     (.virt 11, .wire 3086 9),
     (.virt 10164, .wire 3086 10),
     (.virt 10165, .wire 3086 11),
-    (.wire 2541 16, .wire 3086 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85728..85760`. -/
-noncomputable def privateBatchWrapper4.copies2679 : List (Target × Target) := [
+    (.wire 2541 16, .wire 3086 12),
     (.virt 11, .wire 3086 13),
     (.wire 2541 19, .wire 3086 16),
     (.virt 11, .wire 3086 17),
-    (.wire 3067 46, .wire 3086 18),
+    (.wire 3067 46, .wire 3086 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85696..85728`. -/
+noncomputable def privateBatchWrapper4.copies2678 : List (Target × Target) := [
     (.wire 3067 47, .wire 3086 19),
     (.wire 3086 14, .wire 3086 20),
     (.wire 3086 15, .wire 3086 21),
@@ -5533,15 +5493,15 @@ noncomputable def privateBatchWrapper4.copies2679 : List (Target × Target) := [
     (.virt 10047, .wire 3086 51),
     (.wire 3086 38, .wire 3086 52),
     (.wire 3086 39, .wire 3086 53),
-    (.virt 13, .wire 3087 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85760..85792`. -/
-noncomputable def privateBatchWrapper4.copies2680 : List (Target × Target) := [
+    (.virt 13, .wire 3087 0),
     (.virt 11, .wire 3087 1),
     (.virt 10168, .wire 3087 2),
     (.virt 10169, .wire 3087 3),
-    (.wire 2541 16, .wire 3087 4),
+    (.wire 2541 16, .wire 3087 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85728..85760`. -/
+noncomputable def privateBatchWrapper4.copies2679 : List (Target × Target) := [
     (.virt 11, .wire 3087 5),
     (.wire 2541 19, .wire 3087 8),
     (.virt 11, .wire 3087 9),
@@ -5569,15 +5529,15 @@ noncomputable def privateBatchWrapper4.copies2680 : List (Target × Target) := [
     (.wire 3087 31, .wire 3087 37),
     (.wire 2541 19, .wire 3087 40),
     (.virt 11, .wire 3087 41),
-    (.virt 10050, .wire 3087 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85792..85824`. -/
-noncomputable def privateBatchWrapper4.copies2681 : List (Target × Target) := [
+    (.virt 10050, .wire 3087 42),
     (.virt 10051, .wire 3087 43),
     (.wire 3087 30, .wire 3087 44),
     (.wire 3087 31, .wire 3087 45),
-    (.virt 13, .wire 3087 48),
+    (.virt 13, .wire 3087 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85760..85792`. -/
+noncomputable def privateBatchWrapper4.copies2680 : List (Target × Target) := [
     (.virt 11, .wire 3087 49),
     (.virt 10172, .wire 3087 50),
     (.virt 10173, .wire 3087 51),
@@ -5605,15 +5565,15 @@ noncomputable def privateBatchWrapper4.copies2681 : List (Target × Target) := [
     (.virt 11, .wire 3088 25),
     (.wire 3068 16, .wire 3088 26),
     (.wire 3068 17, .wire 3088 27),
-    (.wire 3088 22, .wire 3088 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85824..85856`. -/
-noncomputable def privateBatchWrapper4.copies2682 : List (Target × Target) := [
+    (.wire 3088 22, .wire 3088 28),
     (.wire 3088 23, .wire 3088 29),
     (.wire 2541 19, .wire 3088 32),
     (.virt 11, .wire 3088 33),
-    (.virt 10054, .wire 3088 34),
+    (.virt 10054, .wire 3088 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85792..85824`. -/
+noncomputable def privateBatchWrapper4.copies2681 : List (Target × Target) := [
     (.virt 10055, .wire 3088 35),
     (.wire 3088 22, .wire 3088 36),
     (.wire 3088 23, .wire 3088 37),
@@ -5641,15 +5601,15 @@ noncomputable def privateBatchWrapper4.copies2682 : List (Target × Target) := [
     (.virt 10179, .wire 3089 11),
     (.wire 2541 16, .wire 3089 12),
     (.virt 11, .wire 3089 13),
-    (.wire 2541 19, .wire 3089 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85856..85888`. -/
-noncomputable def privateBatchWrapper4.copies2683 : List (Target × Target) := [
+    (.wire 2541 19, .wire 3089 16),
     (.virt 11, .wire 3089 17),
     (.wire 3068 28, .wire 3089 18),
     (.wire 3068 29, .wire 3089 19),
-    (.wire 3089 14, .wire 3089 20),
+    (.wire 3089 14, .wire 3089 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85824..85856`. -/
+noncomputable def privateBatchWrapper4.copies2682 : List (Target × Target) := [
     (.wire 3089 15, .wire 3089 21),
     (.wire 2541 19, .wire 3089 24),
     (.virt 11, .wire 3089 25),
@@ -5677,15 +5637,15 @@ noncomputable def privateBatchWrapper4.copies2683 : List (Target × Target) := [
     (.wire 3089 39, .wire 3089 53),
     (.virt 13, .wire 3090 0),
     (.virt 11, .wire 3090 1),
-    (.virt 10182, .wire 3090 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85888..85920`. -/
-noncomputable def privateBatchWrapper4.copies2684 : List (Target × Target) := [
+    (.virt 10182, .wire 3090 2),
     (.virt 10183, .wire 3090 3),
     (.wire 2541 16, .wire 3090 4),
     (.virt 11, .wire 3090 5),
-    (.wire 2541 19, .wire 3090 8),
+    (.wire 2541 19, .wire 3090 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85856..85888`. -/
+noncomputable def privateBatchWrapper4.copies2683 : List (Target × Target) := [
     (.virt 11, .wire 3090 9),
     (.wire 3068 40, .wire 3090 10),
     (.wire 3068 41, .wire 3090 11),
@@ -5713,15 +5673,15 @@ noncomputable def privateBatchWrapper4.copies2684 : List (Target × Target) := [
     (.virt 11, .wire 3090 41),
     (.virt 10064, .wire 3090 42),
     (.virt 10065, .wire 3090 43),
-    (.wire 3090 30, .wire 3090 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85920..85952`. -/
-noncomputable def privateBatchWrapper4.copies2685 : List (Target × Target) := [
+    (.wire 3090 30, .wire 3090 44),
     (.wire 3090 31, .wire 3090 45),
     (.virt 13, .wire 3090 48),
     (.virt 11, .wire 3090 49),
-    (.virt 10186, .wire 3090 50),
+    (.virt 10186, .wire 3090 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85888..85920`. -/
+noncomputable def privateBatchWrapper4.copies2684 : List (Target × Target) := [
     (.virt 10187, .wire 3090 51),
     (.wire 2541 16, .wire 3090 52),
     (.virt 11, .wire 3090 53),
@@ -5749,15 +5709,15 @@ noncomputable def privateBatchWrapper4.copies2685 : List (Target × Target) := [
     (.wire 3068 59, .wire 3091 27),
     (.wire 3091 22, .wire 3091 28),
     (.wire 3091 23, .wire 3091 29),
-    (.wire 2541 19, .wire 3091 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85952..85984`. -/
-noncomputable def privateBatchWrapper4.copies2686 : List (Target × Target) := [
+    (.wire 2541 19, .wire 3091 32),
     (.virt 11, .wire 3091 33),
     (.virt 10068, .wire 3091 34),
     (.virt 10069, .wire 3091 35),
-    (.wire 3091 22, .wire 3091 36),
+    (.wire 3091 22, .wire 3091 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85920..85952`. -/
+noncomputable def privateBatchWrapper4.copies2685 : List (Target × Target) := [
     (.wire 3091 23, .wire 3091 37),
     (.virt 13, .wire 3091 40),
     (.virt 11, .wire 3091 41),
@@ -5785,15 +5745,15 @@ noncomputable def privateBatchWrapper4.copies2686 : List (Target × Target) := [
     (.virt 11, .wire 3092 13),
     (.wire 2541 19, .wire 3092 16),
     (.virt 11, .wire 3092 17),
-    (.wire 3069 10, .wire 3092 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `85984..86016`. -/
-noncomputable def privateBatchWrapper4.copies2687 : List (Target × Target) := [
+    (.wire 3069 10, .wire 3092 18),
     (.wire 3069 11, .wire 3092 19),
     (.wire 3092 14, .wire 3092 20),
     (.wire 3092 15, .wire 3092 21),
-    (.wire 2541 19, .wire 3092 24),
+    (.wire 2541 19, .wire 3092 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85952..85984`. -/
+noncomputable def privateBatchWrapper4.copies2686 : List (Target × Target) := [
     (.virt 11, .wire 3092 25),
     (.virt 10072, .wire 3092 26),
     (.virt 10073, .wire 3092 27),
@@ -5821,15 +5781,15 @@ noncomputable def privateBatchWrapper4.copies2687 : List (Target × Target) := [
     (.virt 11, .wire 3093 1),
     (.virt 10196, .wire 3093 2),
     (.virt 10197, .wire 3093 3),
-    (.wire 2541 16, .wire 3093 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86016..86048`. -/
-noncomputable def privateBatchWrapper4.copies2688 : List (Target × Target) := [
+    (.wire 2541 16, .wire 3093 4),
     (.virt 11, .wire 3093 5),
     (.wire 2541 19, .wire 3093 8),
     (.virt 11, .wire 3093 9),
-    (.wire 3069 22, .wire 3093 10),
+    (.wire 3069 22, .wire 3093 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `85984..86016`. -/
+noncomputable def privateBatchWrapper4.copies2687 : List (Target × Target) := [
     (.wire 3069 23, .wire 3093 11),
     (.wire 3093 6, .wire 3093 12),
     (.wire 3093 7, .wire 3093 13),
@@ -5857,15 +5817,15 @@ noncomputable def privateBatchWrapper4.copies2688 : List (Target × Target) := [
     (.virt 10079, .wire 3093 43),
     (.wire 3093 30, .wire 3093 44),
     (.wire 3093 31, .wire 3093 45),
-    (.virt 13, .wire 3093 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86048..86080`. -/
-noncomputable def privateBatchWrapper4.copies2689 : List (Target × Target) := [
+    (.virt 13, .wire 3093 48),
     (.virt 11, .wire 3093 49),
     (.virt 10200, .wire 3093 50),
     (.virt 10201, .wire 3093 51),
-    (.wire 2541 16, .wire 3093 52),
+    (.wire 2541 16, .wire 3093 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86016..86048`. -/
+noncomputable def privateBatchWrapper4.copies2688 : List (Target × Target) := [
     (.virt 11, .wire 3093 53),
     (.wire 2541 19, .wire 3094 0),
     (.virt 11, .wire 3094 1),
@@ -5893,15 +5853,15 @@ noncomputable def privateBatchWrapper4.copies2689 : List (Target × Target) := [
     (.wire 3094 23, .wire 3094 29),
     (.wire 2541 19, .wire 3094 32),
     (.virt 11, .wire 3094 33),
-    (.virt 10082, .wire 3094 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86080..86112`. -/
-noncomputable def privateBatchWrapper4.copies2690 : List (Target × Target) := [
+    (.virt 10082, .wire 3094 34),
     (.virt 10083, .wire 3094 35),
     (.wire 3094 22, .wire 3094 36),
     (.wire 3094 23, .wire 3094 37),
-    (.virt 13, .wire 3094 40),
+    (.virt 13, .wire 3094 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86048..86080`. -/
+noncomputable def privateBatchWrapper4.copies2689 : List (Target × Target) := [
     (.virt 11, .wire 3094 41),
     (.virt 10204, .wire 3094 42),
     (.virt 10205, .wire 3094 43),
@@ -5929,15 +5889,15 @@ noncomputable def privateBatchWrapper4.copies2690 : List (Target × Target) := [
     (.wire 3070 31, .wire 3069 57),
     (.wire 3069 58, .wire 3096 0),
     (.wire 3069 59, .wire 3096 1),
-    (.wire 3070 54, .wire 3096 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86112..86144`. -/
-noncomputable def privateBatchWrapper4.copies2691 : List (Target × Target) := [
+    (.wire 3070 54, .wire 3096 2),
     (.wire 3070 55, .wire 3096 3),
     (.wire 3096 4, .wire 3096 6),
     (.wire 3096 5, .wire 3096 7),
-    (.wire 3071 22, .wire 3096 8),
+    (.wire 3071 22, .wire 3096 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86080..86112`. -/
+noncomputable def privateBatchWrapper4.copies2690 : List (Target × Target) := [
     (.wire 3071 23, .wire 3096 9),
     (.wire 3096 10, .wire 3096 12),
     (.wire 3096 11, .wire 3096 13),
@@ -5965,15 +5925,15 @@ noncomputable def privateBatchWrapper4.copies2691 : List (Target × Target) := [
     (.wire 3071 7, .wire 3096 45),
     (.wire 3096 46, .wire 3096 48),
     (.wire 3096 47, .wire 3096 49),
-    (.wire 3071 30, .wire 3096 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86144..86176`. -/
-noncomputable def privateBatchWrapper4.copies2692 : List (Target × Target) := [
+    (.wire 3071 30, .wire 3096 50),
     (.wire 3071 31, .wire 3096 51),
     (.wire 3096 52, .wire 3096 54),
     (.wire 3096 53, .wire 3096 55),
-    (.wire 3071 54, .wire 3096 56),
+    (.wire 3071 54, .wire 3096 56)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86112..86144`. -/
+noncomputable def privateBatchWrapper4.copies2691 : List (Target × Target) := [
     (.wire 3071 55, .wire 3096 57),
     (.wire 3096 58, .wire 3097 0),
     (.wire 3096 59, .wire 3097 1),
@@ -6001,15 +5961,15 @@ noncomputable def privateBatchWrapper4.copies2692 : List (Target × Target) := [
     (.wire 3097 23, .wire 3097 25),
     (.wire 3073 54, .wire 3097 26),
     (.wire 3073 55, .wire 3097 27),
-    (.wire 3097 28, .wire 3097 30)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86176..86208`. -/
-noncomputable def privateBatchWrapper4.copies2693 : List (Target × Target) := [
+    (.wire 3097 28, .wire 3097 30),
     (.wire 3097 29, .wire 3097 31),
     (.wire 3074 22, .wire 3097 32),
     (.wire 3074 23, .wire 3097 33),
-    (.wire 3097 34, .wire 3097 36),
+    (.wire 3097 34, .wire 3097 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86144..86176`. -/
+noncomputable def privateBatchWrapper4.copies2692 : List (Target × Target) := [
     (.wire 3097 35, .wire 3097 37),
     (.wire 3074 46, .wire 3097 38),
     (.wire 3074 47, .wire 3097 39),
@@ -6037,15 +5997,15 @@ noncomputable def privateBatchWrapper4.copies2693 : List (Target × Target) := [
     (.wire 3099 11, .wire 3099 13),
     (.wire 3074 30, .wire 3099 14),
     (.wire 3074 31, .wire 3099 15),
-    (.wire 3099 16, .wire 3099 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86208..86240`. -/
-noncomputable def privateBatchWrapper4.copies2694 : List (Target × Target) := [
+    (.wire 3099 16, .wire 3099 18),
     (.wire 3099 17, .wire 3099 19),
     (.wire 3074 54, .wire 3099 20),
     (.wire 3074 55, .wire 3099 21),
-    (.wire 3099 22, .wire 3099 24),
+    (.wire 3099 22, .wire 3099 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86176..86208`. -/
+noncomputable def privateBatchWrapper4.copies2693 : List (Target × Target) := [
     (.wire 3099 23, .wire 3099 25),
     (.wire 3075 22, .wire 3099 26),
     (.wire 3075 23, .wire 3099 27),
@@ -6073,15 +6033,15 @@ noncomputable def privateBatchWrapper4.copies2694 : List (Target × Target) := [
     (.wire 3076 55, .wire 3099 51),
     (.wire 3099 52, .wire 3099 54),
     (.wire 3099 53, .wire 3099 55),
-    (.wire 3077 22, .wire 3099 56)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86240..86272`. -/
-noncomputable def privateBatchWrapper4.copies2695 : List (Target × Target) := [
+    (.wire 3077 22, .wire 3099 56),
     (.wire 3077 23, .wire 3099 57),
     (.wire 3099 58, .wire 3100 0),
     (.wire 3099 59, .wire 3100 1),
-    (.wire 3077 46, .wire 3100 2),
+    (.wire 3077 46, .wire 3100 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86208..86240`. -/
+noncomputable def privateBatchWrapper4.copies2694 : List (Target × Target) := [
     (.wire 3077 47, .wire 3100 3),
     (.wire 3100 4, .wire 3100 6),
     (.wire 3100 5, .wire 3100 7),
@@ -6109,15 +6069,15 @@ noncomputable def privateBatchWrapper4.copies2695 : List (Target × Target) := [
     (.wire 3077 31, .wire 3100 39),
     (.wire 3100 40, .wire 3100 42),
     (.wire 3100 41, .wire 3100 43),
-    (.wire 3077 54, .wire 3100 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86272..86304`. -/
-noncomputable def privateBatchWrapper4.copies2696 : List (Target × Target) := [
+    (.wire 3077 54, .wire 3100 44),
     (.wire 3077 55, .wire 3100 45),
     (.wire 3100 46, .wire 3100 48),
     (.wire 3100 47, .wire 3100 49),
-    (.wire 3078 22, .wire 3100 50),
+    (.wire 3078 22, .wire 3100 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86240..86272`. -/
+noncomputable def privateBatchWrapper4.copies2695 : List (Target × Target) := [
     (.wire 3078 23, .wire 3100 51),
     (.wire 3100 52, .wire 3100 54),
     (.wire 3100 53, .wire 3100 55),
@@ -6145,15 +6105,15 @@ noncomputable def privateBatchWrapper4.copies2696 : List (Target × Target) := [
     (.wire 3079 55, .wire 3101 19),
     (.wire 3080 22, .wire 3101 20),
     (.wire 3080 23, .wire 3101 21),
-    (.wire 3101 22, .wire 3101 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86304..86336`. -/
-noncomputable def privateBatchWrapper4.copies2697 : List (Target × Target) := [
+    (.wire 3101 22, .wire 3101 24),
     (.wire 3101 23, .wire 3101 25),
     (.wire 3080 46, .wire 3101 26),
     (.wire 3080 47, .wire 3101 27),
-    (.wire 3101 28, .wire 3101 30),
+    (.wire 3101 28, .wire 3101 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86272..86304`. -/
+noncomputable def privateBatchWrapper4.copies2696 : List (Target × Target) := [
     (.wire 3101 29, .wire 3101 31),
     (.wire 3081 14, .wire 3101 32),
     (.wire 3081 15, .wire 3101 33),
@@ -6181,15 +6141,15 @@ noncomputable def privateBatchWrapper4.copies2697 : List (Target × Target) := [
     (.wire 3102 5, .wire 3102 7),
     (.wire 3080 54, .wire 3102 8),
     (.wire 3080 55, .wire 3102 9),
-    (.wire 3102 10, .wire 3102 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86336..86368`. -/
-noncomputable def privateBatchWrapper4.copies2698 : List (Target × Target) := [
+    (.wire 3102 10, .wire 3102 12),
     (.wire 3102 11, .wire 3102 13),
     (.wire 3081 22, .wire 3102 14),
     (.wire 3081 23, .wire 3102 15),
-    (.wire 3102 16, .wire 3102 18),
+    (.wire 3102 16, .wire 3102 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86304..86336`. -/
+noncomputable def privateBatchWrapper4.copies2697 : List (Target × Target) := [
     (.wire 3102 17, .wire 3102 19),
     (.wire 3081 46, .wire 3102 20),
     (.wire 3081 47, .wire 3102 21),
@@ -6217,15 +6177,15 @@ noncomputable def privateBatchWrapper4.copies2698 : List (Target × Target) := [
     (.wire 3102 47, .wire 3098 29),
     (.wire 3083 22, .wire 3102 48),
     (.wire 3083 23, .wire 3102 49),
-    (.wire 3083 46, .wire 3102 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86368..86400`. -/
-noncomputable def privateBatchWrapper4.copies2699 : List (Target × Target) := [
+    (.wire 3083 46, .wire 3102 50),
     (.wire 3083 47, .wire 3102 51),
     (.wire 3102 52, .wire 3102 54),
     (.wire 3102 53, .wire 3102 55),
-    (.wire 3084 14, .wire 3102 56),
+    (.wire 3084 14, .wire 3102 56)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86336..86368`. -/
+noncomputable def privateBatchWrapper4.copies2698 : List (Target × Target) := [
     (.wire 3084 15, .wire 3102 57),
     (.wire 3102 58, .wire 3103 0),
     (.wire 3102 59, .wire 3103 1),
@@ -6253,15 +6213,15 @@ noncomputable def privateBatchWrapper4.copies2699 : List (Target × Target) := [
     (.wire 3083 55, .wire 3103 33),
     (.wire 3103 34, .wire 3103 36),
     (.wire 3103 35, .wire 3103 37),
-    (.wire 3084 22, .wire 3103 38)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86400..86432`. -/
-noncomputable def privateBatchWrapper4.copies2700 : List (Target × Target) := [
+    (.wire 3084 22, .wire 3103 38),
     (.wire 3084 23, .wire 3103 39),
     (.wire 3103 40, .wire 3103 42),
     (.wire 3103 41, .wire 3103 43),
-    (.wire 3084 46, .wire 3103 44),
+    (.wire 3084 46, .wire 3103 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86368..86400`. -/
+noncomputable def privateBatchWrapper4.copies2699 : List (Target × Target) := [
     (.wire 3084 47, .wire 3103 45),
     (.wire 3103 46, .wire 3103 48),
     (.wire 3103 47, .wire 3103 49),
@@ -6289,15 +6249,15 @@ noncomputable def privateBatchWrapper4.copies2700 : List (Target × Target) := [
     (.wire 3103 29, .wire 3098 35),
     (.wire 3104 16, .wire 3098 36),
     (.wire 3104 17, .wire 3098 37),
-    (.wire 3086 46, .wire 3104 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86432..86464`. -/
-noncomputable def privateBatchWrapper4.copies2701 : List (Target × Target) := [
+    (.wire 3086 46, .wire 3104 18),
     (.wire 3086 47, .wire 3104 19),
     (.wire 3087 14, .wire 3104 20),
     (.wire 3087 15, .wire 3104 21),
-    (.wire 3104 22, .wire 3104 24),
+    (.wire 3104 22, .wire 3104 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86400..86432`. -/
+noncomputable def privateBatchWrapper4.copies2700 : List (Target × Target) := [
     (.wire 3104 23, .wire 3104 25),
     (.wire 3087 38, .wire 3104 26),
     (.wire 3087 39, .wire 3104 27),
@@ -6325,15 +6285,15 @@ noncomputable def privateBatchWrapper4.copies2701 : List (Target × Target) := [
     (.wire 3086 55, .wire 3105 1),
     (.wire 3087 22, .wire 3105 2),
     (.wire 3087 23, .wire 3105 3),
-    (.wire 3105 4, .wire 3105 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86464..86496`. -/
-noncomputable def privateBatchWrapper4.copies2702 : List (Target × Target) := [
+    (.wire 3105 4, .wire 3105 6),
     (.wire 3105 5, .wire 3105 7),
     (.wire 3087 46, .wire 3105 8),
     (.wire 3087 47, .wire 3105 9),
-    (.wire 3105 10, .wire 3105 12),
+    (.wire 3105 10, .wire 3105 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86432..86464`. -/
+noncomputable def privateBatchWrapper4.copies2701 : List (Target × Target) := [
     (.wire 3105 11, .wire 3105 13),
     (.wire 3088 14, .wire 3105 14),
     (.wire 3088 15, .wire 3105 15),
@@ -6361,15 +6321,15 @@ noncomputable def privateBatchWrapper4.copies2702 : List (Target × Target) := [
     (.virt 10377, .wire 3098 41),
     (.wire 3104 58, .wire 3098 42),
     (.wire 3104 59, .wire 3098 43),
-    (.wire 3105 46, .wire 3098 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86496..86528`. -/
-noncomputable def privateBatchWrapper4.copies2703 : List (Target × Target) := [
+    (.wire 3105 46, .wire 3098 44),
     (.wire 3105 47, .wire 3098 45),
     (.wire 3090 14, .wire 3105 48),
     (.wire 3090 15, .wire 3105 49),
-    (.wire 3090 38, .wire 3105 50),
+    (.wire 3090 38, .wire 3105 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86464..86496`. -/
+noncomputable def privateBatchWrapper4.copies2702 : List (Target × Target) := [
     (.wire 3090 39, .wire 3105 51),
     (.wire 3105 52, .wire 3105 54),
     (.wire 3105 53, .wire 3105 55),
@@ -6397,15 +6357,15 @@ noncomputable def privateBatchWrapper4.copies2703 : List (Target × Target) := [
     (.wire 3093 15, .wire 3106 27),
     (.wire 3090 22, .wire 3106 30),
     (.wire 3090 23, .wire 3106 31),
-    (.wire 3090 46, .wire 3106 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86528..86560`. -/
-noncomputable def privateBatchWrapper4.copies2704 : List (Target × Target) := [
+    (.wire 3090 46, .wire 3106 32),
     (.wire 3090 47, .wire 3106 33),
     (.wire 3106 34, .wire 3106 36),
     (.wire 3106 35, .wire 3106 37),
-    (.wire 3091 14, .wire 3106 38),
+    (.wire 3091 14, .wire 3106 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86496..86528`. -/
+noncomputable def privateBatchWrapper4.copies2703 : List (Target × Target) := [
     (.wire 3091 15, .wire 3106 39),
     (.wire 3106 40, .wire 3106 42),
     (.wire 3106 41, .wire 3106 43),
@@ -6433,15 +6393,15 @@ noncomputable def privateBatchWrapper4.copies2704 : List (Target × Target) := [
     (.wire 3107 11, .wire 3107 15),
     (.virt 10378, .wire 3098 48),
     (.virt 10379, .wire 3098 49),
-    (.wire 3106 28, .wire 3098 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86560..86592`. -/
-noncomputable def privateBatchWrapper4.copies2705 : List (Target × Target) := [
+    (.wire 3106 28, .wire 3098 50),
     (.wire 3106 29, .wire 3098 51),
     (.wire 3107 16, .wire 3098 52),
     (.wire 3107 17, .wire 3098 53),
-    (.wire 3093 38, .wire 3107 18),
+    (.wire 3093 38, .wire 3107 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86528..86560`. -/
+noncomputable def privateBatchWrapper4.copies2704 : List (Target × Target) := [
     (.wire 3093 39, .wire 3107 19),
     (.wire 3094 6, .wire 3107 20),
     (.wire 3094 7, .wire 3107 21),
@@ -6469,15 +6429,15 @@ noncomputable def privateBatchWrapper4.copies2705 : List (Target × Target) := [
     (.virt 10363, .wire 3107 55),
     (.wire 3107 52, .wire 3107 56),
     (.wire 3107 53, .wire 3107 57),
-    (.virt 10380, .wire 3108 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86592..86624`. -/
-noncomputable def privateBatchWrapper4.copies2706 : List (Target × Target) := [
+    (.virt 10380, .wire 3108 0),
     (.virt 10381, .wire 3108 1),
     (.wire 3107 34, .wire 3108 2),
     (.wire 3107 35, .wire 3108 3),
-    (.wire 3107 58, .wire 3108 4),
+    (.wire 3107 58, .wire 3108 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86560..86592`. -/
+noncomputable def privateBatchWrapper4.copies2705 : List (Target × Target) := [
     (.wire 3107 59, .wire 3108 5),
     (.wire 3043 52, .wire 3108 8),
     (.wire 3043 53, .wire 3108 9),
@@ -6505,15 +6465,15 @@ noncomputable def privateBatchWrapper4.copies2706 : List (Target × Target) := [
     (.wire 3095 15, .wire 3095 29),
     (.virt 13, .wire 3095 32),
     (.virt 11, .wire 3095 33),
-    (.virt 10088, .wire 3095 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86624..86656`. -/
-noncomputable def privateBatchWrapper4.copies2707 : List (Target × Target) := [
+    (.virt 10088, .wire 3095 34),
     (.virt 10089, .wire 3095 35),
     (.wire 2541 15, .wire 3095 36),
     (.virt 11, .wire 3095 37),
-    (.wire 2541 18, .wire 3095 40),
+    (.wire 2541 18, .wire 3095 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86592..86624`. -/
+noncomputable def privateBatchWrapper4.copies2706 : List (Target × Target) := [
     (.virt 11, .wire 3095 41),
     (.wire 3043 58, .wire 3095 42),
     (.wire 3043 59, .wire 3095 43),
@@ -6541,15 +6501,15 @@ noncomputable def privateBatchWrapper4.copies2707 : List (Target × Target) := [
     (.virt 11, .wire 3109 17),
     (.virt 9970, .wire 3109 18),
     (.virt 9971, .wire 3109 19),
-    (.wire 3109 6, .wire 3109 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86656..86688`. -/
-noncomputable def privateBatchWrapper4.copies2708 : List (Target × Target) := [
+    (.wire 3109 6, .wire 3109 20),
     (.wire 3109 7, .wire 3109 21),
     (.virt 13, .wire 3109 24),
     (.virt 11, .wire 3109 25),
-    (.virt 10092, .wire 3109 26),
+    (.virt 10092, .wire 3109 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86624..86656`. -/
+noncomputable def privateBatchWrapper4.copies2707 : List (Target × Target) := [
     (.virt 10093, .wire 3109 27),
     (.wire 2541 15, .wire 3109 28),
     (.virt 11, .wire 3109 29),
@@ -6577,15 +6537,15 @@ noncomputable def privateBatchWrapper4.copies2708 : List (Target × Target) := [
     (.wire 3064 17, .wire 3110 3),
     (.wire 3109 54, .wire 3110 4),
     (.wire 3109 55, .wire 3110 5),
-    (.wire 2541 18, .wire 3110 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86688..86720`. -/
-noncomputable def privateBatchWrapper4.copies2709 : List (Target × Target) := [
+    (.wire 2541 18, .wire 3110 8),
     (.virt 11, .wire 3110 9),
     (.virt 9974, .wire 3110 10),
     (.virt 9975, .wire 3110 11),
-    (.wire 3109 54, .wire 3110 12),
+    (.wire 3109 54, .wire 3110 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86656..86688`. -/
+noncomputable def privateBatchWrapper4.copies2708 : List (Target × Target) := [
     (.wire 3109 55, .wire 3110 13),
     (.virt 13, .wire 3110 16),
     (.virt 11, .wire 3110 17),
@@ -6613,15 +6573,15 @@ noncomputable def privateBatchWrapper4.copies2709 : List (Target × Target) := [
     (.virt 11, .wire 3110 45),
     (.wire 2541 18, .wire 3110 48),
     (.virt 11, .wire 3110 49),
-    (.wire 3064 28, .wire 3110 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86720..86752`. -/
-noncomputable def privateBatchWrapper4.copies2710 : List (Target × Target) := [
+    (.wire 3064 28, .wire 3110 50),
     (.wire 3064 29, .wire 3110 51),
     (.wire 3110 46, .wire 3110 52),
     (.wire 3110 47, .wire 3110 53),
-    (.wire 2541 18, .wire 3111 0),
+    (.wire 2541 18, .wire 3111 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86688..86720`. -/
+noncomputable def privateBatchWrapper4.copies2709 : List (Target × Target) := [
     (.virt 11, .wire 3111 1),
     (.virt 9978, .wire 3111 2),
     (.virt 9979, .wire 3111 3),
@@ -6649,15 +6609,15 @@ noncomputable def privateBatchWrapper4.copies2710 : List (Target × Target) := [
     (.virt 11, .wire 3111 33),
     (.virt 10102, .wire 3111 34),
     (.virt 10103, .wire 3111 35),
-    (.wire 2541 15, .wire 3111 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86752..86784`. -/
-noncomputable def privateBatchWrapper4.copies2711 : List (Target × Target) := [
+    (.wire 2541 15, .wire 3111 36),
     (.virt 11, .wire 3111 37),
     (.wire 2541 18, .wire 3111 40),
     (.virt 11, .wire 3111 41),
-    (.wire 3064 40, .wire 3111 42),
+    (.wire 3064 40, .wire 3111 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86720..86752`. -/
+noncomputable def privateBatchWrapper4.copies2710 : List (Target × Target) := [
     (.wire 3064 41, .wire 3111 43),
     (.wire 3111 38, .wire 3111 44),
     (.wire 3111 39, .wire 3111 45),
@@ -6685,15 +6645,15 @@ noncomputable def privateBatchWrapper4.copies2711 : List (Target × Target) := [
     (.virt 9985, .wire 3112 19),
     (.wire 3112 6, .wire 3112 20),
     (.wire 3112 7, .wire 3112 21),
-    (.virt 13, .wire 3112 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86784..86816`. -/
-noncomputable def privateBatchWrapper4.copies2712 : List (Target × Target) := [
+    (.virt 13, .wire 3112 24),
     (.virt 11, .wire 3112 25),
     (.virt 10106, .wire 3112 26),
     (.virt 10107, .wire 3112 27),
-    (.wire 2541 15, .wire 3112 28),
+    (.wire 2541 15, .wire 3112 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86752..86784`. -/
+noncomputable def privateBatchWrapper4.copies2711 : List (Target × Target) := [
     (.virt 11, .wire 3112 29),
     (.wire 2541 18, .wire 3112 32),
     (.virt 11, .wire 3112 33),
@@ -6721,15 +6681,15 @@ noncomputable def privateBatchWrapper4.copies2712 : List (Target × Target) := [
     (.wire 3112 55, .wire 3113 5),
     (.wire 2541 18, .wire 3113 8),
     (.virt 11, .wire 3113 9),
-    (.virt 9988, .wire 3113 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86816..86848`. -/
-noncomputable def privateBatchWrapper4.copies2713 : List (Target × Target) := [
+    (.virt 9988, .wire 3113 10),
     (.virt 9989, .wire 3113 11),
     (.wire 3112 54, .wire 3113 12),
     (.wire 3112 55, .wire 3113 13),
-    (.virt 13, .wire 3113 16),
+    (.virt 13, .wire 3113 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86784..86816`. -/
+noncomputable def privateBatchWrapper4.copies2712 : List (Target × Target) := [
     (.virt 11, .wire 3113 17),
     (.virt 10110, .wire 3113 18),
     (.virt 10111, .wire 3113 19),
@@ -6757,15 +6717,15 @@ noncomputable def privateBatchWrapper4.copies2713 : List (Target × Target) := [
     (.virt 11, .wire 3113 49),
     (.wire 3065 10, .wire 3113 50),
     (.wire 3065 11, .wire 3113 51),
-    (.wire 3113 46, .wire 3113 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86848..86880`. -/
-noncomputable def privateBatchWrapper4.copies2714 : List (Target × Target) := [
+    (.wire 3113 46, .wire 3113 52),
     (.wire 3113 47, .wire 3113 53),
     (.wire 2541 18, .wire 3114 0),
     (.virt 11, .wire 3114 1),
-    (.virt 9992, .wire 3114 2),
+    (.virt 9992, .wire 3114 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86816..86848`. -/
+noncomputable def privateBatchWrapper4.copies2713 : List (Target × Target) := [
     (.virt 9993, .wire 3114 3),
     (.wire 3113 46, .wire 3114 4),
     (.wire 3113 47, .wire 3114 5),
@@ -6793,15 +6753,15 @@ noncomputable def privateBatchWrapper4.copies2714 : List (Target × Target) := [
     (.virt 10117, .wire 3114 35),
     (.wire 2541 15, .wire 3114 36),
     (.virt 11, .wire 3114 37),
-    (.wire 2541 18, .wire 3114 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86880..86912`. -/
-noncomputable def privateBatchWrapper4.copies2715 : List (Target × Target) := [
+    (.wire 2541 18, .wire 3114 40),
     (.virt 11, .wire 3114 41),
     (.wire 3065 22, .wire 3114 42),
     (.wire 3065 23, .wire 3114 43),
-    (.wire 3114 38, .wire 3114 44),
+    (.wire 3114 38, .wire 3114 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86848..86880`. -/
+noncomputable def privateBatchWrapper4.copies2714 : List (Target × Target) := [
     (.wire 3114 39, .wire 3114 45),
     (.wire 2541 18, .wire 3114 48),
     (.virt 11, .wire 3114 49),
@@ -6829,15 +6789,15 @@ noncomputable def privateBatchWrapper4.copies2715 : List (Target × Target) := [
     (.wire 3115 7, .wire 3115 21),
     (.virt 13, .wire 3115 24),
     (.virt 11, .wire 3115 25),
-    (.virt 10120, .wire 3115 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86912..86944`. -/
-noncomputable def privateBatchWrapper4.copies2716 : List (Target × Target) := [
+    (.virt 10120, .wire 3115 26),
     (.virt 10121, .wire 3115 27),
     (.wire 2541 15, .wire 3115 28),
     (.virt 11, .wire 3115 29),
-    (.wire 2541 18, .wire 3115 32),
+    (.wire 2541 18, .wire 3115 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86880..86912`. -/
+noncomputable def privateBatchWrapper4.copies2715 : List (Target × Target) := [
     (.virt 11, .wire 3115 33),
     (.wire 3065 34, .wire 3115 34),
     (.wire 3065 35, .wire 3115 35),
@@ -6865,15 +6825,15 @@ noncomputable def privateBatchWrapper4.copies2716 : List (Target × Target) := [
     (.virt 11, .wire 3116 9),
     (.virt 10002, .wire 3116 10),
     (.virt 10003, .wire 3116 11),
-    (.wire 3115 54, .wire 3116 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86944..86976`. -/
-noncomputable def privateBatchWrapper4.copies2717 : List (Target × Target) := [
+    (.wire 3115 54, .wire 3116 12),
     (.wire 3115 55, .wire 3116 13),
     (.virt 13, .wire 3116 16),
     (.virt 11, .wire 3116 17),
-    (.virt 10124, .wire 3116 18),
+    (.virt 10124, .wire 3116 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86912..86944`. -/
+noncomputable def privateBatchWrapper4.copies2716 : List (Target × Target) := [
     (.virt 10125, .wire 3116 19),
     (.wire 2541 15, .wire 3116 20),
     (.virt 11, .wire 3116 21),
@@ -6901,15 +6861,15 @@ noncomputable def privateBatchWrapper4.copies2717 : List (Target × Target) := [
     (.wire 3065 53, .wire 3116 51),
     (.wire 3116 46, .wire 3116 52),
     (.wire 3116 47, .wire 3116 53),
-    (.wire 2541 18, .wire 3117 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `86976..87008`. -/
-noncomputable def privateBatchWrapper4.copies2718 : List (Target × Target) := [
+    (.wire 2541 18, .wire 3117 0),
     (.virt 11, .wire 3117 1),
     (.virt 10006, .wire 3117 2),
     (.virt 10007, .wire 3117 3),
-    (.wire 3116 46, .wire 3117 4),
+    (.wire 3116 46, .wire 3117 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86944..86976`. -/
+noncomputable def privateBatchWrapper4.copies2717 : List (Target × Target) := [
     (.wire 3116 47, .wire 3117 5),
     (.virt 13, .wire 3117 8),
     (.virt 11, .wire 3117 9),
@@ -6937,15 +6897,15 @@ noncomputable def privateBatchWrapper4.copies2718 : List (Target × Target) := [
     (.virt 11, .wire 3117 37),
     (.wire 2541 18, .wire 3117 40),
     (.virt 11, .wire 3117 41),
-    (.wire 3066 4, .wire 3117 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87008..87040`. -/
-noncomputable def privateBatchWrapper4.copies2719 : List (Target × Target) := [
+    (.wire 3066 4, .wire 3117 42),
     (.wire 3066 5, .wire 3117 43),
     (.wire 3117 38, .wire 3117 44),
     (.wire 3117 39, .wire 3117 45),
-    (.wire 2541 18, .wire 3117 48),
+    (.wire 2541 18, .wire 3117 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `86976..87008`. -/
+noncomputable def privateBatchWrapper4.copies2718 : List (Target × Target) := [
     (.virt 11, .wire 3117 49),
     (.virt 10010, .wire 3117 50),
     (.virt 10011, .wire 3117 51),
@@ -6973,15 +6933,15 @@ noncomputable def privateBatchWrapper4.copies2719 : List (Target × Target) := [
     (.virt 11, .wire 3118 25),
     (.virt 10134, .wire 3118 26),
     (.virt 10135, .wire 3118 27),
-    (.wire 2541 15, .wire 3118 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87040..87072`. -/
-noncomputable def privateBatchWrapper4.copies2720 : List (Target × Target) := [
+    (.wire 2541 15, .wire 3118 28),
     (.virt 11, .wire 3118 29),
     (.wire 2541 18, .wire 3118 32),
     (.virt 11, .wire 3118 33),
-    (.wire 3066 16, .wire 3118 34),
+    (.wire 3066 16, .wire 3118 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87008..87040`. -/
+noncomputable def privateBatchWrapper4.copies2719 : List (Target × Target) := [
     (.wire 3066 17, .wire 3118 35),
     (.wire 3118 30, .wire 3118 36),
     (.wire 3118 31, .wire 3118 37),
@@ -7009,15 +6969,15 @@ noncomputable def privateBatchWrapper4.copies2720 : List (Target × Target) := [
     (.virt 10017, .wire 3119 11),
     (.wire 3118 54, .wire 3119 12),
     (.wire 3118 55, .wire 3119 13),
-    (.virt 13, .wire 3119 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87072..87104`. -/
-noncomputable def privateBatchWrapper4.copies2721 : List (Target × Target) := [
+    (.virt 13, .wire 3119 16),
     (.virt 11, .wire 3119 17),
     (.virt 10138, .wire 3119 18),
     (.virt 10139, .wire 3119 19),
-    (.wire 2541 15, .wire 3119 20),
+    (.wire 2541 15, .wire 3119 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87040..87072`. -/
+noncomputable def privateBatchWrapper4.copies2720 : List (Target × Target) := [
     (.virt 11, .wire 3119 21),
     (.wire 2541 18, .wire 3119 24),
     (.virt 11, .wire 3119 25),
@@ -7045,15 +7005,15 @@ noncomputable def privateBatchWrapper4.copies2721 : List (Target × Target) := [
     (.wire 3119 47, .wire 3119 53),
     (.wire 2541 18, .wire 3120 0),
     (.virt 11, .wire 3120 1),
-    (.virt 10020, .wire 3120 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87104..87136`. -/
-noncomputable def privateBatchWrapper4.copies2722 : List (Target × Target) := [
+    (.virt 10020, .wire 3120 2),
     (.virt 10021, .wire 3120 3),
     (.wire 3119 46, .wire 3120 4),
     (.wire 3119 47, .wire 3120 5),
-    (.virt 13, .wire 3120 8),
+    (.virt 13, .wire 3120 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87072..87104`. -/
+noncomputable def privateBatchWrapper4.copies2721 : List (Target × Target) := [
     (.virt 11, .wire 3120 9),
     (.virt 10142, .wire 3120 10),
     (.virt 10143, .wire 3120 11),
@@ -7081,15 +7041,15 @@ noncomputable def privateBatchWrapper4.copies2722 : List (Target × Target) := [
     (.virt 11, .wire 3120 41),
     (.wire 3066 46, .wire 3120 42),
     (.wire 3066 47, .wire 3120 43),
-    (.wire 3120 38, .wire 3120 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87136..87168`. -/
-noncomputable def privateBatchWrapper4.copies2723 : List (Target × Target) := [
+    (.wire 3120 38, .wire 3120 44),
     (.wire 3120 39, .wire 3120 45),
     (.wire 2541 18, .wire 3120 48),
     (.virt 11, .wire 3120 49),
-    (.virt 10024, .wire 3120 50),
+    (.virt 10024, .wire 3120 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87104..87136`. -/
+noncomputable def privateBatchWrapper4.copies2722 : List (Target × Target) := [
     (.virt 10025, .wire 3120 51),
     (.wire 3120 38, .wire 3120 52),
     (.wire 3120 39, .wire 3120 53),
@@ -7117,15 +7077,15 @@ noncomputable def privateBatchWrapper4.copies2723 : List (Target × Target) := [
     (.virt 10149, .wire 3121 27),
     (.wire 2541 15, .wire 3121 28),
     (.virt 11, .wire 3121 29),
-    (.wire 2541 18, .wire 3121 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87168..87200`. -/
-noncomputable def privateBatchWrapper4.copies2724 : List (Target × Target) := [
+    (.wire 2541 18, .wire 3121 32),
     (.virt 11, .wire 3121 33),
     (.wire 3066 58, .wire 3121 34),
     (.wire 3066 59, .wire 3121 35),
-    (.wire 3121 30, .wire 3121 36),
+    (.wire 3121 30, .wire 3121 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87136..87168`. -/
+noncomputable def privateBatchWrapper4.copies2723 : List (Target × Target) := [
     (.wire 3121 31, .wire 3121 37),
     (.wire 2541 18, .wire 3121 40),
     (.virt 11, .wire 3121 41),
@@ -7153,15 +7113,15 @@ noncomputable def privateBatchWrapper4.copies2724 : List (Target × Target) := [
     (.wire 3121 55, .wire 3122 13),
     (.virt 13, .wire 3122 16),
     (.virt 11, .wire 3122 17),
-    (.virt 10152, .wire 3122 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87200..87232`. -/
-noncomputable def privateBatchWrapper4.copies2725 : List (Target × Target) := [
+    (.virt 10152, .wire 3122 18),
     (.virt 10153, .wire 3122 19),
     (.wire 2541 15, .wire 3122 20),
     (.virt 11, .wire 3122 21),
-    (.wire 2541 18, .wire 3122 24),
+    (.wire 2541 18, .wire 3122 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87168..87200`. -/
+noncomputable def privateBatchWrapper4.copies2724 : List (Target × Target) := [
     (.virt 11, .wire 3122 25),
     (.wire 3067 10, .wire 3122 26),
     (.wire 3067 11, .wire 3122 27),
@@ -7189,15 +7149,15 @@ noncomputable def privateBatchWrapper4.copies2725 : List (Target × Target) := [
     (.virt 11, .wire 3123 1),
     (.virt 10034, .wire 3123 2),
     (.virt 10035, .wire 3123 3),
-    (.wire 3122 46, .wire 3123 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87232..87264`. -/
-noncomputable def privateBatchWrapper4.copies2726 : List (Target × Target) := [
+    (.wire 3122 46, .wire 3123 4),
     (.wire 3122 47, .wire 3123 5),
     (.virt 13, .wire 3123 8),
     (.virt 11, .wire 3123 9),
-    (.virt 10156, .wire 3123 10),
+    (.virt 10156, .wire 3123 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87200..87232`. -/
+noncomputable def privateBatchWrapper4.copies2725 : List (Target × Target) := [
     (.virt 10157, .wire 3123 11),
     (.wire 2541 15, .wire 3123 12),
     (.virt 11, .wire 3123 13),
@@ -7225,15 +7185,15 @@ noncomputable def privateBatchWrapper4.copies2726 : List (Target × Target) := [
     (.wire 3067 29, .wire 3123 43),
     (.wire 3123 38, .wire 3123 44),
     (.wire 3123 39, .wire 3123 45),
-    (.wire 2541 18, .wire 3123 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87264..87296`. -/
-noncomputable def privateBatchWrapper4.copies2727 : List (Target × Target) := [
+    (.wire 2541 18, .wire 3123 48),
     (.virt 11, .wire 3123 49),
     (.virt 10038, .wire 3123 50),
     (.virt 10039, .wire 3123 51),
-    (.wire 3123 38, .wire 3123 52),
+    (.wire 3123 38, .wire 3123 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87232..87264`. -/
+noncomputable def privateBatchWrapper4.copies2726 : List (Target × Target) := [
     (.wire 3123 39, .wire 3123 53),
     (.virt 13, .wire 3124 0),
     (.virt 11, .wire 3124 1),
@@ -7261,15 +7221,15 @@ noncomputable def privateBatchWrapper4.copies2727 : List (Target × Target) := [
     (.virt 11, .wire 3124 29),
     (.wire 2541 18, .wire 3124 32),
     (.virt 11, .wire 3124 33),
-    (.wire 3067 40, .wire 3124 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87296..87328`. -/
-noncomputable def privateBatchWrapper4.copies2728 : List (Target × Target) := [
+    (.wire 3067 40, .wire 3124 34),
     (.wire 3067 41, .wire 3124 35),
     (.wire 3124 30, .wire 3124 36),
     (.wire 3124 31, .wire 3124 37),
-    (.wire 2541 18, .wire 3124 40),
+    (.wire 2541 18, .wire 3124 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87264..87296`. -/
+noncomputable def privateBatchWrapper4.copies2727 : List (Target × Target) := [
     (.virt 11, .wire 3124 41),
     (.virt 10042, .wire 3124 42),
     (.virt 10043, .wire 3124 43),
@@ -7297,15 +7257,15 @@ noncomputable def privateBatchWrapper4.copies2728 : List (Target × Target) := [
     (.virt 11, .wire 3125 17),
     (.virt 10166, .wire 3125 18),
     (.virt 10167, .wire 3125 19),
-    (.wire 2541 15, .wire 3125 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87328..87360`. -/
-noncomputable def privateBatchWrapper4.copies2729 : List (Target × Target) := [
+    (.wire 2541 15, .wire 3125 20),
     (.virt 11, .wire 3125 21),
     (.wire 2541 18, .wire 3125 24),
     (.virt 11, .wire 3125 25),
-    (.wire 3067 52, .wire 3125 26),
+    (.wire 3067 52, .wire 3125 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87296..87328`. -/
+noncomputable def privateBatchWrapper4.copies2728 : List (Target × Target) := [
     (.wire 3067 53, .wire 3125 27),
     (.wire 3125 22, .wire 3125 28),
     (.wire 3125 23, .wire 3125 29),
@@ -7333,15 +7293,15 @@ noncomputable def privateBatchWrapper4.copies2729 : List (Target × Target) := [
     (.virt 10049, .wire 3126 3),
     (.wire 3125 46, .wire 3126 4),
     (.wire 3125 47, .wire 3126 5),
-    (.virt 13, .wire 3126 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87360..87392`. -/
-noncomputable def privateBatchWrapper4.copies2730 : List (Target × Target) := [
+    (.virt 13, .wire 3126 8),
     (.virt 11, .wire 3126 9),
     (.virt 10170, .wire 3126 10),
     (.virt 10171, .wire 3126 11),
-    (.wire 2541 15, .wire 3126 12),
+    (.wire 2541 15, .wire 3126 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87328..87360`. -/
+noncomputable def privateBatchWrapper4.copies2729 : List (Target × Target) := [
     (.virt 11, .wire 3126 13),
     (.wire 2541 18, .wire 3126 16),
     (.virt 11, .wire 3126 17),
@@ -7369,15 +7329,15 @@ noncomputable def privateBatchWrapper4.copies2730 : List (Target × Target) := [
     (.wire 3126 39, .wire 3126 45),
     (.wire 2541 18, .wire 3126 48),
     (.virt 11, .wire 3126 49),
-    (.virt 10052, .wire 3126 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87392..87424`. -/
-noncomputable def privateBatchWrapper4.copies2731 : List (Target × Target) := [
+    (.virt 10052, .wire 3126 50),
     (.virt 10053, .wire 3126 51),
     (.wire 3126 38, .wire 3126 52),
     (.wire 3126 39, .wire 3126 53),
-    (.virt 13, .wire 3127 0),
+    (.virt 13, .wire 3127 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87360..87392`. -/
+noncomputable def privateBatchWrapper4.copies2730 : List (Target × Target) := [
     (.virt 11, .wire 3127 1),
     (.virt 10174, .wire 3127 2),
     (.virt 10175, .wire 3127 3),
@@ -7405,15 +7365,15 @@ noncomputable def privateBatchWrapper4.copies2731 : List (Target × Target) := [
     (.virt 11, .wire 3127 33),
     (.wire 3068 22, .wire 3127 34),
     (.wire 3068 23, .wire 3127 35),
-    (.wire 3127 30, .wire 3127 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87424..87456`. -/
-noncomputable def privateBatchWrapper4.copies2732 : List (Target × Target) := [
+    (.wire 3127 30, .wire 3127 36),
     (.wire 3127 31, .wire 3127 37),
     (.wire 2541 18, .wire 3127 40),
     (.virt 11, .wire 3127 41),
-    (.virt 10056, .wire 3127 42),
+    (.virt 10056, .wire 3127 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87392..87424`. -/
+noncomputable def privateBatchWrapper4.copies2731 : List (Target × Target) := [
     (.virt 10057, .wire 3127 43),
     (.wire 3127 30, .wire 3127 44),
     (.wire 3127 31, .wire 3127 45),
@@ -7441,15 +7401,15 @@ noncomputable def privateBatchWrapper4.copies2732 : List (Target × Target) := [
     (.virt 10181, .wire 3128 19),
     (.wire 2541 15, .wire 3128 20),
     (.virt 11, .wire 3128 21),
-    (.wire 2541 18, .wire 3128 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87456..87488`. -/
-noncomputable def privateBatchWrapper4.copies2733 : List (Target × Target) := [
+    (.wire 2541 18, .wire 3128 24),
     (.virt 11, .wire 3128 25),
     (.wire 3068 34, .wire 3128 26),
     (.wire 3068 35, .wire 3128 27),
-    (.wire 3128 22, .wire 3128 28),
+    (.wire 3128 22, .wire 3128 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87424..87456`. -/
+noncomputable def privateBatchWrapper4.copies2732 : List (Target × Target) := [
     (.wire 3128 23, .wire 3128 29),
     (.wire 2541 18, .wire 3128 32),
     (.virt 11, .wire 3128 33),
@@ -7477,15 +7437,15 @@ noncomputable def privateBatchWrapper4.copies2733 : List (Target × Target) := [
     (.wire 3128 47, .wire 3129 5),
     (.virt 13, .wire 3129 8),
     (.virt 11, .wire 3129 9),
-    (.virt 10184, .wire 3129 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87488..87520`. -/
-noncomputable def privateBatchWrapper4.copies2734 : List (Target × Target) := [
+    (.virt 10184, .wire 3129 10),
     (.virt 10185, .wire 3129 11),
     (.wire 2541 15, .wire 3129 12),
     (.virt 11, .wire 3129 13),
-    (.wire 2541 18, .wire 3129 16),
+    (.wire 2541 18, .wire 3129 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87456..87488`. -/
+noncomputable def privateBatchWrapper4.copies2733 : List (Target × Target) := [
     (.virt 11, .wire 3129 17),
     (.wire 3068 46, .wire 3129 18),
     (.wire 3068 47, .wire 3129 19),
@@ -7513,15 +7473,15 @@ noncomputable def privateBatchWrapper4.copies2734 : List (Target × Target) := [
     (.virt 11, .wire 3129 49),
     (.virt 10066, .wire 3129 50),
     (.virt 10067, .wire 3129 51),
-    (.wire 3129 38, .wire 3129 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87520..87552`. -/
-noncomputable def privateBatchWrapper4.copies2735 : List (Target × Target) := [
+    (.wire 3129 38, .wire 3129 52),
     (.wire 3129 39, .wire 3129 53),
     (.virt 13, .wire 3130 0),
     (.virt 11, .wire 3130 1),
-    (.virt 10188, .wire 3130 2),
+    (.virt 10188, .wire 3130 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87488..87520`. -/
+noncomputable def privateBatchWrapper4.copies2734 : List (Target × Target) := [
     (.virt 10189, .wire 3130 3),
     (.wire 2541 15, .wire 3130 4),
     (.virt 11, .wire 3130 5),
@@ -7549,15 +7509,15 @@ noncomputable def privateBatchWrapper4.copies2735 : List (Target × Target) := [
     (.wire 3069 5, .wire 3130 35),
     (.wire 3130 30, .wire 3130 36),
     (.wire 3130 31, .wire 3130 37),
-    (.wire 2541 18, .wire 3130 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87552..87584`. -/
-noncomputable def privateBatchWrapper4.copies2736 : List (Target × Target) := [
+    (.wire 2541 18, .wire 3130 40),
     (.virt 11, .wire 3130 41),
     (.virt 10070, .wire 3130 42),
     (.virt 10071, .wire 3130 43),
-    (.wire 3130 30, .wire 3130 44),
+    (.wire 3130 30, .wire 3130 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87520..87552`. -/
+noncomputable def privateBatchWrapper4.copies2735 : List (Target × Target) := [
     (.wire 3130 31, .wire 3130 45),
     (.virt 13, .wire 3130 48),
     (.virt 11, .wire 3130 49),
@@ -7585,15 +7545,15 @@ noncomputable def privateBatchWrapper4.copies2736 : List (Target × Target) := [
     (.virt 11, .wire 3131 21),
     (.wire 2541 18, .wire 3131 24),
     (.virt 11, .wire 3131 25),
-    (.wire 3069 16, .wire 3131 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87584..87616`. -/
-noncomputable def privateBatchWrapper4.copies2737 : List (Target × Target) := [
+    (.wire 3069 16, .wire 3131 26),
     (.wire 3069 17, .wire 3131 27),
     (.wire 3131 22, .wire 3131 28),
     (.wire 3131 23, .wire 3131 29),
-    (.wire 2541 18, .wire 3131 32),
+    (.wire 2541 18, .wire 3131 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87552..87584`. -/
+noncomputable def privateBatchWrapper4.copies2736 : List (Target × Target) := [
     (.virt 11, .wire 3131 33),
     (.virt 10074, .wire 3131 34),
     (.virt 10075, .wire 3131 35),
@@ -7621,15 +7581,15 @@ noncomputable def privateBatchWrapper4.copies2737 : List (Target × Target) := [
     (.virt 11, .wire 3132 9),
     (.virt 10198, .wire 3132 10),
     (.virt 10199, .wire 3132 11),
-    (.wire 2541 15, .wire 3132 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87616..87648`. -/
-noncomputable def privateBatchWrapper4.copies2738 : List (Target × Target) := [
+    (.wire 2541 15, .wire 3132 12),
     (.virt 11, .wire 3132 13),
     (.wire 2541 18, .wire 3132 16),
     (.virt 11, .wire 3132 17),
-    (.wire 3069 28, .wire 3132 18),
+    (.wire 3069 28, .wire 3132 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87584..87616`. -/
+noncomputable def privateBatchWrapper4.copies2737 : List (Target × Target) := [
     (.wire 3069 29, .wire 3132 19),
     (.wire 3132 14, .wire 3132 20),
     (.wire 3132 15, .wire 3132 21),
@@ -7657,15 +7617,15 @@ noncomputable def privateBatchWrapper4.copies2738 : List (Target × Target) := [
     (.virt 10081, .wire 3132 51),
     (.wire 3132 38, .wire 3132 52),
     (.wire 3132 39, .wire 3132 53),
-    (.virt 13, .wire 3133 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87648..87680`. -/
-noncomputable def privateBatchWrapper4.copies2739 : List (Target × Target) := [
+    (.virt 13, .wire 3133 0),
     (.virt 11, .wire 3133 1),
     (.virt 10202, .wire 3133 2),
     (.virt 10203, .wire 3133 3),
-    (.wire 2541 15, .wire 3133 4),
+    (.wire 2541 15, .wire 3133 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87616..87648`. -/
+noncomputable def privateBatchWrapper4.copies2738 : List (Target × Target) := [
     (.virt 11, .wire 3133 5),
     (.wire 2541 18, .wire 3133 8),
     (.virt 11, .wire 3133 9),
@@ -7693,15 +7653,15 @@ noncomputable def privateBatchWrapper4.copies2739 : List (Target × Target) := [
     (.wire 3133 31, .wire 3133 37),
     (.wire 2541 18, .wire 3133 40),
     (.virt 11, .wire 3133 41),
-    (.virt 10084, .wire 3133 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87680..87712`. -/
-noncomputable def privateBatchWrapper4.copies2740 : List (Target × Target) := [
+    (.virt 10084, .wire 3133 42),
     (.virt 10085, .wire 3133 43),
     (.wire 3133 30, .wire 3133 44),
     (.wire 3133 31, .wire 3133 45),
-    (.wire 3095 22, .wire 3134 0),
+    (.wire 3095 22, .wire 3134 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87648..87680`. -/
+noncomputable def privateBatchWrapper4.copies2739 : List (Target × Target) := [
     (.wire 3095 23, .wire 3134 1),
     (.wire 3095 46, .wire 3134 2),
     (.wire 3095 47, .wire 3134 3),
@@ -7729,15 +7689,15 @@ noncomputable def privateBatchWrapper4.copies2740 : List (Target × Target) := [
     (.wire 3134 35, .wire 3134 37),
     (.wire 3111 22, .wire 3134 38),
     (.wire 3111 23, .wire 3134 39),
-    (.wire 3095 30, .wire 3134 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87712..87744`. -/
-noncomputable def privateBatchWrapper4.copies2741 : List (Target × Target) := [
+    (.wire 3095 30, .wire 3134 42),
     (.wire 3095 31, .wire 3134 43),
     (.wire 3095 54, .wire 3134 44),
     (.wire 3095 55, .wire 3134 45),
-    (.wire 3134 46, .wire 3134 48),
+    (.wire 3134 46, .wire 3134 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87680..87712`. -/
+noncomputable def privateBatchWrapper4.copies2740 : List (Target × Target) := [
     (.wire 3134 47, .wire 3134 49),
     (.wire 3109 22, .wire 3134 50),
     (.wire 3109 23, .wire 3134 51),
@@ -7765,15 +7725,15 @@ noncomputable def privateBatchWrapper4.copies2741 : List (Target × Target) := [
     (.virt 10383, .wire 3135 25),
     (.wire 3135 22, .wire 3135 26),
     (.wire 3135 23, .wire 3135 27),
-    (.virt 10358, .wire 3108 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87744..87776`. -/
-noncomputable def privateBatchWrapper4.copies2742 : List (Target × Target) := [
+    (.virt 10358, .wire 3108 16),
     (.virt 10359, .wire 3108 17),
     (.wire 3134 40, .wire 3108 18),
     (.wire 3134 41, .wire 3108 19),
-    (.wire 3135 28, .wire 3108 20),
+    (.wire 3135 28, .wire 3108 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87712..87744`. -/
+noncomputable def privateBatchWrapper4.copies2741 : List (Target × Target) := [
     (.wire 3135 29, .wire 3108 21),
     (.wire 3111 46, .wire 3135 30),
     (.wire 3111 47, .wire 3135 31),
@@ -7801,15 +7761,15 @@ noncomputable def privateBatchWrapper4.copies2742 : List (Target × Target) := [
     (.wire 3114 23, .wire 3136 3),
     (.wire 3136 4, .wire 3136 6),
     (.wire 3136 5, .wire 3136 7),
-    (.wire 3114 46, .wire 3136 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87776..87808`. -/
-noncomputable def privateBatchWrapper4.copies2743 : List (Target × Target) := [
+    (.wire 3114 46, .wire 3136 8),
     (.wire 3114 47, .wire 3136 9),
     (.wire 3111 54, .wire 3136 12),
     (.wire 3111 55, .wire 3136 13),
-    (.wire 3112 22, .wire 3136 14),
+    (.wire 3112 22, .wire 3136 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87744..87776`. -/
+noncomputable def privateBatchWrapper4.copies2742 : List (Target × Target) := [
     (.wire 3112 23, .wire 3136 15),
     (.wire 3136 16, .wire 3136 18),
     (.wire 3136 17, .wire 3136 19),
@@ -7837,15 +7797,15 @@ noncomputable def privateBatchWrapper4.copies2743 : List (Target × Target) := [
     (.wire 3114 55, .wire 3136 51),
     (.virt 10384, .wire 3136 54),
     (.virt 10385, .wire 3136 55),
-    (.wire 3136 52, .wire 3136 56)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87808..87840`. -/
-noncomputable def privateBatchWrapper4.copies2744 : List (Target × Target) := [
+    (.wire 3136 52, .wire 3136 56),
     (.wire 3136 53, .wire 3136 57),
     (.virt 10382, .wire 3108 24),
     (.virt 10383, .wire 3108 25),
-    (.wire 3136 10, .wire 3108 26),
+    (.wire 3136 10, .wire 3108 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87776..87808`. -/
+noncomputable def privateBatchWrapper4.copies2743 : List (Target × Target) := [
     (.wire 3136 11, .wire 3108 27),
     (.wire 3136 58, .wire 3108 28),
     (.wire 3136 59, .wire 3108 29),
@@ -7873,15 +7833,15 @@ noncomputable def privateBatchWrapper4.copies2744 : List (Target × Target) := [
     (.wire 3137 29, .wire 3137 31),
     (.wire 3117 46, .wire 3137 32),
     (.wire 3117 47, .wire 3137 33),
-    (.wire 3137 34, .wire 3137 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87840..87872`. -/
-noncomputable def privateBatchWrapper4.copies2745 : List (Target × Target) := [
+    (.wire 3137 34, .wire 3137 36),
     (.wire 3137 35, .wire 3137 37),
     (.wire 3118 14, .wire 3137 38),
     (.wire 3118 15, .wire 3137 39),
-    (.wire 3115 22, .wire 3137 42),
+    (.wire 3115 22, .wire 3137 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87808..87840`. -/
+noncomputable def privateBatchWrapper4.copies2744 : List (Target × Target) := [
     (.wire 3115 23, .wire 3137 43),
     (.wire 3115 46, .wire 3137 44),
     (.wire 3115 47, .wire 3137 45),
@@ -7909,15 +7869,15 @@ noncomputable def privateBatchWrapper4.copies2745 : List (Target × Target) := [
     (.wire 3138 17, .wire 3138 19),
     (.wire 3118 22, .wire 3138 20),
     (.wire 3118 23, .wire 3138 21),
-    (.virt 10386, .wire 3138 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87872..87904`. -/
-noncomputable def privateBatchWrapper4.copies2746 : List (Target × Target) := [
+    (.virt 10386, .wire 3138 24),
     (.virt 10387, .wire 3138 25),
     (.wire 3138 22, .wire 3138 26),
     (.wire 3138 23, .wire 3138 27),
-    (.virt 10384, .wire 3108 32),
+    (.virt 10384, .wire 3108 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87840..87872`. -/
+noncomputable def privateBatchWrapper4.copies2745 : List (Target × Target) := [
     (.virt 10385, .wire 3108 33),
     (.wire 3137 40, .wire 3108 34),
     (.wire 3137 41, .wire 3108 35),
@@ -7945,15 +7905,15 @@ noncomputable def privateBatchWrapper4.copies2746 : List (Target × Target) := [
     (.wire 3120 47, .wire 3138 57),
     (.wire 3138 58, .wire 3139 0),
     (.wire 3138 59, .wire 3139 1),
-    (.wire 3121 14, .wire 3139 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87904..87936`. -/
-noncomputable def privateBatchWrapper4.copies2747 : List (Target × Target) := [
+    (.wire 3121 14, .wire 3139 2),
     (.wire 3121 15, .wire 3139 3),
     (.wire 3139 4, .wire 3139 6),
     (.wire 3139 5, .wire 3139 7),
-    (.wire 3121 38, .wire 3139 8),
+    (.wire 3121 38, .wire 3139 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87872..87904`. -/
+noncomputable def privateBatchWrapper4.copies2746 : List (Target × Target) := [
     (.wire 3121 39, .wire 3139 9),
     (.wire 3118 46, .wire 3139 12),
     (.wire 3118 47, .wire 3139 13),
@@ -7981,15 +7941,15 @@ noncomputable def privateBatchWrapper4.copies2747 : List (Target × Target) := [
     (.wire 3121 23, .wire 3139 45),
     (.wire 3139 46, .wire 3139 48),
     (.wire 3139 47, .wire 3139 49),
-    (.wire 3121 46, .wire 3139 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87936..87968`. -/
-noncomputable def privateBatchWrapper4.copies2748 : List (Target × Target) := [
+    (.wire 3121 46, .wire 3139 50),
     (.wire 3121 47, .wire 3139 51),
     (.virt 10388, .wire 3139 54),
     (.virt 10389, .wire 3139 55),
-    (.wire 3139 52, .wire 3139 56),
+    (.wire 3139 52, .wire 3139 56)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87904..87936`. -/
+noncomputable def privateBatchWrapper4.copies2747 : List (Target × Target) := [
     (.wire 3139 53, .wire 3139 57),
     (.virt 10386, .wire 3108 40),
     (.virt 10387, .wire 3108 41),
@@ -8017,15 +7977,15 @@ noncomputable def privateBatchWrapper4.copies2748 : List (Target × Target) := [
     (.wire 3140 23, .wire 3140 25),
     (.wire 3124 14, .wire 3140 26),
     (.wire 3124 15, .wire 3140 27),
-    (.wire 3140 28, .wire 3140 30)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `87968..88000`. -/
-noncomputable def privateBatchWrapper4.copies2749 : List (Target × Target) := [
+    (.wire 3140 28, .wire 3140 30),
     (.wire 3140 29, .wire 3140 31),
     (.wire 3124 38, .wire 3140 32),
     (.wire 3124 39, .wire 3140 33),
-    (.wire 3140 34, .wire 3140 36),
+    (.wire 3140 34, .wire 3140 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87936..87968`. -/
+noncomputable def privateBatchWrapper4.copies2748 : List (Target × Target) := [
     (.wire 3140 35, .wire 3140 37),
     (.wire 3125 6, .wire 3140 38),
     (.wire 3125 7, .wire 3140 39),
@@ -8053,15 +8013,15 @@ noncomputable def privateBatchWrapper4.copies2749 : List (Target × Target) := [
     (.wire 3141 11, .wire 3141 13),
     (.wire 3124 46, .wire 3141 14),
     (.wire 3124 47, .wire 3141 15),
-    (.wire 3141 16, .wire 3141 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88000..88032`. -/
-noncomputable def privateBatchWrapper4.copies2750 : List (Target × Target) := [
+    (.wire 3141 16, .wire 3141 18),
     (.wire 3141 17, .wire 3141 19),
     (.wire 3125 14, .wire 3141 20),
     (.wire 3125 15, .wire 3141 21),
-    (.virt 10390, .wire 3141 24),
+    (.virt 10390, .wire 3141 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `87968..88000`. -/
+noncomputable def privateBatchWrapper4.copies2749 : List (Target × Target) := [
     (.virt 10391, .wire 3141 25),
     (.wire 3141 22, .wire 3141 26),
     (.wire 3141 23, .wire 3141 27),
@@ -8089,15 +8049,15 @@ noncomputable def privateBatchWrapper4.copies2750 : List (Target × Target) := [
     (.wire 3127 15, .wire 3141 51),
     (.wire 3141 52, .wire 3141 54),
     (.wire 3141 53, .wire 3141 55),
-    (.wire 3127 38, .wire 3141 56)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88032..88064`. -/
-noncomputable def privateBatchWrapper4.copies2751 : List (Target × Target) := [
+    (.wire 3127 38, .wire 3141 56),
     (.wire 3127 39, .wire 3141 57),
     (.wire 3141 58, .wire 3142 0),
     (.wire 3141 59, .wire 3142 1),
-    (.wire 3128 6, .wire 3142 2),
+    (.wire 3128 6, .wire 3142 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88000..88032`. -/
+noncomputable def privateBatchWrapper4.copies2750 : List (Target × Target) := [
     (.wire 3128 7, .wire 3142 3),
     (.wire 3142 4, .wire 3142 6),
     (.wire 3142 5, .wire 3142 7),
@@ -8125,15 +8085,15 @@ noncomputable def privateBatchWrapper4.copies2751 : List (Target × Target) := [
     (.wire 3127 47, .wire 3142 39),
     (.wire 3142 40, .wire 3142 42),
     (.wire 3142 41, .wire 3142 43),
-    (.wire 3128 14, .wire 3142 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88064..88096`. -/
-noncomputable def privateBatchWrapper4.copies2752 : List (Target × Target) := [
+    (.wire 3128 14, .wire 3142 44),
     (.wire 3128 15, .wire 3142 45),
     (.wire 3142 46, .wire 3142 48),
     (.wire 3142 47, .wire 3142 49),
-    (.wire 3128 38, .wire 3142 50),
+    (.wire 3128 38, .wire 3142 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88032..88064`. -/
+noncomputable def privateBatchWrapper4.copies2751 : List (Target × Target) := [
     (.wire 3128 39, .wire 3142 51),
     (.virt 10392, .wire 3142 54),
     (.virt 10393, .wire 3142 55),
@@ -8161,15 +8121,15 @@ noncomputable def privateBatchWrapper4.copies2752 : List (Target × Target) := [
     (.wire 3144 17, .wire 3144 19),
     (.wire 3130 38, .wire 3144 20),
     (.wire 3130 39, .wire 3144 21),
-    (.wire 3144 22, .wire 3144 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88096..88128`. -/
-noncomputable def privateBatchWrapper4.copies2753 : List (Target × Target) := [
+    (.wire 3144 22, .wire 3144 24),
     (.wire 3144 23, .wire 3144 25),
     (.wire 3131 6, .wire 3144 26),
     (.wire 3131 7, .wire 3144 27),
-    (.wire 3144 28, .wire 3144 30),
+    (.wire 3144 28, .wire 3144 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88064..88096`. -/
+noncomputable def privateBatchWrapper4.copies2752 : List (Target × Target) := [
     (.wire 3144 29, .wire 3144 31),
     (.wire 3131 30, .wire 3144 32),
     (.wire 3131 31, .wire 3144 33),
@@ -8197,15 +8157,15 @@ noncomputable def privateBatchWrapper4.copies2753 : List (Target × Target) := [
     (.wire 3145 5, .wire 3145 7),
     (.wire 3131 14, .wire 3145 8),
     (.wire 3131 15, .wire 3145 9),
-    (.wire 3145 10, .wire 3145 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88128..88160`. -/
-noncomputable def privateBatchWrapper4.copies2754 : List (Target × Target) := [
+    (.wire 3145 10, .wire 3145 12),
     (.wire 3145 11, .wire 3145 13),
     (.wire 3131 38, .wire 3145 14),
     (.wire 3131 39, .wire 3145 15),
-    (.wire 3145 16, .wire 3145 18),
+    (.wire 3145 16, .wire 3145 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88096..88128`. -/
+noncomputable def privateBatchWrapper4.copies2753 : List (Target × Target) := [
     (.wire 3145 17, .wire 3145 19),
     (.wire 3132 6, .wire 3145 20),
     (.wire 3132 7, .wire 3145 21),
@@ -8233,15 +8193,15 @@ noncomputable def privateBatchWrapper4.copies2754 : List (Target × Target) := [
     (.wire 3133 39, .wire 3145 45),
     (.wire 3132 30, .wire 3145 48),
     (.wire 3132 31, .wire 3145 49),
-    (.wire 3132 54, .wire 3145 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88160..88192`. -/
-noncomputable def privateBatchWrapper4.copies2755 : List (Target × Target) := [
+    (.wire 3132 54, .wire 3145 50),
     (.wire 3132 55, .wire 3145 51),
     (.wire 3145 52, .wire 3145 54),
     (.wire 3145 53, .wire 3145 55),
-    (.wire 3133 22, .wire 3145 56),
+    (.wire 3133 22, .wire 3145 56)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88128..88160`. -/
+noncomputable def privateBatchWrapper4.copies2754 : List (Target × Target) := [
     (.wire 3133 23, .wire 3145 57),
     (.wire 3145 58, .wire 3146 0),
     (.wire 3145 59, .wire 3146 1),
@@ -8269,15 +8229,15 @@ noncomputable def privateBatchWrapper4.copies2755 : List (Target × Target) := [
     (.virt 10087, .wire 3133 51),
     (.wire 2541 14, .wire 3133 52),
     (.virt 11, .wire 3133 53),
-    (.wire 2541 17, .wire 3147 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88192..88224`. -/
-noncomputable def privateBatchWrapper4.copies2756 : List (Target × Target) := [
+    (.wire 2541 17, .wire 3147 0),
     (.virt 11, .wire 3147 1),
     (.wire 2557 19, .wire 3147 2),
     (.wire 2557 18, .wire 3147 3),
-    (.wire 3133 54, .wire 3147 4),
+    (.wire 3133 54, .wire 3147 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88160..88192`. -/
+noncomputable def privateBatchWrapper4.copies2755 : List (Target × Target) := [
     (.wire 3133 55, .wire 3147 5),
     (.wire 2541 17, .wire 3147 8),
     (.virt 11, .wire 3147 9),
@@ -8305,15 +8265,15 @@ noncomputable def privateBatchWrapper4.copies2756 : List (Target × Target) := [
     (.wire 3147 23, .wire 3147 37),
     (.virt 13, .wire 3147 40),
     (.virt 11, .wire 3147 41),
-    (.virt 10090, .wire 3147 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88224..88256`. -/
-noncomputable def privateBatchWrapper4.copies2757 : List (Target × Target) := [
+    (.virt 10090, .wire 3147 42),
     (.virt 10091, .wire 3147 43),
     (.wire 2541 14, .wire 3147 44),
     (.virt 11, .wire 3147 45),
-    (.wire 2541 17, .wire 3147 48),
+    (.wire 2541 17, .wire 3147 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88192..88224`. -/
+noncomputable def privateBatchWrapper4.copies2756 : List (Target × Target) := [
     (.virt 11, .wire 3147 49),
     (.wire 3064 4, .wire 3147 50),
     (.wire 3064 5, .wire 3147 51),
@@ -8341,15 +8301,15 @@ noncomputable def privateBatchWrapper4.copies2757 : List (Target × Target) := [
     (.virt 11, .wire 3148 25),
     (.virt 9972, .wire 3148 26),
     (.virt 9973, .wire 3148 27),
-    (.wire 3148 14, .wire 3148 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88256..88288`. -/
-noncomputable def privateBatchWrapper4.copies2758 : List (Target × Target) := [
+    (.wire 3148 14, .wire 3148 28),
     (.wire 3148 15, .wire 3148 29),
     (.virt 13, .wire 3148 32),
     (.virt 11, .wire 3148 33),
-    (.virt 10094, .wire 3148 34),
+    (.virt 10094, .wire 3148 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88224..88256`. -/
+noncomputable def privateBatchWrapper4.copies2757 : List (Target × Target) := [
     (.virt 10095, .wire 3148 35),
     (.wire 2541 14, .wire 3148 36),
     (.virt 11, .wire 3148 37),
@@ -8377,15 +8337,15 @@ noncomputable def privateBatchWrapper4.copies2758 : List (Target × Target) := [
     (.wire 3064 23, .wire 3149 11),
     (.wire 3149 6, .wire 3149 12),
     (.wire 3149 7, .wire 3149 13),
-    (.wire 2541 17, .wire 3149 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88288..88320`. -/
-noncomputable def privateBatchWrapper4.copies2759 : List (Target × Target) := [
+    (.wire 2541 17, .wire 3149 16),
     (.virt 11, .wire 3149 17),
     (.virt 9976, .wire 3149 18),
     (.virt 9977, .wire 3149 19),
-    (.wire 3149 6, .wire 3149 20),
+    (.wire 3149 6, .wire 3149 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88256..88288`. -/
+noncomputable def privateBatchWrapper4.copies2758 : List (Target × Target) := [
     (.wire 3149 7, .wire 3149 21),
     (.virt 13, .wire 3149 24),
     (.virt 11, .wire 3149 25),
@@ -8413,15 +8373,15 @@ noncomputable def privateBatchWrapper4.copies2759 : List (Target × Target) := [
     (.virt 11, .wire 3149 53),
     (.wire 2541 17, .wire 3150 0),
     (.virt 11, .wire 3150 1),
-    (.wire 3064 34, .wire 3150 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88320..88352`. -/
-noncomputable def privateBatchWrapper4.copies2760 : List (Target × Target) := [
+    (.wire 3064 34, .wire 3150 2),
     (.wire 3064 35, .wire 3150 3),
     (.wire 3149 54, .wire 3150 4),
     (.wire 3149 55, .wire 3150 5),
-    (.wire 2541 17, .wire 3150 8),
+    (.wire 2541 17, .wire 3150 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88288..88320`. -/
+noncomputable def privateBatchWrapper4.copies2759 : List (Target × Target) := [
     (.virt 11, .wire 3150 9),
     (.virt 9980, .wire 3150 10),
     (.virt 9981, .wire 3150 11),
@@ -8449,15 +8409,15 @@ noncomputable def privateBatchWrapper4.copies2760 : List (Target × Target) := [
     (.virt 11, .wire 3150 41),
     (.virt 10104, .wire 3150 42),
     (.virt 10105, .wire 3150 43),
-    (.wire 2541 14, .wire 3150 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88352..88384`. -/
-noncomputable def privateBatchWrapper4.copies2761 : List (Target × Target) := [
+    (.wire 2541 14, .wire 3150 44),
     (.virt 11, .wire 3150 45),
     (.wire 2541 17, .wire 3150 48),
     (.virt 11, .wire 3150 49),
-    (.wire 3064 46, .wire 3150 50),
+    (.wire 3064 46, .wire 3150 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88320..88352`. -/
+noncomputable def privateBatchWrapper4.copies2760 : List (Target × Target) := [
     (.wire 3064 47, .wire 3150 51),
     (.wire 3150 46, .wire 3150 52),
     (.wire 3150 47, .wire 3150 53),
@@ -8485,15 +8445,15 @@ noncomputable def privateBatchWrapper4.copies2761 : List (Target × Target) := [
     (.virt 9987, .wire 3151 27),
     (.wire 3151 14, .wire 3151 28),
     (.wire 3151 15, .wire 3151 29),
-    (.virt 13, .wire 3151 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88384..88416`. -/
-noncomputable def privateBatchWrapper4.copies2762 : List (Target × Target) := [
+    (.virt 13, .wire 3151 32),
     (.virt 11, .wire 3151 33),
     (.virt 10108, .wire 3151 34),
     (.virt 10109, .wire 3151 35),
-    (.wire 2541 14, .wire 3151 36),
+    (.wire 2541 14, .wire 3151 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88352..88384`. -/
+noncomputable def privateBatchWrapper4.copies2761 : List (Target × Target) := [
     (.virt 11, .wire 3151 37),
     (.wire 2541 17, .wire 3151 40),
     (.virt 11, .wire 3151 41),
@@ -8521,15 +8481,15 @@ noncomputable def privateBatchWrapper4.copies2762 : List (Target × Target) := [
     (.wire 3152 7, .wire 3152 13),
     (.wire 2541 17, .wire 3152 16),
     (.virt 11, .wire 3152 17),
-    (.virt 9990, .wire 3152 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88416..88448`. -/
-noncomputable def privateBatchWrapper4.copies2763 : List (Target × Target) := [
+    (.virt 9990, .wire 3152 18),
     (.virt 9991, .wire 3152 19),
     (.wire 3152 6, .wire 3152 20),
     (.wire 3152 7, .wire 3152 21),
-    (.virt 13, .wire 3152 24),
+    (.virt 13, .wire 3152 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88384..88416`. -/
+noncomputable def privateBatchWrapper4.copies2762 : List (Target × Target) := [
     (.virt 11, .wire 3152 25),
     (.virt 10112, .wire 3152 26),
     (.virt 10113, .wire 3152 27),
@@ -8557,15 +8517,15 @@ noncomputable def privateBatchWrapper4.copies2763 : List (Target × Target) := [
     (.virt 11, .wire 3153 1),
     (.wire 3065 16, .wire 3153 2),
     (.wire 3065 17, .wire 3153 3),
-    (.wire 3152 54, .wire 3153 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88448..88480`. -/
-noncomputable def privateBatchWrapper4.copies2764 : List (Target × Target) := [
+    (.wire 3152 54, .wire 3153 4),
     (.wire 3152 55, .wire 3153 5),
     (.wire 2541 17, .wire 3153 8),
     (.virt 11, .wire 3153 9),
-    (.virt 9994, .wire 3153 10),
+    (.virt 9994, .wire 3153 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88416..88448`. -/
+noncomputable def privateBatchWrapper4.copies2763 : List (Target × Target) := [
     (.virt 9995, .wire 3153 11),
     (.wire 3152 54, .wire 3153 12),
     (.wire 3152 55, .wire 3153 13),
@@ -8593,15 +8553,15 @@ noncomputable def privateBatchWrapper4.copies2764 : List (Target × Target) := [
     (.virt 10119, .wire 3153 43),
     (.wire 2541 14, .wire 3153 44),
     (.virt 11, .wire 3153 45),
-    (.wire 2541 17, .wire 3153 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88480..88512`. -/
-noncomputable def privateBatchWrapper4.copies2765 : List (Target × Target) := [
+    (.wire 2541 17, .wire 3153 48),
     (.virt 11, .wire 3153 49),
     (.wire 3065 28, .wire 3153 50),
     (.wire 3065 29, .wire 3153 51),
-    (.wire 3153 46, .wire 3153 52),
+    (.wire 3153 46, .wire 3153 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88448..88480`. -/
+noncomputable def privateBatchWrapper4.copies2764 : List (Target × Target) := [
     (.wire 3153 47, .wire 3153 53),
     (.wire 2541 17, .wire 3154 0),
     (.virt 11, .wire 3154 1),
@@ -8629,15 +8589,15 @@ noncomputable def privateBatchWrapper4.copies2765 : List (Target × Target) := [
     (.wire 3154 15, .wire 3154 29),
     (.virt 13, .wire 3154 32),
     (.virt 11, .wire 3154 33),
-    (.virt 10122, .wire 3154 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88512..88544`. -/
-noncomputable def privateBatchWrapper4.copies2766 : List (Target × Target) := [
+    (.virt 10122, .wire 3154 34),
     (.virt 10123, .wire 3154 35),
     (.wire 2541 14, .wire 3154 36),
     (.virt 11, .wire 3154 37),
-    (.wire 2541 17, .wire 3154 40),
+    (.wire 2541 17, .wire 3154 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88480..88512`. -/
+noncomputable def privateBatchWrapper4.copies2765 : List (Target × Target) := [
     (.virt 11, .wire 3154 41),
     (.wire 3065 40, .wire 3154 42),
     (.wire 3065 41, .wire 3154 43),
@@ -8665,15 +8625,15 @@ noncomputable def privateBatchWrapper4.copies2766 : List (Target × Target) := [
     (.virt 11, .wire 3155 17),
     (.virt 10004, .wire 3155 18),
     (.virt 10005, .wire 3155 19),
-    (.wire 3155 6, .wire 3155 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88544..88576`. -/
-noncomputable def privateBatchWrapper4.copies2767 : List (Target × Target) := [
+    (.wire 3155 6, .wire 3155 20),
     (.wire 3155 7, .wire 3155 21),
     (.virt 13, .wire 3155 24),
     (.virt 11, .wire 3155 25),
-    (.virt 10126, .wire 3155 26),
+    (.virt 10126, .wire 3155 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88512..88544`. -/
+noncomputable def privateBatchWrapper4.copies2766 : List (Target × Target) := [
     (.virt 10127, .wire 3155 27),
     (.wire 2541 14, .wire 3155 28),
     (.virt 11, .wire 3155 29),
@@ -8701,15 +8661,15 @@ noncomputable def privateBatchWrapper4.copies2767 : List (Target × Target) := [
     (.wire 3065 59, .wire 3156 3),
     (.wire 3155 54, .wire 3156 4),
     (.wire 3155 55, .wire 3156 5),
-    (.wire 2541 17, .wire 3156 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88576..88608`. -/
-noncomputable def privateBatchWrapper4.copies2768 : List (Target × Target) := [
+    (.wire 2541 17, .wire 3156 8),
     (.virt 11, .wire 3156 9),
     (.virt 10008, .wire 3156 10),
     (.virt 10009, .wire 3156 11),
-    (.wire 3155 54, .wire 3156 12),
+    (.wire 3155 54, .wire 3156 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88544..88576`. -/
+noncomputable def privateBatchWrapper4.copies2767 : List (Target × Target) := [
     (.wire 3155 55, .wire 3156 13),
     (.virt 13, .wire 3156 16),
     (.virt 11, .wire 3156 17),
@@ -8737,15 +8697,15 @@ noncomputable def privateBatchWrapper4.copies2768 : List (Target × Target) := [
     (.virt 11, .wire 3156 45),
     (.wire 2541 17, .wire 3156 48),
     (.virt 11, .wire 3156 49),
-    (.wire 3066 10, .wire 3156 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88608..88640`. -/
-noncomputable def privateBatchWrapper4.copies2769 : List (Target × Target) := [
+    (.wire 3066 10, .wire 3156 50),
     (.wire 3066 11, .wire 3156 51),
     (.wire 3156 46, .wire 3156 52),
     (.wire 3156 47, .wire 3156 53),
-    (.wire 2541 17, .wire 3157 0),
+    (.wire 2541 17, .wire 3157 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88576..88608`. -/
+noncomputable def privateBatchWrapper4.copies2768 : List (Target × Target) := [
     (.virt 11, .wire 3157 1),
     (.virt 10012, .wire 3157 2),
     (.virt 10013, .wire 3157 3),
@@ -8773,15 +8733,15 @@ noncomputable def privateBatchWrapper4.copies2769 : List (Target × Target) := [
     (.virt 11, .wire 3157 33),
     (.virt 10136, .wire 3157 34),
     (.virt 10137, .wire 3157 35),
-    (.wire 2541 14, .wire 3157 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88640..88672`. -/
-noncomputable def privateBatchWrapper4.copies2770 : List (Target × Target) := [
+    (.wire 2541 14, .wire 3157 36),
     (.virt 11, .wire 3157 37),
     (.wire 2541 17, .wire 3157 40),
     (.virt 11, .wire 3157 41),
-    (.wire 3066 22, .wire 3157 42),
+    (.wire 3066 22, .wire 3157 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88608..88640`. -/
+noncomputable def privateBatchWrapper4.copies2769 : List (Target × Target) := [
     (.wire 3066 23, .wire 3157 43),
     (.wire 3157 38, .wire 3157 44),
     (.wire 3157 39, .wire 3157 45),
@@ -8809,15 +8769,15 @@ noncomputable def privateBatchWrapper4.copies2770 : List (Target × Target) := [
     (.virt 10019, .wire 3158 19),
     (.wire 3158 6, .wire 3158 20),
     (.wire 3158 7, .wire 3158 21),
-    (.virt 13, .wire 3158 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88672..88704`. -/
-noncomputable def privateBatchWrapper4.copies2771 : List (Target × Target) := [
+    (.virt 13, .wire 3158 24),
     (.virt 11, .wire 3158 25),
     (.virt 10140, .wire 3158 26),
     (.virt 10141, .wire 3158 27),
-    (.wire 2541 14, .wire 3158 28),
+    (.wire 2541 14, .wire 3158 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88640..88672`. -/
+noncomputable def privateBatchWrapper4.copies2770 : List (Target × Target) := [
     (.virt 11, .wire 3158 29),
     (.wire 2541 17, .wire 3158 32),
     (.virt 11, .wire 3158 33),
@@ -8845,15 +8805,15 @@ noncomputable def privateBatchWrapper4.copies2771 : List (Target × Target) := [
     (.wire 3158 55, .wire 3159 5),
     (.wire 2541 17, .wire 3159 8),
     (.virt 11, .wire 3159 9),
-    (.virt 10022, .wire 3159 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88704..88736`. -/
-noncomputable def privateBatchWrapper4.copies2772 : List (Target × Target) := [
+    (.virt 10022, .wire 3159 10),
     (.virt 10023, .wire 3159 11),
     (.wire 3158 54, .wire 3159 12),
     (.wire 3158 55, .wire 3159 13),
-    (.virt 13, .wire 3159 16),
+    (.virt 13, .wire 3159 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88672..88704`. -/
+noncomputable def privateBatchWrapper4.copies2771 : List (Target × Target) := [
     (.virt 11, .wire 3159 17),
     (.virt 10144, .wire 3159 18),
     (.virt 10145, .wire 3159 19),
@@ -8881,15 +8841,15 @@ noncomputable def privateBatchWrapper4.copies2772 : List (Target × Target) := [
     (.virt 11, .wire 3159 49),
     (.wire 3066 52, .wire 3159 50),
     (.wire 3066 53, .wire 3159 51),
-    (.wire 3159 46, .wire 3159 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88736..88768`. -/
-noncomputable def privateBatchWrapper4.copies2773 : List (Target × Target) := [
+    (.wire 3159 46, .wire 3159 52),
     (.wire 3159 47, .wire 3159 53),
     (.wire 2541 17, .wire 3160 0),
     (.virt 11, .wire 3160 1),
-    (.virt 10026, .wire 3160 2),
+    (.virt 10026, .wire 3160 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88704..88736`. -/
+noncomputable def privateBatchWrapper4.copies2772 : List (Target × Target) := [
     (.virt 10027, .wire 3160 3),
     (.wire 3159 46, .wire 3160 4),
     (.wire 3159 47, .wire 3160 5),
@@ -8917,15 +8877,15 @@ noncomputable def privateBatchWrapper4.copies2773 : List (Target × Target) := [
     (.virt 10151, .wire 3160 35),
     (.wire 2541 14, .wire 3160 36),
     (.virt 11, .wire 3160 37),
-    (.wire 2541 17, .wire 3160 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88768..88800`. -/
-noncomputable def privateBatchWrapper4.copies2774 : List (Target × Target) := [
+    (.wire 2541 17, .wire 3160 40),
     (.virt 11, .wire 3160 41),
     (.wire 3067 4, .wire 3160 42),
     (.wire 3067 5, .wire 3160 43),
-    (.wire 3160 38, .wire 3160 44),
+    (.wire 3160 38, .wire 3160 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88736..88768`. -/
+noncomputable def privateBatchWrapper4.copies2773 : List (Target × Target) := [
     (.wire 3160 39, .wire 3160 45),
     (.wire 2541 17, .wire 3160 48),
     (.virt 11, .wire 3160 49),
@@ -8953,15 +8913,15 @@ noncomputable def privateBatchWrapper4.copies2774 : List (Target × Target) := [
     (.wire 3161 7, .wire 3161 21),
     (.virt 13, .wire 3161 24),
     (.virt 11, .wire 3161 25),
-    (.virt 10154, .wire 3161 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88800..88832`. -/
-noncomputable def privateBatchWrapper4.copies2775 : List (Target × Target) := [
+    (.virt 10154, .wire 3161 26),
     (.virt 10155, .wire 3161 27),
     (.wire 2541 14, .wire 3161 28),
     (.virt 11, .wire 3161 29),
-    (.wire 2541 17, .wire 3161 32),
+    (.wire 2541 17, .wire 3161 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88768..88800`. -/
+noncomputable def privateBatchWrapper4.copies2774 : List (Target × Target) := [
     (.virt 11, .wire 3161 33),
     (.wire 3067 16, .wire 3161 34),
     (.wire 3067 17, .wire 3161 35),
@@ -8989,15 +8949,15 @@ noncomputable def privateBatchWrapper4.copies2775 : List (Target × Target) := [
     (.virt 11, .wire 3162 9),
     (.virt 10036, .wire 3162 10),
     (.virt 10037, .wire 3162 11),
-    (.wire 3161 54, .wire 3162 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88832..88864`. -/
-noncomputable def privateBatchWrapper4.copies2776 : List (Target × Target) := [
+    (.wire 3161 54, .wire 3162 12),
     (.wire 3161 55, .wire 3162 13),
     (.virt 13, .wire 3162 16),
     (.virt 11, .wire 3162 17),
-    (.virt 10158, .wire 3162 18),
+    (.virt 10158, .wire 3162 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88800..88832`. -/
+noncomputable def privateBatchWrapper4.copies2775 : List (Target × Target) := [
     (.virt 10159, .wire 3162 19),
     (.wire 2541 14, .wire 3162 20),
     (.virt 11, .wire 3162 21),
@@ -9025,15 +8985,15 @@ noncomputable def privateBatchWrapper4.copies2776 : List (Target × Target) := [
     (.wire 3067 35, .wire 3162 51),
     (.wire 3162 46, .wire 3162 52),
     (.wire 3162 47, .wire 3162 53),
-    (.wire 2541 17, .wire 3163 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88864..88896`. -/
-noncomputable def privateBatchWrapper4.copies2777 : List (Target × Target) := [
+    (.wire 2541 17, .wire 3163 0),
     (.virt 11, .wire 3163 1),
     (.virt 10040, .wire 3163 2),
     (.virt 10041, .wire 3163 3),
-    (.wire 3162 46, .wire 3163 4),
+    (.wire 3162 46, .wire 3163 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88832..88864`. -/
+noncomputable def privateBatchWrapper4.copies2776 : List (Target × Target) := [
     (.wire 3162 47, .wire 3163 5),
     (.virt 13, .wire 3163 8),
     (.virt 11, .wire 3163 9),
@@ -9061,15 +9021,15 @@ noncomputable def privateBatchWrapper4.copies2777 : List (Target × Target) := [
     (.virt 11, .wire 3163 37),
     (.wire 2541 17, .wire 3163 40),
     (.virt 11, .wire 3163 41),
-    (.wire 3067 46, .wire 3163 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88896..88928`. -/
-noncomputable def privateBatchWrapper4.copies2778 : List (Target × Target) := [
+    (.wire 3067 46, .wire 3163 42),
     (.wire 3067 47, .wire 3163 43),
     (.wire 3163 38, .wire 3163 44),
     (.wire 3163 39, .wire 3163 45),
-    (.wire 2541 17, .wire 3163 48),
+    (.wire 2541 17, .wire 3163 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88864..88896`. -/
+noncomputable def privateBatchWrapper4.copies2777 : List (Target × Target) := [
     (.virt 11, .wire 3163 49),
     (.virt 10044, .wire 3163 50),
     (.virt 10045, .wire 3163 51),
@@ -9097,15 +9057,15 @@ noncomputable def privateBatchWrapper4.copies2778 : List (Target × Target) := [
     (.virt 11, .wire 3164 25),
     (.virt 10168, .wire 3164 26),
     (.virt 10169, .wire 3164 27),
-    (.wire 2541 14, .wire 3164 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88928..88960`. -/
-noncomputable def privateBatchWrapper4.copies2779 : List (Target × Target) := [
+    (.wire 2541 14, .wire 3164 28),
     (.virt 11, .wire 3164 29),
     (.wire 2541 17, .wire 3164 32),
     (.virt 11, .wire 3164 33),
-    (.wire 3067 58, .wire 3164 34),
+    (.wire 3067 58, .wire 3164 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88896..88928`. -/
+noncomputable def privateBatchWrapper4.copies2778 : List (Target × Target) := [
     (.wire 3067 59, .wire 3164 35),
     (.wire 3164 30, .wire 3164 36),
     (.wire 3164 31, .wire 3164 37),
@@ -9133,15 +9093,15 @@ noncomputable def privateBatchWrapper4.copies2779 : List (Target × Target) := [
     (.virt 10051, .wire 3165 11),
     (.wire 3164 54, .wire 3165 12),
     (.wire 3164 55, .wire 3165 13),
-    (.virt 13, .wire 3165 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88960..88992`. -/
-noncomputable def privateBatchWrapper4.copies2780 : List (Target × Target) := [
+    (.virt 13, .wire 3165 16),
     (.virt 11, .wire 3165 17),
     (.virt 10172, .wire 3165 18),
     (.virt 10173, .wire 3165 19),
-    (.wire 2541 14, .wire 3165 20),
+    (.wire 2541 14, .wire 3165 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88928..88960`. -/
+noncomputable def privateBatchWrapper4.copies2779 : List (Target × Target) := [
     (.virt 11, .wire 3165 21),
     (.wire 2541 17, .wire 3165 24),
     (.virt 11, .wire 3165 25),
@@ -9169,15 +9129,15 @@ noncomputable def privateBatchWrapper4.copies2780 : List (Target × Target) := [
     (.wire 3165 47, .wire 3165 53),
     (.wire 2541 17, .wire 3166 0),
     (.virt 11, .wire 3166 1),
-    (.virt 10054, .wire 3166 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `88992..89024`. -/
-noncomputable def privateBatchWrapper4.copies2781 : List (Target × Target) := [
+    (.virt 10054, .wire 3166 2),
     (.virt 10055, .wire 3166 3),
     (.wire 3165 46, .wire 3166 4),
     (.wire 3165 47, .wire 3166 5),
-    (.virt 13, .wire 3166 8),
+    (.virt 13, .wire 3166 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88960..88992`. -/
+noncomputable def privateBatchWrapper4.copies2780 : List (Target × Target) := [
     (.virt 11, .wire 3166 9),
     (.virt 10176, .wire 3166 10),
     (.virt 10177, .wire 3166 11),
@@ -9205,15 +9165,15 @@ noncomputable def privateBatchWrapper4.copies2781 : List (Target × Target) := [
     (.virt 11, .wire 3166 41),
     (.wire 3068 28, .wire 3166 42),
     (.wire 3068 29, .wire 3166 43),
-    (.wire 3166 38, .wire 3166 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89024..89056`. -/
-noncomputable def privateBatchWrapper4.copies2782 : List (Target × Target) := [
+    (.wire 3166 38, .wire 3166 44),
     (.wire 3166 39, .wire 3166 45),
     (.wire 2541 17, .wire 3166 48),
     (.virt 11, .wire 3166 49),
-    (.virt 10058, .wire 3166 50),
+    (.virt 10058, .wire 3166 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `88992..89024`. -/
+noncomputable def privateBatchWrapper4.copies2781 : List (Target × Target) := [
     (.virt 10059, .wire 3166 51),
     (.wire 3166 38, .wire 3166 52),
     (.wire 3166 39, .wire 3166 53),
@@ -9241,15 +9201,15 @@ noncomputable def privateBatchWrapper4.copies2782 : List (Target × Target) := [
     (.virt 10183, .wire 3167 27),
     (.wire 2541 14, .wire 3167 28),
     (.virt 11, .wire 3167 29),
-    (.wire 2541 17, .wire 3167 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89056..89088`. -/
-noncomputable def privateBatchWrapper4.copies2783 : List (Target × Target) := [
+    (.wire 2541 17, .wire 3167 32),
     (.virt 11, .wire 3167 33),
     (.wire 3068 40, .wire 3167 34),
     (.wire 3068 41, .wire 3167 35),
-    (.wire 3167 30, .wire 3167 36),
+    (.wire 3167 30, .wire 3167 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89024..89056`. -/
+noncomputable def privateBatchWrapper4.copies2782 : List (Target × Target) := [
     (.wire 3167 31, .wire 3167 37),
     (.wire 2541 17, .wire 3167 40),
     (.virt 11, .wire 3167 41),
@@ -9277,15 +9237,15 @@ noncomputable def privateBatchWrapper4.copies2783 : List (Target × Target) := [
     (.wire 3167 55, .wire 3168 13),
     (.virt 13, .wire 3168 16),
     (.virt 11, .wire 3168 17),
-    (.virt 10186, .wire 3168 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89088..89120`. -/
-noncomputable def privateBatchWrapper4.copies2784 : List (Target × Target) := [
+    (.virt 10186, .wire 3168 18),
     (.virt 10187, .wire 3168 19),
     (.wire 2541 14, .wire 3168 20),
     (.virt 11, .wire 3168 21),
-    (.wire 2541 17, .wire 3168 24),
+    (.wire 2541 17, .wire 3168 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89056..89088`. -/
+noncomputable def privateBatchWrapper4.copies2783 : List (Target × Target) := [
     (.virt 11, .wire 3168 25),
     (.wire 3068 52, .wire 3168 26),
     (.wire 3068 53, .wire 3168 27),
@@ -9313,15 +9273,15 @@ noncomputable def privateBatchWrapper4.copies2784 : List (Target × Target) := [
     (.virt 11, .wire 3169 1),
     (.virt 10068, .wire 3169 2),
     (.virt 10069, .wire 3169 3),
-    (.wire 3168 46, .wire 3169 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89120..89152`. -/
-noncomputable def privateBatchWrapper4.copies2785 : List (Target × Target) := [
+    (.wire 3168 46, .wire 3169 4),
     (.wire 3168 47, .wire 3169 5),
     (.virt 13, .wire 3169 8),
     (.virt 11, .wire 3169 9),
-    (.virt 10190, .wire 3169 10),
+    (.virt 10190, .wire 3169 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89088..89120`. -/
+noncomputable def privateBatchWrapper4.copies2784 : List (Target × Target) := [
     (.virt 10191, .wire 3169 11),
     (.wire 2541 14, .wire 3169 12),
     (.virt 11, .wire 3169 13),
@@ -9349,15 +9309,15 @@ noncomputable def privateBatchWrapper4.copies2785 : List (Target × Target) := [
     (.wire 3069 11, .wire 3169 43),
     (.wire 3169 38, .wire 3169 44),
     (.wire 3169 39, .wire 3169 45),
-    (.wire 2541 17, .wire 3169 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89152..89184`. -/
-noncomputable def privateBatchWrapper4.copies2786 : List (Target × Target) := [
+    (.wire 2541 17, .wire 3169 48),
     (.virt 11, .wire 3169 49),
     (.virt 10072, .wire 3169 50),
     (.virt 10073, .wire 3169 51),
-    (.wire 3169 38, .wire 3169 52),
+    (.wire 3169 38, .wire 3169 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89120..89152`. -/
+noncomputable def privateBatchWrapper4.copies2785 : List (Target × Target) := [
     (.wire 3169 39, .wire 3169 53),
     (.virt 13, .wire 3170 0),
     (.virt 11, .wire 3170 1),
@@ -9385,15 +9345,15 @@ noncomputable def privateBatchWrapper4.copies2786 : List (Target × Target) := [
     (.virt 11, .wire 3170 29),
     (.wire 2541 17, .wire 3170 32),
     (.virt 11, .wire 3170 33),
-    (.wire 3069 22, .wire 3170 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89184..89216`. -/
-noncomputable def privateBatchWrapper4.copies2787 : List (Target × Target) := [
+    (.wire 3069 22, .wire 3170 34),
     (.wire 3069 23, .wire 3170 35),
     (.wire 3170 30, .wire 3170 36),
     (.wire 3170 31, .wire 3170 37),
-    (.wire 2541 17, .wire 3170 40),
+    (.wire 2541 17, .wire 3170 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89152..89184`. -/
+noncomputable def privateBatchWrapper4.copies2786 : List (Target × Target) := [
     (.virt 11, .wire 3170 41),
     (.virt 10076, .wire 3170 42),
     (.virt 10077, .wire 3170 43),
@@ -9421,15 +9381,15 @@ noncomputable def privateBatchWrapper4.copies2787 : List (Target × Target) := [
     (.virt 11, .wire 3171 17),
     (.virt 10200, .wire 3171 18),
     (.virt 10201, .wire 3171 19),
-    (.wire 2541 14, .wire 3171 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89216..89248`. -/
-noncomputable def privateBatchWrapper4.copies2788 : List (Target × Target) := [
+    (.wire 2541 14, .wire 3171 20),
     (.virt 11, .wire 3171 21),
     (.wire 2541 17, .wire 3171 24),
     (.virt 11, .wire 3171 25),
-    (.wire 3069 34, .wire 3171 26),
+    (.wire 3069 34, .wire 3171 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89184..89216`. -/
+noncomputable def privateBatchWrapper4.copies2787 : List (Target × Target) := [
     (.wire 3069 35, .wire 3171 27),
     (.wire 3171 22, .wire 3171 28),
     (.wire 3171 23, .wire 3171 29),
@@ -9457,15 +9417,15 @@ noncomputable def privateBatchWrapper4.copies2788 : List (Target × Target) := [
     (.virt 10083, .wire 3172 3),
     (.wire 3171 46, .wire 3172 4),
     (.wire 3171 47, .wire 3172 5),
-    (.virt 13, .wire 3172 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89248..89280`. -/
-noncomputable def privateBatchWrapper4.copies2789 : List (Target × Target) := [
+    (.virt 13, .wire 3172 8),
     (.virt 11, .wire 3172 9),
     (.virt 10204, .wire 3172 10),
     (.virt 10205, .wire 3172 11),
-    (.wire 2541 14, .wire 3172 12),
+    (.wire 2541 14, .wire 3172 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89216..89248`. -/
+noncomputable def privateBatchWrapper4.copies2788 : List (Target × Target) := [
     (.virt 11, .wire 3172 13),
     (.wire 2541 17, .wire 3172 16),
     (.virt 11, .wire 3172 17),
@@ -9493,15 +9453,15 @@ noncomputable def privateBatchWrapper4.copies2789 : List (Target × Target) := [
     (.wire 3148 23, .wire 3146 27),
     (.wire 3146 28, .wire 3146 30),
     (.wire 3146 29, .wire 3146 31),
-    (.wire 3148 46, .wire 3146 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89280..89312`. -/
-noncomputable def privateBatchWrapper4.copies2790 : List (Target × Target) := [
+    (.wire 3148 46, .wire 3146 32),
     (.wire 3148 47, .wire 3146 33),
     (.wire 3146 34, .wire 3146 36),
     (.wire 3146 35, .wire 3146 37),
-    (.wire 3149 14, .wire 3146 38),
+    (.wire 3149 14, .wire 3146 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89248..89280`. -/
+noncomputable def privateBatchWrapper4.copies2789 : List (Target × Target) := [
     (.wire 3149 15, .wire 3146 39),
     (.wire 3146 40, .wire 3146 42),
     (.wire 3146 41, .wire 3146 43),
@@ -9529,15 +9489,15 @@ noncomputable def privateBatchWrapper4.copies2790 : List (Target × Target) := [
     (.wire 3148 55, .wire 3173 15),
     (.wire 3173 16, .wire 3173 18),
     (.wire 3173 17, .wire 3173 19),
-    (.wire 3149 22, .wire 3173 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89312..89344`. -/
-noncomputable def privateBatchWrapper4.copies2791 : List (Target × Target) := [
+    (.wire 3149 22, .wire 3173 20),
     (.wire 3149 23, .wire 3173 21),
     (.wire 3173 22, .wire 3173 24),
     (.wire 3173 23, .wire 3173 25),
-    (.wire 3149 46, .wire 3173 26),
+    (.wire 3149 46, .wire 3173 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89280..89312`. -/
+noncomputable def privateBatchWrapper4.copies2790 : List (Target × Target) := [
     (.wire 3149 47, .wire 3173 27),
     (.wire 3173 28, .wire 3173 30),
     (.wire 3173 29, .wire 3173 31),
@@ -9565,15 +9525,15 @@ noncomputable def privateBatchWrapper4.copies2791 : List (Target × Target) := [
     (.wire 3173 53, .wire 3173 55),
     (.wire 3151 46, .wire 3173 56),
     (.wire 3151 47, .wire 3173 57),
-    (.wire 3173 58, .wire 3174 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89344..89376`. -/
-noncomputable def privateBatchWrapper4.copies2792 : List (Target × Target) := [
+    (.wire 3173 58, .wire 3174 0),
     (.wire 3173 59, .wire 3174 1),
     (.wire 3152 14, .wire 3174 2),
     (.wire 3152 15, .wire 3174 3),
-    (.wire 3174 4, .wire 3174 6),
+    (.wire 3174 4, .wire 3174 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89312..89344`. -/
+noncomputable def privateBatchWrapper4.copies2791 : List (Target × Target) := [
     (.wire 3174 5, .wire 3174 7),
     (.wire 3152 38, .wire 3174 8),
     (.wire 3152 39, .wire 3174 9),
@@ -9601,15 +9561,15 @@ noncomputable def privateBatchWrapper4.copies2792 : List (Target × Target) := [
     (.wire 3174 41, .wire 3174 43),
     (.wire 3152 22, .wire 3174 44),
     (.wire 3152 23, .wire 3174 45),
-    (.wire 3174 46, .wire 3174 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89376..89408`. -/
-noncomputable def privateBatchWrapper4.copies2793 : List (Target × Target) := [
+    (.wire 3174 46, .wire 3174 48),
     (.wire 3174 47, .wire 3174 49),
     (.wire 3152 46, .wire 3174 50),
     (.wire 3152 47, .wire 3174 51),
-    (.wire 3174 52, .wire 3174 54),
+    (.wire 3174 52, .wire 3174 54)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89344..89376`. -/
+noncomputable def privateBatchWrapper4.copies2792 : List (Target × Target) := [
     (.wire 3174 53, .wire 3174 55),
     (.wire 3153 14, .wire 3174 56),
     (.wire 3153 15, .wire 3174 57),
@@ -9637,15 +9597,15 @@ noncomputable def privateBatchWrapper4.copies2793 : List (Target × Target) := [
     (.wire 3154 47, .wire 3175 21),
     (.wire 3175 22, .wire 3175 24),
     (.wire 3175 23, .wire 3175 25),
-    (.wire 3155 14, .wire 3175 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89408..89440`. -/
-noncomputable def privateBatchWrapper4.copies2794 : List (Target × Target) := [
+    (.wire 3155 14, .wire 3175 26),
     (.wire 3155 15, .wire 3175 27),
     (.wire 3175 28, .wire 3175 30),
     (.wire 3175 29, .wire 3175 31),
-    (.wire 3155 38, .wire 3175 32),
+    (.wire 3155 38, .wire 3175 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89376..89408`. -/
+noncomputable def privateBatchWrapper4.copies2793 : List (Target × Target) := [
     (.wire 3155 39, .wire 3175 33),
     (.wire 3175 34, .wire 3175 36),
     (.wire 3175 35, .wire 3175 37),
@@ -9673,15 +9633,15 @@ noncomputable def privateBatchWrapper4.copies2794 : List (Target × Target) := [
     (.wire 3155 23, .wire 3176 9),
     (.wire 3176 10, .wire 3176 12),
     (.wire 3176 11, .wire 3176 13),
-    (.wire 3155 46, .wire 3176 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89440..89472`. -/
-noncomputable def privateBatchWrapper4.copies2795 : List (Target × Target) := [
+    (.wire 3155 46, .wire 3176 14),
     (.wire 3155 47, .wire 3176 15),
     (.wire 3176 16, .wire 3176 18),
     (.wire 3176 17, .wire 3176 19),
-    (.wire 3156 14, .wire 3176 20),
+    (.wire 3156 14, .wire 3176 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89408..89440`. -/
+noncomputable def privateBatchWrapper4.copies2794 : List (Target × Target) := [
     (.wire 3156 15, .wire 3176 21),
     (.wire 3176 22, .wire 3176 24),
     (.wire 3176 23, .wire 3176 25),
@@ -9709,15 +9669,15 @@ noncomputable def privateBatchWrapper4.copies2795 : List (Target × Target) := [
     (.wire 3176 47, .wire 3176 49),
     (.wire 3158 14, .wire 3176 50),
     (.wire 3158 15, .wire 3176 51),
-    (.wire 3176 52, .wire 3176 54)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89472..89504`. -/
-noncomputable def privateBatchWrapper4.copies2796 : List (Target × Target) := [
+    (.wire 3176 52, .wire 3176 54),
     (.wire 3176 53, .wire 3176 55),
     (.wire 3158 38, .wire 3176 56),
     (.wire 3158 39, .wire 3176 57),
-    (.wire 3176 58, .wire 3177 0),
+    (.wire 3176 58, .wire 3177 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89440..89472`. -/
+noncomputable def privateBatchWrapper4.copies2795 : List (Target × Target) := [
     (.wire 3176 59, .wire 3177 1),
     (.wire 3159 6, .wire 3177 2),
     (.wire 3159 7, .wire 3177 3),
@@ -9745,15 +9705,15 @@ noncomputable def privateBatchWrapper4.copies2796 : List (Target × Target) := [
     (.wire 3177 35, .wire 3177 37),
     (.wire 3158 46, .wire 3177 38),
     (.wire 3158 47, .wire 3177 39),
-    (.wire 3177 40, .wire 3177 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89504..89536`. -/
-noncomputable def privateBatchWrapper4.copies2797 : List (Target × Target) := [
+    (.wire 3177 40, .wire 3177 42),
     (.wire 3177 41, .wire 3177 43),
     (.wire 3159 14, .wire 3177 44),
     (.wire 3159 15, .wire 3177 45),
-    (.wire 3177 46, .wire 3177 48),
+    (.wire 3177 46, .wire 3177 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89472..89504`. -/
+noncomputable def privateBatchWrapper4.copies2796 : List (Target × Target) := [
     (.wire 3177 47, .wire 3177 49),
     (.wire 3159 38, .wire 3177 50),
     (.wire 3159 39, .wire 3177 51),
@@ -9781,15 +9741,15 @@ noncomputable def privateBatchWrapper4.copies2797 : List (Target × Target) := [
     (.wire 3161 15, .wire 3178 15),
     (.wire 3178 16, .wire 3178 18),
     (.wire 3178 17, .wire 3178 19),
-    (.wire 3161 38, .wire 3178 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89536..89568`. -/
-noncomputable def privateBatchWrapper4.copies2798 : List (Target × Target) := [
+    (.wire 3161 38, .wire 3178 20),
     (.wire 3161 39, .wire 3178 21),
     (.wire 3178 22, .wire 3178 24),
     (.wire 3178 23, .wire 3178 25),
-    (.wire 3162 6, .wire 3178 26),
+    (.wire 3162 6, .wire 3178 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89504..89536`. -/
+noncomputable def privateBatchWrapper4.copies2797 : List (Target × Target) := [
     (.wire 3162 7, .wire 3178 27),
     (.wire 3178 28, .wire 3178 30),
     (.wire 3178 29, .wire 3178 31),
@@ -9817,15 +9777,15 @@ noncomputable def privateBatchWrapper4.copies2798 : List (Target × Target) := [
     (.wire 3161 47, .wire 3180 3),
     (.wire 3180 4, .wire 3180 6),
     (.wire 3180 5, .wire 3180 7),
-    (.wire 3162 14, .wire 3180 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89568..89600`. -/
-noncomputable def privateBatchWrapper4.copies2799 : List (Target × Target) := [
+    (.wire 3162 14, .wire 3180 8),
     (.wire 3162 15, .wire 3180 9),
     (.wire 3180 10, .wire 3180 12),
     (.wire 3180 11, .wire 3180 13),
-    (.wire 3162 38, .wire 3180 14),
+    (.wire 3162 38, .wire 3180 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89536..89568`. -/
+noncomputable def privateBatchWrapper4.copies2798 : List (Target × Target) := [
     (.wire 3162 39, .wire 3180 15),
     (.wire 3180 16, .wire 3180 18),
     (.wire 3180 17, .wire 3180 19),
@@ -9853,15 +9813,15 @@ noncomputable def privateBatchWrapper4.copies2799 : List (Target × Target) := [
     (.wire 3164 15, .wire 3180 43),
     (.wire 3164 38, .wire 3180 44),
     (.wire 3164 39, .wire 3180 45),
-    (.wire 3180 46, .wire 3180 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89600..89632`. -/
-noncomputable def privateBatchWrapper4.copies2800 : List (Target × Target) := [
+    (.wire 3180 46, .wire 3180 48),
     (.wire 3180 47, .wire 3180 49),
     (.wire 3165 6, .wire 3180 50),
     (.wire 3165 7, .wire 3180 51),
-    (.wire 3180 52, .wire 3180 54),
+    (.wire 3180 52, .wire 3180 54)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89568..89600`. -/
+noncomputable def privateBatchWrapper4.copies2799 : List (Target × Target) := [
     (.wire 3180 53, .wire 3180 55),
     (.wire 3165 30, .wire 3180 56),
     (.wire 3165 31, .wire 3180 57),
@@ -9889,15 +9849,15 @@ noncomputable def privateBatchWrapper4.copies2800 : List (Target × Target) := [
     (.wire 3181 29, .wire 3181 31),
     (.wire 3165 14, .wire 3181 32),
     (.wire 3165 15, .wire 3181 33),
-    (.wire 3181 34, .wire 3181 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89632..89664`. -/
-noncomputable def privateBatchWrapper4.copies2801 : List (Target × Target) := [
+    (.wire 3181 34, .wire 3181 36),
     (.wire 3181 35, .wire 3181 37),
     (.wire 3165 38, .wire 3181 38),
     (.wire 3165 39, .wire 3181 39),
-    (.wire 3181 40, .wire 3181 42),
+    (.wire 3181 40, .wire 3181 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89600..89632`. -/
+noncomputable def privateBatchWrapper4.copies2800 : List (Target × Target) := [
     (.wire 3181 41, .wire 3181 43),
     (.wire 3166 6, .wire 3181 44),
     (.wire 3166 7, .wire 3181 45),
@@ -9925,15 +9885,15 @@ noncomputable def privateBatchWrapper4.copies2801 : List (Target × Target) := [
     (.wire 3182 11, .wire 3179 21),
     (.wire 3167 38, .wire 3182 12),
     (.wire 3167 39, .wire 3182 13),
-    (.wire 3168 6, .wire 3182 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89664..89696`. -/
-noncomputable def privateBatchWrapper4.copies2802 : List (Target × Target) := [
+    (.wire 3168 6, .wire 3182 14),
     (.wire 3168 7, .wire 3182 15),
     (.wire 3182 16, .wire 3182 18),
     (.wire 3182 17, .wire 3182 19),
-    (.wire 3168 30, .wire 3182 20),
+    (.wire 3168 30, .wire 3182 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89632..89664`. -/
+noncomputable def privateBatchWrapper4.copies2801 : List (Target × Target) := [
     (.wire 3168 31, .wire 3182 21),
     (.wire 3182 22, .wire 3182 24),
     (.wire 3182 23, .wire 3182 25),
@@ -9961,15 +9921,15 @@ noncomputable def privateBatchWrapper4.copies2802 : List (Target × Target) := [
     (.wire 3168 15, .wire 3182 57),
     (.wire 3182 58, .wire 3183 0),
     (.wire 3182 59, .wire 3183 1),
-    (.wire 3168 38, .wire 3183 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89696..89728`. -/
-noncomputable def privateBatchWrapper4.copies2803 : List (Target × Target) := [
+    (.wire 3168 38, .wire 3183 2),
     (.wire 3168 39, .wire 3183 3),
     (.wire 3183 4, .wire 3183 6),
     (.wire 3183 5, .wire 3183 7),
-    (.wire 3169 6, .wire 3183 8),
+    (.wire 3169 6, .wire 3183 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89664..89696`. -/
+noncomputable def privateBatchWrapper4.copies2802 : List (Target × Target) := [
     (.wire 3169 7, .wire 3183 9),
     (.wire 3183 10, .wire 3183 12),
     (.wire 3183 11, .wire 3183 13),
@@ -9997,15 +9957,15 @@ noncomputable def privateBatchWrapper4.copies2803 : List (Target × Target) := [
     (.wire 3182 53, .wire 3179 27),
     (.wire 3183 40, .wire 3179 28),
     (.wire 3183 41, .wire 3179 29),
-    (.wire 3171 6, .wire 3183 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89728..89760`. -/
-noncomputable def privateBatchWrapper4.copies2804 : List (Target × Target) := [
+    (.wire 3171 6, .wire 3183 42),
     (.wire 3171 7, .wire 3183 43),
     (.wire 3171 30, .wire 3183 44),
     (.wire 3171 31, .wire 3183 45),
-    (.wire 3183 46, .wire 3183 48),
+    (.wire 3183 46, .wire 3183 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89696..89728`. -/
+noncomputable def privateBatchWrapper4.copies2803 : List (Target × Target) := [
     (.wire 3183 47, .wire 3183 49),
     (.wire 3171 54, .wire 3183 50),
     (.wire 3171 55, .wire 3183 51),
@@ -10033,15 +9993,15 @@ noncomputable def privateBatchWrapper4.copies2804 : List (Target × Target) := [
     (.virt 10409, .wire 3179 33),
     (.wire 3183 58, .wire 3179 34),
     (.wire 3183 59, .wire 3179 35),
-    (.wire 3184 22, .wire 3179 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89760..89792`. -/
-noncomputable def privateBatchWrapper4.copies2805 : List (Target × Target) := [
+    (.wire 3184 22, .wire 3179 36),
     (.wire 3184 23, .wire 3179 37),
     (.wire 2549 19, .wire 3185 2),
     (.virt 11, .wire 3185 3),
-    (.virt 11, .wire 3185 4),
+    (.virt 11, .wire 3185 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89728..89760`. -/
+noncomputable def privateBatchWrapper4.copies2804 : List (Target × Target) := [
     (.virt 11, .wire 3185 5),
     (.virt 11, .wire 3185 6),
     (.virt 11, .wire 3185 7),
@@ -10069,15 +10029,15 @@ noncomputable def privateBatchWrapper4.copies2805 : List (Target × Target) := [
     (.virt 11, .wire 3185 29),
     (.wire 3043 40, .wire 3185 30),
     (.wire 3043 41, .wire 3185 31),
-    (.wire 3043 34, .wire 3185 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89792..89824`. -/
-noncomputable def privateBatchWrapper4.copies2806 : List (Target × Target) := [
+    (.wire 3043 34, .wire 3185 32),
     (.wire 3043 35, .wire 3185 33),
     (.wire 3043 28, .wire 3185 34),
     (.wire 3043 29, .wire 3185 35),
-    (.wire 3043 22, .wire 3185 36),
+    (.wire 3043 22, .wire 3185 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89760..89792`. -/
+noncomputable def privateBatchWrapper4.copies2805 : List (Target × Target) := [
     (.wire 3043 23, .wire 3185 37),
     (.wire 3043 16, .wire 3185 38),
     (.wire 3043 17, .wire 3185 39),
@@ -10105,15 +10065,15 @@ noncomputable def privateBatchWrapper4.copies2806 : List (Target × Target) := [
     (.virt 11, .wire 3186 3),
     (.wire 3185 0, .wire 3186 4),
     (.wire 3185 1, .wire 3186 5),
-    (.wire 3061 54, .wire 3186 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89824..89856`. -/
-noncomputable def privateBatchWrapper4.copies2807 : List (Target × Target) := [
+    (.wire 3061 54, .wire 3186 6),
     (.wire 3061 55, .wire 3186 7),
     (.wire 3061 46, .wire 3186 8),
     (.wire 3061 47, .wire 3186 9),
-    (.wire 3061 38, .wire 3186 10),
+    (.wire 3061 38, .wire 3186 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89792..89824`. -/
+noncomputable def privateBatchWrapper4.copies2806 : List (Target × Target) := [
     (.wire 3061 39, .wire 3186 11),
     (.wire 3061 30, .wire 3186 12),
     (.wire 3061 31, .wire 3186 13),
@@ -10141,15 +10101,15 @@ noncomputable def privateBatchWrapper4.copies2807 : List (Target × Target) := [
     (.wire 3059 55, .wire 3186 35),
     (.wire 3059 46, .wire 3186 36),
     (.wire 3059 47, .wire 3186 37),
-    (.wire 3059 38, .wire 3186 38)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89856..89888`. -/
-noncomputable def privateBatchWrapper4.copies2808 : List (Target × Target) := [
+    (.wire 3059 38, .wire 3186 38),
     (.wire 3059 39, .wire 3186 39),
     (.wire 3059 30, .wire 3186 40),
     (.wire 3059 31, .wire 3186 41),
-    (.wire 3059 22, .wire 3186 42),
+    (.wire 3059 22, .wire 3186 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89824..89856`. -/
+noncomputable def privateBatchWrapper4.copies2807 : List (Target × Target) := [
     (.wire 3059 23, .wire 3186 43),
     (.wire 3059 14, .wire 3186 44),
     (.wire 3059 15, .wire 3186 45),
@@ -10177,15 +10137,15 @@ noncomputable def privateBatchWrapper4.copies2808 : List (Target × Target) := [
     (.wire 3057 55, .wire 3187 9),
     (.wire 3057 46, .wire 3187 10),
     (.wire 3057 47, .wire 3187 11),
-    (.wire 3057 38, .wire 3187 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89888..89920`. -/
-noncomputable def privateBatchWrapper4.copies2809 : List (Target × Target) := [
+    (.wire 3057 38, .wire 3187 12),
     (.wire 3057 39, .wire 3187 13),
     (.wire 3057 30, .wire 3187 14),
     (.wire 3057 31, .wire 3187 15),
-    (.wire 3057 22, .wire 3187 16),
+    (.wire 3057 22, .wire 3187 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89856..89888`. -/
+noncomputable def privateBatchWrapper4.copies2808 : List (Target × Target) := [
     (.wire 3057 23, .wire 3187 17),
     (.wire 3057 14, .wire 3187 18),
     (.wire 3057 15, .wire 3187 19),
@@ -10213,15 +10173,15 @@ noncomputable def privateBatchWrapper4.copies2809 : List (Target × Target) := [
     (.wire 3055 39, .wire 3187 41),
     (.wire 3055 30, .wire 3187 42),
     (.wire 3055 31, .wire 3187 43),
-    (.wire 3055 22, .wire 3187 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89920..89952`. -/
-noncomputable def privateBatchWrapper4.copies2810 : List (Target × Target) := [
+    (.wire 3055 22, .wire 3187 44),
     (.wire 3055 23, .wire 3187 45),
     (.wire 3055 14, .wire 3187 46),
     (.wire 3055 15, .wire 3187 47),
-    (.wire 3055 6, .wire 3187 48),
+    (.wire 3055 6, .wire 3187 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89888..89920`. -/
+noncomputable def privateBatchWrapper4.copies2809 : List (Target × Target) := [
     (.wire 3055 7, .wire 3187 49),
     (.wire 3054 54, .wire 3187 50),
     (.wire 3054 55, .wire 3187 51),
@@ -10249,15 +10209,15 @@ noncomputable def privateBatchWrapper4.copies2810 : List (Target × Target) := [
     (.wire 3053 39, .wire 3188 15),
     (.wire 3053 30, .wire 3188 16),
     (.wire 3053 31, .wire 3188 17),
-    (.wire 3053 22, .wire 3188 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89952..89984`. -/
-noncomputable def privateBatchWrapper4.copies2811 : List (Target × Target) := [
+    (.wire 3053 22, .wire 3188 18),
     (.wire 3053 23, .wire 3188 19),
     (.wire 3053 14, .wire 3188 20),
     (.wire 3053 15, .wire 3188 21),
-    (.wire 3053 6, .wire 3188 22),
+    (.wire 3053 6, .wire 3188 22)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89920..89952`. -/
+noncomputable def privateBatchWrapper4.copies2810 : List (Target × Target) := [
     (.wire 3053 7, .wire 3188 23),
     (.wire 3052 54, .wire 3188 24),
     (.wire 3052 55, .wire 3188 25),
@@ -10285,15 +10245,15 @@ noncomputable def privateBatchWrapper4.copies2811 : List (Target × Target) := [
     (.wire 3051 23, .wire 3188 47),
     (.wire 3051 14, .wire 3188 48),
     (.wire 3051 15, .wire 3188 49),
-    (.wire 3051 6, .wire 3188 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `89984..90016`. -/
-noncomputable def privateBatchWrapper4.copies2812 : List (Target × Target) := [
+    (.wire 3051 6, .wire 3188 50),
     (.wire 3051 7, .wire 3188 51),
     (.wire 3050 54, .wire 3188 52),
     (.wire 3050 55, .wire 3188 53),
-    (.wire 3050 46, .wire 3188 54),
+    (.wire 3050 46, .wire 3188 54)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89952..89984`. -/
+noncomputable def privateBatchWrapper4.copies2811 : List (Target × Target) := [
     (.wire 3050 47, .wire 3188 55),
     (.wire 3050 38, .wire 3188 56),
     (.wire 3050 39, .wire 3188 57),
@@ -10321,15 +10281,15 @@ noncomputable def privateBatchWrapper4.copies2812 : List (Target × Target) := [
     (.wire 3049 23, .wire 3189 21),
     (.wire 3049 14, .wire 3189 22),
     (.wire 3049 15, .wire 3189 23),
-    (.wire 3049 6, .wire 3189 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90016..90048`. -/
-noncomputable def privateBatchWrapper4.copies2813 : List (Target × Target) := [
+    (.wire 3049 6, .wire 3189 24),
     (.wire 3049 7, .wire 3189 25),
     (.wire 3048 54, .wire 3189 26),
     (.wire 3048 55, .wire 3189 27),
-    (.wire 3048 46, .wire 3189 28),
+    (.wire 3048 46, .wire 3189 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `89984..90016`. -/
+noncomputable def privateBatchWrapper4.copies2812 : List (Target × Target) := [
     (.wire 3048 47, .wire 3189 29),
     (.wire 3048 38, .wire 3189 30),
     (.wire 3048 39, .wire 3189 31),
@@ -10357,15 +10317,15 @@ noncomputable def privateBatchWrapper4.copies2813 : List (Target × Target) := [
     (.wire 3047 7, .wire 3189 53),
     (.wire 3040 54, .wire 3189 54),
     (.wire 3040 55, .wire 3189 55),
-    (.wire 3040 46, .wire 3189 56)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90048..90080`. -/
-noncomputable def privateBatchWrapper4.copies2814 : List (Target × Target) := [
+    (.wire 3040 46, .wire 3189 56),
     (.wire 3040 47, .wire 3189 57),
     (.wire 3040 38, .wire 3189 58),
     (.wire 3040 39, .wire 3189 59),
-    (.wire 2549 19, .wire 3190 2),
+    (.wire 2549 19, .wire 3190 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90016..90048`. -/
+noncomputable def privateBatchWrapper4.copies2813 : List (Target × Target) := [
     (.virt 11, .wire 3190 3),
     (.wire 3189 0, .wire 3190 4),
     (.wire 3189 1, .wire 3190 5),
@@ -10393,15 +10353,15 @@ noncomputable def privateBatchWrapper4.copies2814 : List (Target × Target) := [
     (.wire 3143 7, .wire 3190 27),
     (.wire 3108 54, .wire 3190 28),
     (.wire 3108 55, .wire 3190 29),
-    (.wire 3108 46, .wire 3190 30)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90080..90112`. -/
-noncomputable def privateBatchWrapper4.copies2815 : List (Target × Target) := [
+    (.wire 3108 46, .wire 3190 30),
     (.wire 3108 47, .wire 3190 31),
     (.wire 3108 38, .wire 3190 32),
     (.wire 3108 39, .wire 3190 33),
-    (.wire 3108 30, .wire 3190 34),
+    (.wire 3108 30, .wire 3190 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90048..90080`. -/
+noncomputable def privateBatchWrapper4.copies2814 : List (Target × Target) := [
     (.wire 3108 31, .wire 3190 35),
     (.wire 3108 22, .wire 3190 36),
     (.wire 3108 23, .wire 3190 37),
@@ -10429,15 +10389,15 @@ noncomputable def privateBatchWrapper4.copies2815 : List (Target × Target) := [
     (.wire 3046 55, .wire 3190 59),
     (.wire 2549 18, .wire 3191 2),
     (.virt 11, .wire 3191 3),
-    (.virt 11, .wire 3191 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90112..90144`. -/
-noncomputable def privateBatchWrapper4.copies2816 : List (Target × Target) := [
+    (.virt 11, .wire 3191 4),
     (.virt 11, .wire 3191 5),
     (.virt 11, .wire 3191 6),
     (.virt 11, .wire 3191 7),
-    (.virt 11, .wire 3191 8),
+    (.virt 11, .wire 3191 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90080..90112`. -/
+noncomputable def privateBatchWrapper4.copies2815 : List (Target × Target) := [
     (.virt 11, .wire 3191 9),
     (.virt 11, .wire 3191 10),
     (.virt 11, .wire 3191 11),
@@ -10465,15 +10425,15 @@ noncomputable def privateBatchWrapper4.copies2816 : List (Target × Target) := [
     (.wire 3043 35, .wire 3191 33),
     (.wire 3043 28, .wire 3191 34),
     (.wire 3043 29, .wire 3191 35),
-    (.wire 3043 22, .wire 3191 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90144..90176`. -/
-noncomputable def privateBatchWrapper4.copies2817 : List (Target × Target) := [
+    (.wire 3043 22, .wire 3191 36),
     (.wire 3043 23, .wire 3191 37),
     (.wire 3043 16, .wire 3191 38),
     (.wire 3043 17, .wire 3191 39),
-    (.wire 3063 22, .wire 3191 40),
+    (.wire 3063 22, .wire 3191 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90112..90144`. -/
+noncomputable def privateBatchWrapper4.copies2816 : List (Target × Target) := [
     (.wire 3063 23, .wire 3191 41),
     (.wire 3063 14, .wire 3191 42),
     (.wire 3063 15, .wire 3191 43),
@@ -10501,15 +10461,15 @@ noncomputable def privateBatchWrapper4.copies2817 : List (Target × Target) := [
     (.wire 3061 55, .wire 3192 7),
     (.wire 3061 46, .wire 3192 8),
     (.wire 3061 47, .wire 3192 9),
-    (.wire 3061 38, .wire 3192 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90176..90208`. -/
-noncomputable def privateBatchWrapper4.copies2818 : List (Target × Target) := [
+    (.wire 3061 38, .wire 3192 10),
     (.wire 3061 39, .wire 3192 11),
     (.wire 3061 30, .wire 3192 12),
     (.wire 3061 31, .wire 3192 13),
-    (.wire 3061 22, .wire 3192 14),
+    (.wire 3061 22, .wire 3192 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90144..90176`. -/
+noncomputable def privateBatchWrapper4.copies2817 : List (Target × Target) := [
     (.wire 3061 23, .wire 3192 15),
     (.wire 3061 14, .wire 3192 16),
     (.wire 3061 15, .wire 3192 17),
@@ -10537,15 +10497,15 @@ noncomputable def privateBatchWrapper4.copies2818 : List (Target × Target) := [
     (.wire 3059 39, .wire 3192 39),
     (.wire 3059 30, .wire 3192 40),
     (.wire 3059 31, .wire 3192 41),
-    (.wire 3059 22, .wire 3192 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90208..90240`. -/
-noncomputable def privateBatchWrapper4.copies2819 : List (Target × Target) := [
+    (.wire 3059 22, .wire 3192 42),
     (.wire 3059 23, .wire 3192 43),
     (.wire 3059 14, .wire 3192 44),
     (.wire 3059 15, .wire 3192 45),
-    (.wire 3059 6, .wire 3192 46),
+    (.wire 3059 6, .wire 3192 46)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90176..90208`. -/
+noncomputable def privateBatchWrapper4.copies2818 : List (Target × Target) := [
     (.wire 3059 7, .wire 3192 47),
     (.wire 3058 54, .wire 3192 48),
     (.wire 3058 55, .wire 3192 49),
@@ -10573,15 +10533,15 @@ noncomputable def privateBatchWrapper4.copies2819 : List (Target × Target) := [
     (.wire 3057 39, .wire 3193 13),
     (.wire 3057 30, .wire 3193 14),
     (.wire 3057 31, .wire 3193 15),
-    (.wire 3057 22, .wire 3193 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90240..90272`. -/
-noncomputable def privateBatchWrapper4.copies2820 : List (Target × Target) := [
+    (.wire 3057 22, .wire 3193 16),
     (.wire 3057 23, .wire 3193 17),
     (.wire 3057 14, .wire 3193 18),
     (.wire 3057 15, .wire 3193 19),
-    (.wire 3057 6, .wire 3193 20),
+    (.wire 3057 6, .wire 3193 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90208..90240`. -/
+noncomputable def privateBatchWrapper4.copies2819 : List (Target × Target) := [
     (.wire 3057 7, .wire 3193 21),
     (.wire 3056 54, .wire 3193 22),
     (.wire 3056 55, .wire 3193 23),
@@ -10609,15 +10569,15 @@ noncomputable def privateBatchWrapper4.copies2820 : List (Target × Target) := [
     (.wire 3055 23, .wire 3193 45),
     (.wire 3055 14, .wire 3193 46),
     (.wire 3055 15, .wire 3193 47),
-    (.wire 3055 6, .wire 3193 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90272..90304`. -/
-noncomputable def privateBatchWrapper4.copies2821 : List (Target × Target) := [
+    (.wire 3055 6, .wire 3193 48),
     (.wire 3055 7, .wire 3193 49),
     (.wire 3054 54, .wire 3193 50),
     (.wire 3054 55, .wire 3193 51),
-    (.wire 3054 46, .wire 3193 52),
+    (.wire 3054 46, .wire 3193 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90240..90272`. -/
+noncomputable def privateBatchWrapper4.copies2820 : List (Target × Target) := [
     (.wire 3054 47, .wire 3193 53),
     (.wire 3054 38, .wire 3193 54),
     (.wire 3054 39, .wire 3193 55),
@@ -10645,15 +10605,15 @@ noncomputable def privateBatchWrapper4.copies2821 : List (Target × Target) := [
     (.wire 3053 23, .wire 3194 19),
     (.wire 3053 14, .wire 3194 20),
     (.wire 3053 15, .wire 3194 21),
-    (.wire 3053 6, .wire 3194 22)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90304..90336`. -/
-noncomputable def privateBatchWrapper4.copies2822 : List (Target × Target) := [
+    (.wire 3053 6, .wire 3194 22),
     (.wire 3053 7, .wire 3194 23),
     (.wire 3052 54, .wire 3194 24),
     (.wire 3052 55, .wire 3194 25),
-    (.wire 3052 46, .wire 3194 26),
+    (.wire 3052 46, .wire 3194 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90272..90304`. -/
+noncomputable def privateBatchWrapper4.copies2821 : List (Target × Target) := [
     (.wire 3052 47, .wire 3194 27),
     (.wire 3052 38, .wire 3194 28),
     (.wire 3052 39, .wire 3194 29),
@@ -10681,15 +10641,15 @@ noncomputable def privateBatchWrapper4.copies2822 : List (Target × Target) := [
     (.wire 3051 7, .wire 3194 51),
     (.wire 3050 54, .wire 3194 52),
     (.wire 3050 55, .wire 3194 53),
-    (.wire 3050 46, .wire 3194 54)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90336..90368`. -/
-noncomputable def privateBatchWrapper4.copies2823 : List (Target × Target) := [
+    (.wire 3050 46, .wire 3194 54),
     (.wire 3050 47, .wire 3194 55),
     (.wire 3050 38, .wire 3194 56),
     (.wire 3050 39, .wire 3194 57),
-    (.wire 3050 30, .wire 3194 58),
+    (.wire 3050 30, .wire 3194 58)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90304..90336`. -/
+noncomputable def privateBatchWrapper4.copies2822 : List (Target × Target) := [
     (.wire 3050 31, .wire 3194 59),
     (.wire 2549 18, .wire 3195 2),
     (.virt 11, .wire 3195 3),
@@ -10717,15 +10677,15 @@ noncomputable def privateBatchWrapper4.copies2823 : List (Target × Target) := [
     (.wire 3049 7, .wire 3195 25),
     (.wire 3048 54, .wire 3195 26),
     (.wire 3048 55, .wire 3195 27),
-    (.wire 3048 46, .wire 3195 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90368..90400`. -/
-noncomputable def privateBatchWrapper4.copies2824 : List (Target × Target) := [
+    (.wire 3048 46, .wire 3195 28),
     (.wire 3048 47, .wire 3195 29),
     (.wire 3048 38, .wire 3195 30),
     (.wire 3048 39, .wire 3195 31),
-    (.wire 3048 30, .wire 3195 32),
+    (.wire 3048 30, .wire 3195 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90336..90368`. -/
+noncomputable def privateBatchWrapper4.copies2823 : List (Target × Target) := [
     (.wire 3048 31, .wire 3195 33),
     (.wire 3048 22, .wire 3195 34),
     (.wire 3048 23, .wire 3195 35),
@@ -10753,15 +10713,15 @@ noncomputable def privateBatchWrapper4.copies2824 : List (Target × Target) := [
     (.wire 3040 47, .wire 3195 57),
     (.wire 3040 38, .wire 3195 58),
     (.wire 3040 39, .wire 3195 59),
-    (.wire 2549 18, .wire 3196 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90400..90432`. -/
-noncomputable def privateBatchWrapper4.copies2825 : List (Target × Target) := [
+    (.wire 2549 18, .wire 3196 2),
     (.virt 11, .wire 3196 3),
     (.wire 3195 0, .wire 3196 4),
     (.wire 3195 1, .wire 3196 5),
-    (.wire 3179 38, .wire 3196 6),
+    (.wire 3179 38, .wire 3196 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90368..90400`. -/
+noncomputable def privateBatchWrapper4.copies2824 : List (Target × Target) := [
     (.wire 3179 39, .wire 3196 7),
     (.wire 3179 30, .wire 3196 8),
     (.wire 3179 31, .wire 3196 9),
@@ -10789,15 +10749,15 @@ noncomputable def privateBatchWrapper4.copies2825 : List (Target × Target) := [
     (.wire 3108 47, .wire 3196 31),
     (.wire 3108 38, .wire 3196 32),
     (.wire 3108 39, .wire 3196 33),
-    (.wire 3108 30, .wire 3196 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90432..90464`. -/
-noncomputable def privateBatchWrapper4.copies2826 : List (Target × Target) := [
+    (.wire 3108 30, .wire 3196 34),
     (.wire 3108 31, .wire 3196 35),
     (.wire 3108 22, .wire 3196 36),
     (.wire 3108 23, .wire 3196 37),
-    (.wire 3108 6, .wire 3196 38),
+    (.wire 3108 6, .wire 3196 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90400..90432`. -/
+noncomputable def privateBatchWrapper4.copies2825 : List (Target × Target) := [
     (.wire 3108 7, .wire 3196 39),
     (.wire 3098 54, .wire 3196 40),
     (.wire 3098 55, .wire 3196 41),
@@ -10825,15 +10785,15 @@ noncomputable def privateBatchWrapper4.copies2826 : List (Target × Target) := [
     (.virt 11, .wire 3197 5),
     (.virt 11, .wire 3197 6),
     (.virt 11, .wire 3197 7),
-    (.virt 11, .wire 3197 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90464..90496`. -/
-noncomputable def privateBatchWrapper4.copies2827 : List (Target × Target) := [
+    (.virt 11, .wire 3197 8),
     (.virt 11, .wire 3197 9),
     (.virt 11, .wire 3197 10),
     (.virt 11, .wire 3197 11),
-    (.virt 11, .wire 3197 12),
+    (.virt 11, .wire 3197 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90432..90464`. -/
+noncomputable def privateBatchWrapper4.copies2826 : List (Target × Target) := [
     (.virt 11, .wire 3197 13),
     (.virt 11, .wire 3197 14),
     (.virt 11, .wire 3197 15),
@@ -10861,15 +10821,15 @@ noncomputable def privateBatchWrapper4.copies2827 : List (Target × Target) := [
     (.wire 3043 23, .wire 3197 37),
     (.wire 3043 16, .wire 3197 38),
     (.wire 3043 17, .wire 3197 39),
-    (.wire 3063 22, .wire 3197 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90496..90528`. -/
-noncomputable def privateBatchWrapper4.copies2828 : List (Target × Target) := [
+    (.wire 3063 22, .wire 3197 40),
     (.wire 3063 23, .wire 3197 41),
     (.wire 3063 14, .wire 3197 42),
     (.wire 3063 15, .wire 3197 43),
-    (.wire 3063 6, .wire 3197 44),
+    (.wire 3063 6, .wire 3197 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90464..90496`. -/
+noncomputable def privateBatchWrapper4.copies2827 : List (Target × Target) := [
     (.wire 3063 7, .wire 3197 45),
     (.wire 3062 54, .wire 3197 46),
     (.wire 3062 55, .wire 3197 47),
@@ -10897,15 +10857,15 @@ noncomputable def privateBatchWrapper4.copies2828 : List (Target × Target) := [
     (.wire 3061 39, .wire 3198 11),
     (.wire 3061 30, .wire 3198 12),
     (.wire 3061 31, .wire 3198 13),
-    (.wire 3061 22, .wire 3198 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90528..90560`. -/
-noncomputable def privateBatchWrapper4.copies2829 : List (Target × Target) := [
+    (.wire 3061 22, .wire 3198 14),
     (.wire 3061 23, .wire 3198 15),
     (.wire 3061 14, .wire 3198 16),
     (.wire 3061 15, .wire 3198 17),
-    (.wire 3061 6, .wire 3198 18),
+    (.wire 3061 6, .wire 3198 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90496..90528`. -/
+noncomputable def privateBatchWrapper4.copies2828 : List (Target × Target) := [
     (.wire 3061 7, .wire 3198 19),
     (.wire 3060 54, .wire 3198 20),
     (.wire 3060 55, .wire 3198 21),
@@ -10933,15 +10893,15 @@ noncomputable def privateBatchWrapper4.copies2829 : List (Target × Target) := [
     (.wire 3059 23, .wire 3198 43),
     (.wire 3059 14, .wire 3198 44),
     (.wire 3059 15, .wire 3198 45),
-    (.wire 3059 6, .wire 3198 46)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90560..90592`. -/
-noncomputable def privateBatchWrapper4.copies2830 : List (Target × Target) := [
+    (.wire 3059 6, .wire 3198 46),
     (.wire 3059 7, .wire 3198 47),
     (.wire 3058 54, .wire 3198 48),
     (.wire 3058 55, .wire 3198 49),
-    (.wire 3058 46, .wire 3198 50),
+    (.wire 3058 46, .wire 3198 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90528..90560`. -/
+noncomputable def privateBatchWrapper4.copies2829 : List (Target × Target) := [
     (.wire 3058 47, .wire 3198 51),
     (.wire 3058 38, .wire 3198 52),
     (.wire 3058 39, .wire 3198 53),
@@ -10969,15 +10929,15 @@ noncomputable def privateBatchWrapper4.copies2830 : List (Target × Target) := [
     (.wire 3057 23, .wire 3199 17),
     (.wire 3057 14, .wire 3199 18),
     (.wire 3057 15, .wire 3199 19),
-    (.wire 3057 6, .wire 3199 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90592..90624`. -/
-noncomputable def privateBatchWrapper4.copies2831 : List (Target × Target) := [
+    (.wire 3057 6, .wire 3199 20),
     (.wire 3057 7, .wire 3199 21),
     (.wire 3056 54, .wire 3199 22),
     (.wire 3056 55, .wire 3199 23),
-    (.wire 3056 46, .wire 3199 24),
+    (.wire 3056 46, .wire 3199 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90560..90592`. -/
+noncomputable def privateBatchWrapper4.copies2830 : List (Target × Target) := [
     (.wire 3056 47, .wire 3199 25),
     (.wire 3056 38, .wire 3199 26),
     (.wire 3056 39, .wire 3199 27),
@@ -11005,15 +10965,15 @@ noncomputable def privateBatchWrapper4.copies2831 : List (Target × Target) := [
     (.wire 3055 7, .wire 3199 49),
     (.wire 3054 54, .wire 3199 50),
     (.wire 3054 55, .wire 3199 51),
-    (.wire 3054 46, .wire 3199 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90624..90656`. -/
-noncomputable def privateBatchWrapper4.copies2832 : List (Target × Target) := [
+    (.wire 3054 46, .wire 3199 52),
     (.wire 3054 47, .wire 3199 53),
     (.wire 3054 38, .wire 3199 54),
     (.wire 3054 39, .wire 3199 55),
-    (.wire 3054 30, .wire 3199 56),
+    (.wire 3054 30, .wire 3199 56)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90592..90624`. -/
+noncomputable def privateBatchWrapper4.copies2831 : List (Target × Target) := [
     (.wire 3054 31, .wire 3199 57),
     (.wire 3054 22, .wire 3199 58),
     (.wire 3054 23, .wire 3199 59),
@@ -11041,15 +11001,15 @@ noncomputable def privateBatchWrapper4.copies2832 : List (Target × Target) := [
     (.wire 3053 7, .wire 3200 23),
     (.wire 3052 54, .wire 3200 24),
     (.wire 3052 55, .wire 3200 25),
-    (.wire 3052 46, .wire 3200 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90656..90688`. -/
-noncomputable def privateBatchWrapper4.copies2833 : List (Target × Target) := [
+    (.wire 3052 46, .wire 3200 26),
     (.wire 3052 47, .wire 3200 27),
     (.wire 3052 38, .wire 3200 28),
     (.wire 3052 39, .wire 3200 29),
-    (.wire 3052 30, .wire 3200 30),
+    (.wire 3052 30, .wire 3200 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90624..90656`. -/
+noncomputable def privateBatchWrapper4.copies2832 : List (Target × Target) := [
     (.wire 3052 31, .wire 3200 31),
     (.wire 3052 22, .wire 3200 32),
     (.wire 3052 23, .wire 3200 33),
@@ -11077,15 +11037,15 @@ noncomputable def privateBatchWrapper4.copies2833 : List (Target × Target) := [
     (.wire 3050 47, .wire 3200 55),
     (.wire 3050 38, .wire 3200 56),
     (.wire 3050 39, .wire 3200 57),
-    (.wire 3050 30, .wire 3200 58)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90688..90720`. -/
-noncomputable def privateBatchWrapper4.copies2834 : List (Target × Target) := [
+    (.wire 3050 30, .wire 3200 58),
     (.wire 3050 31, .wire 3200 59),
     (.wire 2549 17, .wire 3201 2),
     (.virt 11, .wire 3201 3),
-    (.wire 3200 0, .wire 3201 4),
+    (.wire 3200 0, .wire 3201 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90656..90688`. -/
+noncomputable def privateBatchWrapper4.copies2833 : List (Target × Target) := [
     (.wire 3200 1, .wire 3201 5),
     (.wire 3050 22, .wire 3201 6),
     (.wire 3050 23, .wire 3201 7),
@@ -11113,15 +11073,15 @@ noncomputable def privateBatchWrapper4.copies2834 : List (Target × Target) := [
     (.wire 3048 47, .wire 3201 29),
     (.wire 3048 38, .wire 3201 30),
     (.wire 3048 39, .wire 3201 31),
-    (.wire 3048 30, .wire 3201 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90720..90752`. -/
-noncomputable def privateBatchWrapper4.copies2835 : List (Target × Target) := [
+    (.wire 3048 30, .wire 3201 32),
     (.wire 3048 31, .wire 3201 33),
     (.wire 3048 22, .wire 3201 34),
     (.wire 3048 23, .wire 3201 35),
-    (.wire 3048 14, .wire 3201 36),
+    (.wire 3048 14, .wire 3201 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90688..90720`. -/
+noncomputable def privateBatchWrapper4.copies2834 : List (Target × Target) := [
     (.wire 3048 15, .wire 3201 37),
     (.wire 3048 6, .wire 3201 38),
     (.wire 3048 7, .wire 3201 39),
@@ -11149,15 +11109,15 @@ noncomputable def privateBatchWrapper4.copies2835 : List (Target × Target) := [
     (.virt 11, .wire 3202 3),
     (.wire 3201 0, .wire 3202 4),
     (.wire 3201 1, .wire 3202 5),
-    (.wire 3179 38, .wire 3202 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90752..90784`. -/
-noncomputable def privateBatchWrapper4.copies2836 : List (Target × Target) := [
+    (.wire 3179 38, .wire 3202 6),
     (.wire 3179 39, .wire 3202 7),
     (.wire 3179 30, .wire 3202 8),
     (.wire 3179 31, .wire 3202 9),
-    (.wire 3179 22, .wire 3202 10),
+    (.wire 3179 22, .wire 3202 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90720..90752`. -/
+noncomputable def privateBatchWrapper4.copies2835 : List (Target × Target) := [
     (.wire 3179 23, .wire 3202 11),
     (.wire 3179 14, .wire 3202 12),
     (.wire 3179 15, .wire 3202 13),
@@ -11185,15 +11145,15 @@ noncomputable def privateBatchWrapper4.copies2836 : List (Target × Target) := [
     (.wire 3108 31, .wire 3202 35),
     (.wire 3108 22, .wire 3202 36),
     (.wire 3108 23, .wire 3202 37),
-    (.wire 3108 6, .wire 3202 38)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90784..90816`. -/
-noncomputable def privateBatchWrapper4.copies2837 : List (Target × Target) := [
+    (.wire 3108 6, .wire 3202 38),
     (.wire 3108 7, .wire 3202 39),
     (.wire 3098 54, .wire 3202 40),
     (.wire 3098 55, .wire 3202 41),
-    (.wire 3098 46, .wire 3202 42),
+    (.wire 3098 46, .wire 3202 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90752..90784`. -/
+noncomputable def privateBatchWrapper4.copies2836 : List (Target × Target) := [
     (.wire 3098 47, .wire 3202 43),
     (.wire 3098 38, .wire 3202 44),
     (.wire 3098 39, .wire 3202 45),
@@ -11221,15 +11181,15 @@ noncomputable def privateBatchWrapper4.copies2837 : List (Target × Target) := [
     (.wire 2636 29, .wire 3172 41),
     (.wire 3172 38, .wire 3172 42),
     (.wire 3172 39, .wire 3172 43),
-    (.virt 10420, .wire 3172 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90816..90848`. -/
-noncomputable def privateBatchWrapper4.copies2838 : List (Target × Target) := [
+    (.virt 10420, .wire 3172 44),
     (.virt 10421, .wire 3172 45),
     (.wire 2636 28, .wire 3172 48),
     (.wire 2636 29, .wire 3172 49),
-    (.wire 3172 46, .wire 3172 50),
+    (.wire 3172 46, .wire 3172 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90784..90816`. -/
+noncomputable def privateBatchWrapper4.copies2837 : List (Target × Target) := [
     (.wire 3172 47, .wire 3172 51),
     (.virt 10418, .wire 3172 52),
     (.virt 10419, .wire 3172 53),
@@ -11257,15 +11217,15 @@ noncomputable def privateBatchWrapper4.copies2838 : List (Target × Target) := [
     (.wire 3203 23, .wire 3203 27),
     (.virt 10410, .wire 3203 28),
     (.virt 10411, .wire 3203 29),
-    (.wire 3046 46, .wire 3184 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90848..90880`. -/
-noncomputable def privateBatchWrapper4.copies2839 : List (Target × Target) := [
+    (.wire 3046 46, .wire 3184 24),
     (.wire 3046 47, .wire 3184 25),
     (.wire 3203 30, .wire 3184 26),
     (.wire 3203 31, .wire 3184 27),
-    (.wire 3190 0, .wire 3184 28),
+    (.wire 3190 0, .wire 3184 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90816..90848`. -/
+noncomputable def privateBatchWrapper4.copies2838 : List (Target × Target) := [
     (.wire 3190 1, .wire 3184 29),
     (.wire 2636 28, .wire 3203 32),
     (.wire 2636 29, .wire 3203 33),
@@ -11293,15 +11253,15 @@ noncomputable def privateBatchWrapper4.copies2839 : List (Target × Target) := [
     (.virt 10433, .wire 3204 5),
     (.wire 2636 28, .wire 3204 8),
     (.wire 2636 29, .wire 3204 9),
-    (.wire 3204 6, .wire 3204 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90880..90912`. -/
-noncomputable def privateBatchWrapper4.copies2840 : List (Target × Target) := [
+    (.wire 3204 6, .wire 3204 10),
     (.wire 3204 7, .wire 3204 11),
     (.virt 10430, .wire 3204 12),
     (.virt 10431, .wire 3204 13),
-    (.wire 2636 28, .wire 3204 16),
+    (.wire 2636 28, .wire 3204 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90848..90880`. -/
+noncomputable def privateBatchWrapper4.copies2839 : List (Target × Target) := [
     (.wire 2636 29, .wire 3204 17),
     (.wire 3204 14, .wire 3204 18),
     (.wire 3204 15, .wire 3204 19),
@@ -11329,15 +11289,15 @@ noncomputable def privateBatchWrapper4.copies2840 : List (Target × Target) := [
     (.wire 2636 29, .wire 3204 41),
     (.wire 3204 38, .wire 3204 42),
     (.wire 3204 39, .wire 3204 43),
-    (.virt 10452, .wire 3204 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90912..90944`. -/
-noncomputable def privateBatchWrapper4.copies2841 : List (Target × Target) := [
+    (.virt 10452, .wire 3204 44),
     (.virt 10453, .wire 3204 45),
     (.wire 2636 28, .wire 3204 48),
     (.wire 2636 29, .wire 3204 49),
-    (.wire 3204 46, .wire 3204 50),
+    (.wire 3204 46, .wire 3204 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90880..90912`. -/
+noncomputable def privateBatchWrapper4.copies2840 : List (Target × Target) := [
     (.wire 3204 47, .wire 3204 51),
     (.virt 10450, .wire 3204 52),
     (.virt 10451, .wire 3204 53),
@@ -11365,15 +11325,15 @@ noncomputable def privateBatchWrapper4.copies2841 : List (Target × Target) := [
     (.wire 3205 23, .wire 3205 27),
     (.virt 10442, .wire 3205 28),
     (.virt 10443, .wire 3205 29),
-    (.wire 3046 46, .wire 3184 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90944..90976`. -/
-noncomputable def privateBatchWrapper4.copies2842 : List (Target × Target) := [
+    (.wire 3046 46, .wire 3184 36),
     (.wire 3046 47, .wire 3184 37),
     (.wire 3205 30, .wire 3184 38),
     (.wire 3205 31, .wire 3184 39),
-    (.wire 3202 0, .wire 3184 40),
+    (.wire 3202 0, .wire 3184 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90912..90944`. -/
+noncomputable def privateBatchWrapper4.copies2841 : List (Target × Target) := [
     (.wire 3202 1, .wire 3184 41),
     (.virt 9342, .wire 3184 42),
     (.virt 11, .wire 3184 43),
@@ -11401,15 +11361,15 @@ noncomputable def privateBatchWrapper4.copies2842 : List (Target × Target) := [
     (.virt 11, .wire 3207 9),
     (.virt 11, .wire 3207 10),
     (.virt 11, .wire 3207 11),
-    (.virt 11, .wire 3207 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `90976..91008`. -/
-noncomputable def privateBatchWrapper4.copies2843 : List (Target × Target) := [
+    (.virt 11, .wire 3207 12),
     (.virt 11, .wire 3207 13),
     (.virt 11, .wire 3207 14),
     (.virt 11, .wire 3207 15),
-    (.virt 11, .wire 3207 16),
+    (.virt 11, .wire 3207 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90944..90976`. -/
+noncomputable def privateBatchWrapper4.copies2842 : List (Target × Target) := [
     (.virt 11, .wire 3207 17),
     (.virt 11, .wire 3207 18),
     (.virt 11, .wire 3207 19),
@@ -11437,15 +11397,15 @@ noncomputable def privateBatchWrapper4.copies2843 : List (Target × Target) := [
     (.virt 11, .wire 3207 41),
     (.virt 11, .wire 3207 42),
     (.virt 11, .wire 3207 43),
-    (.virt 11, .wire 3207 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91008..91040`. -/
-noncomputable def privateBatchWrapper4.copies2844 : List (Target × Target) := [
+    (.virt 11, .wire 3207 44),
     (.virt 11, .wire 3207 45),
     (.virt 11, .wire 3207 46),
     (.virt 11, .wire 3207 47),
-    (.virt 11, .wire 3207 48),
+    (.virt 11, .wire 3207 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `90976..91008`. -/
+noncomputable def privateBatchWrapper4.copies2843 : List (Target × Target) := [
     (.virt 11, .wire 3207 49),
     (.virt 11, .wire 3207 50),
     (.virt 11, .wire 3207 51),
@@ -11473,15 +11433,15 @@ noncomputable def privateBatchWrapper4.copies2844 : List (Target × Target) := [
     (.virt 10441, .wire 3208 15),
     (.virt 10438, .wire 3208 16),
     (.virt 10439, .wire 3208 17),
-    (.virt 10436, .wire 3208 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91040..91072`. -/
-noncomputable def privateBatchWrapper4.copies2845 : List (Target × Target) := [
+    (.virt 10436, .wire 3208 18),
     (.virt 10437, .wire 3208 19),
     (.virt 10434, .wire 3208 20),
     (.virt 10435, .wire 3208 21),
-    (.virt 10432, .wire 3208 22),
+    (.virt 10432, .wire 3208 22)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91008..91040`. -/
+noncomputable def privateBatchWrapper4.copies2844 : List (Target × Target) := [
     (.virt 10433, .wire 3208 23),
     (.virt 10430, .wire 3208 24),
     (.virt 10431, .wire 3208 25),
@@ -11509,15 +11469,15 @@ noncomputable def privateBatchWrapper4.copies2845 : List (Target × Target) := [
     (.virt 10409, .wire 3208 47),
     (.virt 10406, .wire 3208 48),
     (.virt 10407, .wire 3208 49),
-    (.virt 10404, .wire 3208 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91072..91104`. -/
-noncomputable def privateBatchWrapper4.copies2846 : List (Target × Target) := [
+    (.virt 10404, .wire 3208 50),
     (.virt 10405, .wire 3208 51),
     (.virt 10402, .wire 3208 52),
     (.virt 10403, .wire 3208 53),
-    (.virt 10400, .wire 3208 54),
+    (.virt 10400, .wire 3208 54)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91040..91072`. -/
+noncomputable def privateBatchWrapper4.copies2845 : List (Target × Target) := [
     (.virt 10401, .wire 3208 55),
     (.virt 10398, .wire 3208 56),
     (.virt 10399, .wire 3208 57),
@@ -11545,15 +11505,15 @@ noncomputable def privateBatchWrapper4.copies2846 : List (Target × Target) := [
     (.virt 10381, .wire 3209 21),
     (.virt 10378, .wire 3209 22),
     (.virt 10379, .wire 3209 23),
-    (.virt 10376, .wire 3209 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91104..91136`. -/
-noncomputable def privateBatchWrapper4.copies2847 : List (Target × Target) := [
+    (.virt 10376, .wire 3209 24),
     (.virt 10377, .wire 3209 25),
     (.virt 10374, .wire 3209 26),
     (.virt 10375, .wire 3209 27),
-    (.virt 10372, .wire 3209 28),
+    (.virt 10372, .wire 3209 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91072..91104`. -/
+noncomputable def privateBatchWrapper4.copies2846 : List (Target × Target) := [
     (.virt 10373, .wire 3209 29),
     (.virt 10370, .wire 3209 30),
     (.virt 10371, .wire 3209 31),
@@ -11581,15 +11541,15 @@ noncomputable def privateBatchWrapper4.copies2847 : List (Target × Target) := [
     (.virt 10343, .wire 3209 53),
     (.virt 10340, .wire 3209 54),
     (.virt 10341, .wire 3209 55),
-    (.virt 10338, .wire 3209 56)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91136..91168`. -/
-noncomputable def privateBatchWrapper4.copies2848 : List (Target × Target) := [
+    (.virt 10338, .wire 3209 56),
     (.virt 10339, .wire 3209 57),
     (.virt 10336, .wire 3209 58),
     (.virt 10337, .wire 3209 59),
-    (.wire 2620 19, .wire 3210 2),
+    (.wire 2620 19, .wire 3210 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91104..91136`. -/
+noncomputable def privateBatchWrapper4.copies2847 : List (Target × Target) := [
     (.wire 2620 18, .wire 3210 3),
     (.wire 3209 0, .wire 3210 4),
     (.wire 3209 1, .wire 3210 5),
@@ -11617,15 +11577,15 @@ noncomputable def privateBatchWrapper4.copies2848 : List (Target × Target) := [
     (.virt 10315, .wire 3210 27),
     (.virt 10312, .wire 3210 28),
     (.virt 10313, .wire 3210 29),
-    (.virt 10310, .wire 3210 30)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91168..91200`. -/
-noncomputable def privateBatchWrapper4.copies2849 : List (Target × Target) := [
+    (.virt 10310, .wire 3210 30),
     (.virt 10311, .wire 3210 31),
     (.virt 10308, .wire 3210 32),
     (.virt 10309, .wire 3210 33),
-    (.virt 10306, .wire 3210 34),
+    (.virt 10306, .wire 3210 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91136..91168`. -/
+noncomputable def privateBatchWrapper4.copies2848 : List (Target × Target) := [
     (.virt 10307, .wire 3210 35),
     (.virt 10304, .wire 3210 36),
     (.virt 10305, .wire 3210 37),
@@ -11653,15 +11613,15 @@ noncomputable def privateBatchWrapper4.copies2849 : List (Target × Target) := [
     (.virt 10283, .wire 3210 59),
     (.wire 2620 19, .wire 3211 2),
     (.wire 2620 18, .wire 3211 3),
-    (.wire 3210 0, .wire 3211 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91200..91232`. -/
-noncomputable def privateBatchWrapper4.copies2850 : List (Target × Target) := [
+    (.wire 3210 0, .wire 3211 4),
     (.wire 3210 1, .wire 3211 5),
     (.virt 10280, .wire 3211 6),
     (.virt 10281, .wire 3211 7),
-    (.virt 10278, .wire 3211 8),
+    (.virt 10278, .wire 3211 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91168..91200`. -/
+noncomputable def privateBatchWrapper4.copies2849 : List (Target × Target) := [
     (.virt 10279, .wire 3211 9),
     (.virt 10276, .wire 3211 10),
     (.virt 10277, .wire 3211 11),
@@ -11689,15 +11649,15 @@ noncomputable def privateBatchWrapper4.copies2850 : List (Target × Target) := [
     (.virt 10255, .wire 3211 33),
     (.virt 10252, .wire 3211 34),
     (.virt 10253, .wire 3211 35),
-    (.virt 10250, .wire 3211 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91232..91264`. -/
-noncomputable def privateBatchWrapper4.copies2851 : List (Target × Target) := [
+    (.virt 10250, .wire 3211 36),
     (.virt 10251, .wire 3211 37),
     (.virt 10248, .wire 3211 38),
     (.virt 10249, .wire 3211 39),
-    (.virt 10246, .wire 3211 40),
+    (.virt 10246, .wire 3211 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91200..91232`. -/
+noncomputable def privateBatchWrapper4.copies2850 : List (Target × Target) := [
     (.virt 10247, .wire 3211 41),
     (.virt 10244, .wire 3211 42),
     (.virt 10245, .wire 3211 43),
@@ -11725,15 +11685,15 @@ noncomputable def privateBatchWrapper4.copies2851 : List (Target × Target) := [
     (.virt 10227, .wire 3212 7),
     (.virt 10224, .wire 3212 8),
     (.virt 10225, .wire 3212 9),
-    (.virt 10222, .wire 3212 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91264..91296`. -/
-noncomputable def privateBatchWrapper4.copies2852 : List (Target × Target) := [
+    (.virt 10222, .wire 3212 10),
     (.virt 10223, .wire 3212 11),
     (.virt 10220, .wire 3212 12),
     (.virt 10221, .wire 3212 13),
-    (.virt 10218, .wire 3212 14),
+    (.virt 10218, .wire 3212 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91232..91264`. -/
+noncomputable def privateBatchWrapper4.copies2851 : List (Target × Target) := [
     (.virt 10219, .wire 3212 15),
     (.virt 10216, .wire 3212 16),
     (.virt 10217, .wire 3212 17),
@@ -11761,15 +11721,15 @@ noncomputable def privateBatchWrapper4.copies2852 : List (Target × Target) := [
     (.virt 10195, .wire 3212 39),
     (.virt 10192, .wire 3212 40),
     (.virt 10193, .wire 3212 41),
-    (.virt 10190, .wire 3212 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91296..91328`. -/
-noncomputable def privateBatchWrapper4.copies2853 : List (Target × Target) := [
+    (.virt 10190, .wire 3212 42),
     (.virt 10191, .wire 3212 43),
     (.virt 10188, .wire 3212 44),
     (.virt 10189, .wire 3212 45),
-    (.virt 10186, .wire 3212 46),
+    (.virt 10186, .wire 3212 46)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91264..91296`. -/
+noncomputable def privateBatchWrapper4.copies2852 : List (Target × Target) := [
     (.virt 10187, .wire 3212 47),
     (.virt 10184, .wire 3212 48),
     (.virt 10185, .wire 3212 49),
@@ -11797,15 +11757,15 @@ noncomputable def privateBatchWrapper4.copies2853 : List (Target × Target) := [
     (.virt 10167, .wire 3213 13),
     (.virt 10164, .wire 3213 14),
     (.virt 10165, .wire 3213 15),
-    (.virt 10162, .wire 3213 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91328..91360`. -/
-noncomputable def privateBatchWrapper4.copies2854 : List (Target × Target) := [
+    (.virt 10162, .wire 3213 16),
     (.virt 10163, .wire 3213 17),
     (.virt 10160, .wire 3213 18),
     (.virt 10161, .wire 3213 19),
-    (.virt 10158, .wire 3213 20),
+    (.virt 10158, .wire 3213 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91296..91328`. -/
+noncomputable def privateBatchWrapper4.copies2853 : List (Target × Target) := [
     (.virt 10159, .wire 3213 21),
     (.virt 10156, .wire 3213 22),
     (.virt 10157, .wire 3213 23),
@@ -11833,15 +11793,15 @@ noncomputable def privateBatchWrapper4.copies2854 : List (Target × Target) := [
     (.virt 10135, .wire 3213 45),
     (.virt 10132, .wire 3213 46),
     (.virt 10133, .wire 3213 47),
-    (.virt 10130, .wire 3213 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91360..91392`. -/
-noncomputable def privateBatchWrapper4.copies2855 : List (Target × Target) := [
+    (.virt 10130, .wire 3213 48),
     (.virt 10131, .wire 3213 49),
     (.virt 10128, .wire 3213 50),
     (.virt 10129, .wire 3213 51),
-    (.virt 10126, .wire 3213 52),
+    (.virt 10126, .wire 3213 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91328..91360`. -/
+noncomputable def privateBatchWrapper4.copies2854 : List (Target × Target) := [
     (.virt 10127, .wire 3213 53),
     (.virt 10124, .wire 3213 54),
     (.virt 10125, .wire 3213 55),
@@ -11869,15 +11829,15 @@ noncomputable def privateBatchWrapper4.copies2855 : List (Target × Target) := [
     (.virt 10107, .wire 3214 19),
     (.virt 10104, .wire 3214 20),
     (.virt 10105, .wire 3214 21),
-    (.virt 10102, .wire 3214 22)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91392..91424`. -/
-noncomputable def privateBatchWrapper4.copies2856 : List (Target × Target) := [
+    (.virt 10102, .wire 3214 22),
     (.virt 10103, .wire 3214 23),
     (.virt 10100, .wire 3214 24),
     (.virt 10101, .wire 3214 25),
-    (.virt 10098, .wire 3214 26),
+    (.virt 10098, .wire 3214 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91360..91392`. -/
+noncomputable def privateBatchWrapper4.copies2855 : List (Target × Target) := [
     (.virt 10099, .wire 3214 27),
     (.virt 10096, .wire 3214 28),
     (.virt 10097, .wire 3214 29),
@@ -11905,15 +11865,15 @@ noncomputable def privateBatchWrapper4.copies2856 : List (Target × Target) := [
     (.virt 10075, .wire 3214 51),
     (.virt 10072, .wire 3214 52),
     (.virt 10073, .wire 3214 53),
-    (.virt 10070, .wire 3214 54)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91424..91456`. -/
-noncomputable def privateBatchWrapper4.copies2857 : List (Target × Target) := [
+    (.virt 10070, .wire 3214 54),
     (.virt 10071, .wire 3214 55),
     (.virt 10068, .wire 3214 56),
     (.virt 10069, .wire 3214 57),
-    (.virt 10066, .wire 3214 58),
+    (.virt 10066, .wire 3214 58)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91392..91424`. -/
+noncomputable def privateBatchWrapper4.copies2856 : List (Target × Target) := [
     (.virt 10067, .wire 3214 59),
     (.wire 2620 19, .wire 3215 2),
     (.wire 2620 18, .wire 3215 3),
@@ -11941,15 +11901,15 @@ noncomputable def privateBatchWrapper4.copies2857 : List (Target × Target) := [
     (.virt 10047, .wire 3215 25),
     (.virt 10044, .wire 3215 26),
     (.virt 10045, .wire 3215 27),
-    (.virt 10042, .wire 3215 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91456..91488`. -/
-noncomputable def privateBatchWrapper4.copies2858 : List (Target × Target) := [
+    (.virt 10042, .wire 3215 28),
     (.virt 10043, .wire 3215 29),
     (.virt 10040, .wire 3215 30),
     (.virt 10041, .wire 3215 31),
-    (.virt 10038, .wire 3215 32),
+    (.virt 10038, .wire 3215 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91424..91456`. -/
+noncomputable def privateBatchWrapper4.copies2857 : List (Target × Target) := [
     (.virt 10039, .wire 3215 33),
     (.virt 10036, .wire 3215 34),
     (.virt 10037, .wire 3215 35),
@@ -11977,15 +11937,15 @@ noncomputable def privateBatchWrapper4.copies2858 : List (Target × Target) := [
     (.virt 10015, .wire 3215 57),
     (.virt 10012, .wire 3215 58),
     (.virt 10013, .wire 3215 59),
-    (.wire 2620 19, .wire 3216 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91488..91520`. -/
-noncomputable def privateBatchWrapper4.copies2859 : List (Target × Target) := [
+    (.wire 2620 19, .wire 3216 2),
     (.wire 2620 18, .wire 3216 3),
     (.wire 3215 0, .wire 3216 4),
     (.wire 3215 1, .wire 3216 5),
-    (.virt 10010, .wire 3216 6),
+    (.virt 10010, .wire 3216 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91456..91488`. -/
+noncomputable def privateBatchWrapper4.copies2858 : List (Target × Target) := [
     (.virt 10011, .wire 3216 7),
     (.virt 10008, .wire 3216 8),
     (.virt 10009, .wire 3216 9),
@@ -12013,15 +11973,15 @@ noncomputable def privateBatchWrapper4.copies2859 : List (Target × Target) := [
     (.virt 9987, .wire 3216 31),
     (.virt 9984, .wire 3216 32),
     (.virt 9985, .wire 3216 33),
-    (.virt 9982, .wire 3216 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91520..91552`. -/
-noncomputable def privateBatchWrapper4.copies2860 : List (Target × Target) := [
+    (.virt 9982, .wire 3216 34),
     (.virt 9983, .wire 3216 35),
     (.virt 9980, .wire 3216 36),
     (.virt 9981, .wire 3216 37),
-    (.virt 9978, .wire 3216 38),
+    (.virt 9978, .wire 3216 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91488..91520`. -/
+noncomputable def privateBatchWrapper4.copies2859 : List (Target × Target) := [
     (.virt 9979, .wire 3216 39),
     (.virt 9976, .wire 3216 40),
     (.virt 9977, .wire 3216 41),
@@ -12049,15 +12009,15 @@ noncomputable def privateBatchWrapper4.copies2860 : List (Target × Target) := [
     (.virt 10367, .wire 3205 35),
     (.virt 10364, .wire 3205 36),
     (.virt 10365, .wire 3205 37),
-    (.wire 2620 19, .wire 3205 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91552..91584`. -/
-noncomputable def privateBatchWrapper4.copies2861 : List (Target × Target) := [
+    (.wire 2620 19, .wire 3205 40),
     (.wire 2620 18, .wire 3205 41),
     (.wire 3205 38, .wire 3205 42),
     (.wire 3205 39, .wire 3205 43),
-    (.virt 10362, .wire 3205 44),
+    (.virt 10362, .wire 3205 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91520..91552`. -/
+noncomputable def privateBatchWrapper4.copies2860 : List (Target × Target) := [
     (.virt 10363, .wire 3205 45),
     (.wire 3218 6, .virt 11),
     (.wire 3218 7, .virt 11),
@@ -12085,15 +12045,15 @@ noncomputable def privateBatchWrapper4.copies2861 : List (Target × Target) := [
     (.wire 3218 29, .virt 11),
     (.wire 3218 30, .virt 11),
     (.wire 3218 31, .virt 11),
-    (.wire 3218 32, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91584..91616`. -/
-noncomputable def privateBatchWrapper4.copies2862 : List (Target × Target) := [
+    (.wire 3218 32, .virt 11),
     (.wire 3218 33, .virt 11),
     (.wire 3218 34, .virt 11),
     (.wire 3218 35, .virt 11),
-    (.wire 3218 36, .virt 11),
+    (.wire 3218 36, .virt 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91552..91584`. -/
+noncomputable def privateBatchWrapper4.copies2861 : List (Target × Target) := [
     (.wire 3218 37, .virt 11),
     (.wire 3218 38, .virt 11),
     (.wire 3218 39, .virt 11),
@@ -12121,15 +12081,15 @@ noncomputable def privateBatchWrapper4.copies2862 : List (Target × Target) := [
     (.wire 3218 0, .wire 2402 29),
     (.wire 3217 0, .wire 2402 30),
     (.wire 2402 31, .wire 2633 18),
-    (.virt 8786, .wire 2402 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91616..91648`. -/
-noncomputable def privateBatchWrapper4.copies2863 : List (Target × Target) := [
+    (.virt 8786, .wire 2402 32),
     (.wire 3217 15, .wire 2402 33),
     (.wire 3217 14, .wire 2402 34),
     (.virt 8786, .wire 2402 36),
-    (.wire 2402 35, .wire 2402 37),
+    (.wire 2402 35, .wire 2402 37)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91584..91616`. -/
+noncomputable def privateBatchWrapper4.copies2862 : List (Target × Target) := [
     (.wire 3217 13, .wire 2402 38),
     (.virt 8786, .wire 2402 40),
     (.wire 2402 39, .wire 2402 41),
@@ -12157,15 +12117,15 @@ noncomputable def privateBatchWrapper4.copies2863 : List (Target × Target) := [
     (.virt 10536, .wire 3220 6),
     (.virt 10537, .wire 3220 7),
     (.wire 3219 20, .wire 3220 8),
-    (.wire 3219 21, .wire 3220 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91648..91680`. -/
-noncomputable def privateBatchWrapper4.copies2864 : List (Target × Target) := [
+    (.wire 3219 21, .wire 3220 9),
     (.wire 3219 22, .wire 3220 10),
     (.wire 3219 23, .wire 3220 11),
     (.virt 11, .wire 3221 24),
-    (.virt 10538, .wire 3221 0),
+    (.virt 10538, .wire 3221 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91616..91648`. -/
+noncomputable def privateBatchWrapper4.copies2863 : List (Target × Target) := [
     (.virt 10539, .wire 3221 1),
     (.virt 10540, .wire 3221 2),
     (.virt 10541, .wire 3221 3),
@@ -12193,15 +12153,15 @@ noncomputable def privateBatchWrapper4.copies2864 : List (Target × Target) := [
     (.virt 11, .wire 3223 24),
     (.virt 10554, .wire 3223 0),
     (.virt 10555, .wire 3223 1),
-    (.virt 10556, .wire 3223 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91680..91712`. -/
-noncomputable def privateBatchWrapper4.copies2865 : List (Target × Target) := [
+    (.virt 10556, .wire 3223 2),
     (.virt 10557, .wire 3223 3),
     (.virt 10558, .wire 3223 4),
     (.virt 10559, .wire 3223 5),
-    (.virt 10560, .wire 3223 6),
+    (.virt 10560, .wire 3223 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91648..91680`. -/
+noncomputable def privateBatchWrapper4.copies2864 : List (Target × Target) := [
     (.virt 10561, .wire 3223 7),
     (.wire 3222 20, .wire 3223 8),
     (.wire 3222 21, .wire 3223 9),
@@ -12229,15 +12189,15 @@ noncomputable def privateBatchWrapper4.copies2865 : List (Target × Target) := [
     (.virt 10575, .wire 3225 5),
     (.virt 10576, .wire 3225 6),
     (.virt 10577, .wire 3225 7),
-    (.wire 3224 20, .wire 3225 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91712..91744`. -/
-noncomputable def privateBatchWrapper4.copies2866 : List (Target × Target) := [
+    (.wire 3224 20, .wire 3225 8),
     (.wire 3224 21, .wire 3225 9),
     (.wire 3224 22, .wire 3225 10),
     (.wire 3224 23, .wire 3225 11),
-    (.virt 11, .wire 3226 24),
+    (.virt 11, .wire 3226 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91680..91712`. -/
+noncomputable def privateBatchWrapper4.copies2865 : List (Target × Target) := [
     (.virt 10578, .wire 3226 0),
     (.virt 10579, .wire 3226 1),
     (.virt 10580, .wire 3226 2),
@@ -12265,15 +12225,15 @@ noncomputable def privateBatchWrapper4.copies2866 : List (Target × Target) := [
     (.virt 11, .wire 3227 11),
     (.wire 3217 2, .wire 3228 24),
     (.wire 3227 12, .wire 3228 0),
-    (.wire 3227 13, .wire 3228 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91744..91776`. -/
-noncomputable def privateBatchWrapper4.copies2867 : List (Target × Target) := [
+    (.wire 3227 13, .wire 3228 1),
     (.wire 3227 14, .wire 3228 2),
     (.wire 3227 15, .wire 3228 3),
     (.virt 10590, .wire 3228 4),
-    (.virt 10591, .wire 3228 5),
+    (.virt 10591, .wire 3228 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91712..91744`. -/
+noncomputable def privateBatchWrapper4.copies2866 : List (Target × Target) := [
     (.virt 10592, .wire 3228 6),
     (.virt 10593, .wire 3228 7),
     (.virt 11, .wire 3228 8),
@@ -12301,15 +12261,15 @@ noncomputable def privateBatchWrapper4.copies2867 : List (Target × Target) := [
     (.virt 10598, .wire 3230 4),
     (.virt 10599, .wire 3230 5),
     (.virt 10600, .wire 3230 6),
-    (.virt 10601, .wire 3230 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91776..91808`. -/
-noncomputable def privateBatchWrapper4.copies2868 : List (Target × Target) := [
+    (.virt 10601, .wire 3230 7),
     (.virt 11, .wire 3230 8),
     (.virt 11, .wire 3230 9),
     (.virt 11, .wire 3230 10),
-    (.virt 11, .wire 3230 11),
+    (.virt 11, .wire 3230 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91744..91776`. -/
+noncomputable def privateBatchWrapper4.copies2867 : List (Target × Target) := [
     (.wire 3217 5, .wire 3231 24),
     (.wire 3230 12, .wire 3231 0),
     (.wire 3230 13, .wire 3231 1),
@@ -12337,15 +12297,15 @@ noncomputable def privateBatchWrapper4.copies2868 : List (Target × Target) := [
     (.virt 11, .wire 3232 10),
     (.virt 11, .wire 3232 11),
     (.wire 3217 7, .wire 3233 24),
-    (.wire 3232 12, .wire 3233 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91808..91840`. -/
-noncomputable def privateBatchWrapper4.copies2869 : List (Target × Target) := [
+    (.wire 3232 12, .wire 3233 0),
     (.wire 3232 13, .wire 3233 1),
     (.wire 3232 14, .wire 3233 2),
     (.wire 3232 15, .wire 3233 3),
-    (.virt 10610, .wire 3233 4),
+    (.virt 10610, .wire 3233 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91776..91808`. -/
+noncomputable def privateBatchWrapper4.copies2868 : List (Target × Target) := [
     (.virt 10611, .wire 3233 5),
     (.virt 10612, .wire 3233 6),
     (.virt 10613, .wire 3233 7),
@@ -12373,15 +12333,15 @@ noncomputable def privateBatchWrapper4.copies2869 : List (Target × Target) := [
     (.wire 3234 15, .wire 3235 3),
     (.virt 10618, .wire 3235 4),
     (.virt 10619, .wire 3235 5),
-    (.virt 10620, .wire 3235 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91840..91872`. -/
-noncomputable def privateBatchWrapper4.copies2870 : List (Target × Target) := [
+    (.virt 10620, .wire 3235 6),
     (.virt 10621, .wire 3235 7),
     (.virt 11, .wire 3235 8),
     (.virt 11, .wire 3235 9),
-    (.virt 11, .wire 3235 10),
+    (.virt 11, .wire 3235 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91808..91840`. -/
+noncomputable def privateBatchWrapper4.copies2869 : List (Target × Target) := [
     (.virt 11, .wire 3235 11),
     (.wire 3217 10, .wire 3236 24),
     (.wire 3235 12, .wire 3236 0),
@@ -12409,15 +12369,15 @@ noncomputable def privateBatchWrapper4.copies2870 : List (Target × Target) := [
     (.virt 11, .wire 3237 9),
     (.virt 11, .wire 3237 10),
     (.virt 11, .wire 3237 11),
-    (.virt 197, .wire 2527 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91872..91904`. -/
-noncomputable def privateBatchWrapper4.copies2871 : List (Target × Target) := [
+    (.virt 197, .wire 2527 20),
     (.virt 201, .wire 2527 21),
     (.virt 205, .wire 2527 22),
     (.virt 209, .wire 2527 23),
-    (.virt 213, .wire 2527 24),
+    (.virt 213, .wire 2527 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91840..91872`. -/
+noncomputable def privateBatchWrapper4.copies2870 : List (Target × Target) := [
     (.virt 217, .wire 2527 25),
     (.virt 221, .wire 2527 26),
     (.virt 225, .wire 2527 27),
@@ -12445,15 +12405,15 @@ noncomputable def privateBatchWrapper4.copies2871 : List (Target × Target) := [
     (.virt 238, .wire 2527 48),
     (.virt 242, .wire 2527 49),
     (.virt 246, .wire 2527 50),
-    (.virt 250, .wire 2527 51)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91904..91936`. -/
-noncomputable def privateBatchWrapper4.copies2872 : List (Target × Target) := [
+    (.virt 250, .wire 2527 51),
     (.virt 254, .wire 2527 52),
     (.virt 258, .wire 2527 53),
     (.wire 2402 43, .wire 2527 36),
-    (.virt 18286, .wire 2527 37),
+    (.virt 18286, .wire 2527 37)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91872..91904`. -/
+noncomputable def privateBatchWrapper4.copies2871 : List (Target × Target) := [
     (.virt 18286, .wire 3237 13),
     (.virt 199, .wire 3238 2),
     (.virt 203, .wire 3238 3),
@@ -12481,15 +12441,15 @@ noncomputable def privateBatchWrapper4.copies2872 : List (Target × Target) := [
     (.virt 216, .wire 3238 24),
     (.virt 220, .wire 3238 25),
     (.virt 224, .wire 3238 26),
-    (.virt 228, .wire 3238 27)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91936..91968`. -/
-noncomputable def privateBatchWrapper4.copies2873 : List (Target × Target) := [
+    (.virt 228, .wire 3238 27),
     (.virt 232, .wire 3238 28),
     (.virt 236, .wire 3238 29),
     (.virt 240, .wire 3238 30),
-    (.virt 244, .wire 3238 31),
+    (.virt 244, .wire 3238 31)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91904..91936`. -/
+noncomputable def privateBatchWrapper4.copies2872 : List (Target × Target) := [
     (.virt 248, .wire 3238 32),
     (.virt 252, .wire 3238 33),
     (.virt 256, .wire 3238 34),
@@ -12517,15 +12477,15 @@ noncomputable def privateBatchWrapper4.copies2873 : List (Target × Target) := [
     (.virt 10641, .wire 3240 3),
     (.virt 10642, .wire 3240 4),
     (.virt 10643, .wire 3240 5),
-    (.virt 10644, .wire 3240 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `91968..92000`. -/
-noncomputable def privateBatchWrapper4.copies2874 : List (Target × Target) := [
+    (.virt 10644, .wire 3240 6),
     (.virt 10645, .wire 3240 7),
     (.wire 3239 20, .wire 3240 8),
     (.wire 3239 21, .wire 3240 9),
-    (.wire 3239 22, .wire 3240 10),
+    (.wire 3239 22, .wire 3240 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91936..91968`. -/
+noncomputable def privateBatchWrapper4.copies2873 : List (Target × Target) := [
     (.wire 3239 23, .wire 3240 11),
     (.virt 11, .wire 3241 24),
     (.virt 10646, .wire 3241 0),
@@ -12553,15 +12513,15 @@ noncomputable def privateBatchWrapper4.copies2874 : List (Target × Target) := [
     (.wire 3241 21, .wire 3242 9),
     (.wire 3241 22, .wire 3242 10),
     (.wire 3241 23, .wire 3242 11),
-    (.virt 11, .wire 3243 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92000..92032`. -/
-noncomputable def privateBatchWrapper4.copies2875 : List (Target × Target) := [
+    (.virt 11, .wire 3243 24),
     (.virt 10662, .wire 3243 0),
     (.virt 10663, .wire 3243 1),
     (.virt 10664, .wire 3243 2),
-    (.virt 10665, .wire 3243 3),
+    (.virt 10665, .wire 3243 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `91968..92000`. -/
+noncomputable def privateBatchWrapper4.copies2874 : List (Target × Target) := [
     (.virt 10666, .wire 3243 4),
     (.virt 10667, .wire 3243 5),
     (.virt 10668, .wire 3243 6),
@@ -12589,15 +12549,15 @@ noncomputable def privateBatchWrapper4.copies2875 : List (Target × Target) := [
     (.virt 10680, .wire 3245 2),
     (.virt 10681, .wire 3245 3),
     (.virt 10682, .wire 3245 4),
-    (.virt 10683, .wire 3245 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92032..92064`. -/
-noncomputable def privateBatchWrapper4.copies2876 : List (Target × Target) := [
+    (.virt 10683, .wire 3245 5),
     (.virt 10684, .wire 3245 6),
     (.virt 10685, .wire 3245 7),
     (.wire 3244 20, .wire 3245 8),
-    (.wire 3244 21, .wire 3245 9),
+    (.wire 3244 21, .wire 3245 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92000..92032`. -/
+noncomputable def privateBatchWrapper4.copies2875 : List (Target × Target) := [
     (.wire 3244 22, .wire 3245 10),
     (.wire 3244 23, .wire 3245 11),
     (.virt 11, .wire 3246 24),
@@ -12625,15 +12585,15 @@ noncomputable def privateBatchWrapper4.copies2876 : List (Target × Target) := [
     (.wire 3246 20, .wire 3247 8),
     (.wire 3246 21, .wire 3247 9),
     (.wire 3246 22, .wire 3247 10),
-    (.wire 3246 23, .wire 3247 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92064..92096`. -/
-noncomputable def privateBatchWrapper4.copies2877 : List (Target × Target) := [
+    (.wire 3246 23, .wire 3247 11),
     (.virt 11, .wire 3248 24),
     (.virt 10702, .wire 3248 0),
     (.virt 10703, .wire 3248 1),
-    (.virt 10704, .wire 3248 2),
+    (.virt 10704, .wire 3248 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92032..92064`. -/
+noncomputable def privateBatchWrapper4.copies2876 : List (Target × Target) := [
     (.virt 10705, .wire 3248 3),
     (.virt 10706, .wire 3248 4),
     (.virt 10707, .wire 3248 5),
@@ -12661,15 +12621,15 @@ noncomputable def privateBatchWrapper4.copies2877 : List (Target × Target) := [
     (.virt 10719, .wire 3250 1),
     (.virt 10720, .wire 3250 2),
     (.virt 10721, .wire 3250 3),
-    (.virt 10722, .wire 3250 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92096..92128`. -/
-noncomputable def privateBatchWrapper4.copies2878 : List (Target × Target) := [
+    (.virt 10722, .wire 3250 4),
     (.virt 10723, .wire 3250 5),
     (.virt 10724, .wire 3250 6),
     (.virt 10725, .wire 3250 7),
-    (.wire 3249 20, .wire 3250 8),
+    (.wire 3249 20, .wire 3250 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92064..92096`. -/
+noncomputable def privateBatchWrapper4.copies2877 : List (Target × Target) := [
     (.wire 3249 21, .wire 3250 9),
     (.wire 3249 22, .wire 3250 10),
     (.wire 3249 23, .wire 3250 11),
@@ -12697,15 +12657,15 @@ noncomputable def privateBatchWrapper4.copies2878 : List (Target × Target) := [
     (.virt 10741, .wire 3252 7),
     (.wire 3251 20, .wire 3252 8),
     (.wire 3251 21, .wire 3252 9),
-    (.wire 3251 22, .wire 3252 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92128..92160`. -/
-noncomputable def privateBatchWrapper4.copies2879 : List (Target × Target) := [
+    (.wire 3251 22, .wire 3252 10),
     (.wire 3251 23, .wire 3252 11),
     (.virt 11, .wire 3253 24),
     (.virt 10742, .wire 3253 0),
-    (.virt 10743, .wire 3253 1),
+    (.virt 10743, .wire 3253 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92096..92128`. -/
+noncomputable def privateBatchWrapper4.copies2878 : List (Target × Target) := [
     (.virt 10744, .wire 3253 2),
     (.virt 10745, .wire 3253 3),
     (.virt 10746, .wire 3253 4),
@@ -12733,15 +12693,15 @@ noncomputable def privateBatchWrapper4.copies2879 : List (Target × Target) := [
     (.virt 10758, .wire 3255 0),
     (.virt 10759, .wire 3255 1),
     (.virt 10760, .wire 3255 2),
-    (.virt 10761, .wire 3255 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92160..92192`. -/
-noncomputable def privateBatchWrapper4.copies2880 : List (Target × Target) := [
+    (.virt 10761, .wire 3255 3),
     (.virt 10762, .wire 3255 4),
     (.virt 10763, .wire 3255 5),
     (.virt 10764, .wire 3255 6),
-    (.wire 3254 19, .wire 3255 7),
+    (.wire 3254 19, .wire 3255 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92128..92160`. -/
+noncomputable def privateBatchWrapper4.copies2879 : List (Target × Target) := [
     (.wire 3254 20, .wire 3255 8),
     (.wire 3254 21, .wire 3255 9),
     (.wire 3254 22, .wire 3255 10),
@@ -12769,15 +12729,15 @@ noncomputable def privateBatchWrapper4.copies2880 : List (Target × Target) := [
     (.virt 10771, .wire 3257 6),
     (.virt 10772, .wire 3257 7),
     (.virt 11, .wire 3257 8),
-    (.virt 11, .wire 3257 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92192..92224`. -/
-noncomputable def privateBatchWrapper4.copies2881 : List (Target × Target) := [
+    (.virt 11, .wire 3257 9),
     (.virt 11, .wire 3257 10),
     (.virt 11, .wire 3257 11),
     (.wire 3217 3, .wire 3258 24),
-    (.wire 3257 12, .wire 3258 0),
+    (.wire 3257 12, .wire 3258 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92160..92192`. -/
+noncomputable def privateBatchWrapper4.copies2880 : List (Target × Target) := [
     (.wire 3257 13, .wire 3258 1),
     (.wire 3257 14, .wire 3258 2),
     (.wire 3257 15, .wire 3258 3),
@@ -12805,15 +12765,15 @@ noncomputable def privateBatchWrapper4.copies2881 : List (Target × Target) := [
     (.wire 3217 5, .wire 3260 24),
     (.wire 3259 12, .wire 3260 0),
     (.wire 3259 13, .wire 3260 1),
-    (.wire 3259 14, .wire 3260 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92224..92256`. -/
-noncomputable def privateBatchWrapper4.copies2882 : List (Target × Target) := [
+    (.wire 3259 14, .wire 3260 2),
     (.wire 3259 15, .wire 3260 3),
     (.virt 10781, .wire 3260 4),
     (.virt 10782, .wire 3260 5),
-    (.virt 10783, .wire 3260 6),
+    (.virt 10783, .wire 3260 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92192..92224`. -/
+noncomputable def privateBatchWrapper4.copies2881 : List (Target × Target) := [
     (.virt 10784, .wire 3260 7),
     (.virt 11, .wire 3260 8),
     (.virt 11, .wire 3260 9),
@@ -12841,15 +12801,15 @@ noncomputable def privateBatchWrapper4.copies2882 : List (Target × Target) := [
     (.virt 10790, .wire 3262 5),
     (.virt 10791, .wire 3262 6),
     (.virt 10792, .wire 3262 7),
-    (.virt 11, .wire 3262 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92256..92288`. -/
-noncomputable def privateBatchWrapper4.copies2883 : List (Target × Target) := [
+    (.virt 11, .wire 3262 8),
     (.virt 11, .wire 3262 9),
     (.virt 11, .wire 3262 10),
     (.virt 11, .wire 3262 11),
-    (.wire 3217 8, .wire 3263 24),
+    (.wire 3217 8, .wire 3263 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92224..92256`. -/
+noncomputable def privateBatchWrapper4.copies2882 : List (Target × Target) := [
     (.wire 3262 12, .wire 3263 0),
     (.wire 3262 13, .wire 3263 1),
     (.wire 3262 14, .wire 3263 2),
@@ -12877,15 +12837,15 @@ noncomputable def privateBatchWrapper4.copies2883 : List (Target × Target) := [
     (.virt 11, .wire 3264 11),
     (.wire 3217 10, .wire 3265 24),
     (.wire 3264 12, .wire 3265 0),
-    (.wire 3264 13, .wire 3265 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92288..92320`. -/
-noncomputable def privateBatchWrapper4.copies2884 : List (Target × Target) := [
+    (.wire 3264 13, .wire 3265 1),
     (.wire 3264 14, .wire 3265 2),
     (.wire 3264 15, .wire 3265 3),
     (.virt 10801, .wire 3265 4),
-    (.virt 10802, .wire 3265 5),
+    (.virt 10802, .wire 3265 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92256..92288`. -/
+noncomputable def privateBatchWrapper4.copies2883 : List (Target × Target) := [
     (.virt 10803, .wire 3265 6),
     (.virt 10804, .wire 3265 7),
     (.virt 11, .wire 3265 8),
@@ -12913,15 +12873,15 @@ noncomputable def privateBatchWrapper4.copies2884 : List (Target × Target) := [
     (.virt 9786, .wire 3238 43),
     (.virt 9790, .wire 3238 44),
     (.virt 9794, .wire 3238 45),
-    (.virt 9798, .wire 3238 46)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92320..92352`. -/
-noncomputable def privateBatchWrapper4.copies2885 : List (Target × Target) := [
+    (.virt 9798, .wire 3238 46),
     (.virt 9802, .wire 3238 47),
     (.virt 9806, .wire 3238 48),
     (.virt 9810, .wire 3238 49),
-    (.virt 9814, .wire 3238 50),
+    (.virt 9814, .wire 3238 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92288..92320`. -/
+noncomputable def privateBatchWrapper4.copies2884 : List (Target × Target) := [
     (.virt 9818, .wire 3238 51),
     (.virt 9822, .wire 3238 52),
     (.virt 9826, .wire 3238 53),
@@ -12949,15 +12909,15 @@ noncomputable def privateBatchWrapper4.copies2885 : List (Target × Target) := [
     (.virt 18290, .wire 3266 13),
     (.virt 9768, .wire 3267 20),
     (.virt 9772, .wire 3267 21),
-    (.virt 9776, .wire 3267 22)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92352..92384`. -/
-noncomputable def privateBatchWrapper4.copies2886 : List (Target × Target) := [
+    (.virt 9776, .wire 3267 22),
     (.virt 9780, .wire 3267 23),
     (.virt 9784, .wire 3267 24),
     (.virt 9788, .wire 3267 25),
-    (.virt 9792, .wire 3267 26),
+    (.virt 9792, .wire 3267 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92320..92352`. -/
+noncomputable def privateBatchWrapper4.copies2885 : List (Target × Target) := [
     (.virt 9796, .wire 3267 27),
     (.virt 9800, .wire 3267 28),
     (.virt 9804, .wire 3267 29),
@@ -12985,15 +12945,15 @@ noncomputable def privateBatchWrapper4.copies2886 : List (Target × Target) := [
     (.virt 9817, .wire 3267 50),
     (.virt 9821, .wire 3267 51),
     (.virt 9825, .wire 3267 52),
-    (.virt 9829, .wire 3267 53)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92384..92416`. -/
-noncomputable def privateBatchWrapper4.copies2887 : List (Target × Target) := [
+    (.virt 9829, .wire 3267 53),
     (.wire 2402 43, .wire 3267 36),
     (.virt 18292, .wire 3267 37),
     (.virt 18292, .wire 3266 15),
-    (.virt 11, .wire 3268 24),
+    (.virt 11, .wire 3268 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92352..92384`. -/
+noncomputable def privateBatchWrapper4.copies2886 : List (Target × Target) := [
     (.virt 10809, .wire 3268 0),
     (.virt 10810, .wire 3268 1),
     (.virt 10811, .wire 3268 2),
@@ -13021,15 +12981,15 @@ noncomputable def privateBatchWrapper4.copies2887 : List (Target × Target) := [
     (.wire 3268 23, .wire 3269 11),
     (.virt 11, .wire 3270 24),
     (.virt 10825, .wire 3270 0),
-    (.virt 10826, .wire 3270 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92416..92448`. -/
-noncomputable def privateBatchWrapper4.copies2888 : List (Target × Target) := [
+    (.virt 10826, .wire 3270 1),
     (.virt 10827, .wire 3270 2),
     (.virt 10828, .wire 3270 3),
     (.virt 10829, .wire 3270 4),
-    (.virt 10830, .wire 3270 5),
+    (.virt 10830, .wire 3270 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92384..92416`. -/
+noncomputable def privateBatchWrapper4.copies2887 : List (Target × Target) := [
     (.virt 10831, .wire 3270 6),
     (.virt 10832, .wire 3270 7),
     (.wire 3269 20, .wire 3270 8),
@@ -13057,15 +13017,15 @@ noncomputable def privateBatchWrapper4.copies2888 : List (Target × Target) := [
     (.virt 10837, .wire 3272 4),
     (.virt 10838, .wire 3272 5),
     (.virt 10839, .wire 3272 6),
-    (.virt 10840, .wire 3272 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92448..92480`. -/
-noncomputable def privateBatchWrapper4.copies2889 : List (Target × Target) := [
+    (.virt 10840, .wire 3272 7),
     (.virt 11, .wire 3272 8),
     (.virt 11, .wire 3272 9),
     (.virt 11, .wire 3272 10),
-    (.virt 11, .wire 3272 11),
+    (.virt 11, .wire 3272 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92416..92448`. -/
+noncomputable def privateBatchWrapper4.copies2888 : List (Target × Target) := [
     (.wire 3217 3, .wire 3273 24),
     (.wire 3272 12, .wire 3273 0),
     (.wire 3272 13, .wire 3273 1),
@@ -13093,15 +13053,15 @@ noncomputable def privateBatchWrapper4.copies2889 : List (Target × Target) := [
     (.virt 11, .wire 3274 10),
     (.virt 11, .wire 3274 11),
     (.wire 3217 5, .wire 3275 24),
-    (.wire 3274 12, .wire 3275 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92480..92512`. -/
-noncomputable def privateBatchWrapper4.copies2890 : List (Target × Target) := [
+    (.wire 3274 12, .wire 3275 0),
     (.wire 3274 13, .wire 3275 1),
     (.wire 3274 14, .wire 3275 2),
     (.wire 3274 15, .wire 3275 3),
-    (.virt 10849, .wire 3275 4),
+    (.virt 10849, .wire 3275 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92448..92480`. -/
+noncomputable def privateBatchWrapper4.copies2889 : List (Target × Target) := [
     (.virt 10850, .wire 3275 5),
     (.virt 10851, .wire 3275 6),
     (.virt 10852, .wire 3275 7),
@@ -13129,15 +13089,15 @@ noncomputable def privateBatchWrapper4.copies2890 : List (Target × Target) := [
     (.wire 3276 15, .wire 3277 3),
     (.virt 10857, .wire 3277 4),
     (.virt 10858, .wire 3277 5),
-    (.virt 10859, .wire 3277 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92512..92544`. -/
-noncomputable def privateBatchWrapper4.copies2891 : List (Target × Target) := [
+    (.virt 10859, .wire 3277 6),
     (.virt 10860, .wire 3277 7),
     (.virt 11, .wire 3277 8),
     (.virt 11, .wire 3277 9),
-    (.virt 11, .wire 3277 10),
+    (.virt 11, .wire 3277 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92480..92512`. -/
+noncomputable def privateBatchWrapper4.copies2890 : List (Target × Target) := [
     (.virt 11, .wire 3277 11),
     (.wire 3217 8, .wire 3278 24),
     (.wire 3277 12, .wire 3278 0),
@@ -13165,15 +13125,15 @@ noncomputable def privateBatchWrapper4.copies2891 : List (Target × Target) := [
     (.virt 11, .wire 3279 9),
     (.virt 11, .wire 3279 10),
     (.virt 11, .wire 3279 11),
-    (.wire 3217 10, .wire 3280 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92544..92576`. -/
-noncomputable def privateBatchWrapper4.copies2892 : List (Target × Target) := [
+    (.wire 3217 10, .wire 3280 24),
     (.wire 3279 12, .wire 3280 0),
     (.wire 3279 13, .wire 3280 1),
     (.wire 3279 14, .wire 3280 2),
-    (.wire 3279 15, .wire 3280 3),
+    (.wire 3279 15, .wire 3280 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92512..92544`. -/
+noncomputable def privateBatchWrapper4.copies2891 : List (Target × Target) := [
     (.virt 10869, .wire 3280 4),
     (.virt 10870, .wire 3280 5),
     (.virt 10871, .wire 3280 6),
@@ -13201,15 +13161,15 @@ noncomputable def privateBatchWrapper4.copies2892 : List (Target × Target) := [
     (.virt 9842, .wire 3282 5),
     (.virt 9846, .wire 3282 6),
     (.virt 9850, .wire 3282 7),
-    (.virt 9854, .wire 3282 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92576..92608`. -/
-noncomputable def privateBatchWrapper4.copies2893 : List (Target × Target) := [
+    (.virt 9854, .wire 3282 8),
     (.virt 9858, .wire 3282 9),
     (.virt 9862, .wire 3282 10),
     (.virt 9866, .wire 3282 11),
-    (.virt 9870, .wire 3282 12),
+    (.virt 9870, .wire 3282 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92544..92576`. -/
+noncomputable def privateBatchWrapper4.copies2892 : List (Target × Target) := [
     (.virt 9874, .wire 3282 13),
     (.virt 9878, .wire 3282 14),
     (.virt 9882, .wire 3282 15),
@@ -13237,15 +13197,15 @@ noncomputable def privateBatchWrapper4.copies2893 : List (Target × Target) := [
     (.wire 2402 43, .wire 3282 18),
     (.virt 18294, .wire 3282 19),
     (.virt 18294, .wire 3281 13),
-    (.virt 9832, .wire 3282 38)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92608..92640`. -/
-noncomputable def privateBatchWrapper4.copies2894 : List (Target × Target) := [
+    (.virt 9832, .wire 3282 38),
     (.virt 9836, .wire 3282 39),
     (.virt 9840, .wire 3282 40),
     (.virt 9844, .wire 3282 41),
-    (.virt 9848, .wire 3282 42),
+    (.virt 9848, .wire 3282 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92576..92608`. -/
+noncomputable def privateBatchWrapper4.copies2893 : List (Target × Target) := [
     (.virt 9852, .wire 3282 43),
     (.virt 9856, .wire 3282 44),
     (.virt 9860, .wire 3282 45),
@@ -13273,15 +13233,15 @@ noncomputable def privateBatchWrapper4.copies2894 : List (Target × Target) := [
     (.virt 9873, .wire 3283 12),
     (.virt 9877, .wire 3283 13),
     (.virt 9881, .wire 3283 14),
-    (.virt 9885, .wire 3283 15)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92640..92672`. -/
-noncomputable def privateBatchWrapper4.copies2895 : List (Target × Target) := [
+    (.virt 9885, .wire 3283 15),
     (.virt 9889, .wire 3283 16),
     (.virt 9893, .wire 3283 17),
     (.wire 2402 43, .wire 3283 0),
-    (.virt 18296, .wire 3283 1),
+    (.virt 18296, .wire 3283 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92608..92640`. -/
+noncomputable def privateBatchWrapper4.copies2894 : List (Target × Target) := [
     (.virt 18296, .wire 3281 15),
     (.virt 11, .wire 3284 24),
     (.virt 10877, .wire 3284 0),
@@ -13309,15 +13269,15 @@ noncomputable def privateBatchWrapper4.copies2895 : List (Target × Target) := [
     (.wire 3284 21, .wire 3285 9),
     (.wire 3284 22, .wire 3285 10),
     (.wire 3284 23, .wire 3285 11),
-    (.virt 11, .wire 3286 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92672..92704`. -/
-noncomputable def privateBatchWrapper4.copies2896 : List (Target × Target) := [
+    (.virt 11, .wire 3286 24),
     (.virt 10893, .wire 3286 0),
     (.virt 10894, .wire 3286 1),
     (.virt 10895, .wire 3286 2),
-    (.virt 10896, .wire 3286 3),
+    (.virt 10896, .wire 3286 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92640..92672`. -/
+noncomputable def privateBatchWrapper4.copies2895 : List (Target × Target) := [
     (.virt 10897, .wire 3286 4),
     (.virt 10898, .wire 3286 5),
     (.virt 10899, .wire 3286 6),
@@ -13345,15 +13305,15 @@ noncomputable def privateBatchWrapper4.copies2896 : List (Target × Target) := [
     (.wire 3287 14, .wire 3288 2),
     (.wire 3287 15, .wire 3288 3),
     (.virt 10905, .wire 3288 4),
-    (.virt 10906, .wire 3288 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92704..92736`. -/
-noncomputable def privateBatchWrapper4.copies2897 : List (Target × Target) := [
+    (.virt 10906, .wire 3288 5),
     (.virt 10907, .wire 3288 6),
     (.virt 10908, .wire 3288 7),
     (.virt 11, .wire 3288 8),
-    (.virt 11, .wire 3288 9),
+    (.virt 11, .wire 3288 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92672..92704`. -/
+noncomputable def privateBatchWrapper4.copies2896 : List (Target × Target) := [
     (.virt 11, .wire 3288 10),
     (.virt 11, .wire 3288 11),
     (.wire 3217 3, .wire 3289 24),
@@ -13381,15 +13341,15 @@ noncomputable def privateBatchWrapper4.copies2897 : List (Target × Target) := [
     (.virt 11, .wire 3290 8),
     (.virt 11, .wire 3290 9),
     (.virt 11, .wire 3290 10),
-    (.virt 11, .wire 3290 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92736..92768`. -/
-noncomputable def privateBatchWrapper4.copies2898 : List (Target × Target) := [
+    (.virt 11, .wire 3290 11),
     (.wire 3217 5, .wire 3291 24),
     (.wire 3290 12, .wire 3291 0),
     (.wire 3290 13, .wire 3291 1),
-    (.wire 3290 14, .wire 3291 2),
+    (.wire 3290 14, .wire 3291 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92704..92736`. -/
+noncomputable def privateBatchWrapper4.copies2897 : List (Target × Target) := [
     (.wire 3290 15, .wire 3291 3),
     (.virt 10917, .wire 3291 4),
     (.virt 10918, .wire 3291 5),
@@ -13417,15 +13377,15 @@ noncomputable def privateBatchWrapper4.copies2898 : List (Target × Target) := [
     (.wire 3292 13, .wire 3293 1),
     (.wire 3292 14, .wire 3293 2),
     (.wire 3292 15, .wire 3293 3),
-    (.virt 10925, .wire 3293 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92768..92800`. -/
-noncomputable def privateBatchWrapper4.copies2899 : List (Target × Target) := [
+    (.virt 10925, .wire 3293 4),
     (.virt 10926, .wire 3293 5),
     (.virt 10927, .wire 3293 6),
     (.virt 10928, .wire 3293 7),
-    (.virt 11, .wire 3293 8),
+    (.virt 11, .wire 3293 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92736..92768`. -/
+noncomputable def privateBatchWrapper4.copies2898 : List (Target × Target) := [
     (.virt 11, .wire 3293 9),
     (.virt 11, .wire 3293 10),
     (.virt 11, .wire 3293 11),
@@ -13453,15 +13413,15 @@ noncomputable def privateBatchWrapper4.copies2899 : List (Target × Target) := [
     (.virt 10936, .wire 3295 7),
     (.virt 11, .wire 3295 8),
     (.virt 11, .wire 3295 9),
-    (.virt 11, .wire 3295 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92800..92832`. -/
-noncomputable def privateBatchWrapper4.copies2900 : List (Target × Target) := [
+    (.virt 11, .wire 3295 10),
     (.virt 11, .wire 3295 11),
     (.wire 3217 10, .wire 3296 24),
     (.wire 3295 12, .wire 3296 0),
-    (.wire 3295 13, .wire 3296 1),
+    (.wire 3295 13, .wire 3296 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92768..92800`. -/
+noncomputable def privateBatchWrapper4.copies2899 : List (Target × Target) := [
     (.wire 3295 14, .wire 3296 2),
     (.wire 3295 15, .wire 3296 3),
     (.virt 10937, .wire 3296 4),
@@ -13489,15 +13449,15 @@ noncomputable def privateBatchWrapper4.copies2900 : List (Target × Target) := [
     (.virt 9898, .wire 3283 21),
     (.virt 9902, .wire 3283 22),
     (.virt 9906, .wire 3283 23),
-    (.virt 9910, .wire 3283 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92832..92864`. -/
-noncomputable def privateBatchWrapper4.copies2901 : List (Target × Target) := [
+    (.virt 9910, .wire 3283 24),
     (.virt 9914, .wire 3283 25),
     (.virt 9918, .wire 3283 26),
     (.virt 9922, .wire 3283 27),
-    (.virt 9926, .wire 3283 28),
+    (.virt 9926, .wire 3283 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92800..92832`. -/
+noncomputable def privateBatchWrapper4.copies2900 : List (Target × Target) := [
     (.virt 9930, .wire 3283 29),
     (.virt 9934, .wire 3283 30),
     (.virt 9938, .wire 3283 31),
@@ -13525,15 +13485,15 @@ noncomputable def privateBatchWrapper4.copies2901 : List (Target × Target) := [
     (.virt 9951, .wire 3283 52),
     (.virt 9955, .wire 3283 53),
     (.wire 2402 43, .wire 3283 36),
-    (.virt 18298, .wire 3283 37)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92864..92896`. -/
-noncomputable def privateBatchWrapper4.copies2902 : List (Target × Target) := [
+    (.virt 18298, .wire 3283 37),
     (.virt 18298, .wire 3297 13),
     (.virt 9896, .wire 3298 2),
     (.virt 9900, .wire 3298 3),
-    (.virt 9904, .wire 3298 4),
+    (.virt 9904, .wire 3298 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92832..92864`. -/
+noncomputable def privateBatchWrapper4.copies2901 : List (Target × Target) := [
     (.virt 9908, .wire 3298 5),
     (.virt 9912, .wire 3298 6),
     (.virt 9916, .wire 3298 7),
@@ -13561,15 +13521,15 @@ noncomputable def privateBatchWrapper4.copies2902 : List (Target × Target) := [
     (.virt 9929, .wire 3298 28),
     (.virt 9933, .wire 3298 29),
     (.virt 9937, .wire 3298 30),
-    (.virt 9941, .wire 3298 31)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92896..92928`. -/
-noncomputable def privateBatchWrapper4.copies2903 : List (Target × Target) := [
+    (.virt 9941, .wire 3298 31),
     (.virt 9945, .wire 3298 32),
     (.virt 9949, .wire 3298 33),
     (.virt 9953, .wire 3298 34),
-    (.virt 9957, .wire 3298 35),
+    (.virt 9957, .wire 3298 35)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92864..92896`. -/
+noncomputable def privateBatchWrapper4.copies2902 : List (Target × Target) := [
     (.wire 2402 43, .wire 3298 18),
     (.virt 18300, .wire 3298 19),
     (.virt 18300, .wire 3297 15),
@@ -13597,15 +13557,15 @@ noncomputable def privateBatchWrapper4.copies2903 : List (Target × Target) := [
     (.wire 2490 7, .wire 2491 4),
     (.wire 3217 8, .wire 2491 5),
     (.wire 2490 7, .wire 2491 6),
-    (.wire 2491 7, .wire 2492 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92928..92960`. -/
-noncomputable def privateBatchWrapper4.copies2904 : List (Target × Target) := [
+    (.wire 2491 7, .wire 2492 4),
     (.wire 3217 7, .wire 2492 5),
     (.wire 2491 7, .wire 2492 6),
     (.wire 2492 7, .wire 2493 4),
-    (.wire 3217 6, .wire 2493 5),
+    (.wire 3217 6, .wire 2493 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92896..92928`. -/
+noncomputable def privateBatchWrapper4.copies2903 : List (Target × Target) := [
     (.wire 2492 7, .wire 2493 6),
     (.wire 2493 7, .wire 2494 4),
     (.wire 3217 5, .wire 2494 5),
@@ -13633,15 +13593,15 @@ noncomputable def privateBatchWrapper4.copies2904 : List (Target × Target) := [
     (.virt 11, .wire 3299 7),
     (.virt 11, .wire 3299 8),
     (.virt 11, .wire 3299 9),
-    (.virt 11, .wire 3299 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92960..92992`. -/
-noncomputable def privateBatchWrapper4.copies2905 : List (Target × Target) := [
+    (.virt 11, .wire 3299 10),
     (.virt 11, .wire 3299 11),
     (.virt 11, .wire 3299 12),
     (.virt 11, .wire 3299 13),
-    (.virt 11, .wire 3299 14),
+    (.virt 11, .wire 3299 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92928..92960`. -/
+noncomputable def privateBatchWrapper4.copies2904 : List (Target × Target) := [
     (.virt 11, .wire 3299 15),
     (.virt 11, .wire 3299 16),
     (.virt 11, .wire 3299 17),
@@ -13669,15 +13629,15 @@ noncomputable def privateBatchWrapper4.copies2905 : List (Target × Target) := [
     (.virt 11, .wire 3299 39),
     (.virt 11, .wire 3299 40),
     (.virt 11, .wire 3299 41),
-    (.virt 11, .wire 3299 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `92992..93024`. -/
-noncomputable def privateBatchWrapper4.copies2906 : List (Target × Target) := [
+    (.virt 11, .wire 3299 42),
     (.virt 11, .wire 3299 43),
     (.virt 11, .wire 3299 44),
     (.virt 11, .wire 3299 45),
-    (.virt 11, .wire 3299 46),
+    (.virt 11, .wire 3299 46)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92960..92992`. -/
+noncomputable def privateBatchWrapper4.copies2905 : List (Target × Target) := [
     (.virt 11, .wire 3299 47),
     (.virt 11, .wire 3299 48),
     (.virt 11, .wire 3299 49),
@@ -13705,15 +13665,15 @@ noncomputable def privateBatchWrapper4.copies2906 : List (Target × Target) := [
     (.virt 11, .wire 3300 13),
     (.virt 10892, .wire 3300 14),
     (.virt 11, .wire 3300 15),
-    (.virt 10891, .wire 3300 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93024..93056`. -/
-noncomputable def privateBatchWrapper4.copies2907 : List (Target × Target) := [
+    (.virt 10891, .wire 3300 16),
     (.virt 11, .wire 3300 17),
     (.virt 10890, .wire 3300 18),
     (.virt 11, .wire 3300 19),
-    (.virt 10889, .wire 3300 20),
+    (.virt 10889, .wire 3300 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `92992..93024`. -/
+noncomputable def privateBatchWrapper4.copies2906 : List (Target × Target) := [
     (.virt 11, .wire 3300 21),
     (.virt 10888, .wire 3300 22),
     (.virt 11, .wire 3300 23),
@@ -13741,15 +13701,15 @@ noncomputable def privateBatchWrapper4.copies2907 : List (Target × Target) := [
     (.virt 11, .wire 3300 45),
     (.virt 10832, .wire 3300 46),
     (.virt 11, .wire 3300 47),
-    (.virt 10831, .wire 3300 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93056..93088`. -/
-noncomputable def privateBatchWrapper4.copies2908 : List (Target × Target) := [
+    (.virt 10831, .wire 3300 48),
     (.virt 11, .wire 3300 49),
     (.virt 10830, .wire 3300 50),
     (.virt 11, .wire 3300 51),
-    (.virt 10829, .wire 3300 52),
+    (.virt 10829, .wire 3300 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93024..93056`. -/
+noncomputable def privateBatchWrapper4.copies2907 : List (Target × Target) := [
     (.virt 11, .wire 3300 53),
     (.virt 10828, .wire 3300 54),
     (.virt 11, .wire 3300 55),
@@ -13777,15 +13737,15 @@ noncomputable def privateBatchWrapper4.copies2908 : List (Target × Target) := [
     (.virt 11, .wire 3301 19),
     (.virt 10818, .wire 3301 20),
     (.virt 11, .wire 3301 21),
-    (.virt 10817, .wire 3301 22)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93088..93120`. -/
-noncomputable def privateBatchWrapper4.copies2909 : List (Target × Target) := [
+    (.virt 10817, .wire 3301 22),
     (.virt 11, .wire 3301 23),
     (.virt 10816, .wire 3301 24),
     (.virt 11, .wire 3301 25),
-    (.virt 10815, .wire 3301 26),
+    (.virt 10815, .wire 3301 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93056..93088`. -/
+noncomputable def privateBatchWrapper4.copies2908 : List (Target × Target) := [
     (.virt 11, .wire 3301 27),
     (.virt 10814, .wire 3301 28),
     (.virt 11, .wire 3301 29),
@@ -13813,15 +13773,15 @@ noncomputable def privateBatchWrapper4.copies2909 : List (Target × Target) := [
     (.virt 11, .wire 3301 51),
     (.virt 10758, .wire 3301 52),
     (.virt 11, .wire 3301 53),
-    (.virt 10757, .wire 3301 54)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93120..93152`. -/
-noncomputable def privateBatchWrapper4.copies2910 : List (Target × Target) := [
+    (.virt 10757, .wire 3301 54),
     (.virt 11, .wire 3301 55),
     (.virt 10756, .wire 3301 56),
     (.virt 11, .wire 3301 57),
-    (.virt 10755, .wire 3301 58),
+    (.virt 10755, .wire 3301 58)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93088..93120`. -/
+noncomputable def privateBatchWrapper4.copies2909 : List (Target × Target) := [
     (.virt 11, .wire 3301 59),
     (.wire 2620 19, .wire 3302 2),
     (.wire 2620 18, .wire 3302 3),
@@ -13849,15 +13809,15 @@ noncomputable def privateBatchWrapper4.copies2910 : List (Target × Target) := [
     (.virt 11, .wire 3302 25),
     (.virt 10744, .wire 3302 26),
     (.virt 11, .wire 3302 27),
-    (.virt 10743, .wire 3302 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93152..93184`. -/
-noncomputable def privateBatchWrapper4.copies2911 : List (Target × Target) := [
+    (.virt 10743, .wire 3302 28),
     (.virt 11, .wire 3302 29),
     (.virt 10742, .wire 3302 30),
     (.virt 11, .wire 3302 31),
-    (.virt 10741, .wire 3302 32),
+    (.virt 10741, .wire 3302 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93120..93152`. -/
+noncomputable def privateBatchWrapper4.copies2910 : List (Target × Target) := [
     (.virt 11, .wire 3302 33),
     (.virt 10740, .wire 3302 34),
     (.virt 11, .wire 3302 35),
@@ -13885,15 +13845,15 @@ noncomputable def privateBatchWrapper4.copies2911 : List (Target × Target) := [
     (.virt 11, .wire 3302 57),
     (.virt 10728, .wire 3302 58),
     (.virt 11, .wire 3302 59),
-    (.wire 2620 19, .wire 3303 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93184..93216`. -/
-noncomputable def privateBatchWrapper4.copies2912 : List (Target × Target) := [
+    (.wire 2620 19, .wire 3303 2),
     (.wire 2620 18, .wire 3303 3),
     (.wire 3302 0, .wire 3303 4),
     (.wire 3302 1, .wire 3303 5),
-    (.virt 10727, .wire 3303 6),
+    (.virt 10727, .wire 3303 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93152..93184`. -/
+noncomputable def privateBatchWrapper4.copies2911 : List (Target × Target) := [
     (.virt 11, .wire 3303 7),
     (.virt 10726, .wire 3303 8),
     (.virt 11, .wire 3303 9),
@@ -13921,15 +13881,15 @@ noncomputable def privateBatchWrapper4.copies2912 : List (Target × Target) := [
     (.virt 11, .wire 3303 31),
     (.virt 10714, .wire 3303 32),
     (.virt 11, .wire 3303 33),
-    (.virt 10713, .wire 3303 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93216..93248`. -/
-noncomputable def privateBatchWrapper4.copies2913 : List (Target × Target) := [
+    (.virt 10713, .wire 3303 34),
     (.virt 11, .wire 3303 35),
     (.virt 10712, .wire 3303 36),
     (.virt 11, .wire 3303 37),
-    (.virt 10711, .wire 3303 38),
+    (.virt 10711, .wire 3303 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93184..93216`. -/
+noncomputable def privateBatchWrapper4.copies2912 : List (Target × Target) := [
     (.virt 11, .wire 3303 39),
     (.virt 10710, .wire 3303 40),
     (.virt 11, .wire 3303 41),
@@ -13957,15 +13917,15 @@ noncomputable def privateBatchWrapper4.copies2913 : List (Target × Target) := [
     (.wire 3303 1, .wire 3304 5),
     (.virt 10700, .wire 3304 6),
     (.virt 11, .wire 3304 7),
-    (.virt 10699, .wire 3304 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93248..93280`. -/
-noncomputable def privateBatchWrapper4.copies2914 : List (Target × Target) := [
+    (.virt 10699, .wire 3304 8),
     (.virt 11, .wire 3304 9),
     (.virt 10698, .wire 3304 10),
     (.virt 11, .wire 3304 11),
-    (.virt 10697, .wire 3304 12),
+    (.virt 10697, .wire 3304 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93216..93248`. -/
+noncomputable def privateBatchWrapper4.copies2913 : List (Target × Target) := [
     (.virt 11, .wire 3304 13),
     (.virt 10696, .wire 3304 14),
     (.virt 11, .wire 3304 15),
@@ -13993,15 +13953,15 @@ noncomputable def privateBatchWrapper4.copies2914 : List (Target × Target) := [
     (.virt 11, .wire 3304 37),
     (.virt 10684, .wire 3304 38),
     (.virt 11, .wire 3304 39),
-    (.virt 10683, .wire 3304 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93280..93312`. -/
-noncomputable def privateBatchWrapper4.copies2915 : List (Target × Target) := [
+    (.virt 10683, .wire 3304 40),
     (.virt 11, .wire 3304 41),
     (.virt 10682, .wire 3304 42),
     (.virt 11, .wire 3304 43),
-    (.virt 10681, .wire 3304 44),
+    (.virt 10681, .wire 3304 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93248..93280`. -/
+noncomputable def privateBatchWrapper4.copies2914 : List (Target × Target) := [
     (.virt 11, .wire 3304 45),
     (.virt 10680, .wire 3304 46),
     (.virt 11, .wire 3304 47),
@@ -14029,15 +13989,15 @@ noncomputable def privateBatchWrapper4.copies2915 : List (Target × Target) := [
     (.virt 11, .wire 3305 11),
     (.virt 10670, .wire 3305 12),
     (.virt 11, .wire 3305 13),
-    (.virt 10669, .wire 3305 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93312..93344`. -/
-noncomputable def privateBatchWrapper4.copies2916 : List (Target × Target) := [
+    (.virt 10669, .wire 3305 14),
     (.virt 11, .wire 3305 15),
     (.virt 10668, .wire 3305 16),
     (.virt 11, .wire 3305 17),
-    (.virt 10667, .wire 3305 18),
+    (.virt 10667, .wire 3305 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93280..93312`. -/
+noncomputable def privateBatchWrapper4.copies2915 : List (Target × Target) := [
     (.virt 11, .wire 3305 19),
     (.virt 10666, .wire 3305 20),
     (.virt 11, .wire 3305 21),
@@ -14065,15 +14025,15 @@ noncomputable def privateBatchWrapper4.copies2916 : List (Target × Target) := [
     (.virt 11, .wire 3305 43),
     (.virt 10654, .wire 3305 44),
     (.virt 11, .wire 3305 45),
-    (.virt 10653, .wire 3305 46)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93344..93376`. -/
-noncomputable def privateBatchWrapper4.copies2917 : List (Target × Target) := [
+    (.virt 10653, .wire 3305 46),
     (.virt 11, .wire 3305 47),
     (.virt 10652, .wire 3305 48),
     (.virt 11, .wire 3305 49),
-    (.virt 10651, .wire 3305 50),
+    (.virt 10651, .wire 3305 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93312..93344`. -/
+noncomputable def privateBatchWrapper4.copies2916 : List (Target × Target) := [
     (.virt 11, .wire 3305 51),
     (.virt 10650, .wire 3305 52),
     (.virt 11, .wire 3305 53),
@@ -14101,15 +14061,15 @@ noncomputable def privateBatchWrapper4.copies2917 : List (Target × Target) := [
     (.virt 11, .wire 3306 17),
     (.virt 10640, .wire 3306 18),
     (.virt 11, .wire 3306 19),
-    (.virt 10639, .wire 3306 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93376..93408`. -/
-noncomputable def privateBatchWrapper4.copies2918 : List (Target × Target) := [
+    (.virt 10639, .wire 3306 20),
     (.virt 11, .wire 3306 21),
     (.virt 10638, .wire 3306 22),
     (.virt 11, .wire 3306 23),
-    (.virt 10637, .wire 3306 24),
+    (.virt 10637, .wire 3306 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93344..93376`. -/
+noncomputable def privateBatchWrapper4.copies2917 : List (Target × Target) := [
     (.virt 11, .wire 3306 25),
     (.virt 10636, .wire 3306 26),
     (.virt 11, .wire 3306 27),
@@ -14137,15 +14097,15 @@ noncomputable def privateBatchWrapper4.copies2918 : List (Target × Target) := [
     (.virt 11, .wire 3306 49),
     (.virt 10580, .wire 3306 50),
     (.virt 11, .wire 3306 51),
-    (.virt 10579, .wire 3306 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93408..93440`. -/
-noncomputable def privateBatchWrapper4.copies2919 : List (Target × Target) := [
+    (.virt 10579, .wire 3306 52),
     (.virt 11, .wire 3306 53),
     (.virt 10578, .wire 3306 54),
     (.virt 11, .wire 3306 55),
-    (.virt 10577, .wire 3306 56),
+    (.virt 10577, .wire 3306 56)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93376..93408`. -/
+noncomputable def privateBatchWrapper4.copies2918 : List (Target × Target) := [
     (.virt 11, .wire 3306 57),
     (.virt 10576, .wire 3306 58),
     (.virt 11, .wire 3306 59),
@@ -14173,15 +14133,15 @@ noncomputable def privateBatchWrapper4.copies2919 : List (Target × Target) := [
     (.virt 11, .wire 3307 23),
     (.virt 10566, .wire 3307 24),
     (.virt 11, .wire 3307 25),
-    (.virt 10565, .wire 3307 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93440..93472`. -/
-noncomputable def privateBatchWrapper4.copies2920 : List (Target × Target) := [
+    (.virt 10565, .wire 3307 26),
     (.virt 11, .wire 3307 27),
     (.virt 10564, .wire 3307 28),
     (.virt 11, .wire 3307 29),
-    (.virt 10563, .wire 3307 30),
+    (.virt 10563, .wire 3307 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93408..93440`. -/
+noncomputable def privateBatchWrapper4.copies2919 : List (Target × Target) := [
     (.virt 11, .wire 3307 31),
     (.virt 10562, .wire 3307 32),
     (.virt 11, .wire 3307 33),
@@ -14209,15 +14169,15 @@ noncomputable def privateBatchWrapper4.copies2920 : List (Target × Target) := [
     (.virt 11, .wire 3307 55),
     (.virt 10550, .wire 3307 56),
     (.virt 11, .wire 3307 57),
-    (.virt 10549, .wire 3307 58)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93472..93504`. -/
-noncomputable def privateBatchWrapper4.copies2921 : List (Target × Target) := [
+    (.virt 10549, .wire 3307 58),
     (.virt 11, .wire 3307 59),
     (.wire 2620 19, .wire 3308 2),
     (.wire 2620 18, .wire 3308 3),
-    (.wire 3307 0, .wire 3308 4),
+    (.wire 3307 0, .wire 3308 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93440..93472`. -/
+noncomputable def privateBatchWrapper4.copies2920 : List (Target × Target) := [
     (.wire 3307 1, .wire 3308 5),
     (.virt 10548, .wire 3308 6),
     (.virt 11, .wire 3308 7),
@@ -14245,15 +14205,15 @@ noncomputable def privateBatchWrapper4.copies2921 : List (Target × Target) := [
     (.virt 11, .wire 3308 29),
     (.virt 10536, .wire 3308 30),
     (.virt 11, .wire 3308 31),
-    (.virt 10535, .wire 3308 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93504..93536`. -/
-noncomputable def privateBatchWrapper4.copies2922 : List (Target × Target) := [
+    (.virt 10535, .wire 3308 32),
     (.virt 11, .wire 3308 33),
     (.virt 10534, .wire 3308 34),
     (.virt 11, .wire 3308 35),
-    (.virt 10533, .wire 3308 36),
+    (.virt 10533, .wire 3308 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93472..93504`. -/
+noncomputable def privateBatchWrapper4.copies2921 : List (Target × Target) := [
     (.virt 11, .wire 3308 37),
     (.virt 10532, .wire 3308 38),
     (.virt 11, .wire 3308 39),
@@ -14281,15 +14241,15 @@ noncomputable def privateBatchWrapper4.copies2922 : List (Target × Target) := [
     (.virt 11, .wire 3179 41),
     (.wire 3308 0, .wire 3179 42),
     (.wire 3308 1, .wire 3179 43),
-    (.wire 3216 0, .wire 3179 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93536..93568`. -/
-noncomputable def privateBatchWrapper4.copies2923 : List (Target × Target) := [
+    (.wire 3216 0, .wire 3179 44),
     (.wire 3216 1, .wire 3179 45),
     (.virt 13, .wire 3179 48),
     (.virt 11, .wire 3179 49),
-    (.wire 2499 27, .wire 3179 50),
+    (.wire 2499 27, .wire 3179 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93504..93536`. -/
+noncomputable def privateBatchWrapper4.copies2922 : List (Target × Target) := [
     (.virt 11, .wire 3179 51),
     (.wire 2557 19, .wire 3179 52),
     (.wire 2557 18, .wire 3179 53),
@@ -14317,15 +14277,15 @@ noncomputable def privateBatchWrapper4.copies2923 : List (Target × Target) := [
     (.virt 11, .wire 3309 5),
     (.virt 13, .wire 3310 0),
     (.virt 11, .wire 3310 1),
-    (.wire 3309 6, .wire 3310 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93568..93600`. -/
-noncomputable def privateBatchWrapper4.copies2924 : List (Target × Target) := [
+    (.wire 3309 6, .wire 3310 2),
     (.wire 3309 7, .wire 3310 3),
     (.wire 3205 46, .wire 3310 4),
     (.wire 3205 47, .wire 3310 5),
-    (.virt 13, .wire 3310 8),
+    (.virt 13, .wire 3310 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93536..93568`. -/
+noncomputable def privateBatchWrapper4.copies2923 : List (Target × Target) := [
     (.virt 11, .wire 3310 9),
     (.wire 2499 27, .wire 3310 10),
     (.virt 11, .wire 3310 11),
@@ -14353,15 +14313,15 @@ noncomputable def privateBatchWrapper4.copies2924 : List (Target × Target) := [
     (.wire 3310 7, .wire 3309 9),
     (.virt 18303, .wire 3309 10),
     (.virt 18304, .wire 3309 11),
-    (.wire 3311 16, .wire 3309 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93600..93632`. -/
-noncomputable def privateBatchWrapper4.copies2925 : List (Target × Target) := [
+    (.wire 3311 16, .wire 3309 12),
     (.wire 3311 17, .wire 3309 13),
     (.virt 8786, .wire 2402 44),
     (.wire 3217 4, .wire 2402 45),
-    (.wire 3217 3, .wire 2402 46),
+    (.wire 3217 3, .wire 2402 46)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93568..93600`. -/
+noncomputable def privateBatchWrapper4.copies2924 : List (Target × Target) := [
     (.virt 8786, .wire 2402 48),
     (.wire 2402 47, .wire 2402 49),
     (.wire 3217 2, .wire 2402 50),
@@ -14389,15 +14349,15 @@ noncomputable def privateBatchWrapper4.copies2925 : List (Target × Target) := [
     (.virt 10946, .wire 3312 2),
     (.virt 10948, .wire 3312 3),
     (.virt 10950, .wire 3312 4),
-    (.virt 10952, .wire 3312 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93632..93664`. -/
-noncomputable def privateBatchWrapper4.copies2926 : List (Target × Target) := [
+    (.virt 10952, .wire 3312 5),
     (.virt 10954, .wire 3312 6),
     (.virt 10956, .wire 3312 7),
     (.virt 10958, .wire 3312 8),
-    (.virt 10960, .wire 3312 9),
+    (.virt 10960, .wire 3312 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93600..93632`. -/
+noncomputable def privateBatchWrapper4.copies2925 : List (Target × Target) := [
     (.virt 10962, .wire 3312 10),
     (.virt 10964, .wire 3312 11),
     (.virt 10966, .wire 3312 12),
@@ -14425,15 +14385,15 @@ noncomputable def privateBatchWrapper4.copies2926 : List (Target × Target) := [
     (.wire 2498 15, .wire 2499 28),
     (.wire 2499 27, .wire 2499 29),
     (.wire 2498 15, .wire 2499 30),
-    (.wire 2499 31, .wire 3313 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93664..93696`. -/
-noncomputable def privateBatchWrapper4.copies2927 : List (Target × Target) := [
+    (.wire 2499 31, .wire 3313 0),
     (.virt 10945, .wire 3313 1),
     (.virt 10946, .wire 3313 2),
     (.virt 10961, .wire 3313 3),
-    (.virt 10962, .wire 3313 4),
+    (.virt 10962, .wire 3313 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93632..93664`. -/
+noncomputable def privateBatchWrapper4.copies2926 : List (Target × Target) := [
     (.virt 10953, .wire 3313 5),
     (.virt 10954, .wire 3313 6),
     (.virt 10969, .wire 3313 7),
@@ -14461,15 +14421,15 @@ noncomputable def privateBatchWrapper4.copies2927 : List (Target × Target) := [
     (.virt 10959, .wire 3313 29),
     (.virt 10960, .wire 3313 30),
     (.virt 10975, .wire 3313 31),
-    (.virt 10976, .wire 3313 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93696..93728`. -/
-noncomputable def privateBatchWrapper4.copies2928 : List (Target × Target) := [
+    (.virt 10976, .wire 3313 32),
     (.wire 2628 19, .wire 3313 33),
     (.wire 2628 18, .wire 3313 34),
     (.virt 11, .wire 3314 24),
-    (.virt 10945, .wire 3314 0),
+    (.virt 10945, .wire 3314 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93664..93696`. -/
+noncomputable def privateBatchWrapper4.copies2927 : List (Target × Target) := [
     (.virt 10946, .wire 3314 1),
     (.virt 10947, .wire 3314 2),
     (.virt 10948, .wire 3314 3),
@@ -14497,15 +14457,15 @@ noncomputable def privateBatchWrapper4.copies2928 : List (Target × Target) := [
     (.virt 11, .wire 3316 24),
     (.virt 10961, .wire 3316 0),
     (.virt 10962, .wire 3316 1),
-    (.virt 10963, .wire 3316 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93728..93760`. -/
-noncomputable def privateBatchWrapper4.copies2929 : List (Target × Target) := [
+    (.virt 10963, .wire 3316 2),
     (.virt 10964, .wire 3316 3),
     (.virt 10965, .wire 3316 4),
     (.virt 10966, .wire 3316 5),
-    (.virt 10967, .wire 3316 6),
+    (.virt 10967, .wire 3316 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93696..93728`. -/
+noncomputable def privateBatchWrapper4.copies2928 : List (Target × Target) := [
     (.virt 10968, .wire 3316 7),
     (.wire 3315 20, .wire 3316 8),
     (.wire 3315 21, .wire 3316 9),
@@ -14533,15 +14493,15 @@ noncomputable def privateBatchWrapper4.copies2929 : List (Target × Target) := [
     (.virt 10978, .wire 3318 5),
     (.virt 10979, .wire 3318 6),
     (.virt 10980, .wire 3318 7),
-    (.virt 11, .wire 3318 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93760..93792`. -/
-noncomputable def privateBatchWrapper4.copies2930 : List (Target × Target) := [
+    (.virt 11, .wire 3318 8),
     (.virt 11, .wire 3318 9),
     (.virt 11, .wire 3318 10),
     (.virt 11, .wire 3318 11),
-    (.wire 3217 6, .wire 3319 24),
+    (.wire 3217 6, .wire 3319 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93728..93760`. -/
+noncomputable def privateBatchWrapper4.copies2929 : List (Target × Target) := [
     (.wire 3318 12, .wire 3319 0),
     (.wire 3318 13, .wire 3319 1),
     (.wire 3318 14, .wire 3319 2),
@@ -14569,15 +14529,15 @@ noncomputable def privateBatchWrapper4.copies2930 : List (Target × Target) := [
     (.virt 11, .wire 3320 11),
     (.wire 3217 8, .wire 3321 24),
     (.wire 3320 12, .wire 3321 0),
-    (.wire 3320 13, .wire 3321 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93792..93824`. -/
-noncomputable def privateBatchWrapper4.copies2931 : List (Target × Target) := [
+    (.wire 3320 13, .wire 3321 1),
     (.wire 3320 14, .wire 3321 2),
     (.wire 3320 15, .wire 3321 3),
     (.virt 10989, .wire 3321 4),
-    (.virt 10990, .wire 3321 5),
+    (.virt 10990, .wire 3321 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93760..93792`. -/
+noncomputable def privateBatchWrapper4.copies2930 : List (Target × Target) := [
     (.virt 10991, .wire 3321 6),
     (.virt 10992, .wire 3321 7),
     (.virt 11, .wire 3321 8),
@@ -14605,15 +14565,15 @@ noncomputable def privateBatchWrapper4.copies2931 : List (Target × Target) := [
     (.virt 10997, .wire 3323 4),
     (.virt 10998, .wire 3323 5),
     (.virt 10999, .wire 3323 6),
-    (.virt 11000, .wire 3323 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93824..93856`. -/
-noncomputable def privateBatchWrapper4.copies2932 : List (Target × Target) := [
+    (.virt 11000, .wire 3323 7),
     (.virt 11, .wire 3323 8),
     (.virt 11, .wire 3323 9),
     (.virt 11, .wire 3323 10),
-    (.virt 11, .wire 3323 11),
+    (.virt 11, .wire 3323 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93792..93824`. -/
+noncomputable def privateBatchWrapper4.copies2931 : List (Target × Target) := [
     (.wire 3217 11, .wire 3324 24),
     (.wire 3323 12, .wire 3324 0),
     (.wire 3323 13, .wire 3324 1),
@@ -14641,15 +14601,15 @@ noncomputable def privateBatchWrapper4.copies2932 : List (Target × Target) := [
     (.virt 10502, .wire 3312 31),
     (.virt 10506, .wire 3312 32),
     (.virt 10510, .wire 3312 33),
-    (.virt 10514, .wire 3312 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93856..93888`. -/
-noncomputable def privateBatchWrapper4.copies2933 : List (Target × Target) := [
+    (.virt 10514, .wire 3312 34),
     (.virt 10518, .wire 3312 35),
     (.wire 2402 43, .wire 3312 18),
     (.virt 18307, .wire 3312 19),
-    (.virt 18307, .wire 3324 12),
+    (.virt 18307, .wire 3324 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93824..93856`. -/
+noncomputable def privateBatchWrapper4.copies2932 : List (Target × Target) := [
     (.virt 10459, .wire 3312 38),
     (.virt 10463, .wire 3312 39),
     (.virt 10467, .wire 3312 40),
@@ -14677,15 +14637,15 @@ noncomputable def privateBatchWrapper4.copies2933 : List (Target × Target) := [
     (.virt 10480, .wire 3325 7),
     (.virt 10484, .wire 3325 8),
     (.virt 10488, .wire 3325 9),
-    (.virt 10492, .wire 3325 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93888..93920`. -/
-noncomputable def privateBatchWrapper4.copies2934 : List (Target × Target) := [
+    (.virt 10492, .wire 3325 10),
     (.virt 10496, .wire 3325 11),
     (.virt 10500, .wire 3325 12),
     (.virt 10504, .wire 3325 13),
-    (.virt 10508, .wire 3325 14),
+    (.virt 10508, .wire 3325 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93856..93888`. -/
+noncomputable def privateBatchWrapper4.copies2933 : List (Target × Target) := [
     (.virt 10512, .wire 3325 15),
     (.virt 10516, .wire 3325 16),
     (.virt 10520, .wire 3325 17),
@@ -14713,15 +14673,15 @@ noncomputable def privateBatchWrapper4.copies2934 : List (Target × Target) := [
     (.virt 18310, .wire 3324 15),
     (.wire 2499 27, .wire 2499 32),
     (.wire 2499 27, .wire 2499 33),
-    (.wire 2499 27, .wire 2499 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93920..93952`. -/
-noncomputable def privateBatchWrapper4.copies2935 : List (Target × Target) := [
+    (.wire 2499 27, .wire 2499 34),
     (.wire 2499 35, .wire 2499 36),
     (.wire 2499 35, .wire 2499 37),
     (.wire 2499 35, .wire 2499 38),
-    (.wire 2499 39, .wire 2499 40),
+    (.wire 2499 39, .wire 2499 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93888..93920`. -/
+noncomputable def privateBatchWrapper4.copies2934 : List (Target × Target) := [
     (.wire 2499 39, .wire 2499 41),
     (.wire 2499 39, .wire 2499 42),
     (.wire 2499 43, .wire 2499 44),
@@ -14749,15 +14709,15 @@ noncomputable def privateBatchWrapper4.copies2935 : List (Target × Target) := [
     (.virt 11, .wire 3326 21),
     (.virt 11, .wire 3326 22),
     (.virt 11, .wire 3326 23),
-    (.virt 11, .wire 3326 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93952..93984`. -/
-noncomputable def privateBatchWrapper4.copies2936 : List (Target × Target) := [
+    (.virt 11, .wire 3326 24),
     (.virt 11, .wire 3326 25),
     (.virt 11, .wire 3326 26),
     (.virt 11, .wire 3326 27),
-    (.virt 18280, .wire 3326 28),
+    (.virt 18280, .wire 3326 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93920..93952`. -/
+noncomputable def privateBatchWrapper4.copies2935 : List (Target × Target) := [
     (.virt 18281, .wire 3326 29),
     (.virt 18278, .wire 3326 30),
     (.virt 18279, .wire 3326 31),
@@ -14785,15 +14745,15 @@ noncomputable def privateBatchWrapper4.copies2936 : List (Target × Target) := [
     (.virt 18257, .wire 3326 53),
     (.virt 18254, .wire 3326 54),
     (.virt 18255, .wire 3326 55),
-    (.virt 18252, .wire 3326 56)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `93984..94016`. -/
-noncomputable def privateBatchWrapper4.copies2937 : List (Target × Target) := [
+    (.virt 18252, .wire 3326 56),
     (.virt 18253, .wire 3326 57),
     (.virt 18250, .wire 3326 58),
     (.virt 18251, .wire 3326 59),
-    (.wire 3326 0, .wire 3313 35),
+    (.wire 3326 0, .wire 3313 35)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93952..93984`. -/
+noncomputable def privateBatchWrapper4.copies2936 : List (Target × Target) := [
     (.wire 3326 1, .wire 3313 36),
     (.wire 3328 6, .virt 11),
     (.wire 3328 7, .virt 11),
@@ -14821,15 +14781,15 @@ noncomputable def privateBatchWrapper4.copies2937 : List (Target × Target) := [
     (.wire 3328 29, .virt 11),
     (.wire 3328 30, .virt 11),
     (.wire 3328 31, .virt 11),
-    (.wire 3328 32, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94016..94048`. -/
-noncomputable def privateBatchWrapper4.copies2938 : List (Target × Target) := [
+    (.wire 3328 32, .virt 11),
     (.wire 3328 33, .virt 11),
     (.wire 3328 34, .virt 11),
     (.wire 3328 35, .virt 11),
-    (.wire 3328 36, .virt 11),
+    (.wire 3328 36, .virt 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `93984..94016`. -/
+noncomputable def privateBatchWrapper4.copies2937 : List (Target × Target) := [
     (.wire 3328 37, .virt 11),
     (.wire 3328 38, .virt 11),
     (.wire 3328 39, .virt 11),
@@ -14857,15 +14817,15 @@ noncomputable def privateBatchWrapper4.copies2938 : List (Target × Target) := [
     (.wire 3328 0, .wire 2402 57),
     (.wire 3327 0, .wire 2402 58),
     (.wire 2402 59, .wire 2633 17),
-    (.virt 8786, .wire 3329 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94048..94080`. -/
-noncomputable def privateBatchWrapper4.copies2939 : List (Target × Target) := [
+    (.virt 8786, .wire 3329 0),
     (.wire 3327 15, .wire 3329 1),
     (.wire 3327 14, .wire 3329 2),
     (.virt 8786, .wire 3329 4),
-    (.wire 3329 3, .wire 3329 5),
+    (.wire 3329 3, .wire 3329 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94016..94048`. -/
+noncomputable def privateBatchWrapper4.copies2938 : List (Target × Target) := [
     (.wire 3327 13, .wire 3329 6),
     (.virt 8786, .wire 3329 8),
     (.wire 3329 7, .wire 3329 9),
@@ -14893,15 +14853,15 @@ noncomputable def privateBatchWrapper4.copies2939 : List (Target × Target) := [
     (.virt 11019, .wire 3331 6),
     (.virt 11020, .wire 3331 7),
     (.wire 3330 20, .wire 3331 8),
-    (.wire 3330 21, .wire 3331 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94080..94112`. -/
-noncomputable def privateBatchWrapper4.copies2940 : List (Target × Target) := [
+    (.wire 3330 21, .wire 3331 9),
     (.wire 3330 22, .wire 3331 10),
     (.wire 3330 23, .wire 3331 11),
     (.virt 11, .wire 3332 24),
-    (.virt 11021, .wire 3332 0),
+    (.virt 11021, .wire 3332 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94048..94080`. -/
+noncomputable def privateBatchWrapper4.copies2939 : List (Target × Target) := [
     (.virt 11022, .wire 3332 1),
     (.virt 11023, .wire 3332 2),
     (.virt 11024, .wire 3332 3),
@@ -14929,15 +14889,15 @@ noncomputable def privateBatchWrapper4.copies2940 : List (Target × Target) := [
     (.virt 11, .wire 3334 24),
     (.virt 11037, .wire 3334 0),
     (.virt 11038, .wire 3334 1),
-    (.virt 11039, .wire 3334 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94112..94144`. -/
-noncomputable def privateBatchWrapper4.copies2941 : List (Target × Target) := [
+    (.virt 11039, .wire 3334 2),
     (.virt 11040, .wire 3334 3),
     (.virt 11041, .wire 3334 4),
     (.virt 11042, .wire 3334 5),
-    (.virt 11043, .wire 3334 6),
+    (.virt 11043, .wire 3334 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94080..94112`. -/
+noncomputable def privateBatchWrapper4.copies2940 : List (Target × Target) := [
     (.virt 11044, .wire 3334 7),
     (.wire 3333 20, .wire 3334 8),
     (.wire 3333 21, .wire 3334 9),
@@ -14965,15 +14925,15 @@ noncomputable def privateBatchWrapper4.copies2941 : List (Target × Target) := [
     (.virt 11058, .wire 3336 5),
     (.virt 11059, .wire 3336 6),
     (.virt 11060, .wire 3336 7),
-    (.wire 3335 20, .wire 3336 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94144..94176`. -/
-noncomputable def privateBatchWrapper4.copies2942 : List (Target × Target) := [
+    (.wire 3335 20, .wire 3336 8),
     (.wire 3335 21, .wire 3336 9),
     (.wire 3335 22, .wire 3336 10),
     (.wire 3335 23, .wire 3336 11),
-    (.virt 11, .wire 3337 24),
+    (.virt 11, .wire 3337 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94112..94144`. -/
+noncomputable def privateBatchWrapper4.copies2941 : List (Target × Target) := [
     (.virt 11061, .wire 3337 0),
     (.virt 11062, .wire 3337 1),
     (.virt 11063, .wire 3337 2),
@@ -15001,15 +14961,15 @@ noncomputable def privateBatchWrapper4.copies2942 : List (Target × Target) := [
     (.virt 11, .wire 3338 11),
     (.wire 3327 2, .wire 3339 24),
     (.wire 3338 12, .wire 3339 0),
-    (.wire 3338 13, .wire 3339 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94176..94208`. -/
-noncomputable def privateBatchWrapper4.copies2943 : List (Target × Target) := [
+    (.wire 3338 13, .wire 3339 1),
     (.wire 3338 14, .wire 3339 2),
     (.wire 3338 15, .wire 3339 3),
     (.virt 11073, .wire 3339 4),
-    (.virt 11074, .wire 3339 5),
+    (.virt 11074, .wire 3339 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94144..94176`. -/
+noncomputable def privateBatchWrapper4.copies2942 : List (Target × Target) := [
     (.virt 11075, .wire 3339 6),
     (.virt 11076, .wire 3339 7),
     (.virt 11, .wire 3339 8),
@@ -15037,15 +14997,15 @@ noncomputable def privateBatchWrapper4.copies2943 : List (Target × Target) := [
     (.virt 11081, .wire 3341 4),
     (.virt 11082, .wire 3341 5),
     (.virt 11083, .wire 3341 6),
-    (.virt 11084, .wire 3341 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94208..94240`. -/
-noncomputable def privateBatchWrapper4.copies2944 : List (Target × Target) := [
+    (.virt 11084, .wire 3341 7),
     (.virt 11, .wire 3341 8),
     (.virt 11, .wire 3341 9),
     (.virt 11, .wire 3341 10),
-    (.virt 11, .wire 3341 11),
+    (.virt 11, .wire 3341 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94176..94208`. -/
+noncomputable def privateBatchWrapper4.copies2943 : List (Target × Target) := [
     (.wire 3327 5, .wire 3342 24),
     (.wire 3341 12, .wire 3342 0),
     (.wire 3341 13, .wire 3342 1),
@@ -15073,15 +15033,15 @@ noncomputable def privateBatchWrapper4.copies2944 : List (Target × Target) := [
     (.virt 11, .wire 3343 10),
     (.virt 11, .wire 3343 11),
     (.wire 3327 7, .wire 3344 24),
-    (.wire 3343 12, .wire 3344 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94240..94272`. -/
-noncomputable def privateBatchWrapper4.copies2945 : List (Target × Target) := [
+    (.wire 3343 12, .wire 3344 0),
     (.wire 3343 13, .wire 3344 1),
     (.wire 3343 14, .wire 3344 2),
     (.wire 3343 15, .wire 3344 3),
-    (.virt 11093, .wire 3344 4),
+    (.virt 11093, .wire 3344 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94208..94240`. -/
+noncomputable def privateBatchWrapper4.copies2944 : List (Target × Target) := [
     (.virt 11094, .wire 3344 5),
     (.virt 11095, .wire 3344 6),
     (.virt 11096, .wire 3344 7),
@@ -15109,15 +15069,15 @@ noncomputable def privateBatchWrapper4.copies2945 : List (Target × Target) := [
     (.wire 3345 15, .wire 3346 3),
     (.virt 11101, .wire 3346 4),
     (.virt 11102, .wire 3346 5),
-    (.virt 11103, .wire 3346 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94272..94304`. -/
-noncomputable def privateBatchWrapper4.copies2946 : List (Target × Target) := [
+    (.virt 11103, .wire 3346 6),
     (.virt 11104, .wire 3346 7),
     (.virt 11, .wire 3346 8),
     (.virt 11, .wire 3346 9),
-    (.virt 11, .wire 3346 10),
+    (.virt 11, .wire 3346 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94240..94272`. -/
+noncomputable def privateBatchWrapper4.copies2945 : List (Target × Target) := [
     (.virt 11, .wire 3346 11),
     (.wire 3327 10, .wire 3347 24),
     (.wire 3346 12, .wire 3347 0),
@@ -15145,15 +15105,15 @@ noncomputable def privateBatchWrapper4.copies2946 : List (Target × Target) := [
     (.virt 11, .wire 3348 9),
     (.virt 11, .wire 3348 10),
     (.virt 11, .wire 3348 11),
-    (.virt 197, .wire 3325 38)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94304..94336`. -/
-noncomputable def privateBatchWrapper4.copies2947 : List (Target × Target) := [
+    (.virt 197, .wire 3325 38),
     (.virt 201, .wire 3325 39),
     (.virt 205, .wire 3325 40),
     (.virt 209, .wire 3325 41),
-    (.virt 213, .wire 3325 42),
+    (.virt 213, .wire 3325 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94272..94304`. -/
+noncomputable def privateBatchWrapper4.copies2946 : List (Target × Target) := [
     (.virt 217, .wire 3325 43),
     (.virt 221, .wire 3325 44),
     (.virt 225, .wire 3325 45),
@@ -15181,15 +15141,15 @@ noncomputable def privateBatchWrapper4.copies2947 : List (Target × Target) := [
     (.virt 238, .wire 3349 12),
     (.virt 242, .wire 3349 13),
     (.virt 246, .wire 3349 14),
-    (.virt 250, .wire 3349 15)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94336..94368`. -/
-noncomputable def privateBatchWrapper4.copies2948 : List (Target × Target) := [
+    (.virt 250, .wire 3349 15),
     (.virt 254, .wire 3349 16),
     (.virt 258, .wire 3349 17),
     (.wire 3329 11, .wire 3349 0),
-    (.virt 18312, .wire 3349 1),
+    (.virt 18312, .wire 3349 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94304..94336`. -/
+noncomputable def privateBatchWrapper4.copies2947 : List (Target × Target) := [
     (.virt 18312, .wire 3348 13),
     (.virt 199, .wire 3349 20),
     (.virt 203, .wire 3349 21),
@@ -15217,15 +15177,15 @@ noncomputable def privateBatchWrapper4.copies2948 : List (Target × Target) := [
     (.virt 216, .wire 3349 42),
     (.virt 220, .wire 3349 43),
     (.virt 224, .wire 3349 44),
-    (.virt 228, .wire 3349 45)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94368..94400`. -/
-noncomputable def privateBatchWrapper4.copies2949 : List (Target × Target) := [
+    (.virt 228, .wire 3349 45),
     (.virt 232, .wire 3349 46),
     (.virt 236, .wire 3349 47),
     (.virt 240, .wire 3349 48),
-    (.virt 244, .wire 3349 49),
+    (.virt 244, .wire 3349 49)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94336..94368`. -/
+noncomputable def privateBatchWrapper4.copies2948 : List (Target × Target) := [
     (.virt 248, .wire 3349 50),
     (.virt 252, .wire 3349 51),
     (.virt 256, .wire 3349 52),
@@ -15253,15 +15213,15 @@ noncomputable def privateBatchWrapper4.copies2949 : List (Target × Target) := [
     (.virt 11124, .wire 3351 3),
     (.virt 11125, .wire 3351 4),
     (.virt 11126, .wire 3351 5),
-    (.virt 11127, .wire 3351 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94400..94432`. -/
-noncomputable def privateBatchWrapper4.copies2950 : List (Target × Target) := [
+    (.virt 11127, .wire 3351 6),
     (.virt 11128, .wire 3351 7),
     (.wire 3350 20, .wire 3351 8),
     (.wire 3350 21, .wire 3351 9),
-    (.wire 3350 22, .wire 3351 10),
+    (.wire 3350 22, .wire 3351 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94368..94400`. -/
+noncomputable def privateBatchWrapper4.copies2949 : List (Target × Target) := [
     (.wire 3350 23, .wire 3351 11),
     (.virt 11, .wire 3352 24),
     (.virt 11129, .wire 3352 0),
@@ -15289,15 +15249,15 @@ noncomputable def privateBatchWrapper4.copies2950 : List (Target × Target) := [
     (.wire 3352 21, .wire 3353 9),
     (.wire 3352 22, .wire 3353 10),
     (.wire 3352 23, .wire 3353 11),
-    (.virt 11, .wire 3354 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94432..94464`. -/
-noncomputable def privateBatchWrapper4.copies2951 : List (Target × Target) := [
+    (.virt 11, .wire 3354 24),
     (.virt 11145, .wire 3354 0),
     (.virt 11146, .wire 3354 1),
     (.virt 11147, .wire 3354 2),
-    (.virt 11148, .wire 3354 3),
+    (.virt 11148, .wire 3354 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94400..94432`. -/
+noncomputable def privateBatchWrapper4.copies2950 : List (Target × Target) := [
     (.virt 11149, .wire 3354 4),
     (.virt 11150, .wire 3354 5),
     (.virt 11151, .wire 3354 6),
@@ -15325,15 +15285,15 @@ noncomputable def privateBatchWrapper4.copies2951 : List (Target × Target) := [
     (.virt 11163, .wire 3356 2),
     (.virt 11164, .wire 3356 3),
     (.virt 11165, .wire 3356 4),
-    (.virt 11166, .wire 3356 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94464..94496`. -/
-noncomputable def privateBatchWrapper4.copies2952 : List (Target × Target) := [
+    (.virt 11166, .wire 3356 5),
     (.virt 11167, .wire 3356 6),
     (.virt 11168, .wire 3356 7),
     (.wire 3355 20, .wire 3356 8),
-    (.wire 3355 21, .wire 3356 9),
+    (.wire 3355 21, .wire 3356 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94432..94464`. -/
+noncomputable def privateBatchWrapper4.copies2951 : List (Target × Target) := [
     (.wire 3355 22, .wire 3356 10),
     (.wire 3355 23, .wire 3356 11),
     (.virt 11, .wire 3357 24),
@@ -15361,15 +15321,15 @@ noncomputable def privateBatchWrapper4.copies2952 : List (Target × Target) := [
     (.wire 3357 20, .wire 3358 8),
     (.wire 3357 21, .wire 3358 9),
     (.wire 3357 22, .wire 3358 10),
-    (.wire 3357 23, .wire 3358 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94496..94528`. -/
-noncomputable def privateBatchWrapper4.copies2953 : List (Target × Target) := [
+    (.wire 3357 23, .wire 3358 11),
     (.virt 11, .wire 3359 24),
     (.virt 11185, .wire 3359 0),
     (.virt 11186, .wire 3359 1),
-    (.virt 11187, .wire 3359 2),
+    (.virt 11187, .wire 3359 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94464..94496`. -/
+noncomputable def privateBatchWrapper4.copies2952 : List (Target × Target) := [
     (.virt 11188, .wire 3359 3),
     (.virt 11189, .wire 3359 4),
     (.virt 11190, .wire 3359 5),
@@ -15397,15 +15357,15 @@ noncomputable def privateBatchWrapper4.copies2953 : List (Target × Target) := [
     (.virt 11202, .wire 3361 1),
     (.virt 11203, .wire 3361 2),
     (.virt 11204, .wire 3361 3),
-    (.virt 11205, .wire 3361 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94528..94560`. -/
-noncomputable def privateBatchWrapper4.copies2954 : List (Target × Target) := [
+    (.virt 11205, .wire 3361 4),
     (.virt 11206, .wire 3361 5),
     (.virt 11207, .wire 3361 6),
     (.virt 11208, .wire 3361 7),
-    (.wire 3360 20, .wire 3361 8),
+    (.wire 3360 20, .wire 3361 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94496..94528`. -/
+noncomputable def privateBatchWrapper4.copies2953 : List (Target × Target) := [
     (.wire 3360 21, .wire 3361 9),
     (.wire 3360 22, .wire 3361 10),
     (.wire 3360 23, .wire 3361 11),
@@ -15433,15 +15393,15 @@ noncomputable def privateBatchWrapper4.copies2954 : List (Target × Target) := [
     (.virt 11224, .wire 3363 7),
     (.wire 3362 20, .wire 3363 8),
     (.wire 3362 21, .wire 3363 9),
-    (.wire 3362 22, .wire 3363 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94560..94592`. -/
-noncomputable def privateBatchWrapper4.copies2955 : List (Target × Target) := [
+    (.wire 3362 22, .wire 3363 10),
     (.wire 3362 23, .wire 3363 11),
     (.virt 11, .wire 3364 24),
     (.virt 11225, .wire 3364 0),
-    (.virt 11226, .wire 3364 1),
+    (.virt 11226, .wire 3364 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94528..94560`. -/
+noncomputable def privateBatchWrapper4.copies2954 : List (Target × Target) := [
     (.virt 11227, .wire 3364 2),
     (.virt 11228, .wire 3364 3),
     (.virt 11229, .wire 3364 4),
@@ -15469,15 +15429,15 @@ noncomputable def privateBatchWrapper4.copies2955 : List (Target × Target) := [
     (.virt 11241, .wire 3366 0),
     (.virt 11242, .wire 3366 1),
     (.virt 11243, .wire 3366 2),
-    (.virt 11244, .wire 3366 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94592..94624`. -/
-noncomputable def privateBatchWrapper4.copies2956 : List (Target × Target) := [
+    (.virt 11244, .wire 3366 3),
     (.virt 11245, .wire 3366 4),
     (.virt 11246, .wire 3366 5),
     (.virt 11247, .wire 3366 6),
-    (.wire 3365 19, .wire 3366 7),
+    (.wire 3365 19, .wire 3366 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94560..94592`. -/
+noncomputable def privateBatchWrapper4.copies2955 : List (Target × Target) := [
     (.wire 3365 20, .wire 3366 8),
     (.wire 3365 21, .wire 3366 9),
     (.wire 3365 22, .wire 3366 10),
@@ -15505,15 +15465,15 @@ noncomputable def privateBatchWrapper4.copies2956 : List (Target × Target) := [
     (.virt 11254, .wire 3368 6),
     (.virt 11255, .wire 3368 7),
     (.virt 11, .wire 3368 8),
-    (.virt 11, .wire 3368 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94624..94656`. -/
-noncomputable def privateBatchWrapper4.copies2957 : List (Target × Target) := [
+    (.virt 11, .wire 3368 9),
     (.virt 11, .wire 3368 10),
     (.virt 11, .wire 3368 11),
     (.wire 3327 3, .wire 3369 24),
-    (.wire 3368 12, .wire 3369 0),
+    (.wire 3368 12, .wire 3369 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94592..94624`. -/
+noncomputable def privateBatchWrapper4.copies2956 : List (Target × Target) := [
     (.wire 3368 13, .wire 3369 1),
     (.wire 3368 14, .wire 3369 2),
     (.wire 3368 15, .wire 3369 3),
@@ -15541,15 +15501,15 @@ noncomputable def privateBatchWrapper4.copies2957 : List (Target × Target) := [
     (.wire 3327 5, .wire 3371 24),
     (.wire 3370 12, .wire 3371 0),
     (.wire 3370 13, .wire 3371 1),
-    (.wire 3370 14, .wire 3371 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94656..94688`. -/
-noncomputable def privateBatchWrapper4.copies2958 : List (Target × Target) := [
+    (.wire 3370 14, .wire 3371 2),
     (.wire 3370 15, .wire 3371 3),
     (.virt 11264, .wire 3371 4),
     (.virt 11265, .wire 3371 5),
-    (.virt 11266, .wire 3371 6),
+    (.virt 11266, .wire 3371 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94624..94656`. -/
+noncomputable def privateBatchWrapper4.copies2957 : List (Target × Target) := [
     (.virt 11267, .wire 3371 7),
     (.virt 11, .wire 3371 8),
     (.virt 11, .wire 3371 9),
@@ -15577,15 +15537,15 @@ noncomputable def privateBatchWrapper4.copies2958 : List (Target × Target) := [
     (.virt 11273, .wire 3373 5),
     (.virt 11274, .wire 3373 6),
     (.virt 11275, .wire 3373 7),
-    (.virt 11, .wire 3373 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94688..94720`. -/
-noncomputable def privateBatchWrapper4.copies2959 : List (Target × Target) := [
+    (.virt 11, .wire 3373 8),
     (.virt 11, .wire 3373 9),
     (.virt 11, .wire 3373 10),
     (.virt 11, .wire 3373 11),
-    (.wire 3327 8, .wire 3374 24),
+    (.wire 3327 8, .wire 3374 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94656..94688`. -/
+noncomputable def privateBatchWrapper4.copies2958 : List (Target × Target) := [
     (.wire 3373 12, .wire 3374 0),
     (.wire 3373 13, .wire 3374 1),
     (.wire 3373 14, .wire 3374 2),
@@ -15613,15 +15573,15 @@ noncomputable def privateBatchWrapper4.copies2959 : List (Target × Target) := [
     (.virt 11, .wire 3375 11),
     (.wire 3327 10, .wire 3376 24),
     (.wire 3375 12, .wire 3376 0),
-    (.wire 3375 13, .wire 3376 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94720..94752`. -/
-noncomputable def privateBatchWrapper4.copies2960 : List (Target × Target) := [
+    (.wire 3375 13, .wire 3376 1),
     (.wire 3375 14, .wire 3376 2),
     (.wire 3375 15, .wire 3376 3),
     (.virt 11284, .wire 3376 4),
-    (.virt 11285, .wire 3376 5),
+    (.virt 11285, .wire 3376 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94688..94720`. -/
+noncomputable def privateBatchWrapper4.copies2959 : List (Target × Target) := [
     (.virt 11286, .wire 3376 6),
     (.virt 11287, .wire 3376 7),
     (.virt 11, .wire 3376 8),
@@ -15649,15 +15609,15 @@ noncomputable def privateBatchWrapper4.copies2960 : List (Target × Target) := [
     (.virt 9786, .wire 3378 7),
     (.virt 9790, .wire 3378 8),
     (.virt 9794, .wire 3378 9),
-    (.virt 9798, .wire 3378 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94752..94784`. -/
-noncomputable def privateBatchWrapper4.copies2961 : List (Target × Target) := [
+    (.virt 9798, .wire 3378 10),
     (.virt 9802, .wire 3378 11),
     (.virt 9806, .wire 3378 12),
     (.virt 9810, .wire 3378 13),
-    (.virt 9814, .wire 3378 14),
+    (.virt 9814, .wire 3378 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94720..94752`. -/
+noncomputable def privateBatchWrapper4.copies2960 : List (Target × Target) := [
     (.virt 9818, .wire 3378 15),
     (.virt 9822, .wire 3378 16),
     (.virt 9826, .wire 3378 17),
@@ -15685,15 +15645,15 @@ noncomputable def privateBatchWrapper4.copies2961 : List (Target × Target) := [
     (.virt 18316, .wire 3377 13),
     (.virt 9768, .wire 3378 38),
     (.virt 9772, .wire 3378 39),
-    (.virt 9776, .wire 3378 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94784..94816`. -/
-noncomputable def privateBatchWrapper4.copies2962 : List (Target × Target) := [
+    (.virt 9776, .wire 3378 40),
     (.virt 9780, .wire 3378 41),
     (.virt 9784, .wire 3378 42),
     (.virt 9788, .wire 3378 43),
-    (.virt 9792, .wire 3378 44),
+    (.virt 9792, .wire 3378 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94752..94784`. -/
+noncomputable def privateBatchWrapper4.copies2961 : List (Target × Target) := [
     (.virt 9796, .wire 3378 45),
     (.virt 9800, .wire 3378 46),
     (.virt 9804, .wire 3378 47),
@@ -15721,15 +15681,15 @@ noncomputable def privateBatchWrapper4.copies2962 : List (Target × Target) := [
     (.virt 9817, .wire 3379 14),
     (.virt 9821, .wire 3379 15),
     (.virt 9825, .wire 3379 16),
-    (.virt 9829, .wire 3379 17)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94816..94848`. -/
-noncomputable def privateBatchWrapper4.copies2963 : List (Target × Target) := [
+    (.virt 9829, .wire 3379 17),
     (.wire 3329 11, .wire 3379 0),
     (.virt 18318, .wire 3379 1),
     (.virt 18318, .wire 3377 15),
-    (.virt 11, .wire 3380 24),
+    (.virt 11, .wire 3380 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94784..94816`. -/
+noncomputable def privateBatchWrapper4.copies2962 : List (Target × Target) := [
     (.virt 11292, .wire 3380 0),
     (.virt 11293, .wire 3380 1),
     (.virt 11294, .wire 3380 2),
@@ -15757,15 +15717,15 @@ noncomputable def privateBatchWrapper4.copies2963 : List (Target × Target) := [
     (.wire 3380 23, .wire 3381 11),
     (.virt 11, .wire 3382 24),
     (.virt 11308, .wire 3382 0),
-    (.virt 11309, .wire 3382 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94848..94880`. -/
-noncomputable def privateBatchWrapper4.copies2964 : List (Target × Target) := [
+    (.virt 11309, .wire 3382 1),
     (.virt 11310, .wire 3382 2),
     (.virt 11311, .wire 3382 3),
     (.virt 11312, .wire 3382 4),
-    (.virt 11313, .wire 3382 5),
+    (.virt 11313, .wire 3382 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94816..94848`. -/
+noncomputable def privateBatchWrapper4.copies2963 : List (Target × Target) := [
     (.virt 11314, .wire 3382 6),
     (.virt 11315, .wire 3382 7),
     (.wire 3381 20, .wire 3382 8),
@@ -15793,15 +15753,15 @@ noncomputable def privateBatchWrapper4.copies2964 : List (Target × Target) := [
     (.virt 11320, .wire 3384 4),
     (.virt 11321, .wire 3384 5),
     (.virt 11322, .wire 3384 6),
-    (.virt 11323, .wire 3384 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94880..94912`. -/
-noncomputable def privateBatchWrapper4.copies2965 : List (Target × Target) := [
+    (.virt 11323, .wire 3384 7),
     (.virt 11, .wire 3384 8),
     (.virt 11, .wire 3384 9),
     (.virt 11, .wire 3384 10),
-    (.virt 11, .wire 3384 11),
+    (.virt 11, .wire 3384 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94848..94880`. -/
+noncomputable def privateBatchWrapper4.copies2964 : List (Target × Target) := [
     (.wire 3327 3, .wire 3385 24),
     (.wire 3384 12, .wire 3385 0),
     (.wire 3384 13, .wire 3385 1),
@@ -15829,15 +15789,15 @@ noncomputable def privateBatchWrapper4.copies2965 : List (Target × Target) := [
     (.virt 11, .wire 3386 10),
     (.virt 11, .wire 3386 11),
     (.wire 3327 5, .wire 3387 24),
-    (.wire 3386 12, .wire 3387 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94912..94944`. -/
-noncomputable def privateBatchWrapper4.copies2966 : List (Target × Target) := [
+    (.wire 3386 12, .wire 3387 0),
     (.wire 3386 13, .wire 3387 1),
     (.wire 3386 14, .wire 3387 2),
     (.wire 3386 15, .wire 3387 3),
-    (.virt 11332, .wire 3387 4),
+    (.virt 11332, .wire 3387 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94880..94912`. -/
+noncomputable def privateBatchWrapper4.copies2965 : List (Target × Target) := [
     (.virt 11333, .wire 3387 5),
     (.virt 11334, .wire 3387 6),
     (.virt 11335, .wire 3387 7),
@@ -15865,15 +15825,15 @@ noncomputable def privateBatchWrapper4.copies2966 : List (Target × Target) := [
     (.wire 3388 15, .wire 3389 3),
     (.virt 11340, .wire 3389 4),
     (.virt 11341, .wire 3389 5),
-    (.virt 11342, .wire 3389 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94944..94976`. -/
-noncomputable def privateBatchWrapper4.copies2967 : List (Target × Target) := [
+    (.virt 11342, .wire 3389 6),
     (.virt 11343, .wire 3389 7),
     (.virt 11, .wire 3389 8),
     (.virt 11, .wire 3389 9),
-    (.virt 11, .wire 3389 10),
+    (.virt 11, .wire 3389 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94912..94944`. -/
+noncomputable def privateBatchWrapper4.copies2966 : List (Target × Target) := [
     (.virt 11, .wire 3389 11),
     (.wire 3327 8, .wire 3390 24),
     (.wire 3389 12, .wire 3390 0),
@@ -15901,15 +15861,15 @@ noncomputable def privateBatchWrapper4.copies2967 : List (Target × Target) := [
     (.virt 11, .wire 3391 9),
     (.virt 11, .wire 3391 10),
     (.virt 11, .wire 3391 11),
-    (.wire 3327 10, .wire 3392 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `94976..95008`. -/
-noncomputable def privateBatchWrapper4.copies2968 : List (Target × Target) := [
+    (.wire 3327 10, .wire 3392 24),
     (.wire 3391 12, .wire 3392 0),
     (.wire 3391 13, .wire 3392 1),
     (.wire 3391 14, .wire 3392 2),
-    (.wire 3391 15, .wire 3392 3),
+    (.wire 3391 15, .wire 3392 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94944..94976`. -/
+noncomputable def privateBatchWrapper4.copies2967 : List (Target × Target) := [
     (.virt 11352, .wire 3392 4),
     (.virt 11353, .wire 3392 5),
     (.virt 11354, .wire 3392 6),
@@ -15937,15 +15897,15 @@ noncomputable def privateBatchWrapper4.copies2968 : List (Target × Target) := [
     (.virt 9842, .wire 3379 23),
     (.virt 9846, .wire 3379 24),
     (.virt 9850, .wire 3379 25),
-    (.virt 9854, .wire 3379 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95008..95040`. -/
-noncomputable def privateBatchWrapper4.copies2969 : List (Target × Target) := [
+    (.virt 9854, .wire 3379 26),
     (.virt 9858, .wire 3379 27),
     (.virt 9862, .wire 3379 28),
     (.virt 9866, .wire 3379 29),
-    (.virt 9870, .wire 3379 30),
+    (.virt 9870, .wire 3379 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `94976..95008`. -/
+noncomputable def privateBatchWrapper4.copies2968 : List (Target × Target) := [
     (.virt 9874, .wire 3379 31),
     (.virt 9878, .wire 3379 32),
     (.virt 9882, .wire 3379 33),
@@ -15973,15 +15933,15 @@ noncomputable def privateBatchWrapper4.copies2969 : List (Target × Target) := [
     (.wire 3329 11, .wire 3379 36),
     (.virt 18320, .wire 3379 37),
     (.virt 18320, .wire 3393 13),
-    (.virt 9832, .wire 3394 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95040..95072`. -/
-noncomputable def privateBatchWrapper4.copies2970 : List (Target × Target) := [
+    (.virt 9832, .wire 3394 2),
     (.virt 9836, .wire 3394 3),
     (.virt 9840, .wire 3394 4),
     (.virt 9844, .wire 3394 5),
-    (.virt 9848, .wire 3394 6),
+    (.virt 9848, .wire 3394 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95008..95040`. -/
+noncomputable def privateBatchWrapper4.copies2969 : List (Target × Target) := [
     (.virt 9852, .wire 3394 7),
     (.virt 9856, .wire 3394 8),
     (.virt 9860, .wire 3394 9),
@@ -16009,15 +15969,15 @@ noncomputable def privateBatchWrapper4.copies2970 : List (Target × Target) := [
     (.virt 9873, .wire 3394 30),
     (.virt 9877, .wire 3394 31),
     (.virt 9881, .wire 3394 32),
-    (.virt 9885, .wire 3394 33)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95072..95104`. -/
-noncomputable def privateBatchWrapper4.copies2971 : List (Target × Target) := [
+    (.virt 9885, .wire 3394 33),
     (.virt 9889, .wire 3394 34),
     (.virt 9893, .wire 3394 35),
     (.wire 3329 11, .wire 3394 18),
-    (.virt 18322, .wire 3394 19),
+    (.virt 18322, .wire 3394 19)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95040..95072`. -/
+noncomputable def privateBatchWrapper4.copies2970 : List (Target × Target) := [
     (.virt 18322, .wire 3393 15),
     (.virt 11, .wire 3395 24),
     (.virt 11360, .wire 3395 0),
@@ -16045,15 +16005,15 @@ noncomputable def privateBatchWrapper4.copies2971 : List (Target × Target) := [
     (.wire 3395 21, .wire 3396 9),
     (.wire 3395 22, .wire 3396 10),
     (.wire 3395 23, .wire 3396 11),
-    (.virt 11, .wire 3397 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95104..95136`. -/
-noncomputable def privateBatchWrapper4.copies2972 : List (Target × Target) := [
+    (.virt 11, .wire 3397 24),
     (.virt 11376, .wire 3397 0),
     (.virt 11377, .wire 3397 1),
     (.virt 11378, .wire 3397 2),
-    (.virt 11379, .wire 3397 3),
+    (.virt 11379, .wire 3397 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95072..95104`. -/
+noncomputable def privateBatchWrapper4.copies2971 : List (Target × Target) := [
     (.virt 11380, .wire 3397 4),
     (.virt 11381, .wire 3397 5),
     (.virt 11382, .wire 3397 6),
@@ -16081,15 +16041,15 @@ noncomputable def privateBatchWrapper4.copies2972 : List (Target × Target) := [
     (.wire 3398 14, .wire 3399 2),
     (.wire 3398 15, .wire 3399 3),
     (.virt 11388, .wire 3399 4),
-    (.virt 11389, .wire 3399 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95136..95168`. -/
-noncomputable def privateBatchWrapper4.copies2973 : List (Target × Target) := [
+    (.virt 11389, .wire 3399 5),
     (.virt 11390, .wire 3399 6),
     (.virt 11391, .wire 3399 7),
     (.virt 11, .wire 3399 8),
-    (.virt 11, .wire 3399 9),
+    (.virt 11, .wire 3399 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95104..95136`. -/
+noncomputable def privateBatchWrapper4.copies2972 : List (Target × Target) := [
     (.virt 11, .wire 3399 10),
     (.virt 11, .wire 3399 11),
     (.wire 3327 3, .wire 3400 24),
@@ -16117,15 +16077,15 @@ noncomputable def privateBatchWrapper4.copies2973 : List (Target × Target) := [
     (.virt 11, .wire 3401 8),
     (.virt 11, .wire 3401 9),
     (.virt 11, .wire 3401 10),
-    (.virt 11, .wire 3401 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95168..95200`. -/
-noncomputable def privateBatchWrapper4.copies2974 : List (Target × Target) := [
+    (.virt 11, .wire 3401 11),
     (.wire 3327 5, .wire 3402 24),
     (.wire 3401 12, .wire 3402 0),
     (.wire 3401 13, .wire 3402 1),
-    (.wire 3401 14, .wire 3402 2),
+    (.wire 3401 14, .wire 3402 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95136..95168`. -/
+noncomputable def privateBatchWrapper4.copies2973 : List (Target × Target) := [
     (.wire 3401 15, .wire 3402 3),
     (.virt 11400, .wire 3402 4),
     (.virt 11401, .wire 3402 5),
@@ -16153,15 +16113,15 @@ noncomputable def privateBatchWrapper4.copies2974 : List (Target × Target) := [
     (.wire 3403 13, .wire 3404 1),
     (.wire 3403 14, .wire 3404 2),
     (.wire 3403 15, .wire 3404 3),
-    (.virt 11408, .wire 3404 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95200..95232`. -/
-noncomputable def privateBatchWrapper4.copies2975 : List (Target × Target) := [
+    (.virt 11408, .wire 3404 4),
     (.virt 11409, .wire 3404 5),
     (.virt 11410, .wire 3404 6),
     (.virt 11411, .wire 3404 7),
-    (.virt 11, .wire 3404 8),
+    (.virt 11, .wire 3404 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95168..95200`. -/
+noncomputable def privateBatchWrapper4.copies2974 : List (Target × Target) := [
     (.virt 11, .wire 3404 9),
     (.virt 11, .wire 3404 10),
     (.virt 11, .wire 3404 11),
@@ -16189,15 +16149,15 @@ noncomputable def privateBatchWrapper4.copies2975 : List (Target × Target) := [
     (.virt 11419, .wire 3406 7),
     (.virt 11, .wire 3406 8),
     (.virt 11, .wire 3406 9),
-    (.virt 11, .wire 3406 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95232..95264`. -/
-noncomputable def privateBatchWrapper4.copies2976 : List (Target × Target) := [
+    (.virt 11, .wire 3406 10),
     (.virt 11, .wire 3406 11),
     (.wire 3327 10, .wire 3407 24),
     (.wire 3406 12, .wire 3407 0),
-    (.wire 3406 13, .wire 3407 1),
+    (.wire 3406 13, .wire 3407 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95200..95232`. -/
+noncomputable def privateBatchWrapper4.copies2975 : List (Target × Target) := [
     (.wire 3406 14, .wire 3407 2),
     (.wire 3406 15, .wire 3407 3),
     (.virt 11420, .wire 3407 4),
@@ -16225,15 +16185,15 @@ noncomputable def privateBatchWrapper4.copies2976 : List (Target × Target) := [
     (.virt 9898, .wire 3394 39),
     (.virt 9902, .wire 3394 40),
     (.virt 9906, .wire 3394 41),
-    (.virt 9910, .wire 3394 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95264..95296`. -/
-noncomputable def privateBatchWrapper4.copies2977 : List (Target × Target) := [
+    (.virt 9910, .wire 3394 42),
     (.virt 9914, .wire 3394 43),
     (.virt 9918, .wire 3394 44),
     (.virt 9922, .wire 3394 45),
-    (.virt 9926, .wire 3394 46),
+    (.virt 9926, .wire 3394 46)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95232..95264`. -/
+noncomputable def privateBatchWrapper4.copies2976 : List (Target × Target) := [
     (.virt 9930, .wire 3394 47),
     (.virt 9934, .wire 3394 48),
     (.virt 9938, .wire 3394 49),
@@ -16261,15 +16221,15 @@ noncomputable def privateBatchWrapper4.copies2977 : List (Target × Target) := [
     (.virt 9951, .wire 3409 16),
     (.virt 9955, .wire 3409 17),
     (.wire 3329 11, .wire 3409 0),
-    (.virt 18324, .wire 3409 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95296..95328`. -/
-noncomputable def privateBatchWrapper4.copies2978 : List (Target × Target) := [
+    (.virt 18324, .wire 3409 1),
     (.virt 18324, .wire 3408 13),
     (.virt 9896, .wire 3409 20),
     (.virt 9900, .wire 3409 21),
-    (.virt 9904, .wire 3409 22),
+    (.virt 9904, .wire 3409 22)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95264..95296`. -/
+noncomputable def privateBatchWrapper4.copies2977 : List (Target × Target) := [
     (.virt 9908, .wire 3409 23),
     (.virt 9912, .wire 3409 24),
     (.virt 9916, .wire 3409 25),
@@ -16297,15 +16257,15 @@ noncomputable def privateBatchWrapper4.copies2978 : List (Target × Target) := [
     (.virt 9929, .wire 3409 46),
     (.virt 9933, .wire 3409 47),
     (.virt 9937, .wire 3409 48),
-    (.virt 9941, .wire 3409 49)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95328..95360`. -/
-noncomputable def privateBatchWrapper4.copies2979 : List (Target × Target) := [
+    (.virt 9941, .wire 3409 49),
     (.virt 9945, .wire 3409 50),
     (.virt 9949, .wire 3409 51),
     (.virt 9953, .wire 3409 52),
-    (.virt 9957, .wire 3409 53),
+    (.virt 9957, .wire 3409 53)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95296..95328`. -/
+noncomputable def privateBatchWrapper4.copies2978 : List (Target × Target) := [
     (.wire 3329 11, .wire 3409 36),
     (.virt 18326, .wire 3409 37),
     (.virt 18326, .wire 3408 15),
@@ -16333,15 +16293,15 @@ noncomputable def privateBatchWrapper4.copies2979 : List (Target × Target) := [
     (.wire 2490 11, .wire 2491 8),
     (.wire 3327 8, .wire 2491 9),
     (.wire 2490 11, .wire 2491 10),
-    (.wire 2491 11, .wire 2492 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95360..95392`. -/
-noncomputable def privateBatchWrapper4.copies2980 : List (Target × Target) := [
+    (.wire 2491 11, .wire 2492 8),
     (.wire 3327 7, .wire 2492 9),
     (.wire 2491 11, .wire 2492 10),
     (.wire 2492 11, .wire 2493 8),
-    (.wire 3327 6, .wire 2493 9),
+    (.wire 3327 6, .wire 2493 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95328..95360`. -/
+noncomputable def privateBatchWrapper4.copies2979 : List (Target × Target) := [
     (.wire 2492 11, .wire 2493 10),
     (.wire 2493 11, .wire 2494 8),
     (.wire 3327 5, .wire 2494 9),
@@ -16369,15 +16329,15 @@ noncomputable def privateBatchWrapper4.copies2980 : List (Target × Target) := [
     (.virt 11, .wire 3410 7),
     (.virt 11, .wire 3410 8),
     (.virt 11, .wire 3410 9),
-    (.virt 11, .wire 3410 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95392..95424`. -/
-noncomputable def privateBatchWrapper4.copies2981 : List (Target × Target) := [
+    (.virt 11, .wire 3410 10),
     (.virt 11, .wire 3410 11),
     (.virt 11, .wire 3410 12),
     (.virt 11, .wire 3410 13),
-    (.virt 11, .wire 3410 14),
+    (.virt 11, .wire 3410 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95360..95392`. -/
+noncomputable def privateBatchWrapper4.copies2980 : List (Target × Target) := [
     (.virt 11, .wire 3410 15),
     (.virt 11, .wire 3410 16),
     (.virt 11, .wire 3410 17),
@@ -16405,15 +16365,15 @@ noncomputable def privateBatchWrapper4.copies2981 : List (Target × Target) := [
     (.virt 11, .wire 3410 39),
     (.virt 11, .wire 3410 40),
     (.virt 11, .wire 3410 41),
-    (.virt 11, .wire 3410 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95424..95456`. -/
-noncomputable def privateBatchWrapper4.copies2982 : List (Target × Target) := [
+    (.virt 11, .wire 3410 42),
     (.virt 11, .wire 3410 43),
     (.virt 11, .wire 3410 44),
     (.virt 11, .wire 3410 45),
-    (.virt 11, .wire 3410 46),
+    (.virt 11, .wire 3410 46)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95392..95424`. -/
+noncomputable def privateBatchWrapper4.copies2981 : List (Target × Target) := [
     (.virt 11, .wire 3410 47),
     (.virt 11, .wire 3410 48),
     (.virt 11, .wire 3410 49),
@@ -16441,15 +16401,15 @@ noncomputable def privateBatchWrapper4.copies2982 : List (Target × Target) := [
     (.virt 11, .wire 3411 13),
     (.virt 11375, .wire 3411 14),
     (.virt 11, .wire 3411 15),
-    (.virt 11374, .wire 3411 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95456..95488`. -/
-noncomputable def privateBatchWrapper4.copies2983 : List (Target × Target) := [
+    (.virt 11374, .wire 3411 16),
     (.virt 11, .wire 3411 17),
     (.virt 11373, .wire 3411 18),
     (.virt 11, .wire 3411 19),
-    (.virt 11372, .wire 3411 20),
+    (.virt 11372, .wire 3411 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95424..95456`. -/
+noncomputable def privateBatchWrapper4.copies2982 : List (Target × Target) := [
     (.virt 11, .wire 3411 21),
     (.virt 11371, .wire 3411 22),
     (.virt 11, .wire 3411 23),
@@ -16477,15 +16437,15 @@ noncomputable def privateBatchWrapper4.copies2983 : List (Target × Target) := [
     (.virt 11, .wire 3411 45),
     (.virt 11315, .wire 3411 46),
     (.virt 11, .wire 3411 47),
-    (.virt 11314, .wire 3411 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95488..95520`. -/
-noncomputable def privateBatchWrapper4.copies2984 : List (Target × Target) := [
+    (.virt 11314, .wire 3411 48),
     (.virt 11, .wire 3411 49),
     (.virt 11313, .wire 3411 50),
     (.virt 11, .wire 3411 51),
-    (.virt 11312, .wire 3411 52),
+    (.virt 11312, .wire 3411 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95456..95488`. -/
+noncomputable def privateBatchWrapper4.copies2983 : List (Target × Target) := [
     (.virt 11, .wire 3411 53),
     (.virt 11311, .wire 3411 54),
     (.virt 11, .wire 3411 55),
@@ -16513,15 +16473,15 @@ noncomputable def privateBatchWrapper4.copies2984 : List (Target × Target) := [
     (.virt 11, .wire 3412 19),
     (.virt 11301, .wire 3412 20),
     (.virt 11, .wire 3412 21),
-    (.virt 11300, .wire 3412 22)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95520..95552`. -/
-noncomputable def privateBatchWrapper4.copies2985 : List (Target × Target) := [
+    (.virt 11300, .wire 3412 22),
     (.virt 11, .wire 3412 23),
     (.virt 11299, .wire 3412 24),
     (.virt 11, .wire 3412 25),
-    (.virt 11298, .wire 3412 26),
+    (.virt 11298, .wire 3412 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95488..95520`. -/
+noncomputable def privateBatchWrapper4.copies2984 : List (Target × Target) := [
     (.virt 11, .wire 3412 27),
     (.virt 11297, .wire 3412 28),
     (.virt 11, .wire 3412 29),
@@ -16549,15 +16509,15 @@ noncomputable def privateBatchWrapper4.copies2985 : List (Target × Target) := [
     (.virt 11, .wire 3412 51),
     (.virt 11241, .wire 3412 52),
     (.virt 11, .wire 3412 53),
-    (.virt 11240, .wire 3412 54)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95552..95584`. -/
-noncomputable def privateBatchWrapper4.copies2986 : List (Target × Target) := [
+    (.virt 11240, .wire 3412 54),
     (.virt 11, .wire 3412 55),
     (.virt 11239, .wire 3412 56),
     (.virt 11, .wire 3412 57),
-    (.virt 11238, .wire 3412 58),
+    (.virt 11238, .wire 3412 58)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95520..95552`. -/
+noncomputable def privateBatchWrapper4.copies2985 : List (Target × Target) := [
     (.virt 11, .wire 3412 59),
     (.wire 2620 19, .wire 3413 2),
     (.wire 2620 18, .wire 3413 3),
@@ -16585,15 +16545,15 @@ noncomputable def privateBatchWrapper4.copies2986 : List (Target × Target) := [
     (.virt 11, .wire 3413 25),
     (.virt 11227, .wire 3413 26),
     (.virt 11, .wire 3413 27),
-    (.virt 11226, .wire 3413 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95584..95616`. -/
-noncomputable def privateBatchWrapper4.copies2987 : List (Target × Target) := [
+    (.virt 11226, .wire 3413 28),
     (.virt 11, .wire 3413 29),
     (.virt 11225, .wire 3413 30),
     (.virt 11, .wire 3413 31),
-    (.virt 11224, .wire 3413 32),
+    (.virt 11224, .wire 3413 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95552..95584`. -/
+noncomputable def privateBatchWrapper4.copies2986 : List (Target × Target) := [
     (.virt 11, .wire 3413 33),
     (.virt 11223, .wire 3413 34),
     (.virt 11, .wire 3413 35),
@@ -16621,15 +16581,15 @@ noncomputable def privateBatchWrapper4.copies2987 : List (Target × Target) := [
     (.virt 11, .wire 3413 57),
     (.virt 11211, .wire 3413 58),
     (.virt 11, .wire 3413 59),
-    (.wire 2620 19, .wire 3414 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95616..95648`. -/
-noncomputable def privateBatchWrapper4.copies2988 : List (Target × Target) := [
+    (.wire 2620 19, .wire 3414 2),
     (.wire 2620 18, .wire 3414 3),
     (.wire 3413 0, .wire 3414 4),
     (.wire 3413 1, .wire 3414 5),
-    (.virt 11210, .wire 3414 6),
+    (.virt 11210, .wire 3414 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95584..95616`. -/
+noncomputable def privateBatchWrapper4.copies2987 : List (Target × Target) := [
     (.virt 11, .wire 3414 7),
     (.virt 11209, .wire 3414 8),
     (.virt 11, .wire 3414 9),
@@ -16657,15 +16617,15 @@ noncomputable def privateBatchWrapper4.copies2988 : List (Target × Target) := [
     (.virt 11, .wire 3414 31),
     (.virt 11197, .wire 3414 32),
     (.virt 11, .wire 3414 33),
-    (.virt 11196, .wire 3414 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95648..95680`. -/
-noncomputable def privateBatchWrapper4.copies2989 : List (Target × Target) := [
+    (.virt 11196, .wire 3414 34),
     (.virt 11, .wire 3414 35),
     (.virt 11195, .wire 3414 36),
     (.virt 11, .wire 3414 37),
-    (.virt 11194, .wire 3414 38),
+    (.virt 11194, .wire 3414 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95616..95648`. -/
+noncomputable def privateBatchWrapper4.copies2988 : List (Target × Target) := [
     (.virt 11, .wire 3414 39),
     (.virt 11193, .wire 3414 40),
     (.virt 11, .wire 3414 41),
@@ -16693,15 +16653,15 @@ noncomputable def privateBatchWrapper4.copies2989 : List (Target × Target) := [
     (.wire 3414 1, .wire 3415 5),
     (.virt 11183, .wire 3415 6),
     (.virt 11, .wire 3415 7),
-    (.virt 11182, .wire 3415 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95680..95712`. -/
-noncomputable def privateBatchWrapper4.copies2990 : List (Target × Target) := [
+    (.virt 11182, .wire 3415 8),
     (.virt 11, .wire 3415 9),
     (.virt 11181, .wire 3415 10),
     (.virt 11, .wire 3415 11),
-    (.virt 11180, .wire 3415 12),
+    (.virt 11180, .wire 3415 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95648..95680`. -/
+noncomputable def privateBatchWrapper4.copies2989 : List (Target × Target) := [
     (.virt 11, .wire 3415 13),
     (.virt 11179, .wire 3415 14),
     (.virt 11, .wire 3415 15),
@@ -16729,15 +16689,15 @@ noncomputable def privateBatchWrapper4.copies2990 : List (Target × Target) := [
     (.virt 11, .wire 3415 37),
     (.virt 11167, .wire 3415 38),
     (.virt 11, .wire 3415 39),
-    (.virt 11166, .wire 3415 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95712..95744`. -/
-noncomputable def privateBatchWrapper4.copies2991 : List (Target × Target) := [
+    (.virt 11166, .wire 3415 40),
     (.virt 11, .wire 3415 41),
     (.virt 11165, .wire 3415 42),
     (.virt 11, .wire 3415 43),
-    (.virt 11164, .wire 3415 44),
+    (.virt 11164, .wire 3415 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95680..95712`. -/
+noncomputable def privateBatchWrapper4.copies2990 : List (Target × Target) := [
     (.virt 11, .wire 3415 45),
     (.virt 11163, .wire 3415 46),
     (.virt 11, .wire 3415 47),
@@ -16765,15 +16725,15 @@ noncomputable def privateBatchWrapper4.copies2991 : List (Target × Target) := [
     (.virt 11, .wire 3416 11),
     (.virt 11153, .wire 3416 12),
     (.virt 11, .wire 3416 13),
-    (.virt 11152, .wire 3416 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95744..95776`. -/
-noncomputable def privateBatchWrapper4.copies2992 : List (Target × Target) := [
+    (.virt 11152, .wire 3416 14),
     (.virt 11, .wire 3416 15),
     (.virt 11151, .wire 3416 16),
     (.virt 11, .wire 3416 17),
-    (.virt 11150, .wire 3416 18),
+    (.virt 11150, .wire 3416 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95712..95744`. -/
+noncomputable def privateBatchWrapper4.copies2991 : List (Target × Target) := [
     (.virt 11, .wire 3416 19),
     (.virt 11149, .wire 3416 20),
     (.virt 11, .wire 3416 21),
@@ -16801,15 +16761,15 @@ noncomputable def privateBatchWrapper4.copies2992 : List (Target × Target) := [
     (.virt 11, .wire 3416 43),
     (.virt 11137, .wire 3416 44),
     (.virt 11, .wire 3416 45),
-    (.virt 11136, .wire 3416 46)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95776..95808`. -/
-noncomputable def privateBatchWrapper4.copies2993 : List (Target × Target) := [
+    (.virt 11136, .wire 3416 46),
     (.virt 11, .wire 3416 47),
     (.virt 11135, .wire 3416 48),
     (.virt 11, .wire 3416 49),
-    (.virt 11134, .wire 3416 50),
+    (.virt 11134, .wire 3416 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95744..95776`. -/
+noncomputable def privateBatchWrapper4.copies2992 : List (Target × Target) := [
     (.virt 11, .wire 3416 51),
     (.virt 11133, .wire 3416 52),
     (.virt 11, .wire 3416 53),
@@ -16837,15 +16797,15 @@ noncomputable def privateBatchWrapper4.copies2993 : List (Target × Target) := [
     (.virt 11, .wire 3417 17),
     (.virt 11123, .wire 3417 18),
     (.virt 11, .wire 3417 19),
-    (.virt 11122, .wire 3417 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95808..95840`. -/
-noncomputable def privateBatchWrapper4.copies2994 : List (Target × Target) := [
+    (.virt 11122, .wire 3417 20),
     (.virt 11, .wire 3417 21),
     (.virt 11121, .wire 3417 22),
     (.virt 11, .wire 3417 23),
-    (.virt 11120, .wire 3417 24),
+    (.virt 11120, .wire 3417 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95776..95808`. -/
+noncomputable def privateBatchWrapper4.copies2993 : List (Target × Target) := [
     (.virt 11, .wire 3417 25),
     (.virt 11119, .wire 3417 26),
     (.virt 11, .wire 3417 27),
@@ -16873,15 +16833,15 @@ noncomputable def privateBatchWrapper4.copies2994 : List (Target × Target) := [
     (.virt 11, .wire 3417 49),
     (.virt 11063, .wire 3417 50),
     (.virt 11, .wire 3417 51),
-    (.virt 11062, .wire 3417 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95840..95872`. -/
-noncomputable def privateBatchWrapper4.copies2995 : List (Target × Target) := [
+    (.virt 11062, .wire 3417 52),
     (.virt 11, .wire 3417 53),
     (.virt 11061, .wire 3417 54),
     (.virt 11, .wire 3417 55),
-    (.virt 11060, .wire 3417 56),
+    (.virt 11060, .wire 3417 56)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95808..95840`. -/
+noncomputable def privateBatchWrapper4.copies2994 : List (Target × Target) := [
     (.virt 11, .wire 3417 57),
     (.virt 11059, .wire 3417 58),
     (.virt 11, .wire 3417 59),
@@ -16909,15 +16869,15 @@ noncomputable def privateBatchWrapper4.copies2995 : List (Target × Target) := [
     (.virt 11, .wire 3418 23),
     (.virt 11049, .wire 3418 24),
     (.virt 11, .wire 3418 25),
-    (.virt 11048, .wire 3418 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95872..95904`. -/
-noncomputable def privateBatchWrapper4.copies2996 : List (Target × Target) := [
+    (.virt 11048, .wire 3418 26),
     (.virt 11, .wire 3418 27),
     (.virt 11047, .wire 3418 28),
     (.virt 11, .wire 3418 29),
-    (.virt 11046, .wire 3418 30),
+    (.virt 11046, .wire 3418 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95840..95872`. -/
+noncomputable def privateBatchWrapper4.copies2995 : List (Target × Target) := [
     (.virt 11, .wire 3418 31),
     (.virt 11045, .wire 3418 32),
     (.virt 11, .wire 3418 33),
@@ -16945,15 +16905,15 @@ noncomputable def privateBatchWrapper4.copies2996 : List (Target × Target) := [
     (.virt 11, .wire 3418 55),
     (.virt 11033, .wire 3418 56),
     (.virt 11, .wire 3418 57),
-    (.virt 11032, .wire 3418 58)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95904..95936`. -/
-noncomputable def privateBatchWrapper4.copies2997 : List (Target × Target) := [
+    (.virt 11032, .wire 3418 58),
     (.virt 11, .wire 3418 59),
     (.wire 2620 19, .wire 3419 2),
     (.wire 2620 18, .wire 3419 3),
-    (.wire 3418 0, .wire 3419 4),
+    (.wire 3418 0, .wire 3419 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95872..95904`. -/
+noncomputable def privateBatchWrapper4.copies2996 : List (Target × Target) := [
     (.wire 3418 1, .wire 3419 5),
     (.virt 11031, .wire 3419 6),
     (.virt 11, .wire 3419 7),
@@ -16981,15 +16941,15 @@ noncomputable def privateBatchWrapper4.copies2997 : List (Target × Target) := [
     (.virt 11, .wire 3419 29),
     (.virt 11019, .wire 3419 30),
     (.virt 11, .wire 3419 31),
-    (.virt 11018, .wire 3419 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95936..95968`. -/
-noncomputable def privateBatchWrapper4.copies2998 : List (Target × Target) := [
+    (.virt 11018, .wire 3419 32),
     (.virt 11, .wire 3419 33),
     (.virt 11017, .wire 3419 34),
     (.virt 11, .wire 3419 35),
-    (.virt 11016, .wire 3419 36),
+    (.virt 11016, .wire 3419 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95904..95936`. -/
+noncomputable def privateBatchWrapper4.copies2997 : List (Target × Target) := [
     (.virt 11, .wire 3419 37),
     (.virt 11015, .wire 3419 38),
     (.virt 11, .wire 3419 39),
@@ -17017,15 +16977,15 @@ noncomputable def privateBatchWrapper4.copies2998 : List (Target × Target) := [
     (.virt 11, .wire 3310 17),
     (.wire 3419 0, .wire 3310 18),
     (.wire 3419 1, .wire 3310 19),
-    (.wire 3216 0, .wire 3310 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `95968..96000`. -/
-noncomputable def privateBatchWrapper4.copies2999 : List (Target × Target) := [
+    (.wire 3216 0, .wire 3310 20),
     (.wire 3216 1, .wire 3310 21),
     (.virt 13, .wire 3310 24),
     (.virt 11, .wire 3310 25),
-    (.wire 2499 51, .wire 3310 26),
+    (.wire 2499 51, .wire 3310 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95936..95968`. -/
+noncomputable def privateBatchWrapper4.copies2998 : List (Target × Target) := [
     (.virt 11, .wire 3310 27),
     (.wire 2557 19, .wire 3310 28),
     (.wire 2557 18, .wire 3310 29),
@@ -17053,15 +17013,15 @@ noncomputable def privateBatchWrapper4.copies2999 : List (Target × Target) := [
     (.virt 11, .wire 3309 29),
     (.virt 13, .wire 3310 32),
     (.virt 11, .wire 3310 33),
-    (.wire 3309 30, .wire 3310 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96000..96032`. -/
-noncomputable def privateBatchWrapper4.copies3000 : List (Target × Target) := [
+    (.wire 3309 30, .wire 3310 34),
     (.wire 3309 31, .wire 3310 35),
     (.wire 3205 46, .wire 3310 36),
     (.wire 3205 47, .wire 3310 37),
-    (.virt 13, .wire 3310 40),
+    (.virt 13, .wire 3310 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `95968..96000`. -/
+noncomputable def privateBatchWrapper4.copies2999 : List (Target × Target) := [
     (.virt 11, .wire 3310 41),
     (.wire 2499 51, .wire 3310 42),
     (.virt 11, .wire 3310 43),
@@ -17089,15 +17049,15 @@ noncomputable def privateBatchWrapper4.copies3000 : List (Target × Target) := [
     (.virt 8786, .wire 3329 16),
     (.wire 3329 15, .wire 3329 17),
     (.wire 3327 2, .wire 3329 18),
-    (.virt 8786, .wire 3329 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96032..96064`. -/
-noncomputable def privateBatchWrapper4.copies3001 : List (Target × Target) := [
+    (.virt 8786, .wire 3329 20),
     (.wire 3329 19, .wire 3329 21),
     (.wire 3327 1, .wire 3329 22),
     (.virt 11428, .wire 3420 2),
-    (.virt 11430, .wire 3420 3),
+    (.virt 11430, .wire 3420 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96000..96032`. -/
+noncomputable def privateBatchWrapper4.copies3000 : List (Target × Target) := [
     (.virt 11432, .wire 3420 4),
     (.virt 11434, .wire 3420 5),
     (.virt 11436, .wire 3420 6),
@@ -17125,15 +17085,15 @@ noncomputable def privateBatchWrapper4.copies3001 : List (Target × Target) := [
     (.virt 11445, .wire 3420 28),
     (.virt 11447, .wire 3420 29),
     (.virt 11449, .wire 3420 30),
-    (.virt 11451, .wire 3420 31)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96064..96096`. -/
-noncomputable def privateBatchWrapper4.copies3002 : List (Target × Target) := [
+    (.virt 11451, .wire 3420 31),
     (.virt 11453, .wire 3420 32),
     (.virt 11455, .wire 3420 33),
     (.virt 11457, .wire 3420 34),
-    (.virt 11459, .wire 3420 35),
+    (.virt 11459, .wire 3420 35)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96032..96064`. -/
+noncomputable def privateBatchWrapper4.copies3001 : List (Target × Target) := [
     (.wire 3329 23, .wire 3420 18),
     (.virt 18332, .wire 3420 19),
     (.virt 18331, .wire 3309 38),
@@ -17161,15 +17121,15 @@ noncomputable def privateBatchWrapper4.copies3002 : List (Target × Target) := [
     (.virt 11436, .wire 3421 5),
     (.virt 11437, .wire 3421 6),
     (.virt 11452, .wire 3421 7),
-    (.virt 11453, .wire 3421 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96096..96128`. -/
-noncomputable def privateBatchWrapper4.copies3003 : List (Target × Target) := [
+    (.virt 11453, .wire 3421 8),
     (.virt 11432, .wire 3421 9),
     (.virt 11433, .wire 3421 10),
     (.virt 11448, .wire 3421 11),
-    (.virt 11449, .wire 3421 12),
+    (.virt 11449, .wire 3421 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96064..96096`. -/
+noncomputable def privateBatchWrapper4.copies3002 : List (Target × Target) := [
     (.virt 11440, .wire 3421 13),
     (.virt 11441, .wire 3421 14),
     (.virt 11456, .wire 3421 15),
@@ -17197,15 +17157,15 @@ noncomputable def privateBatchWrapper4.copies3003 : List (Target × Target) := [
     (.virt 11429, .wire 3422 1),
     (.virt 11430, .wire 3422 2),
     (.virt 11431, .wire 3422 3),
-    (.virt 11432, .wire 3422 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96128..96160`. -/
-noncomputable def privateBatchWrapper4.copies3004 : List (Target × Target) := [
+    (.virt 11432, .wire 3422 4),
     (.virt 11433, .wire 3422 5),
     (.virt 11434, .wire 3422 6),
     (.virt 11435, .wire 3422 7),
-    (.virt 9371, .wire 3422 8),
+    (.virt 9371, .wire 3422 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96096..96128`. -/
+noncomputable def privateBatchWrapper4.copies3003 : List (Target × Target) := [
     (.virt 11, .wire 3422 9),
     (.virt 11, .wire 3422 10),
     (.virt 11, .wire 3422 11),
@@ -17233,15 +17193,15 @@ noncomputable def privateBatchWrapper4.copies3004 : List (Target × Target) := [
     (.virt 11451, .wire 3424 7),
     (.wire 3423 20, .wire 3424 8),
     (.wire 3423 21, .wire 3424 9),
-    (.wire 3423 22, .wire 3424 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96160..96192`. -/
-noncomputable def privateBatchWrapper4.copies3005 : List (Target × Target) := [
+    (.wire 3423 22, .wire 3424 10),
     (.wire 3423 23, .wire 3424 11),
     (.virt 11, .wire 3425 24),
     (.virt 11452, .wire 3425 0),
-    (.virt 11453, .wire 3425 1),
+    (.virt 11453, .wire 3425 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96128..96160`. -/
+noncomputable def privateBatchWrapper4.copies3004 : List (Target × Target) := [
     (.virt 11454, .wire 3425 2),
     (.virt 11455, .wire 3425 3),
     (.virt 11456, .wire 3425 4),
@@ -17269,15 +17229,15 @@ noncomputable def privateBatchWrapper4.copies3005 : List (Target × Target) := [
     (.wire 3426 12, .wire 3427 0),
     (.wire 3426 13, .wire 3427 1),
     (.wire 3426 14, .wire 3427 2),
-    (.wire 3426 15, .wire 3427 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96192..96224`. -/
-noncomputable def privateBatchWrapper4.copies3006 : List (Target × Target) := [
+    (.wire 3426 15, .wire 3427 3),
     (.virt 11464, .wire 3427 4),
     (.virt 11465, .wire 3427 5),
     (.virt 11466, .wire 3427 6),
-    (.virt 11467, .wire 3427 7),
+    (.virt 11467, .wire 3427 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96160..96192`. -/
+noncomputable def privateBatchWrapper4.copies3005 : List (Target × Target) := [
     (.virt 11, .wire 3427 8),
     (.virt 11, .wire 3427 9),
     (.virt 11, .wire 3427 10),
@@ -17305,15 +17265,15 @@ noncomputable def privateBatchWrapper4.copies3006 : List (Target × Target) := [
     (.virt 11474, .wire 3429 6),
     (.virt 11475, .wire 3429 7),
     (.virt 11, .wire 3429 8),
-    (.virt 11, .wire 3429 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96224..96256`. -/
-noncomputable def privateBatchWrapper4.copies3007 : List (Target × Target) := [
+    (.virt 11, .wire 3429 9),
     (.virt 11, .wire 3429 10),
     (.virt 11, .wire 3429 11),
     (.wire 3327 9, .wire 3430 24),
-    (.wire 3429 12, .wire 3430 0),
+    (.wire 3429 12, .wire 3430 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96192..96224`. -/
+noncomputable def privateBatchWrapper4.copies3006 : List (Target × Target) := [
     (.wire 3429 13, .wire 3430 1),
     (.wire 3429 14, .wire 3430 2),
     (.wire 3429 15, .wire 3430 3),
@@ -17341,15 +17301,15 @@ noncomputable def privateBatchWrapper4.copies3007 : List (Target × Target) := [
     (.wire 3327 11, .wire 3432 24),
     (.wire 3431 12, .wire 3432 0),
     (.wire 3431 13, .wire 3432 1),
-    (.wire 3431 14, .wire 3432 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96256..96288`. -/
-noncomputable def privateBatchWrapper4.copies3008 : List (Target × Target) := [
+    (.wire 3431 14, .wire 3432 2),
     (.wire 3431 15, .wire 3432 3),
     (.virt 11484, .wire 3432 4),
     (.virt 11485, .wire 3432 5),
-    (.virt 11486, .wire 3432 6),
+    (.virt 11486, .wire 3432 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96224..96256`. -/
+noncomputable def privateBatchWrapper4.copies3007 : List (Target × Target) := [
     (.virt 11487, .wire 3432 7),
     (.virt 11, .wire 3432 8),
     (.virt 11, .wire 3432 9),
@@ -17377,15 +17337,15 @@ noncomputable def privateBatchWrapper4.copies3008 : List (Target × Target) := [
     (.virt 10459, .wire 3433 2),
     (.virt 10463, .wire 3433 3),
     (.virt 10467, .wire 3433 4),
-    (.virt 10471, .wire 3433 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96288..96320`. -/
-noncomputable def privateBatchWrapper4.copies3009 : List (Target × Target) := [
+    (.virt 10471, .wire 3433 5),
     (.virt 10475, .wire 3433 6),
     (.virt 10479, .wire 3433 7),
     (.virt 10483, .wire 3433 8),
-    (.virt 10487, .wire 3433 9),
+    (.virt 10487, .wire 3433 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96256..96288`. -/
+noncomputable def privateBatchWrapper4.copies3008 : List (Target × Target) := [
     (.virt 10491, .wire 3433 10),
     (.virt 10495, .wire 3433 11),
     (.virt 10499, .wire 3433 12),
@@ -17413,15 +17373,15 @@ noncomputable def privateBatchWrapper4.copies3009 : List (Target × Target) := [
     (.virt 10512, .wire 3433 33),
     (.virt 10516, .wire 3433 34),
     (.virt 10520, .wire 3433 35),
-    (.wire 3329 11, .wire 3433 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96320..96352`. -/
-noncomputable def privateBatchWrapper4.copies3010 : List (Target × Target) := [
+    (.wire 3329 11, .wire 3433 18),
     (.virt 18335, .wire 3433 19),
     (.virt 18335, .wire 3432 14),
     (.virt 10461, .wire 3433 38),
-    (.virt 10465, .wire 3433 39),
+    (.virt 10465, .wire 3433 39)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96288..96320`. -/
+noncomputable def privateBatchWrapper4.copies3009 : List (Target × Target) := [
     (.virt 10469, .wire 3433 40),
     (.virt 10473, .wire 3433 41),
     (.virt 10477, .wire 3433 42),
@@ -17449,15 +17409,15 @@ noncomputable def privateBatchWrapper4.copies3010 : List (Target × Target) := [
     (.wire 3434 3, .wire 3434 5),
     (.wire 3434 3, .wire 3434 6),
     (.wire 3434 7, .wire 3434 8),
-    (.wire 3434 7, .wire 3434 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96352..96384`. -/
-noncomputable def privateBatchWrapper4.copies3011 : List (Target × Target) := [
+    (.wire 3434 7, .wire 3434 9),
     (.wire 3434 7, .wire 3434 10),
     (.wire 3434 11, .wire 3435 2),
     (.virt 11, .wire 3435 3),
-    (.virt 11, .wire 3435 4),
+    (.virt 11, .wire 3435 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96320..96352`. -/
+noncomputable def privateBatchWrapper4.copies3010 : List (Target × Target) := [
     (.virt 11, .wire 3435 5),
     (.virt 11, .wire 3435 6),
     (.virt 11, .wire 3435 7),
@@ -17485,15 +17445,15 @@ noncomputable def privateBatchWrapper4.copies3011 : List (Target × Target) := [
     (.virt 18281, .wire 3435 29),
     (.virt 18278, .wire 3435 30),
     (.virt 18279, .wire 3435 31),
-    (.virt 18276, .wire 3435 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96384..96416`. -/
-noncomputable def privateBatchWrapper4.copies3012 : List (Target × Target) := [
+    (.virt 18276, .wire 3435 32),
     (.virt 18277, .wire 3435 33),
     (.virt 18274, .wire 3435 34),
     (.virt 18275, .wire 3435 35),
-    (.virt 18272, .wire 3435 36),
+    (.virt 18272, .wire 3435 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96352..96384`. -/
+noncomputable def privateBatchWrapper4.copies3011 : List (Target × Target) := [
     (.virt 18273, .wire 3435 37),
     (.virt 18270, .wire 3435 38),
     (.virt 18271, .wire 3435 39),
@@ -17521,15 +17481,15 @@ noncomputable def privateBatchWrapper4.copies3012 : List (Target × Target) := [
     (.wire 3435 1, .wire 3421 36),
     (.wire 3437 6, .virt 11),
     (.wire 3437 7, .virt 11),
-    (.wire 3437 8, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96416..96448`. -/
-noncomputable def privateBatchWrapper4.copies3013 : List (Target × Target) := [
+    (.wire 3437 8, .virt 11),
     (.wire 3437 9, .virt 11),
     (.wire 3437 10, .virt 11),
     (.wire 3437 11, .virt 11),
-    (.wire 3437 12, .virt 11),
+    (.wire 3437 12, .virt 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96384..96416`. -/
+noncomputable def privateBatchWrapper4.copies3012 : List (Target × Target) := [
     (.wire 3437 13, .virt 11),
     (.wire 3437 14, .virt 11),
     (.wire 3437 15, .virt 11),
@@ -17557,15 +17517,15 @@ noncomputable def privateBatchWrapper4.copies3013 : List (Target × Target) := [
     (.wire 3437 37, .virt 11),
     (.wire 3437 38, .virt 11),
     (.wire 3437 39, .virt 11),
-    (.wire 3437 40, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96448..96480`. -/
-noncomputable def privateBatchWrapper4.copies3014 : List (Target × Target) := [
+    (.wire 3437 40, .virt 11),
     (.wire 3437 41, .virt 11),
     (.wire 3437 42, .virt 11),
     (.wire 3437 43, .virt 11),
-    (.wire 3437 44, .virt 11),
+    (.wire 3437 44, .virt 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96416..96448`. -/
+noncomputable def privateBatchWrapper4.copies3013 : List (Target × Target) := [
     (.wire 3437 45, .virt 11),
     (.wire 3437 46, .virt 11),
     (.wire 3437 47, .virt 11),
@@ -17593,15 +17553,15 @@ noncomputable def privateBatchWrapper4.copies3014 : List (Target × Target) := [
     (.wire 3436 13, .wire 3329 34),
     (.virt 8786, .wire 3329 36),
     (.wire 3329 35, .wire 3329 37),
-    (.wire 3436 12, .wire 3329 38)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96480..96512`. -/
-noncomputable def privateBatchWrapper4.copies3015 : List (Target × Target) := [
+    (.wire 3436 12, .wire 3329 38),
     (.virt 11, .wire 3438 24),
     (.virt 11488, .wire 3438 0),
     (.virt 11489, .wire 3438 1),
-    (.virt 11490, .wire 3438 2),
+    (.virt 11490, .wire 3438 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96448..96480`. -/
+noncomputable def privateBatchWrapper4.copies3014 : List (Target × Target) := [
     (.virt 11491, .wire 3438 3),
     (.virt 11492, .wire 3438 4),
     (.virt 11493, .wire 3438 5),
@@ -17629,15 +17589,15 @@ noncomputable def privateBatchWrapper4.copies3015 : List (Target × Target) := [
     (.virt 11505, .wire 3440 1),
     (.virt 11506, .wire 3440 2),
     (.virt 11507, .wire 3440 3),
-    (.virt 11508, .wire 3440 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96512..96544`. -/
-noncomputable def privateBatchWrapper4.copies3016 : List (Target × Target) := [
+    (.virt 11508, .wire 3440 4),
     (.virt 11509, .wire 3440 5),
     (.virt 11510, .wire 3440 6),
     (.virt 11511, .wire 3440 7),
-    (.wire 3439 20, .wire 3440 8),
+    (.wire 3439 20, .wire 3440 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96480..96512`. -/
+noncomputable def privateBatchWrapper4.copies3015 : List (Target × Target) := [
     (.wire 3439 21, .wire 3440 9),
     (.wire 3439 22, .wire 3440 10),
     (.wire 3439 23, .wire 3440 11),
@@ -17665,15 +17625,15 @@ noncomputable def privateBatchWrapper4.copies3016 : List (Target × Target) := [
     (.virt 11527, .wire 3442 7),
     (.wire 3441 20, .wire 3442 8),
     (.wire 3441 21, .wire 3442 9),
-    (.wire 3441 22, .wire 3442 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96544..96576`. -/
-noncomputable def privateBatchWrapper4.copies3017 : List (Target × Target) := [
+    (.wire 3441 22, .wire 3442 10),
     (.wire 3441 23, .wire 3442 11),
     (.virt 11, .wire 3443 24),
     (.virt 11528, .wire 3443 0),
-    (.virt 11529, .wire 3443 1),
+    (.virt 11529, .wire 3443 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96512..96544`. -/
+noncomputable def privateBatchWrapper4.copies3016 : List (Target × Target) := [
     (.virt 11530, .wire 3443 2),
     (.virt 11531, .wire 3443 3),
     (.virt 11532, .wire 3443 4),
@@ -17701,15 +17661,15 @@ noncomputable def privateBatchWrapper4.copies3017 : List (Target × Target) := [
     (.virt 11544, .wire 3445 0),
     (.virt 11545, .wire 3445 1),
     (.virt 11546, .wire 3445 2),
-    (.virt 11547, .wire 3445 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96576..96608`. -/
-noncomputable def privateBatchWrapper4.copies3018 : List (Target × Target) := [
+    (.virt 11547, .wire 3445 3),
     (.virt 11548, .wire 3445 4),
     (.virt 11549, .wire 3445 5),
     (.virt 11550, .wire 3445 6),
-    (.virt 11551, .wire 3445 7),
+    (.virt 11551, .wire 3445 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96544..96576`. -/
+noncomputable def privateBatchWrapper4.copies3017 : List (Target × Target) := [
     (.wire 3444 20, .wire 3445 8),
     (.wire 3444 21, .wire 3445 9),
     (.wire 3444 22, .wire 3445 10),
@@ -17737,15 +17697,15 @@ noncomputable def privateBatchWrapper4.copies3018 : List (Target × Target) := [
     (.virt 11558, .wire 3447 6),
     (.virt 11559, .wire 3447 7),
     (.virt 11, .wire 3447 8),
-    (.virt 11, .wire 3447 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96608..96640`. -/
-noncomputable def privateBatchWrapper4.copies3019 : List (Target × Target) := [
+    (.virt 11, .wire 3447 9),
     (.virt 11, .wire 3447 10),
     (.virt 11, .wire 3447 11),
     (.wire 3436 3, .wire 3448 24),
-    (.wire 3447 12, .wire 3448 0),
+    (.wire 3447 12, .wire 3448 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96576..96608`. -/
+noncomputable def privateBatchWrapper4.copies3018 : List (Target × Target) := [
     (.wire 3447 13, .wire 3448 1),
     (.wire 3447 14, .wire 3448 2),
     (.wire 3447 15, .wire 3448 3),
@@ -17773,15 +17733,15 @@ noncomputable def privateBatchWrapper4.copies3019 : List (Target × Target) := [
     (.wire 3436 5, .wire 3450 24),
     (.wire 3449 12, .wire 3450 0),
     (.wire 3449 13, .wire 3450 1),
-    (.wire 3449 14, .wire 3450 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96640..96672`. -/
-noncomputable def privateBatchWrapper4.copies3020 : List (Target × Target) := [
+    (.wire 3449 14, .wire 3450 2),
     (.wire 3449 15, .wire 3450 3),
     (.virt 11568, .wire 3450 4),
     (.virt 11569, .wire 3450 5),
-    (.virt 11570, .wire 3450 6),
+    (.virt 11570, .wire 3450 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96608..96640`. -/
+noncomputable def privateBatchWrapper4.copies3019 : List (Target × Target) := [
     (.virt 11571, .wire 3450 7),
     (.virt 11, .wire 3450 8),
     (.virt 11, .wire 3450 9),
@@ -17809,15 +17769,15 @@ noncomputable def privateBatchWrapper4.copies3020 : List (Target × Target) := [
     (.virt 11577, .wire 3452 5),
     (.virt 11578, .wire 3452 6),
     (.virt 11579, .wire 3452 7),
-    (.virt 11, .wire 3452 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96672..96704`. -/
-noncomputable def privateBatchWrapper4.copies3021 : List (Target × Target) := [
+    (.virt 11, .wire 3452 8),
     (.virt 11, .wire 3452 9),
     (.virt 11, .wire 3452 10),
     (.virt 11, .wire 3452 11),
-    (.wire 3436 8, .wire 3453 24),
+    (.wire 3436 8, .wire 3453 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96640..96672`. -/
+noncomputable def privateBatchWrapper4.copies3020 : List (Target × Target) := [
     (.wire 3452 12, .wire 3453 0),
     (.wire 3452 13, .wire 3453 1),
     (.wire 3452 14, .wire 3453 2),
@@ -17845,15 +17805,15 @@ noncomputable def privateBatchWrapper4.copies3021 : List (Target × Target) := [
     (.virt 11, .wire 3454 11),
     (.wire 3436 10, .wire 3455 24),
     (.wire 3454 12, .wire 3455 0),
-    (.wire 3454 13, .wire 3455 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96704..96736`. -/
-noncomputable def privateBatchWrapper4.copies3022 : List (Target × Target) := [
+    (.wire 3454 13, .wire 3455 1),
     (.wire 3454 14, .wire 3455 2),
     (.wire 3454 15, .wire 3455 3),
     (.virt 11588, .wire 3455 4),
-    (.virt 11589, .wire 3455 5),
+    (.virt 11589, .wire 3455 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96672..96704`. -/
+noncomputable def privateBatchWrapper4.copies3021 : List (Target × Target) := [
     (.virt 11590, .wire 3455 6),
     (.virt 11591, .wire 3455 7),
     (.virt 11, .wire 3455 8),
@@ -17881,15 +17841,15 @@ noncomputable def privateBatchWrapper4.copies3022 : List (Target × Target) := [
     (.virt 217, .wire 3457 7),
     (.virt 221, .wire 3457 8),
     (.virt 225, .wire 3457 9),
-    (.virt 229, .wire 3457 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96736..96768`. -/
-noncomputable def privateBatchWrapper4.copies3023 : List (Target × Target) := [
+    (.virt 229, .wire 3457 10),
     (.virt 233, .wire 3457 11),
     (.virt 237, .wire 3457 12),
     (.virt 241, .wire 3457 13),
-    (.virt 245, .wire 3457 14),
+    (.virt 245, .wire 3457 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96704..96736`. -/
+noncomputable def privateBatchWrapper4.copies3022 : List (Target × Target) := [
     (.virt 249, .wire 3457 15),
     (.virt 253, .wire 3457 16),
     (.virt 257, .wire 3457 17),
@@ -17917,15 +17877,15 @@ noncomputable def privateBatchWrapper4.copies3023 : List (Target × Target) := [
     (.virt 18338, .wire 3456 13),
     (.virt 199, .wire 3457 38),
     (.virt 203, .wire 3457 39),
-    (.virt 207, .wire 3457 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96768..96800`. -/
-noncomputable def privateBatchWrapper4.copies3024 : List (Target × Target) := [
+    (.virt 207, .wire 3457 40),
     (.virt 211, .wire 3457 41),
     (.virt 215, .wire 3457 42),
     (.virt 219, .wire 3457 43),
-    (.virt 223, .wire 3457 44),
+    (.virt 223, .wire 3457 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96736..96768`. -/
+noncomputable def privateBatchWrapper4.copies3023 : List (Target × Target) := [
     (.virt 227, .wire 3457 45),
     (.virt 231, .wire 3457 46),
     (.virt 235, .wire 3457 47),
@@ -17953,15 +17913,15 @@ noncomputable def privateBatchWrapper4.copies3024 : List (Target × Target) := [
     (.virt 248, .wire 3458 14),
     (.virt 252, .wire 3458 15),
     (.virt 256, .wire 3458 16),
-    (.virt 260, .wire 3458 17)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96800..96832`. -/
-noncomputable def privateBatchWrapper4.copies3025 : List (Target × Target) := [
+    (.virt 260, .wire 3458 17),
     (.wire 3329 39, .wire 3458 0),
     (.virt 18340, .wire 3458 1),
     (.virt 18340, .wire 3456 15),
-    (.virt 11, .wire 3459 24),
+    (.virt 11, .wire 3459 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96768..96800`. -/
+noncomputable def privateBatchWrapper4.copies3024 : List (Target × Target) := [
     (.virt 11596, .wire 3459 0),
     (.virt 11597, .wire 3459 1),
     (.virt 11598, .wire 3459 2),
@@ -17989,15 +17949,15 @@ noncomputable def privateBatchWrapper4.copies3025 : List (Target × Target) := [
     (.wire 3459 23, .wire 3460 11),
     (.virt 11, .wire 3461 24),
     (.virt 11612, .wire 3461 0),
-    (.virt 11613, .wire 3461 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96832..96864`. -/
-noncomputable def privateBatchWrapper4.copies3026 : List (Target × Target) := [
+    (.virt 11613, .wire 3461 1),
     (.virt 11614, .wire 3461 2),
     (.virt 11615, .wire 3461 3),
     (.virt 11616, .wire 3461 4),
-    (.virt 11617, .wire 3461 5),
+    (.virt 11617, .wire 3461 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96800..96832`. -/
+noncomputable def privateBatchWrapper4.copies3025 : List (Target × Target) := [
     (.virt 11618, .wire 3461 6),
     (.virt 11619, .wire 3461 7),
     (.wire 3460 20, .wire 3461 8),
@@ -18025,15 +17985,15 @@ noncomputable def privateBatchWrapper4.copies3026 : List (Target × Target) := [
     (.virt 11632, .wire 3463 4),
     (.virt 11633, .wire 3463 5),
     (.virt 11634, .wire 3463 6),
-    (.virt 11635, .wire 3463 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96864..96896`. -/
-noncomputable def privateBatchWrapper4.copies3027 : List (Target × Target) := [
+    (.virt 11635, .wire 3463 7),
     (.wire 3462 20, .wire 3463 8),
     (.wire 3462 21, .wire 3463 9),
     (.wire 3462 22, .wire 3463 10),
-    (.wire 3462 23, .wire 3463 11),
+    (.wire 3462 23, .wire 3463 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96832..96864`. -/
+noncomputable def privateBatchWrapper4.copies3026 : List (Target × Target) := [
     (.virt 11, .wire 3464 24),
     (.virt 11636, .wire 3464 0),
     (.virt 11637, .wire 3464 1),
@@ -18061,15 +18021,15 @@ noncomputable def privateBatchWrapper4.copies3027 : List (Target × Target) := [
     (.wire 3464 22, .wire 3465 10),
     (.wire 3464 23, .wire 3465 11),
     (.virt 11, .wire 3466 24),
-    (.virt 11652, .wire 3466 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96896..96928`. -/
-noncomputable def privateBatchWrapper4.copies3028 : List (Target × Target) := [
+    (.virt 11652, .wire 3466 0),
     (.virt 11653, .wire 3466 1),
     (.virt 11654, .wire 3466 2),
     (.virt 11655, .wire 3466 3),
-    (.virt 11656, .wire 3466 4),
+    (.virt 11656, .wire 3466 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96864..96896`. -/
+noncomputable def privateBatchWrapper4.copies3027 : List (Target × Target) := [
     (.virt 11657, .wire 3466 5),
     (.virt 11658, .wire 3466 6),
     (.virt 11659, .wire 3466 7),
@@ -18097,15 +18057,15 @@ noncomputable def privateBatchWrapper4.copies3028 : List (Target × Target) := [
     (.virt 11671, .wire 3468 3),
     (.virt 11672, .wire 3468 4),
     (.virt 11673, .wire 3468 5),
-    (.virt 11674, .wire 3468 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96928..96960`. -/
-noncomputable def privateBatchWrapper4.copies3029 : List (Target × Target) := [
+    (.virt 11674, .wire 3468 6),
     (.virt 11675, .wire 3468 7),
     (.wire 3467 20, .wire 3468 8),
     (.wire 3467 21, .wire 3468 9),
-    (.wire 3467 22, .wire 3468 10),
+    (.wire 3467 22, .wire 3468 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96896..96928`. -/
+noncomputable def privateBatchWrapper4.copies3028 : List (Target × Target) := [
     (.wire 3467 23, .wire 3468 11),
     (.virt 11, .wire 3469 24),
     (.virt 11676, .wire 3469 0),
@@ -18133,15 +18093,15 @@ noncomputable def privateBatchWrapper4.copies3029 : List (Target × Target) := [
     (.wire 3469 21, .wire 3470 9),
     (.wire 3469 22, .wire 3470 10),
     (.wire 3469 23, .wire 3470 11),
-    (.virt 11, .wire 3471 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96960..96992`. -/
-noncomputable def privateBatchWrapper4.copies3030 : List (Target × Target) := [
+    (.virt 11, .wire 3471 24),
     (.virt 11692, .wire 3471 0),
     (.virt 11693, .wire 3471 1),
     (.virt 11694, .wire 3471 2),
-    (.virt 11695, .wire 3471 3),
+    (.virt 11695, .wire 3471 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96928..96960`. -/
+noncomputable def privateBatchWrapper4.copies3029 : List (Target × Target) := [
     (.virt 11696, .wire 3471 4),
     (.virt 11697, .wire 3471 5),
     (.virt 11698, .wire 3471 6),
@@ -18169,15 +18129,15 @@ noncomputable def privateBatchWrapper4.copies3030 : List (Target × Target) := [
     (.virt 11710, .wire 3473 2),
     (.virt 11711, .wire 3473 3),
     (.virt 11712, .wire 3473 4),
-    (.virt 11713, .wire 3473 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `96992..97024`. -/
-noncomputable def privateBatchWrapper4.copies3031 : List (Target × Target) := [
+    (.virt 11713, .wire 3473 5),
     (.virt 11714, .wire 3473 6),
     (.virt 11715, .wire 3473 7),
     (.wire 3472 20, .wire 3473 8),
-    (.wire 3472 21, .wire 3473 9),
+    (.wire 3472 21, .wire 3473 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96960..96992`. -/
+noncomputable def privateBatchWrapper4.copies3030 : List (Target × Target) := [
     (.wire 3472 22, .wire 3473 10),
     (.wire 3472 23, .wire 3473 11),
     (.virt 11, .wire 3474 24),
@@ -18205,15 +18165,15 @@ noncomputable def privateBatchWrapper4.copies3031 : List (Target × Target) := [
     (.wire 3474 20, .wire 3475 8),
     (.wire 3474 21, .wire 3475 9),
     (.wire 3474 22, .wire 3475 10),
-    (.wire 3474 23, .wire 3475 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97024..97056`. -/
-noncomputable def privateBatchWrapper4.copies3032 : List (Target × Target) := [
+    (.wire 3474 23, .wire 3475 11),
     (.wire 3436 1, .wire 3476 24),
     (.wire 3475 12, .wire 3476 0),
     (.wire 3475 13, .wire 3476 1),
-    (.wire 3475 14, .wire 3476 2),
+    (.wire 3475 14, .wire 3476 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `96992..97024`. -/
+noncomputable def privateBatchWrapper4.copies3031 : List (Target × Target) := [
     (.wire 3475 15, .wire 3476 3),
     (.virt 11731, .wire 3476 4),
     (.virt 11732, .wire 3476 5),
@@ -18241,15 +18201,15 @@ noncomputable def privateBatchWrapper4.copies3032 : List (Target × Target) := [
     (.wire 3477 13, .wire 3478 1),
     (.wire 3477 14, .wire 3478 2),
     (.wire 3477 15, .wire 3478 3),
-    (.virt 11739, .wire 3478 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97056..97088`. -/
-noncomputable def privateBatchWrapper4.copies3033 : List (Target × Target) := [
+    (.virt 11739, .wire 3478 4),
     (.virt 11740, .wire 3478 5),
     (.virt 11741, .wire 3478 6),
     (.virt 11742, .wire 3478 7),
-    (.virt 11, .wire 3478 8),
+    (.virt 11, .wire 3478 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97024..97056`. -/
+noncomputable def privateBatchWrapper4.copies3032 : List (Target × Target) := [
     (.virt 11, .wire 3478 9),
     (.virt 11, .wire 3478 10),
     (.virt 11, .wire 3478 11),
@@ -18277,15 +18237,15 @@ noncomputable def privateBatchWrapper4.copies3033 : List (Target × Target) := [
     (.virt 11750, .wire 3480 7),
     (.virt 11, .wire 3480 8),
     (.virt 11, .wire 3480 9),
-    (.virt 11, .wire 3480 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97088..97120`. -/
-noncomputable def privateBatchWrapper4.copies3034 : List (Target × Target) := [
+    (.virt 11, .wire 3480 10),
     (.virt 11, .wire 3480 11),
     (.wire 3436 6, .wire 3481 24),
     (.wire 3480 12, .wire 3481 0),
-    (.wire 3480 13, .wire 3481 1),
+    (.wire 3480 13, .wire 3481 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97056..97088`. -/
+noncomputable def privateBatchWrapper4.copies3033 : List (Target × Target) := [
     (.wire 3480 14, .wire 3481 2),
     (.wire 3480 15, .wire 3481 3),
     (.virt 11751, .wire 3481 4),
@@ -18313,15 +18273,15 @@ noncomputable def privateBatchWrapper4.copies3034 : List (Target × Target) := [
     (.wire 3482 12, .wire 3483 0),
     (.wire 3482 13, .wire 3483 1),
     (.wire 3482 14, .wire 3483 2),
-    (.wire 3482 15, .wire 3483 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97120..97152`. -/
-noncomputable def privateBatchWrapper4.copies3035 : List (Target × Target) := [
+    (.wire 3482 15, .wire 3483 3),
     (.virt 11759, .wire 3483 4),
     (.virt 11760, .wire 3483 5),
     (.virt 11761, .wire 3483 6),
-    (.virt 11762, .wire 3483 7),
+    (.virt 11762, .wire 3483 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97088..97120`. -/
+noncomputable def privateBatchWrapper4.copies3034 : List (Target × Target) := [
     (.virt 11, .wire 3483 8),
     (.virt 11, .wire 3483 9),
     (.virt 11, .wire 3483 10),
@@ -18349,15 +18309,15 @@ noncomputable def privateBatchWrapper4.copies3035 : List (Target × Target) := [
     (.virt 11769, .wire 3485 6),
     (.virt 11770, .wire 3485 7),
     (.virt 11, .wire 3485 8),
-    (.virt 11, .wire 3485 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97152..97184`. -/
-noncomputable def privateBatchWrapper4.copies3036 : List (Target × Target) := [
+    (.virt 11, .wire 3485 9),
     (.virt 11, .wire 3485 10),
     (.virt 11, .wire 3485 11),
     (.wire 3436 11, .wire 3486 24),
-    (.wire 3485 12, .wire 3486 0),
+    (.wire 3485 12, .wire 3486 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97120..97152`. -/
+noncomputable def privateBatchWrapper4.copies3035 : List (Target × Target) := [
     (.wire 3485 13, .wire 3486 1),
     (.wire 3485 14, .wire 3486 2),
     (.wire 3485 15, .wire 3486 3),
@@ -18385,15 +18345,15 @@ noncomputable def privateBatchWrapper4.copies3036 : List (Target × Target) := [
     (.virt 9818, .wire 3458 33),
     (.virt 9822, .wire 3458 34),
     (.virt 9826, .wire 3458 35),
-    (.wire 3329 39, .wire 3458 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97184..97216`. -/
-noncomputable def privateBatchWrapper4.copies3037 : List (Target × Target) := [
+    (.wire 3329 39, .wire 3458 18),
     (.virt 18341, .wire 3458 19),
     (.virt 18341, .wire 3486 12),
     (.virt 9767, .wire 3458 38),
-    (.virt 9771, .wire 3458 39),
+    (.virt 9771, .wire 3458 39)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97152..97184`. -/
+noncomputable def privateBatchWrapper4.copies3036 : List (Target × Target) := [
     (.virt 9775, .wire 3458 40),
     (.virt 9779, .wire 3458 41),
     (.virt 9783, .wire 3458 42),
@@ -18421,15 +18381,15 @@ noncomputable def privateBatchWrapper4.copies3037 : List (Target × Target) := [
     (.virt 9796, .wire 3487 9),
     (.virt 9800, .wire 3487 10),
     (.virt 9804, .wire 3487 11),
-    (.virt 9808, .wire 3487 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97216..97248`. -/
-noncomputable def privateBatchWrapper4.copies3038 : List (Target × Target) := [
+    (.virt 9808, .wire 3487 12),
     (.virt 9812, .wire 3487 13),
     (.virt 9816, .wire 3487 14),
     (.virt 9820, .wire 3487 15),
-    (.virt 9824, .wire 3487 16),
+    (.virt 9824, .wire 3487 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97184..97216`. -/
+noncomputable def privateBatchWrapper4.copies3037 : List (Target × Target) := [
     (.virt 9828, .wire 3487 17),
     (.wire 3329 39, .wire 3487 0),
     (.virt 18343, .wire 3487 1),
@@ -18457,15 +18417,15 @@ noncomputable def privateBatchWrapper4.copies3038 : List (Target × Target) := [
     (.virt 11775, .wire 3488 0),
     (.virt 11776, .wire 3488 1),
     (.virt 11777, .wire 3488 2),
-    (.virt 11778, .wire 3488 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97248..97280`. -/
-noncomputable def privateBatchWrapper4.copies3039 : List (Target × Target) := [
+    (.virt 11778, .wire 3488 3),
     (.virt 11779, .wire 3488 4),
     (.virt 11780, .wire 3488 5),
     (.virt 11781, .wire 3488 6),
-    (.virt 11782, .wire 3488 7),
+    (.virt 11782, .wire 3488 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97216..97248`. -/
+noncomputable def privateBatchWrapper4.copies3038 : List (Target × Target) := [
     (.virt 9354, .wire 3488 8),
     (.virt 11, .wire 3488 9),
     (.virt 11, .wire 3488 10),
@@ -18493,15 +18453,15 @@ noncomputable def privateBatchWrapper4.copies3039 : List (Target × Target) := [
     (.virt 11797, .wire 3490 6),
     (.virt 11798, .wire 3490 7),
     (.wire 3489 20, .wire 3490 8),
-    (.wire 3489 21, .wire 3490 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97280..97312`. -/
-noncomputable def privateBatchWrapper4.copies3040 : List (Target × Target) := [
+    (.wire 3489 21, .wire 3490 9),
     (.wire 3489 22, .wire 3490 10),
     (.wire 3489 23, .wire 3490 11),
     (.wire 3436 1, .wire 3491 24),
-    (.wire 3490 12, .wire 3491 0),
+    (.wire 3490 12, .wire 3491 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97248..97280`. -/
+noncomputable def privateBatchWrapper4.copies3039 : List (Target × Target) := [
     (.wire 3490 13, .wire 3491 1),
     (.wire 3490 14, .wire 3491 2),
     (.wire 3490 15, .wire 3491 3),
@@ -18529,15 +18489,15 @@ noncomputable def privateBatchWrapper4.copies3040 : List (Target × Target) := [
     (.wire 3436 3, .wire 3493 24),
     (.wire 3492 12, .wire 3493 0),
     (.wire 3492 13, .wire 3493 1),
-    (.wire 3492 14, .wire 3493 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97312..97344`. -/
-noncomputable def privateBatchWrapper4.copies3041 : List (Target × Target) := [
+    (.wire 3492 14, .wire 3493 2),
     (.wire 3492 15, .wire 3493 3),
     (.virt 11807, .wire 3493 4),
     (.virt 11808, .wire 3493 5),
-    (.virt 11809, .wire 3493 6),
+    (.virt 11809, .wire 3493 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97280..97312`. -/
+noncomputable def privateBatchWrapper4.copies3040 : List (Target × Target) := [
     (.virt 11810, .wire 3493 7),
     (.virt 11, .wire 3493 8),
     (.virt 11, .wire 3493 9),
@@ -18565,15 +18525,15 @@ noncomputable def privateBatchWrapper4.copies3041 : List (Target × Target) := [
     (.virt 11816, .wire 3495 5),
     (.virt 11817, .wire 3495 6),
     (.virt 11818, .wire 3495 7),
-    (.virt 11, .wire 3495 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97344..97376`. -/
-noncomputable def privateBatchWrapper4.copies3042 : List (Target × Target) := [
+    (.virt 11, .wire 3495 8),
     (.virt 11, .wire 3495 9),
     (.virt 11, .wire 3495 10),
     (.virt 11, .wire 3495 11),
-    (.wire 3436 6, .wire 3496 24),
+    (.wire 3436 6, .wire 3496 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97312..97344`. -/
+noncomputable def privateBatchWrapper4.copies3041 : List (Target × Target) := [
     (.wire 3495 12, .wire 3496 0),
     (.wire 3495 13, .wire 3496 1),
     (.wire 3495 14, .wire 3496 2),
@@ -18601,15 +18561,15 @@ noncomputable def privateBatchWrapper4.copies3042 : List (Target × Target) := [
     (.virt 11, .wire 3497 11),
     (.wire 3436 8, .wire 3498 24),
     (.wire 3497 12, .wire 3498 0),
-    (.wire 3497 13, .wire 3498 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97376..97408`. -/
-noncomputable def privateBatchWrapper4.copies3043 : List (Target × Target) := [
+    (.wire 3497 13, .wire 3498 1),
     (.wire 3497 14, .wire 3498 2),
     (.wire 3497 15, .wire 3498 3),
     (.virt 11827, .wire 3498 4),
-    (.virt 11828, .wire 3498 5),
+    (.virt 11828, .wire 3498 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97344..97376`. -/
+noncomputable def privateBatchWrapper4.copies3042 : List (Target × Target) := [
     (.virt 11829, .wire 3498 6),
     (.virt 11830, .wire 3498 7),
     (.virt 11, .wire 3498 8),
@@ -18637,15 +18597,15 @@ noncomputable def privateBatchWrapper4.copies3043 : List (Target × Target) := [
     (.virt 11835, .wire 3500 4),
     (.virt 11836, .wire 3500 5),
     (.virt 11837, .wire 3500 6),
-    (.virt 11838, .wire 3500 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97408..97440`. -/
-noncomputable def privateBatchWrapper4.copies3044 : List (Target × Target) := [
+    (.virt 11838, .wire 3500 7),
     (.virt 11, .wire 3500 8),
     (.virt 11, .wire 3500 9),
     (.virt 11, .wire 3500 10),
-    (.virt 11, .wire 3500 11),
+    (.virt 11, .wire 3500 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97376..97408`. -/
+noncomputable def privateBatchWrapper4.copies3043 : List (Target × Target) := [
     (.wire 3436 11, .wire 3501 24),
     (.wire 3500 12, .wire 3501 0),
     (.wire 3500 13, .wire 3501 1),
@@ -18673,15 +18633,15 @@ noncomputable def privateBatchWrapper4.copies3044 : List (Target × Target) := [
     (.virt 9874, .wire 3487 49),
     (.virt 9878, .wire 3487 50),
     (.virt 9882, .wire 3487 51),
-    (.virt 9886, .wire 3487 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97440..97472`. -/
-noncomputable def privateBatchWrapper4.copies3045 : List (Target × Target) := [
+    (.virt 9886, .wire 3487 52),
     (.virt 9890, .wire 3487 53),
     (.wire 3329 39, .wire 3487 36),
     (.virt 18345, .wire 3487 37),
-    (.virt 18345, .wire 3501 12),
+    (.virt 18345, .wire 3501 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97408..97440`. -/
+noncomputable def privateBatchWrapper4.copies3044 : List (Target × Target) := [
     (.virt 9831, .wire 3502 2),
     (.virt 9835, .wire 3502 3),
     (.virt 9839, .wire 3502 4),
@@ -18709,15 +18669,15 @@ noncomputable def privateBatchWrapper4.copies3045 : List (Target × Target) := [
     (.virt 9852, .wire 3502 25),
     (.virt 9856, .wire 3502 26),
     (.virt 9860, .wire 3502 27),
-    (.virt 9864, .wire 3502 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97472..97504`. -/
-noncomputable def privateBatchWrapper4.copies3046 : List (Target × Target) := [
+    (.virt 9864, .wire 3502 28),
     (.virt 9868, .wire 3502 29),
     (.virt 9872, .wire 3502 30),
     (.virt 9876, .wire 3502 31),
-    (.virt 9880, .wire 3502 32),
+    (.virt 9880, .wire 3502 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97440..97472`. -/
+noncomputable def privateBatchWrapper4.copies3045 : List (Target × Target) := [
     (.virt 9884, .wire 3502 33),
     (.virt 9888, .wire 3502 34),
     (.virt 9892, .wire 3502 35),
@@ -18745,15 +18705,15 @@ noncomputable def privateBatchWrapper4.copies3046 : List (Target × Target) := [
     (.virt 18348, .wire 3501 15),
     (.virt 11, .wire 3503 24),
     (.virt 11843, .wire 3503 0),
-    (.virt 11844, .wire 3503 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97504..97536`. -/
-noncomputable def privateBatchWrapper4.copies3047 : List (Target × Target) := [
+    (.virt 11844, .wire 3503 1),
     (.virt 11845, .wire 3503 2),
     (.virt 11846, .wire 3503 3),
     (.virt 11847, .wire 3503 4),
-    (.virt 11848, .wire 3503 5),
+    (.virt 11848, .wire 3503 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97472..97504`. -/
+noncomputable def privateBatchWrapper4.copies3046 : List (Target × Target) := [
     (.virt 11849, .wire 3503 6),
     (.virt 11850, .wire 3503 7),
     (.virt 9354, .wire 3503 8),
@@ -18781,15 +18741,15 @@ noncomputable def privateBatchWrapper4.copies3047 : List (Target × Target) := [
     (.virt 11863, .wire 3505 4),
     (.virt 11864, .wire 3505 5),
     (.virt 11865, .wire 3505 6),
-    (.virt 11866, .wire 3505 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97536..97568`. -/
-noncomputable def privateBatchWrapper4.copies3048 : List (Target × Target) := [
+    (.virt 11866, .wire 3505 7),
     (.wire 3504 20, .wire 3505 8),
     (.wire 3504 21, .wire 3505 9),
     (.wire 3504 22, .wire 3505 10),
-    (.wire 3504 23, .wire 3505 11),
+    (.wire 3504 23, .wire 3505 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97504..97536`. -/
+noncomputable def privateBatchWrapper4.copies3047 : List (Target × Target) := [
     (.wire 3436 1, .wire 3506 24),
     (.wire 3505 12, .wire 3506 0),
     (.wire 3505 13, .wire 3506 1),
@@ -18817,15 +18777,15 @@ noncomputable def privateBatchWrapper4.copies3048 : List (Target × Target) := [
     (.virt 11, .wire 3507 10),
     (.virt 11, .wire 3507 11),
     (.wire 3436 3, .wire 3508 24),
-    (.wire 3507 12, .wire 3508 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97568..97600`. -/
-noncomputable def privateBatchWrapper4.copies3049 : List (Target × Target) := [
+    (.wire 3507 12, .wire 3508 0),
     (.wire 3507 13, .wire 3508 1),
     (.wire 3507 14, .wire 3508 2),
     (.wire 3507 15, .wire 3508 3),
-    (.virt 11875, .wire 3508 4),
+    (.virt 11875, .wire 3508 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97536..97568`. -/
+noncomputable def privateBatchWrapper4.copies3048 : List (Target × Target) := [
     (.virt 11876, .wire 3508 5),
     (.virt 11877, .wire 3508 6),
     (.virt 11878, .wire 3508 7),
@@ -18853,15 +18813,15 @@ noncomputable def privateBatchWrapper4.copies3049 : List (Target × Target) := [
     (.wire 3509 15, .wire 3510 3),
     (.virt 11883, .wire 3510 4),
     (.virt 11884, .wire 3510 5),
-    (.virt 11885, .wire 3510 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97600..97632`. -/
-noncomputable def privateBatchWrapper4.copies3050 : List (Target × Target) := [
+    (.virt 11885, .wire 3510 6),
     (.virt 11886, .wire 3510 7),
     (.virt 11, .wire 3510 8),
     (.virt 11, .wire 3510 9),
-    (.virt 11, .wire 3510 10),
+    (.virt 11, .wire 3510 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97568..97600`. -/
+noncomputable def privateBatchWrapper4.copies3049 : List (Target × Target) := [
     (.virt 11, .wire 3510 11),
     (.wire 3436 6, .wire 3511 24),
     (.wire 3510 12, .wire 3511 0),
@@ -18889,15 +18849,15 @@ noncomputable def privateBatchWrapper4.copies3050 : List (Target × Target) := [
     (.virt 11, .wire 3512 9),
     (.virt 11, .wire 3512 10),
     (.virt 11, .wire 3512 11),
-    (.wire 3436 8, .wire 3513 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97632..97664`. -/
-noncomputable def privateBatchWrapper4.copies3051 : List (Target × Target) := [
+    (.wire 3436 8, .wire 3513 24),
     (.wire 3512 12, .wire 3513 0),
     (.wire 3512 13, .wire 3513 1),
     (.wire 3512 14, .wire 3513 2),
-    (.wire 3512 15, .wire 3513 3),
+    (.wire 3512 15, .wire 3513 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97600..97632`. -/
+noncomputable def privateBatchWrapper4.copies3050 : List (Target × Target) := [
     (.virt 11895, .wire 3513 4),
     (.virt 11896, .wire 3513 5),
     (.virt 11897, .wire 3513 6),
@@ -18925,15 +18885,15 @@ noncomputable def privateBatchWrapper4.copies3051 : List (Target × Target) := [
     (.wire 3514 14, .wire 3515 2),
     (.wire 3514 15, .wire 3515 3),
     (.virt 11903, .wire 3515 4),
-    (.virt 11904, .wire 3515 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97664..97696`. -/
-noncomputable def privateBatchWrapper4.copies3052 : List (Target × Target) := [
+    (.virt 11904, .wire 3515 5),
     (.virt 11905, .wire 3515 6),
     (.virt 11906, .wire 3515 7),
     (.virt 11, .wire 3515 8),
-    (.virt 11, .wire 3515 9),
+    (.virt 11, .wire 3515 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97632..97664`. -/
+noncomputable def privateBatchWrapper4.copies3051 : List (Target × Target) := [
     (.virt 11, .wire 3515 10),
     (.virt 11, .wire 3515 11),
     (.wire 3436 11, .wire 3516 24),
@@ -18961,15 +18921,15 @@ noncomputable def privateBatchWrapper4.copies3052 : List (Target × Target) := [
     (.virt 9930, .wire 3517 11),
     (.virt 9934, .wire 3517 12),
     (.virt 9938, .wire 3517 13),
-    (.virt 9942, .wire 3517 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97696..97728`. -/
-noncomputable def privateBatchWrapper4.copies3053 : List (Target × Target) := [
+    (.virt 9942, .wire 3517 14),
     (.virt 9946, .wire 3517 15),
     (.virt 9950, .wire 3517 16),
     (.virt 9954, .wire 3517 17),
-    (.wire 3329 39, .wire 3517 0),
+    (.wire 3329 39, .wire 3517 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97664..97696`. -/
+noncomputable def privateBatchWrapper4.copies3052 : List (Target × Target) := [
     (.virt 18349, .wire 3517 1),
     (.virt 18349, .wire 3516 12),
     (.virt 9895, .wire 3517 20),
@@ -18997,15 +18957,15 @@ noncomputable def privateBatchWrapper4.copies3053 : List (Target × Target) := [
     (.virt 9908, .wire 3517 41),
     (.virt 9912, .wire 3517 42),
     (.virt 9916, .wire 3517 43),
-    (.virt 9920, .wire 3517 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97728..97760`. -/
-noncomputable def privateBatchWrapper4.copies3054 : List (Target × Target) := [
+    (.virt 9920, .wire 3517 44),
     (.virt 9924, .wire 3517 45),
     (.virt 9928, .wire 3517 46),
     (.virt 9932, .wire 3517 47),
-    (.virt 9936, .wire 3517 48),
+    (.virt 9936, .wire 3517 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97696..97728`. -/
+noncomputable def privateBatchWrapper4.copies3053 : List (Target × Target) := [
     (.virt 9940, .wire 3517 49),
     (.virt 9944, .wire 3517 50),
     (.virt 9948, .wire 3517 51),
@@ -19033,15 +18993,15 @@ noncomputable def privateBatchWrapper4.copies3054 : List (Target × Target) := [
     (.wire 3329 39, .wire 3518 0),
     (.virt 18352, .wire 3518 1),
     (.virt 18352, .wire 3516 15),
-    (.virt 13, .wire 2484 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97760..97792`. -/
-noncomputable def privateBatchWrapper4.copies3055 : List (Target × Target) := [
+    (.virt 13, .wire 2484 12),
     (.wire 3436 15, .wire 2484 13),
     (.virt 13, .wire 2484 14),
     (.wire 2484 15, .wire 2485 12),
-    (.wire 3436 14, .wire 2485 13),
+    (.wire 3436 14, .wire 2485 13)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97728..97760`. -/
+noncomputable def privateBatchWrapper4.copies3054 : List (Target × Target) := [
     (.wire 2484 15, .wire 2485 14),
     (.wire 2485 15, .wire 2486 12),
     (.wire 3436 13, .wire 2486 13),
@@ -19069,15 +19029,15 @@ noncomputable def privateBatchWrapper4.copies3055 : List (Target × Target) := [
     (.wire 2492 15, .wire 2493 14),
     (.wire 2493 15, .wire 2494 12),
     (.wire 3436 5, .wire 2494 13),
-    (.wire 2493 15, .wire 2494 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97792..97824`. -/
-noncomputable def privateBatchWrapper4.copies3056 : List (Target × Target) := [
+    (.wire 2493 15, .wire 2494 14),
     (.wire 2494 15, .wire 2495 12),
     (.wire 3436 4, .wire 2495 13),
     (.wire 2494 15, .wire 2495 14),
-    (.wire 2495 15, .wire 2496 12),
+    (.wire 2495 15, .wire 2496 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97760..97792`. -/
+noncomputable def privateBatchWrapper4.copies3055 : List (Target × Target) := [
     (.wire 3436 3, .wire 2496 13),
     (.wire 2495 15, .wire 2496 14),
     (.wire 2496 15, .wire 2497 12),
@@ -19105,15 +19065,15 @@ noncomputable def privateBatchWrapper4.copies3056 : List (Target × Target) := [
     (.virt 11, .wire 3519 15),
     (.virt 11, .wire 3519 16),
     (.virt 11, .wire 3519 17),
-    (.virt 11, .wire 3519 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97824..97856`. -/
-noncomputable def privateBatchWrapper4.copies3057 : List (Target × Target) := [
+    (.virt 11, .wire 3519 18),
     (.virt 11, .wire 3519 19),
     (.virt 11, .wire 3519 20),
     (.virt 11, .wire 3519 21),
-    (.virt 11, .wire 3519 22),
+    (.virt 11, .wire 3519 22)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97792..97824`. -/
+noncomputable def privateBatchWrapper4.copies3056 : List (Target × Target) := [
     (.virt 11, .wire 3519 23),
     (.virt 11, .wire 3519 24),
     (.virt 11, .wire 3519 25),
@@ -19141,15 +19101,15 @@ noncomputable def privateBatchWrapper4.copies3057 : List (Target × Target) := [
     (.virt 11, .wire 3519 47),
     (.virt 11, .wire 3519 48),
     (.virt 11, .wire 3519 49),
-    (.virt 11, .wire 3519 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97856..97888`. -/
-noncomputable def privateBatchWrapper4.copies3058 : List (Target × Target) := [
+    (.virt 11, .wire 3519 50),
     (.virt 11, .wire 3519 51),
     (.virt 11866, .wire 3519 52),
     (.virt 11, .wire 3519 53),
-    (.virt 11865, .wire 3519 54),
+    (.virt 11865, .wire 3519 54)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97824..97856`. -/
+noncomputable def privateBatchWrapper4.copies3057 : List (Target × Target) := [
     (.virt 11, .wire 3519 55),
     (.virt 11864, .wire 3519 56),
     (.virt 11, .wire 3519 57),
@@ -19177,15 +19137,15 @@ noncomputable def privateBatchWrapper4.copies3058 : List (Target × Target) := [
     (.virt 11, .wire 3520 21),
     (.virt 11854, .wire 3520 22),
     (.virt 11, .wire 3520 23),
-    (.virt 11853, .wire 3520 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97888..97920`. -/
-noncomputable def privateBatchWrapper4.copies3059 : List (Target × Target) := [
+    (.virt 11853, .wire 3520 24),
     (.virt 11, .wire 3520 25),
     (.virt 11852, .wire 3520 26),
     (.virt 11, .wire 3520 27),
-    (.virt 11851, .wire 3520 28),
+    (.virt 11851, .wire 3520 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97856..97888`. -/
+noncomputable def privateBatchWrapper4.copies3058 : List (Target × Target) := [
     (.virt 11, .wire 3520 29),
     (.virt 11850, .wire 3520 30),
     (.virt 11, .wire 3520 31),
@@ -19213,15 +19173,15 @@ noncomputable def privateBatchWrapper4.copies3059 : List (Target × Target) := [
     (.virt 11, .wire 3520 53),
     (.virt 11794, .wire 3520 54),
     (.virt 11, .wire 3520 55),
-    (.virt 11793, .wire 3520 56)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97920..97952`. -/
-noncomputable def privateBatchWrapper4.copies3060 : List (Target × Target) := [
+    (.virt 11793, .wire 3520 56),
     (.virt 11, .wire 3520 57),
     (.virt 11792, .wire 3520 58),
     (.virt 11, .wire 3520 59),
-    (.wire 2620 19, .wire 3521 2),
+    (.wire 2620 19, .wire 3521 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97888..97920`. -/
+noncomputable def privateBatchWrapper4.copies3059 : List (Target × Target) := [
     (.wire 2620 18, .wire 3521 3),
     (.wire 3520 0, .wire 3521 4),
     (.wire 3520 1, .wire 3521 5),
@@ -19249,15 +19209,15 @@ noncomputable def privateBatchWrapper4.copies3060 : List (Target × Target) := [
     (.virt 11, .wire 3521 27),
     (.virt 11780, .wire 3521 28),
     (.virt 11, .wire 3521 29),
-    (.virt 11779, .wire 3521 30)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97952..97984`. -/
-noncomputable def privateBatchWrapper4.copies3061 : List (Target × Target) := [
+    (.virt 11779, .wire 3521 30),
     (.virt 11, .wire 3521 31),
     (.virt 11778, .wire 3521 32),
     (.virt 11, .wire 3521 33),
-    (.virt 11777, .wire 3521 34),
+    (.virt 11777, .wire 3521 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97920..97952`. -/
+noncomputable def privateBatchWrapper4.copies3060 : List (Target × Target) := [
     (.virt 11, .wire 3521 35),
     (.virt 11776, .wire 3521 36),
     (.virt 11, .wire 3521 37),
@@ -19285,15 +19245,15 @@ noncomputable def privateBatchWrapper4.copies3061 : List (Target × Target) := [
     (.virt 11, .wire 3521 59),
     (.wire 2620 19, .wire 3522 2),
     (.wire 2620 18, .wire 3522 3),
-    (.wire 3521 0, .wire 3522 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `97984..98016`. -/
-noncomputable def privateBatchWrapper4.copies3062 : List (Target × Target) := [
+    (.wire 3521 0, .wire 3522 4),
     (.wire 3521 1, .wire 3522 5),
     (.virt 11720, .wire 3522 6),
     (.virt 11, .wire 3522 7),
-    (.virt 11719, .wire 3522 8),
+    (.virt 11719, .wire 3522 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97952..97984`. -/
+noncomputable def privateBatchWrapper4.copies3061 : List (Target × Target) := [
     (.virt 11, .wire 3522 9),
     (.virt 11718, .wire 3522 10),
     (.virt 11, .wire 3522 11),
@@ -19321,15 +19281,15 @@ noncomputable def privateBatchWrapper4.copies3062 : List (Target × Target) := [
     (.virt 11, .wire 3522 33),
     (.virt 11706, .wire 3522 34),
     (.virt 11, .wire 3522 35),
-    (.virt 11705, .wire 3522 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98016..98048`. -/
-noncomputable def privateBatchWrapper4.copies3063 : List (Target × Target) := [
+    (.virt 11705, .wire 3522 36),
     (.virt 11, .wire 3522 37),
     (.virt 11704, .wire 3522 38),
     (.virt 11, .wire 3522 39),
-    (.virt 11703, .wire 3522 40),
+    (.virt 11703, .wire 3522 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `97984..98016`. -/
+noncomputable def privateBatchWrapper4.copies3062 : List (Target × Target) := [
     (.virt 11, .wire 3522 41),
     (.virt 11702, .wire 3522 42),
     (.virt 11, .wire 3522 43),
@@ -19357,15 +19317,15 @@ noncomputable def privateBatchWrapper4.copies3063 : List (Target × Target) := [
     (.virt 11, .wire 3523 7),
     (.virt 11692, .wire 3523 8),
     (.virt 11, .wire 3523 9),
-    (.virt 11691, .wire 3523 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98048..98080`. -/
-noncomputable def privateBatchWrapper4.copies3064 : List (Target × Target) := [
+    (.virt 11691, .wire 3523 10),
     (.virt 11, .wire 3523 11),
     (.virt 11690, .wire 3523 12),
     (.virt 11, .wire 3523 13),
-    (.virt 11689, .wire 3523 14),
+    (.virt 11689, .wire 3523 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98016..98048`. -/
+noncomputable def privateBatchWrapper4.copies3063 : List (Target × Target) := [
     (.virt 11, .wire 3523 15),
     (.virt 11688, .wire 3523 16),
     (.virt 11, .wire 3523 17),
@@ -19393,15 +19353,15 @@ noncomputable def privateBatchWrapper4.copies3064 : List (Target × Target) := [
     (.virt 11, .wire 3523 39),
     (.virt 11676, .wire 3523 40),
     (.virt 11, .wire 3523 41),
-    (.virt 11675, .wire 3523 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98080..98112`. -/
-noncomputable def privateBatchWrapper4.copies3065 : List (Target × Target) := [
+    (.virt 11675, .wire 3523 42),
     (.virt 11, .wire 3523 43),
     (.virt 11674, .wire 3523 44),
     (.virt 11, .wire 3523 45),
-    (.virt 11673, .wire 3523 46),
+    (.virt 11673, .wire 3523 46)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98048..98080`. -/
+noncomputable def privateBatchWrapper4.copies3064 : List (Target × Target) := [
     (.virt 11, .wire 3523 47),
     (.virt 11672, .wire 3523 48),
     (.virt 11, .wire 3523 49),
@@ -19429,15 +19389,15 @@ noncomputable def privateBatchWrapper4.copies3065 : List (Target × Target) := [
     (.virt 11, .wire 3524 13),
     (.virt 11662, .wire 3524 14),
     (.virt 11, .wire 3524 15),
-    (.virt 11661, .wire 3524 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98112..98144`. -/
-noncomputable def privateBatchWrapper4.copies3066 : List (Target × Target) := [
+    (.virt 11661, .wire 3524 16),
     (.virt 11, .wire 3524 17),
     (.virt 11660, .wire 3524 18),
     (.virt 11, .wire 3524 19),
-    (.virt 11659, .wire 3524 20),
+    (.virt 11659, .wire 3524 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98080..98112`. -/
+noncomputable def privateBatchWrapper4.copies3065 : List (Target × Target) := [
     (.virt 11, .wire 3524 21),
     (.virt 11658, .wire 3524 22),
     (.virt 11, .wire 3524 23),
@@ -19465,15 +19425,15 @@ noncomputable def privateBatchWrapper4.copies3066 : List (Target × Target) := [
     (.virt 11, .wire 3524 45),
     (.virt 11646, .wire 3524 46),
     (.virt 11, .wire 3524 47),
-    (.virt 11645, .wire 3524 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98144..98176`. -/
-noncomputable def privateBatchWrapper4.copies3067 : List (Target × Target) := [
+    (.virt 11645, .wire 3524 48),
     (.virt 11, .wire 3524 49),
     (.virt 11644, .wire 3524 50),
     (.virt 11, .wire 3524 51),
-    (.virt 11643, .wire 3524 52),
+    (.virt 11643, .wire 3524 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98112..98144`. -/
+noncomputable def privateBatchWrapper4.copies3066 : List (Target × Target) := [
     (.virt 11, .wire 3524 53),
     (.virt 11642, .wire 3524 54),
     (.virt 11, .wire 3524 55),
@@ -19501,15 +19461,15 @@ noncomputable def privateBatchWrapper4.copies3067 : List (Target × Target) := [
     (.virt 11, .wire 3525 19),
     (.virt 11632, .wire 3525 20),
     (.virt 11, .wire 3525 21),
-    (.virt 11631, .wire 3525 22)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98176..98208`. -/
-noncomputable def privateBatchWrapper4.copies3068 : List (Target × Target) := [
+    (.virt 11631, .wire 3525 22),
     (.virt 11, .wire 3525 23),
     (.virt 11630, .wire 3525 24),
     (.virt 11, .wire 3525 25),
-    (.virt 11629, .wire 3525 26),
+    (.virt 11629, .wire 3525 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98144..98176`. -/
+noncomputable def privateBatchWrapper4.copies3067 : List (Target × Target) := [
     (.virt 11, .wire 3525 27),
     (.virt 11628, .wire 3525 28),
     (.virt 11, .wire 3525 29),
@@ -19537,15 +19497,15 @@ noncomputable def privateBatchWrapper4.copies3068 : List (Target × Target) := [
     (.virt 11, .wire 3525 51),
     (.virt 11616, .wire 3525 52),
     (.virt 11, .wire 3525 53),
-    (.virt 11615, .wire 3525 54)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98208..98240`. -/
-noncomputable def privateBatchWrapper4.copies3069 : List (Target × Target) := [
+    (.virt 11615, .wire 3525 54),
     (.virt 11, .wire 3525 55),
     (.virt 11614, .wire 3525 56),
     (.virt 11, .wire 3525 57),
-    (.virt 11613, .wire 3525 58),
+    (.virt 11613, .wire 3525 58)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98176..98208`. -/
+noncomputable def privateBatchWrapper4.copies3068 : List (Target × Target) := [
     (.virt 11, .wire 3525 59),
     (.wire 2620 19, .wire 3526 2),
     (.wire 2620 18, .wire 3526 3),
@@ -19573,15 +19533,15 @@ noncomputable def privateBatchWrapper4.copies3069 : List (Target × Target) := [
     (.virt 11, .wire 3526 25),
     (.virt 11602, .wire 3526 26),
     (.virt 11, .wire 3526 27),
-    (.virt 11601, .wire 3526 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98240..98272`. -/
-noncomputable def privateBatchWrapper4.copies3070 : List (Target × Target) := [
+    (.virt 11601, .wire 3526 28),
     (.virt 11, .wire 3526 29),
     (.virt 11600, .wire 3526 30),
     (.virt 11, .wire 3526 31),
-    (.virt 11599, .wire 3526 32),
+    (.virt 11599, .wire 3526 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98208..98240`. -/
+noncomputable def privateBatchWrapper4.copies3069 : List (Target × Target) := [
     (.virt 11, .wire 3526 33),
     (.virt 11598, .wire 3526 34),
     (.virt 11, .wire 3526 35),
@@ -19609,15 +19569,15 @@ noncomputable def privateBatchWrapper4.copies3070 : List (Target × Target) := [
     (.virt 11, .wire 3526 57),
     (.virt 11542, .wire 3526 58),
     (.virt 11, .wire 3526 59),
-    (.wire 2620 19, .wire 3527 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98272..98304`. -/
-noncomputable def privateBatchWrapper4.copies3071 : List (Target × Target) := [
+    (.wire 2620 19, .wire 3527 2),
     (.wire 2620 18, .wire 3527 3),
     (.wire 3526 0, .wire 3527 4),
     (.wire 3526 1, .wire 3527 5),
-    (.virt 11541, .wire 3527 6),
+    (.virt 11541, .wire 3527 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98240..98272`. -/
+noncomputable def privateBatchWrapper4.copies3070 : List (Target × Target) := [
     (.virt 11, .wire 3527 7),
     (.virt 11540, .wire 3527 8),
     (.virt 11, .wire 3527 9),
@@ -19645,15 +19605,15 @@ noncomputable def privateBatchWrapper4.copies3071 : List (Target × Target) := [
     (.virt 11, .wire 3527 31),
     (.virt 11528, .wire 3527 32),
     (.virt 11, .wire 3527 33),
-    (.virt 11527, .wire 3527 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98304..98336`. -/
-noncomputable def privateBatchWrapper4.copies3072 : List (Target × Target) := [
+    (.virt 11527, .wire 3527 34),
     (.virt 11, .wire 3527 35),
     (.virt 11526, .wire 3527 36),
     (.virt 11, .wire 3527 37),
-    (.virt 11525, .wire 3527 38),
+    (.virt 11525, .wire 3527 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98272..98304`. -/
+noncomputable def privateBatchWrapper4.copies3071 : List (Target × Target) := [
     (.virt 11, .wire 3527 39),
     (.virt 11524, .wire 3527 40),
     (.virt 11, .wire 3527 41),
@@ -19681,15 +19641,15 @@ noncomputable def privateBatchWrapper4.copies3072 : List (Target × Target) := [
     (.wire 3527 1, .wire 3528 5),
     (.virt 11514, .wire 3528 6),
     (.virt 11, .wire 3528 7),
-    (.virt 11513, .wire 3528 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98336..98368`. -/
-noncomputable def privateBatchWrapper4.copies3073 : List (Target × Target) := [
+    (.virt 11513, .wire 3528 8),
     (.virt 11, .wire 3528 9),
     (.virt 11512, .wire 3528 10),
     (.virt 11, .wire 3528 11),
-    (.virt 11511, .wire 3528 12),
+    (.virt 11511, .wire 3528 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98304..98336`. -/
+noncomputable def privateBatchWrapper4.copies3072 : List (Target × Target) := [
     (.virt 11, .wire 3528 13),
     (.virt 11510, .wire 3528 14),
     (.virt 11, .wire 3528 15),
@@ -19717,15 +19677,15 @@ noncomputable def privateBatchWrapper4.copies3073 : List (Target × Target) := [
     (.virt 11, .wire 3528 37),
     (.virt 11498, .wire 3528 38),
     (.virt 11, .wire 3528 39),
-    (.virt 11497, .wire 3528 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98368..98400`. -/
-noncomputable def privateBatchWrapper4.copies3074 : List (Target × Target) := [
+    (.virt 11497, .wire 3528 40),
     (.virt 11, .wire 3528 41),
     (.virt 11496, .wire 3528 42),
     (.virt 11, .wire 3528 43),
-    (.virt 11495, .wire 3528 44),
+    (.virt 11495, .wire 3528 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98336..98368`. -/
+noncomputable def privateBatchWrapper4.copies3073 : List (Target × Target) := [
     (.virt 11, .wire 3528 45),
     (.virt 11494, .wire 3528 46),
     (.virt 11, .wire 3528 47),
@@ -19753,15 +19713,15 @@ noncomputable def privateBatchWrapper4.copies3074 : List (Target × Target) := [
     (.virt 11, .wire 3529 3),
     (.wire 2557 19, .wire 3529 4),
     (.wire 2557 18, .wire 3529 5),
-    (.wire 3529 6, .wire 3311 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98400..98432`. -/
-noncomputable def privateBatchWrapper4.copies3075 : List (Target × Target) := [
+    (.wire 3529 6, .wire 3311 48),
     (.wire 3529 7, .wire 3311 49),
     (.virt 18353, .wire 3311 50),
     (.virt 18354, .wire 3311 51),
-    (.wire 3311 52, .virt 13),
+    (.wire 3311 52, .virt 13)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98368..98400`. -/
+noncomputable def privateBatchWrapper4.copies3074 : List (Target × Target) := [
     (.wire 3311 53, .virt 11),
     (.wire 3310 54, .wire 3311 54),
     (.wire 3310 55, .wire 3311 55),
@@ -19789,15 +19749,15 @@ noncomputable def privateBatchWrapper4.copies3075 : List (Target × Target) := [
     (.virt 11, .wire 3529 17),
     (.wire 3434 15, .wire 3529 18),
     (.virt 11, .wire 3529 19),
-    (.wire 3184 46, .wire 3529 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98432..98464`. -/
-noncomputable def privateBatchWrapper4.copies3076 : List (Target × Target) := [
+    (.wire 3184 46, .wire 3529 20),
     (.wire 3184 47, .wire 3529 21),
     (.wire 3311 10, .wire 3530 0),
     (.wire 3311 11, .wire 3530 1),
-    (.wire 3311 58, .wire 3530 2),
+    (.wire 3311 58, .wire 3530 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98400..98432`. -/
+noncomputable def privateBatchWrapper4.copies3075 : List (Target × Target) := [
     (.wire 3311 59, .wire 3530 3),
     (.wire 3529 22, .wire 3530 6),
     (.wire 3529 23, .wire 3530 7),
@@ -19825,15 +19785,15 @@ noncomputable def privateBatchWrapper4.copies3076 : List (Target × Target) := [
     (.virt 11915, .wire 3518 22),
     (.virt 11917, .wire 3518 23),
     (.virt 11919, .wire 3518 24),
-    (.virt 11921, .wire 3518 25)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98464..98496`. -/
-noncomputable def privateBatchWrapper4.copies3077 : List (Target × Target) := [
+    (.virt 11921, .wire 3518 25),
     (.virt 11923, .wire 3518 26),
     (.virt 11925, .wire 3518 27),
     (.virt 11927, .wire 3518 28),
-    (.virt 11929, .wire 3518 29),
+    (.virt 11929, .wire 3518 29)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98432..98464`. -/
+noncomputable def privateBatchWrapper4.copies3076 : List (Target × Target) := [
     (.virt 11931, .wire 3518 30),
     (.virt 11933, .wire 3518 31),
     (.virt 11935, .wire 3518 32),
@@ -19861,15 +19821,15 @@ noncomputable def privateBatchWrapper4.copies3077 : List (Target × Target) := [
     (.wire 3329 51, .wire 3518 36),
     (.virt 18358, .wire 3518 37),
     (.virt 18357, .wire 3531 6),
-    (.virt 18358, .wire 3531 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98496..98528`. -/
-noncomputable def privateBatchWrapper4.copies3078 : List (Target × Target) := [
+    (.virt 18358, .wire 3531 7),
     (.virt 13, .wire 2511 12),
     (.wire 3436 4, .wire 2511 13),
     (.virt 13, .wire 2511 14),
-    (.wire 2511 15, .wire 2512 12),
+    (.wire 2511 15, .wire 2512 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98464..98496`. -/
+noncomputable def privateBatchWrapper4.copies3077 : List (Target × Target) := [
     (.wire 3436 3, .wire 2512 13),
     (.wire 2511 15, .wire 2512 14),
     (.wire 2512 15, .wire 2513 12),
@@ -19897,15 +19857,15 @@ noncomputable def privateBatchWrapper4.copies3078 : List (Target × Target) := [
     (.virt 11923, .wire 3532 13),
     (.virt 11924, .wire 3532 14),
     (.virt 11939, .wire 3532 15),
-    (.virt 11940, .wire 3532 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98528..98560`. -/
-noncomputable def privateBatchWrapper4.copies3079 : List (Target × Target) := [
+    (.virt 11940, .wire 3532 16),
     (.virt 11913, .wire 3532 17),
     (.virt 11914, .wire 3532 18),
     (.virt 11929, .wire 3532 19),
-    (.virt 11930, .wire 3532 20),
+    (.virt 11930, .wire 3532 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98496..98528`. -/
+noncomputable def privateBatchWrapper4.copies3078 : List (Target × Target) := [
     (.virt 11921, .wire 3532 21),
     (.virt 11922, .wire 3532 22),
     (.virt 11937, .wire 3532 23),
@@ -19933,15 +19893,15 @@ noncomputable def privateBatchWrapper4.copies3079 : List (Target × Target) := [
     (.virt 11, .wire 3533 9),
     (.virt 11, .wire 3533 10),
     (.virt 11, .wire 3533 11),
-    (.virt 11, .wire 3534 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98560..98592`. -/
-noncomputable def privateBatchWrapper4.copies3080 : List (Target × Target) := [
+    (.virt 11, .wire 3534 24),
     (.virt 11919, .wire 3534 0),
     (.virt 11920, .wire 3534 1),
     (.virt 11921, .wire 3534 2),
-    (.virt 11922, .wire 3534 3),
+    (.virt 11922, .wire 3534 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98528..98560`. -/
+noncomputable def privateBatchWrapper4.copies3079 : List (Target × Target) := [
     (.virt 11923, .wire 3534 4),
     (.virt 11924, .wire 3534 5),
     (.virt 11925, .wire 3534 6),
@@ -19969,15 +19929,15 @@ noncomputable def privateBatchWrapper4.copies3080 : List (Target × Target) := [
     (.virt 11937, .wire 3536 2),
     (.virt 11938, .wire 3536 3),
     (.virt 11939, .wire 3536 4),
-    (.virt 11940, .wire 3536 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98592..98624`. -/
-noncomputable def privateBatchWrapper4.copies3081 : List (Target × Target) := [
+    (.virt 11940, .wire 3536 5),
     (.virt 11941, .wire 3536 6),
     (.virt 11942, .wire 3536 7),
     (.wire 3535 20, .wire 3536 8),
-    (.wire 3535 21, .wire 3536 9),
+    (.wire 3535 21, .wire 3536 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98560..98592`. -/
+noncomputable def privateBatchWrapper4.copies3080 : List (Target × Target) := [
     (.wire 3535 22, .wire 3536 10),
     (.wire 3535 23, .wire 3536 11),
     (.wire 3436 5, .wire 3537 24),
@@ -20005,15 +19965,15 @@ noncomputable def privateBatchWrapper4.copies3081 : List (Target × Target) := [
     (.virt 11, .wire 3538 8),
     (.virt 11, .wire 3538 9),
     (.virt 11, .wire 3538 10),
-    (.virt 11, .wire 3538 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98624..98656`. -/
-noncomputable def privateBatchWrapper4.copies3082 : List (Target × Target) := [
+    (.virt 11, .wire 3538 11),
     (.wire 3436 7, .wire 3539 24),
     (.wire 3538 12, .wire 3539 0),
     (.wire 3538 13, .wire 3539 1),
-    (.wire 3538 14, .wire 3539 2),
+    (.wire 3538 14, .wire 3539 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98592..98624`. -/
+noncomputable def privateBatchWrapper4.copies3081 : List (Target × Target) := [
     (.wire 3538 15, .wire 3539 3),
     (.virt 11951, .wire 3539 4),
     (.virt 11952, .wire 3539 5),
@@ -20041,15 +20001,15 @@ noncomputable def privateBatchWrapper4.copies3082 : List (Target × Target) := [
     (.wire 3540 13, .wire 3541 1),
     (.wire 3540 14, .wire 3541 2),
     (.wire 3540 15, .wire 3541 3),
-    (.virt 11959, .wire 3541 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98656..98688`. -/
-noncomputable def privateBatchWrapper4.copies3083 : List (Target × Target) := [
+    (.virt 11959, .wire 3541 4),
     (.virt 11960, .wire 3541 5),
     (.virt 11961, .wire 3541 6),
     (.virt 11962, .wire 3541 7),
-    (.virt 11, .wire 3541 8),
+    (.virt 11, .wire 3541 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98624..98656`. -/
+noncomputable def privateBatchWrapper4.copies3082 : List (Target × Target) := [
     (.virt 11, .wire 3541 9),
     (.virt 11, .wire 3541 10),
     (.virt 11, .wire 3541 11),
@@ -20077,15 +20037,15 @@ noncomputable def privateBatchWrapper4.copies3083 : List (Target × Target) := [
     (.virt 11970, .wire 3543 7),
     (.virt 11, .wire 3543 8),
     (.virt 11, .wire 3543 9),
-    (.virt 11, .wire 3543 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98688..98720`. -/
-noncomputable def privateBatchWrapper4.copies3084 : List (Target × Target) := [
+    (.virt 11, .wire 3543 10),
     (.virt 11, .wire 3543 11),
     (.virt 10458, .wire 3544 2),
     (.virt 10462, .wire 3544 3),
-    (.virt 10466, .wire 3544 4),
+    (.virt 10466, .wire 3544 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98656..98688`. -/
+noncomputable def privateBatchWrapper4.copies3083 : List (Target × Target) := [
     (.virt 10470, .wire 3544 5),
     (.virt 10474, .wire 3544 6),
     (.virt 10478, .wire 3544 7),
@@ -20113,15 +20073,15 @@ noncomputable def privateBatchWrapper4.copies3084 : List (Target × Target) := [
     (.virt 10491, .wire 3544 28),
     (.virt 10495, .wire 3544 29),
     (.virt 10499, .wire 3544 30),
-    (.virt 10503, .wire 3544 31)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98720..98752`. -/
-noncomputable def privateBatchWrapper4.copies3085 : List (Target × Target) := [
+    (.virt 10503, .wire 3544 31),
     (.virt 10507, .wire 3544 32),
     (.virt 10511, .wire 3544 33),
     (.virt 10515, .wire 3544 34),
-    (.virt 10519, .wire 3544 35),
+    (.virt 10519, .wire 3544 35)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98688..98720`. -/
+noncomputable def privateBatchWrapper4.copies3084 : List (Target × Target) := [
     (.wire 3329 39, .wire 3544 18),
     (.virt 18360, .wire 3544 19),
     (.virt 18360, .wire 3543 13),
@@ -20149,15 +20109,15 @@ noncomputable def privateBatchWrapper4.copies3085 : List (Target × Target) := [
     (.virt 10469, .wire 3545 4),
     (.virt 10473, .wire 3545 5),
     (.virt 10477, .wire 3545 6),
-    (.virt 10481, .wire 3545 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98752..98784`. -/
-noncomputable def privateBatchWrapper4.copies3086 : List (Target × Target) := [
+    (.virt 10481, .wire 3545 7),
     (.virt 10485, .wire 3545 8),
     (.virt 10489, .wire 3545 9),
     (.virt 10493, .wire 3545 10),
-    (.virt 10497, .wire 3545 11),
+    (.virt 10497, .wire 3545 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98720..98752`. -/
+noncomputable def privateBatchWrapper4.copies3085 : List (Target × Target) := [
     (.virt 10501, .wire 3545 12),
     (.virt 10505, .wire 3545 13),
     (.virt 10509, .wire 3545 14),
@@ -20185,15 +20145,15 @@ noncomputable def privateBatchWrapper4.copies3086 : List (Target × Target) := [
     (.virt 11, .wire 3546 5),
     (.virt 11, .wire 3546 6),
     (.virt 11, .wire 3546 7),
-    (.virt 11, .wire 3546 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98784..98816`. -/
-noncomputable def privateBatchWrapper4.copies3087 : List (Target × Target) := [
+    (.virt 11, .wire 3546 8),
     (.virt 11, .wire 3546 9),
     (.virt 11, .wire 3546 10),
     (.virt 11, .wire 3546 11),
-    (.virt 11, .wire 3546 12),
+    (.virt 11, .wire 3546 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98752..98784`. -/
+noncomputable def privateBatchWrapper4.copies3086 : List (Target × Target) := [
     (.virt 11, .wire 3546 13),
     (.virt 11, .wire 3546 14),
     (.virt 11, .wire 3546 15),
@@ -20221,15 +20181,15 @@ noncomputable def privateBatchWrapper4.copies3087 : List (Target × Target) := [
     (.virt 18273, .wire 3546 37),
     (.virt 18270, .wire 3546 38),
     (.virt 18271, .wire 3546 39),
-    (.virt 18268, .wire 3546 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98816..98848`. -/
-noncomputable def privateBatchWrapper4.copies3088 : List (Target × Target) := [
+    (.virt 18268, .wire 3546 40),
     (.virt 18269, .wire 3546 41),
     (.virt 18266, .wire 3546 42),
     (.virt 18267, .wire 3546 43),
-    (.virt 18264, .wire 3546 44),
+    (.virt 18264, .wire 3546 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98784..98816`. -/
+noncomputable def privateBatchWrapper4.copies3087 : List (Target × Target) := [
     (.virt 18265, .wire 3546 45),
     (.virt 18262, .wire 3546 46),
     (.virt 18263, .wire 3546 47),
@@ -20257,15 +20217,15 @@ noncomputable def privateBatchWrapper4.copies3088 : List (Target × Target) := [
     (.wire 3548 13, .virt 11),
     (.wire 3548 14, .virt 11),
     (.wire 3548 15, .virt 11),
-    (.wire 3548 16, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98848..98880`. -/
-noncomputable def privateBatchWrapper4.copies3089 : List (Target × Target) := [
+    (.wire 3548 16, .virt 11),
     (.wire 3548 17, .virt 11),
     (.wire 3548 18, .virt 11),
     (.wire 3548 19, .virt 11),
-    (.wire 3548 20, .virt 11),
+    (.wire 3548 20, .virt 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98816..98848`. -/
+noncomputable def privateBatchWrapper4.copies3088 : List (Target × Target) := [
     (.wire 3548 21, .virt 11),
     (.wire 3548 22, .virt 11),
     (.wire 3548 23, .virt 11),
@@ -20293,15 +20253,15 @@ noncomputable def privateBatchWrapper4.copies3089 : List (Target × Target) := [
     (.wire 3548 45, .virt 11),
     (.wire 3548 46, .virt 11),
     (.wire 3548 47, .virt 11),
-    (.wire 3548 48, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98880..98912`. -/
-noncomputable def privateBatchWrapper4.copies3090 : List (Target × Target) := [
+    (.wire 3548 48, .virt 11),
     (.wire 3548 49, .virt 11),
     (.wire 3548 50, .virt 11),
     (.wire 3548 51, .virt 11),
-    (.wire 3548 52, .virt 11),
+    (.wire 3548 52, .virt 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98848..98880`. -/
+noncomputable def privateBatchWrapper4.copies3089 : List (Target × Target) := [
     (.wire 3548 53, .virt 11),
     (.wire 3548 54, .virt 11),
     (.wire 3548 55, .virt 11),
@@ -20329,15 +20289,15 @@ noncomputable def privateBatchWrapper4.copies3090 : List (Target × Target) := [
     (.virt 11974, .wire 3550 3),
     (.virt 11975, .wire 3550 4),
     (.virt 11976, .wire 3550 5),
-    (.virt 11977, .wire 3550 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98912..98944`. -/
-noncomputable def privateBatchWrapper4.copies3091 : List (Target × Target) := [
+    (.virt 11977, .wire 3550 6),
     (.virt 11978, .wire 3550 7),
     (.virt 9344, .wire 3550 8),
     (.virt 11, .wire 3550 9),
-    (.virt 11, .wire 3550 10),
+    (.virt 11, .wire 3550 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98880..98912`. -/
+noncomputable def privateBatchWrapper4.copies3090 : List (Target × Target) := [
     (.virt 11, .wire 3550 11),
     (.virt 11, .wire 3551 24),
     (.virt 11979, .wire 3551 0),
@@ -20365,15 +20325,15 @@ noncomputable def privateBatchWrapper4.copies3091 : List (Target × Target) := [
     (.wire 3551 21, .wire 3552 9),
     (.wire 3551 22, .wire 3552 10),
     (.wire 3551 23, .wire 3552 11),
-    (.virt 11, .wire 3553 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98944..98976`. -/
-noncomputable def privateBatchWrapper4.copies3092 : List (Target × Target) := [
+    (.virt 11, .wire 3553 24),
     (.virt 11995, .wire 3553 0),
     (.virt 11996, .wire 3553 1),
     (.virt 11997, .wire 3553 2),
-    (.virt 11998, .wire 3553 3),
+    (.virt 11998, .wire 3553 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98912..98944`. -/
+noncomputable def privateBatchWrapper4.copies3091 : List (Target × Target) := [
     (.virt 11999, .wire 3553 4),
     (.virt 12000, .wire 3553 5),
     (.virt 12001, .wire 3553 6),
@@ -20401,15 +20361,15 @@ noncomputable def privateBatchWrapper4.copies3092 : List (Target × Target) := [
     (.virt 12013, .wire 3555 2),
     (.virt 12014, .wire 3555 3),
     (.virt 12015, .wire 3555 4),
-    (.virt 12016, .wire 3555 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `98976..99008`. -/
-noncomputable def privateBatchWrapper4.copies3093 : List (Target × Target) := [
+    (.virt 12016, .wire 3555 5),
     (.virt 12017, .wire 3555 6),
     (.virt 12018, .wire 3555 7),
     (.wire 3554 20, .wire 3555 8),
-    (.wire 3554 21, .wire 3555 9),
+    (.wire 3554 21, .wire 3555 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98944..98976`. -/
+noncomputable def privateBatchWrapper4.copies3092 : List (Target × Target) := [
     (.wire 3554 22, .wire 3555 10),
     (.wire 3554 23, .wire 3555 11),
     (.virt 11, .wire 3556 24),
@@ -20437,15 +20397,15 @@ noncomputable def privateBatchWrapper4.copies3093 : List (Target × Target) := [
     (.wire 3556 20, .wire 3557 8),
     (.wire 3556 21, .wire 3557 9),
     (.wire 3556 22, .wire 3557 10),
-    (.wire 3556 23, .wire 3557 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99008..99040`. -/
-noncomputable def privateBatchWrapper4.copies3094 : List (Target × Target) := [
+    (.wire 3556 23, .wire 3557 11),
     (.wire 3547 1, .wire 3558 24),
     (.wire 3557 12, .wire 3558 0),
     (.wire 3557 13, .wire 3558 1),
-    (.wire 3557 14, .wire 3558 2),
+    (.wire 3557 14, .wire 3558 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `98976..99008`. -/
+noncomputable def privateBatchWrapper4.copies3093 : List (Target × Target) := [
     (.wire 3557 15, .wire 3558 3),
     (.virt 12035, .wire 3558 4),
     (.virt 12036, .wire 3558 5),
@@ -20473,15 +20433,15 @@ noncomputable def privateBatchWrapper4.copies3094 : List (Target × Target) := [
     (.wire 3559 13, .wire 3560 1),
     (.wire 3559 14, .wire 3560 2),
     (.wire 3559 15, .wire 3560 3),
-    (.virt 12043, .wire 3560 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99040..99072`. -/
-noncomputable def privateBatchWrapper4.copies3095 : List (Target × Target) := [
+    (.virt 12043, .wire 3560 4),
     (.virt 12044, .wire 3560 5),
     (.virt 12045, .wire 3560 6),
     (.virt 12046, .wire 3560 7),
-    (.virt 11, .wire 3560 8),
+    (.virt 11, .wire 3560 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99008..99040`. -/
+noncomputable def privateBatchWrapper4.copies3094 : List (Target × Target) := [
     (.virt 11, .wire 3560 9),
     (.virt 11, .wire 3560 10),
     (.virt 11, .wire 3560 11),
@@ -20509,15 +20469,15 @@ noncomputable def privateBatchWrapper4.copies3095 : List (Target × Target) := [
     (.virt 12054, .wire 3562 7),
     (.virt 11, .wire 3562 8),
     (.virt 11, .wire 3562 9),
-    (.virt 11, .wire 3562 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99072..99104`. -/
-noncomputable def privateBatchWrapper4.copies3096 : List (Target × Target) := [
+    (.virt 11, .wire 3562 10),
     (.virt 11, .wire 3562 11),
     (.wire 3547 6, .wire 3563 24),
     (.wire 3562 12, .wire 3563 0),
-    (.wire 3562 13, .wire 3563 1),
+    (.wire 3562 13, .wire 3563 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99040..99072`. -/
+noncomputable def privateBatchWrapper4.copies3095 : List (Target × Target) := [
     (.wire 3562 14, .wire 3563 2),
     (.wire 3562 15, .wire 3563 3),
     (.virt 12055, .wire 3563 4),
@@ -20545,15 +20505,15 @@ noncomputable def privateBatchWrapper4.copies3096 : List (Target × Target) := [
     (.wire 3564 12, .wire 3565 0),
     (.wire 3564 13, .wire 3565 1),
     (.wire 3564 14, .wire 3565 2),
-    (.wire 3564 15, .wire 3565 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99104..99136`. -/
-noncomputable def privateBatchWrapper4.copies3097 : List (Target × Target) := [
+    (.wire 3564 15, .wire 3565 3),
     (.virt 12063, .wire 3565 4),
     (.virt 12064, .wire 3565 5),
     (.virt 12065, .wire 3565 6),
-    (.virt 12066, .wire 3565 7),
+    (.virt 12066, .wire 3565 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99072..99104`. -/
+noncomputable def privateBatchWrapper4.copies3096 : List (Target × Target) := [
     (.virt 11, .wire 3565 8),
     (.virt 11, .wire 3565 9),
     (.virt 11, .wire 3565 10),
@@ -20581,15 +20541,15 @@ noncomputable def privateBatchWrapper4.copies3097 : List (Target × Target) := [
     (.virt 12073, .wire 3567 6),
     (.virt 12074, .wire 3567 7),
     (.virt 11, .wire 3567 8),
-    (.virt 11, .wire 3567 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99136..99168`. -/
-noncomputable def privateBatchWrapper4.copies3098 : List (Target × Target) := [
+    (.virt 11, .wire 3567 9),
     (.virt 11, .wire 3567 10),
     (.virt 11, .wire 3567 11),
     (.wire 3547 11, .wire 3568 24),
-    (.wire 3567 12, .wire 3568 0),
+    (.wire 3567 12, .wire 3568 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99104..99136`. -/
+noncomputable def privateBatchWrapper4.copies3097 : List (Target × Target) := [
     (.wire 3567 13, .wire 3568 1),
     (.wire 3567 14, .wire 3568 2),
     (.wire 3567 15, .wire 3568 3),
@@ -20617,15 +20577,15 @@ noncomputable def privateBatchWrapper4.copies3098 : List (Target × Target) := [
     (.virt 249, .wire 3545 33),
     (.virt 253, .wire 3545 34),
     (.virt 257, .wire 3545 35),
-    (.wire 3549 7, .wire 3545 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99168..99200`. -/
-noncomputable def privateBatchWrapper4.copies3099 : List (Target × Target) := [
+    (.wire 3549 7, .wire 3545 18),
     (.virt 18363, .wire 3545 19),
     (.virt 18363, .wire 3568 12),
     (.virt 198, .wire 3545 38),
-    (.virt 202, .wire 3545 39),
+    (.virt 202, .wire 3545 39)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99136..99168`. -/
+noncomputable def privateBatchWrapper4.copies3098 : List (Target × Target) := [
     (.virt 206, .wire 3545 40),
     (.virt 210, .wire 3545 41),
     (.virt 214, .wire 3545 42),
@@ -20653,15 +20613,15 @@ noncomputable def privateBatchWrapper4.copies3099 : List (Target × Target) := [
     (.virt 227, .wire 3569 9),
     (.virt 231, .wire 3569 10),
     (.virt 235, .wire 3569 11),
-    (.virt 239, .wire 3569 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99200..99232`. -/
-noncomputable def privateBatchWrapper4.copies3100 : List (Target × Target) := [
+    (.virt 239, .wire 3569 12),
     (.virt 243, .wire 3569 13),
     (.virt 247, .wire 3569 14),
     (.virt 251, .wire 3569 15),
-    (.virt 255, .wire 3569 16),
+    (.virt 255, .wire 3569 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99168..99200`. -/
+noncomputable def privateBatchWrapper4.copies3099 : List (Target × Target) := [
     (.virt 259, .wire 3569 17),
     (.wire 3549 7, .wire 3569 0),
     (.virt 18365, .wire 3569 1),
@@ -20689,15 +20649,15 @@ noncomputable def privateBatchWrapper4.copies3100 : List (Target × Target) := [
     (.virt 12079, .wire 3570 0),
     (.virt 12080, .wire 3570 1),
     (.virt 12081, .wire 3570 2),
-    (.virt 12082, .wire 3570 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99232..99264`. -/
-noncomputable def privateBatchWrapper4.copies3101 : List (Target × Target) := [
+    (.virt 12082, .wire 3570 3),
     (.virt 12083, .wire 3570 4),
     (.virt 12084, .wire 3570 5),
     (.virt 12085, .wire 3570 6),
-    (.virt 12086, .wire 3570 7),
+    (.virt 12086, .wire 3570 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99200..99232`. -/
+noncomputable def privateBatchWrapper4.copies3100 : List (Target × Target) := [
     (.virt 9349, .wire 3570 8),
     (.virt 11, .wire 3570 9),
     (.virt 11, .wire 3570 10),
@@ -20725,15 +20685,15 @@ noncomputable def privateBatchWrapper4.copies3101 : List (Target × Target) := [
     (.virt 12101, .wire 3572 6),
     (.virt 12102, .wire 3572 7),
     (.wire 3571 20, .wire 3572 8),
-    (.wire 3571 21, .wire 3572 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99264..99296`. -/
-noncomputable def privateBatchWrapper4.copies3102 : List (Target × Target) := [
+    (.wire 3571 21, .wire 3572 9),
     (.wire 3571 22, .wire 3572 10),
     (.wire 3571 23, .wire 3572 11),
     (.virt 11, .wire 3573 24),
-    (.virt 12103, .wire 3573 0),
+    (.virt 12103, .wire 3573 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99232..99264`. -/
+noncomputable def privateBatchWrapper4.copies3101 : List (Target × Target) := [
     (.virt 12104, .wire 3573 1),
     (.virt 12105, .wire 3573 2),
     (.virt 12106, .wire 3573 3),
@@ -20761,15 +20721,15 @@ noncomputable def privateBatchWrapper4.copies3102 : List (Target × Target) := [
     (.virt 11, .wire 3575 24),
     (.virt 12119, .wire 3575 0),
     (.virt 12120, .wire 3575 1),
-    (.virt 12121, .wire 3575 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99296..99328`. -/
-noncomputable def privateBatchWrapper4.copies3103 : List (Target × Target) := [
+    (.virt 12121, .wire 3575 2),
     (.virt 12122, .wire 3575 3),
     (.virt 12123, .wire 3575 4),
     (.virt 12124, .wire 3575 5),
-    (.virt 12125, .wire 3575 6),
+    (.virt 12125, .wire 3575 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99264..99296`. -/
+noncomputable def privateBatchWrapper4.copies3102 : List (Target × Target) := [
     (.virt 12126, .wire 3575 7),
     (.wire 3574 20, .wire 3575 8),
     (.wire 3574 21, .wire 3575 9),
@@ -20797,15 +20757,15 @@ noncomputable def privateBatchWrapper4.copies3103 : List (Target × Target) := [
     (.virt 12140, .wire 3577 5),
     (.virt 12141, .wire 3577 6),
     (.virt 12142, .wire 3577 7),
-    (.wire 3576 20, .wire 3577 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99328..99360`. -/
-noncomputable def privateBatchWrapper4.copies3104 : List (Target × Target) := [
+    (.wire 3576 20, .wire 3577 8),
     (.wire 3576 21, .wire 3577 9),
     (.wire 3576 22, .wire 3577 10),
     (.wire 3576 23, .wire 3577 11),
-    (.virt 11, .wire 3578 24),
+    (.virt 11, .wire 3578 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99296..99328`. -/
+noncomputable def privateBatchWrapper4.copies3103 : List (Target × Target) := [
     (.virt 12143, .wire 3578 0),
     (.virt 12144, .wire 3578 1),
     (.virt 12145, .wire 3578 2),
@@ -20833,15 +20793,15 @@ noncomputable def privateBatchWrapper4.copies3104 : List (Target × Target) := [
     (.wire 3578 23, .wire 3579 11),
     (.virt 11, .wire 3580 24),
     (.virt 12159, .wire 3580 0),
-    (.virt 12160, .wire 3580 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99360..99392`. -/
-noncomputable def privateBatchWrapper4.copies3105 : List (Target × Target) := [
+    (.virt 12160, .wire 3580 1),
     (.virt 12161, .wire 3580 2),
     (.virt 12162, .wire 3580 3),
     (.virt 12163, .wire 3580 4),
-    (.virt 12164, .wire 3580 5),
+    (.virt 12164, .wire 3580 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99328..99360`. -/
+noncomputable def privateBatchWrapper4.copies3104 : List (Target × Target) := [
     (.virt 12165, .wire 3580 6),
     (.virt 12166, .wire 3580 7),
     (.wire 3579 20, .wire 3580 8),
@@ -20869,15 +20829,15 @@ noncomputable def privateBatchWrapper4.copies3105 : List (Target × Target) := [
     (.virt 12179, .wire 3582 4),
     (.virt 12180, .wire 3582 5),
     (.virt 12181, .wire 3582 6),
-    (.virt 12182, .wire 3582 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99392..99424`. -/
-noncomputable def privateBatchWrapper4.copies3106 : List (Target × Target) := [
+    (.virt 12182, .wire 3582 7),
     (.wire 3581 20, .wire 3582 8),
     (.wire 3581 21, .wire 3582 9),
     (.wire 3581 22, .wire 3582 10),
-    (.wire 3581 23, .wire 3582 11),
+    (.wire 3581 23, .wire 3582 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99360..99392`. -/
+noncomputable def privateBatchWrapper4.copies3105 : List (Target × Target) := [
     (.virt 11, .wire 3583 24),
     (.virt 12183, .wire 3583 0),
     (.virt 12184, .wire 3583 1),
@@ -20905,15 +20865,15 @@ noncomputable def privateBatchWrapper4.copies3106 : List (Target × Target) := [
     (.wire 3583 22, .wire 3584 10),
     (.wire 3583 23, .wire 3584 11),
     (.virt 11, .wire 3585 24),
-    (.virt 12199, .wire 3585 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99424..99456`. -/
-noncomputable def privateBatchWrapper4.copies3107 : List (Target × Target) := [
+    (.virt 12199, .wire 3585 0),
     (.virt 12200, .wire 3585 1),
     (.virt 12201, .wire 3585 2),
     (.virt 12202, .wire 3585 3),
-    (.virt 12203, .wire 3585 4),
+    (.virt 12203, .wire 3585 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99392..99424`. -/
+noncomputable def privateBatchWrapper4.copies3106 : List (Target × Target) := [
     (.virt 12204, .wire 3585 5),
     (.virt 12205, .wire 3585 6),
     (.virt 12206, .wire 3585 7),
@@ -20941,15 +20901,15 @@ noncomputable def privateBatchWrapper4.copies3107 : List (Target × Target) := [
     (.wire 3586 15, .wire 3587 3),
     (.virt 12214, .wire 3587 4),
     (.virt 12215, .wire 3587 5),
-    (.virt 12216, .wire 3587 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99456..99488`. -/
-noncomputable def privateBatchWrapper4.copies3108 : List (Target × Target) := [
+    (.virt 12216, .wire 3587 6),
     (.virt 12217, .wire 3587 7),
     (.virt 11, .wire 3587 8),
     (.virt 11, .wire 3587 9),
-    (.virt 11, .wire 3587 10),
+    (.virt 11, .wire 3587 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99424..99456`. -/
+noncomputable def privateBatchWrapper4.copies3107 : List (Target × Target) := [
     (.virt 11, .wire 3587 11),
     (.wire 3547 2, .wire 3588 24),
     (.wire 3587 12, .wire 3588 0),
@@ -20977,15 +20937,15 @@ noncomputable def privateBatchWrapper4.copies3108 : List (Target × Target) := [
     (.virt 11, .wire 3589 9),
     (.virt 11, .wire 3589 10),
     (.virt 11, .wire 3589 11),
-    (.wire 3547 4, .wire 3590 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99488..99520`. -/
-noncomputable def privateBatchWrapper4.copies3109 : List (Target × Target) := [
+    (.wire 3547 4, .wire 3590 24),
     (.wire 3589 12, .wire 3590 0),
     (.wire 3589 13, .wire 3590 1),
     (.wire 3589 14, .wire 3590 2),
-    (.wire 3589 15, .wire 3590 3),
+    (.wire 3589 15, .wire 3590 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99456..99488`. -/
+noncomputable def privateBatchWrapper4.copies3108 : List (Target × Target) := [
     (.virt 12226, .wire 3590 4),
     (.virt 12227, .wire 3590 5),
     (.virt 12228, .wire 3590 6),
@@ -21013,15 +20973,15 @@ noncomputable def privateBatchWrapper4.copies3109 : List (Target × Target) := [
     (.wire 3591 14, .wire 3592 2),
     (.wire 3591 15, .wire 3592 3),
     (.virt 12234, .wire 3592 4),
-    (.virt 12235, .wire 3592 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99520..99552`. -/
-noncomputable def privateBatchWrapper4.copies3110 : List (Target × Target) := [
+    (.virt 12235, .wire 3592 5),
     (.virt 12236, .wire 3592 6),
     (.virt 12237, .wire 3592 7),
     (.virt 11, .wire 3592 8),
-    (.virt 11, .wire 3592 9),
+    (.virt 11, .wire 3592 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99488..99520`. -/
+noncomputable def privateBatchWrapper4.copies3109 : List (Target × Target) := [
     (.virt 11, .wire 3592 10),
     (.virt 11, .wire 3592 11),
     (.wire 3547 7, .wire 3593 24),
@@ -21049,15 +21009,15 @@ noncomputable def privateBatchWrapper4.copies3110 : List (Target × Target) := [
     (.virt 11, .wire 3594 8),
     (.virt 11, .wire 3594 9),
     (.virt 11, .wire 3594 10),
-    (.virt 11, .wire 3594 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99552..99584`. -/
-noncomputable def privateBatchWrapper4.copies3111 : List (Target × Target) := [
+    (.virt 11, .wire 3594 11),
     (.wire 3547 9, .wire 3595 24),
     (.wire 3594 12, .wire 3595 0),
     (.wire 3594 13, .wire 3595 1),
-    (.wire 3594 14, .wire 3595 2),
+    (.wire 3594 14, .wire 3595 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99520..99552`. -/
+noncomputable def privateBatchWrapper4.copies3110 : List (Target × Target) := [
     (.wire 3594 15, .wire 3595 3),
     (.virt 12246, .wire 3595 4),
     (.virt 12247, .wire 3595 5),
@@ -21085,15 +21045,15 @@ noncomputable def privateBatchWrapper4.copies3111 : List (Target × Target) := [
     (.wire 3596 13, .wire 3597 1),
     (.wire 3596 14, .wire 3597 2),
     (.wire 3596 15, .wire 3597 3),
-    (.virt 12254, .wire 3597 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99584..99616`. -/
-noncomputable def privateBatchWrapper4.copies3112 : List (Target × Target) := [
+    (.virt 12254, .wire 3597 4),
     (.virt 12255, .wire 3597 5),
     (.virt 12256, .wire 3597 6),
     (.virt 12257, .wire 3597 7),
-    (.virt 11, .wire 3597 8),
+    (.virt 11, .wire 3597 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99552..99584`. -/
+noncomputable def privateBatchWrapper4.copies3111 : List (Target × Target) := [
     (.virt 11, .wire 3597 9),
     (.virt 11, .wire 3597 10),
     (.virt 11, .wire 3597 11),
@@ -21121,15 +21081,15 @@ noncomputable def privateBatchWrapper4.copies3112 : List (Target × Target) := [
     (.virt 9775, .wire 3598 4),
     (.virt 9779, .wire 3598 5),
     (.virt 9783, .wire 3598 6),
-    (.virt 9787, .wire 3598 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99616..99648`. -/
-noncomputable def privateBatchWrapper4.copies3113 : List (Target × Target) := [
+    (.virt 9787, .wire 3598 7),
     (.virt 9791, .wire 3598 8),
     (.virt 9795, .wire 3598 9),
     (.virt 9799, .wire 3598 10),
-    (.virt 9803, .wire 3598 11),
+    (.virt 9803, .wire 3598 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99584..99616`. -/
+noncomputable def privateBatchWrapper4.copies3112 : List (Target × Target) := [
     (.virt 9807, .wire 3598 12),
     (.virt 9811, .wire 3598 13),
     (.virt 9815, .wire 3598 14),
@@ -21157,15 +21117,15 @@ noncomputable def privateBatchWrapper4.copies3113 : List (Target × Target) := [
     (.virt 9828, .wire 3598 35),
     (.wire 3549 7, .wire 3598 18),
     (.virt 18369, .wire 3598 19),
-    (.virt 18369, .wire 3597 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99648..99680`. -/
-noncomputable def privateBatchWrapper4.copies3114 : List (Target × Target) := [
+    (.virt 18369, .wire 3597 14),
     (.virt 9769, .wire 3598 38),
     (.virt 9773, .wire 3598 39),
     (.virt 9777, .wire 3598 40),
-    (.virt 9781, .wire 3598 41),
+    (.virt 9781, .wire 3598 41)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99616..99648`. -/
+noncomputable def privateBatchWrapper4.copies3113 : List (Target × Target) := [
     (.virt 9785, .wire 3598 42),
     (.virt 9789, .wire 3598 43),
     (.virt 9793, .wire 3598 44),
@@ -21193,15 +21153,15 @@ noncomputable def privateBatchWrapper4.copies3114 : List (Target × Target) := [
     (.virt 9354, .wire 3599 8),
     (.virt 11, .wire 3599 9),
     (.virt 11, .wire 3599 10),
-    (.virt 11, .wire 3599 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99680..99712`. -/
-noncomputable def privateBatchWrapper4.copies3115 : List (Target × Target) := [
+    (.virt 11, .wire 3599 11),
     (.virt 11, .wire 3600 24),
     (.virt 12266, .wire 3600 0),
     (.virt 12267, .wire 3600 1),
-    (.virt 12268, .wire 3600 2),
+    (.virt 12268, .wire 3600 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99648..99680`. -/
+noncomputable def privateBatchWrapper4.copies3114 : List (Target × Target) := [
     (.virt 12269, .wire 3600 3),
     (.virt 12270, .wire 3600 4),
     (.virt 12271, .wire 3600 5),
@@ -21229,15 +21189,15 @@ noncomputable def privateBatchWrapper4.copies3115 : List (Target × Target) := [
     (.wire 3601 13, .wire 3602 1),
     (.wire 3601 14, .wire 3602 2),
     (.wire 3601 15, .wire 3602 3),
-    (.virt 12282, .wire 3602 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99712..99744`. -/
-noncomputable def privateBatchWrapper4.copies3116 : List (Target × Target) := [
+    (.virt 12282, .wire 3602 4),
     (.virt 12283, .wire 3602 5),
     (.virt 12284, .wire 3602 6),
     (.virt 12285, .wire 3602 7),
-    (.virt 11, .wire 3602 8),
+    (.virt 11, .wire 3602 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99680..99712`. -/
+noncomputable def privateBatchWrapper4.copies3115 : List (Target × Target) := [
     (.virt 11, .wire 3602 9),
     (.virt 11, .wire 3602 10),
     (.virt 11, .wire 3602 11),
@@ -21265,15 +21225,15 @@ noncomputable def privateBatchWrapper4.copies3116 : List (Target × Target) := [
     (.virt 12293, .wire 3604 7),
     (.virt 11, .wire 3604 8),
     (.virt 11, .wire 3604 9),
-    (.virt 11, .wire 3604 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99744..99776`. -/
-noncomputable def privateBatchWrapper4.copies3117 : List (Target × Target) := [
+    (.virt 11, .wire 3604 10),
     (.virt 11, .wire 3604 11),
     (.wire 3547 4, .wire 3605 24),
     (.wire 3604 12, .wire 3605 0),
-    (.wire 3604 13, .wire 3605 1),
+    (.wire 3604 13, .wire 3605 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99712..99744`. -/
+noncomputable def privateBatchWrapper4.copies3116 : List (Target × Target) := [
     (.wire 3604 14, .wire 3605 2),
     (.wire 3604 15, .wire 3605 3),
     (.virt 12294, .wire 3605 4),
@@ -21301,15 +21261,15 @@ noncomputable def privateBatchWrapper4.copies3117 : List (Target × Target) := [
     (.wire 3606 12, .wire 3607 0),
     (.wire 3606 13, .wire 3607 1),
     (.wire 3606 14, .wire 3607 2),
-    (.wire 3606 15, .wire 3607 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99776..99808`. -/
-noncomputable def privateBatchWrapper4.copies3118 : List (Target × Target) := [
+    (.wire 3606 15, .wire 3607 3),
     (.virt 12302, .wire 3607 4),
     (.virt 12303, .wire 3607 5),
     (.virt 12304, .wire 3607 6),
-    (.virt 12305, .wire 3607 7),
+    (.virt 12305, .wire 3607 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99744..99776`. -/
+noncomputable def privateBatchWrapper4.copies3117 : List (Target × Target) := [
     (.virt 11, .wire 3607 8),
     (.virt 11, .wire 3607 9),
     (.virt 11, .wire 3607 10),
@@ -21337,15 +21297,15 @@ noncomputable def privateBatchWrapper4.copies3118 : List (Target × Target) := [
     (.virt 12312, .wire 3609 6),
     (.virt 12313, .wire 3609 7),
     (.virt 11, .wire 3609 8),
-    (.virt 11, .wire 3609 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99808..99840`. -/
-noncomputable def privateBatchWrapper4.copies3119 : List (Target × Target) := [
+    (.virt 11, .wire 3609 9),
     (.virt 11, .wire 3609 10),
     (.virt 11, .wire 3609 11),
     (.wire 3547 9, .wire 3610 24),
-    (.wire 3609 12, .wire 3610 0),
+    (.wire 3609 12, .wire 3610 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99776..99808`. -/
+noncomputable def privateBatchWrapper4.copies3118 : List (Target × Target) := [
     (.wire 3609 13, .wire 3610 1),
     (.wire 3609 14, .wire 3610 2),
     (.wire 3609 15, .wire 3610 3),
@@ -21373,15 +21333,15 @@ noncomputable def privateBatchWrapper4.copies3119 : List (Target × Target) := [
     (.wire 3547 11, .wire 3612 24),
     (.wire 3611 12, .wire 3612 0),
     (.wire 3611 13, .wire 3612 1),
-    (.wire 3611 14, .wire 3612 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99840..99872`. -/
-noncomputable def privateBatchWrapper4.copies3120 : List (Target × Target) := [
+    (.wire 3611 14, .wire 3612 2),
     (.wire 3611 15, .wire 3612 3),
     (.virt 12322, .wire 3612 4),
     (.virt 12323, .wire 3612 5),
-    (.virt 12324, .wire 3612 6),
+    (.virt 12324, .wire 3612 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99808..99840`. -/
+noncomputable def privateBatchWrapper4.copies3119 : List (Target × Target) := [
     (.virt 12325, .wire 3612 7),
     (.virt 11, .wire 3612 8),
     (.virt 11, .wire 3612 9),
@@ -21409,15 +21369,15 @@ noncomputable def privateBatchWrapper4.copies3120 : List (Target × Target) := [
     (.virt 9831, .wire 3613 20),
     (.virt 9835, .wire 3613 21),
     (.virt 9839, .wire 3613 22),
-    (.virt 9843, .wire 3613 23)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99872..99904`. -/
-noncomputable def privateBatchWrapper4.copies3121 : List (Target × Target) := [
+    (.virt 9843, .wire 3613 23),
     (.virt 9847, .wire 3613 24),
     (.virt 9851, .wire 3613 25),
     (.virt 9855, .wire 3613 26),
-    (.virt 9859, .wire 3613 27),
+    (.virt 9859, .wire 3613 27)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99840..99872`. -/
+noncomputable def privateBatchWrapper4.copies3120 : List (Target × Target) := [
     (.virt 9863, .wire 3613 28),
     (.virt 9867, .wire 3613 29),
     (.virt 9871, .wire 3613 30),
@@ -21445,15 +21405,15 @@ noncomputable def privateBatchWrapper4.copies3121 : List (Target × Target) := [
     (.virt 9884, .wire 3613 51),
     (.virt 9888, .wire 3613 52),
     (.virt 9892, .wire 3613 53),
-    (.wire 3549 7, .wire 3613 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99904..99936`. -/
-noncomputable def privateBatchWrapper4.copies3122 : List (Target × Target) := [
+    (.wire 3549 7, .wire 3613 36),
     (.virt 18373, .wire 3613 37),
     (.virt 18373, .wire 3612 14),
     (.virt 9833, .wire 3614 2),
-    (.virt 9837, .wire 3614 3),
+    (.virt 9837, .wire 3614 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99872..99904`. -/
+noncomputable def privateBatchWrapper4.copies3121 : List (Target × Target) := [
     (.virt 9841, .wire 3614 4),
     (.virt 9845, .wire 3614 5),
     (.virt 9849, .wire 3614 6),
@@ -21481,15 +21441,15 @@ noncomputable def privateBatchWrapper4.copies3122 : List (Target × Target) := [
     (.virt 12332, .wire 3615 6),
     (.virt 12333, .wire 3615 7),
     (.virt 9354, .wire 3615 8),
-    (.virt 11, .wire 3615 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99936..99968`. -/
-noncomputable def privateBatchWrapper4.copies3123 : List (Target × Target) := [
+    (.virt 11, .wire 3615 9),
     (.virt 11, .wire 3615 10),
     (.virt 11, .wire 3615 11),
     (.virt 11, .wire 3616 24),
-    (.virt 12334, .wire 3616 0),
+    (.virt 12334, .wire 3616 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99904..99936`. -/
+noncomputable def privateBatchWrapper4.copies3122 : List (Target × Target) := [
     (.virt 12335, .wire 3616 1),
     (.virt 12336, .wire 3616 2),
     (.virt 12337, .wire 3616 3),
@@ -21517,15 +21477,15 @@ noncomputable def privateBatchWrapper4.copies3123 : List (Target × Target) := [
     (.wire 3547 1, .wire 3618 24),
     (.wire 3617 12, .wire 3618 0),
     (.wire 3617 13, .wire 3618 1),
-    (.wire 3617 14, .wire 3618 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `99968..100000`. -/
-noncomputable def privateBatchWrapper4.copies3124 : List (Target × Target) := [
+    (.wire 3617 14, .wire 3618 2),
     (.wire 3617 15, .wire 3618 3),
     (.virt 12350, .wire 3618 4),
     (.virt 12351, .wire 3618 5),
-    (.virt 12352, .wire 3618 6),
+    (.virt 12352, .wire 3618 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99936..99968`. -/
+noncomputable def privateBatchWrapper4.copies3123 : List (Target × Target) := [
     (.virt 12353, .wire 3618 7),
     (.virt 11, .wire 3618 8),
     (.virt 11, .wire 3618 9),
@@ -21553,15 +21513,15 @@ noncomputable def privateBatchWrapper4.copies3124 : List (Target × Target) := [
     (.virt 12359, .wire 3620 5),
     (.virt 12360, .wire 3620 6),
     (.virt 12361, .wire 3620 7),
-    (.virt 11, .wire 3620 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100000..100032`. -/
-noncomputable def privateBatchWrapper4.copies3125 : List (Target × Target) := [
+    (.virt 11, .wire 3620 8),
     (.virt 11, .wire 3620 9),
     (.virt 11, .wire 3620 10),
     (.virt 11, .wire 3620 11),
-    (.wire 3547 4, .wire 3621 24),
+    (.wire 3547 4, .wire 3621 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `99968..100000`. -/
+noncomputable def privateBatchWrapper4.copies3124 : List (Target × Target) := [
     (.wire 3620 12, .wire 3621 0),
     (.wire 3620 13, .wire 3621 1),
     (.wire 3620 14, .wire 3621 2),
@@ -21589,15 +21549,15 @@ noncomputable def privateBatchWrapper4.copies3125 : List (Target × Target) := [
     (.virt 11, .wire 3622 11),
     (.wire 3547 6, .wire 3623 24),
     (.wire 3622 12, .wire 3623 0),
-    (.wire 3622 13, .wire 3623 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100032..100064`. -/
-noncomputable def privateBatchWrapper4.copies3126 : List (Target × Target) := [
+    (.wire 3622 13, .wire 3623 1),
     (.wire 3622 14, .wire 3623 2),
     (.wire 3622 15, .wire 3623 3),
     (.virt 12370, .wire 3623 4),
-    (.virt 12371, .wire 3623 5),
+    (.virt 12371, .wire 3623 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100000..100032`. -/
+noncomputable def privateBatchWrapper4.copies3125 : List (Target × Target) := [
     (.virt 12372, .wire 3623 6),
     (.virt 12373, .wire 3623 7),
     (.virt 11, .wire 3623 8),
@@ -21625,15 +21585,15 @@ noncomputable def privateBatchWrapper4.copies3126 : List (Target × Target) := [
     (.virt 12378, .wire 3625 4),
     (.virt 12379, .wire 3625 5),
     (.virt 12380, .wire 3625 6),
-    (.virt 12381, .wire 3625 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100064..100096`. -/
-noncomputable def privateBatchWrapper4.copies3127 : List (Target × Target) := [
+    (.virt 12381, .wire 3625 7),
     (.virt 11, .wire 3625 8),
     (.virt 11, .wire 3625 9),
     (.virt 11, .wire 3625 10),
-    (.virt 11, .wire 3625 11),
+    (.virt 11, .wire 3625 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100032..100064`. -/
+noncomputable def privateBatchWrapper4.copies3126 : List (Target × Target) := [
     (.wire 3547 9, .wire 3626 24),
     (.wire 3625 12, .wire 3626 0),
     (.wire 3625 13, .wire 3626 1),
@@ -21661,15 +21621,15 @@ noncomputable def privateBatchWrapper4.copies3127 : List (Target × Target) := [
     (.virt 11, .wire 3627 10),
     (.virt 11, .wire 3627 11),
     (.wire 3547 11, .wire 3628 24),
-    (.wire 3627 12, .wire 3628 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100096..100128`. -/
-noncomputable def privateBatchWrapper4.copies3128 : List (Target × Target) := [
+    (.wire 3627 12, .wire 3628 0),
     (.wire 3627 13, .wire 3628 1),
     (.wire 3627 14, .wire 3628 2),
     (.wire 3627 15, .wire 3628 3),
-    (.virt 12390, .wire 3628 4),
+    (.virt 12390, .wire 3628 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100064..100096`. -/
+noncomputable def privateBatchWrapper4.copies3127 : List (Target × Target) := [
     (.virt 12391, .wire 3628 5),
     (.virt 12392, .wire 3628 6),
     (.virt 12393, .wire 3628 7),
@@ -21697,15 +21657,15 @@ noncomputable def privateBatchWrapper4.copies3128 : List (Target × Target) := [
     (.virt 18375, .wire 3614 19),
     (.virt 18375, .wire 3628 12),
     (.virt 9895, .wire 3614 38),
-    (.virt 9899, .wire 3614 39)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100128..100160`. -/
-noncomputable def privateBatchWrapper4.copies3129 : List (Target × Target) := [
+    (.virt 9899, .wire 3614 39),
     (.virt 9903, .wire 3614 40),
     (.virt 9907, .wire 3614 41),
     (.virt 9911, .wire 3614 42),
-    (.virt 9915, .wire 3614 43),
+    (.virt 9915, .wire 3614 43)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100096..100128`. -/
+noncomputable def privateBatchWrapper4.copies3128 : List (Target × Target) := [
     (.virt 9919, .wire 3614 44),
     (.virt 9923, .wire 3614 45),
     (.virt 9927, .wire 3614 46),
@@ -21733,15 +21693,15 @@ noncomputable def privateBatchWrapper4.copies3129 : List (Target × Target) := [
     (.virt 9940, .wire 3629 13),
     (.virt 9944, .wire 3629 14),
     (.virt 9948, .wire 3629 15),
-    (.virt 9952, .wire 3629 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100160..100192`. -/
-noncomputable def privateBatchWrapper4.copies3130 : List (Target × Target) := [
+    (.virt 9952, .wire 3629 16),
     (.virt 9956, .wire 3629 17),
     (.wire 3549 7, .wire 3629 0),
     (.virt 18377, .wire 3629 1),
-    (.virt 18377, .wire 3628 14),
+    (.virt 18377, .wire 3628 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100128..100160`. -/
+noncomputable def privateBatchWrapper4.copies3129 : List (Target × Target) := [
     (.virt 9897, .wire 3629 20),
     (.virt 9901, .wire 3629 21),
     (.virt 9905, .wire 3629 22),
@@ -21769,15 +21729,15 @@ noncomputable def privateBatchWrapper4.copies3130 : List (Target × Target) := [
     (.wire 2484 19, .wire 2485 18),
     (.wire 2485 19, .wire 2486 16),
     (.wire 3547 13, .wire 2486 17),
-    (.wire 2485 19, .wire 2486 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100192..100224`. -/
-noncomputable def privateBatchWrapper4.copies3131 : List (Target × Target) := [
+    (.wire 2485 19, .wire 2486 18),
     (.wire 2486 19, .wire 2487 16),
     (.wire 3547 12, .wire 2487 17),
     (.wire 2486 19, .wire 2487 18),
-    (.wire 2487 19, .wire 2488 16),
+    (.wire 2487 19, .wire 2488 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100160..100192`. -/
+noncomputable def privateBatchWrapper4.copies3130 : List (Target × Target) := [
     (.wire 3547 11, .wire 2488 17),
     (.wire 2487 19, .wire 2488 18),
     (.wire 2488 19, .wire 2489 16),
@@ -21805,15 +21765,15 @@ noncomputable def privateBatchWrapper4.copies3131 : List (Target × Target) := [
     (.wire 3547 3, .wire 2496 17),
     (.wire 2495 19, .wire 2496 18),
     (.wire 2496 19, .wire 2497 16),
-    (.wire 3547 2, .wire 2497 17)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100224..100256`. -/
-noncomputable def privateBatchWrapper4.copies3132 : List (Target × Target) := [
+    (.wire 3547 2, .wire 2497 17),
     (.wire 2496 19, .wire 2497 18),
     (.wire 2497 19, .wire 2498 32),
     (.wire 3547 1, .wire 2498 33),
-    (.wire 2497 19, .wire 2498 34),
+    (.wire 2497 19, .wire 2498 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100192..100224`. -/
+noncomputable def privateBatchWrapper4.copies3131 : List (Target × Target) := [
     (.virt 9283, .wire 3434 36),
     (.wire 2498 35, .wire 3434 37),
     (.virt 9283, .wire 3434 38),
@@ -21841,15 +21801,15 @@ noncomputable def privateBatchWrapper4.copies3132 : List (Target × Target) := [
     (.virt 11, .wire 3630 23),
     (.virt 11, .wire 3630 24),
     (.virt 11, .wire 3630 25),
-    (.virt 11, .wire 3630 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100256..100288`. -/
-noncomputable def privateBatchWrapper4.copies3133 : List (Target × Target) := [
+    (.virt 11, .wire 3630 26),
     (.virt 11, .wire 3630 27),
     (.virt 11, .wire 3630 28),
     (.virt 11, .wire 3630 29),
-    (.virt 11, .wire 3630 30),
+    (.virt 11, .wire 3630 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100224..100256`. -/
+noncomputable def privateBatchWrapper4.copies3132 : List (Target × Target) := [
     (.virt 11, .wire 3630 31),
     (.virt 11, .wire 3630 32),
     (.virt 11, .wire 3630 33),
@@ -21877,15 +21837,15 @@ noncomputable def privateBatchWrapper4.copies3133 : List (Target × Target) := [
     (.virt 11, .wire 3630 55),
     (.virt 12347, .wire 3630 56),
     (.virt 11, .wire 3630 57),
-    (.virt 12346, .wire 3630 58)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100288..100320`. -/
-noncomputable def privateBatchWrapper4.copies3134 : List (Target × Target) := [
+    (.virt 12346, .wire 3630 58),
     (.virt 11, .wire 3630 59),
     (.wire 2620 19, .wire 3631 2),
     (.wire 2620 18, .wire 3631 3),
-    (.wire 3630 0, .wire 3631 4),
+    (.wire 3630 0, .wire 3631 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100256..100288`. -/
+noncomputable def privateBatchWrapper4.copies3133 : List (Target × Target) := [
     (.wire 3630 1, .wire 3631 5),
     (.virt 12345, .wire 3631 6),
     (.virt 11, .wire 3631 7),
@@ -21913,15 +21873,15 @@ noncomputable def privateBatchWrapper4.copies3134 : List (Target × Target) := [
     (.virt 11, .wire 3631 29),
     (.virt 12333, .wire 3631 30),
     (.virt 11, .wire 3631 31),
-    (.virt 12332, .wire 3631 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100320..100352`. -/
-noncomputable def privateBatchWrapper4.copies3135 : List (Target × Target) := [
+    (.virt 12332, .wire 3631 32),
     (.virt 11, .wire 3631 33),
     (.virt 12331, .wire 3631 34),
     (.virt 11, .wire 3631 35),
-    (.virt 12330, .wire 3631 36),
+    (.virt 12330, .wire 3631 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100288..100320`. -/
+noncomputable def privateBatchWrapper4.copies3134 : List (Target × Target) := [
     (.virt 11, .wire 3631 37),
     (.virt 12329, .wire 3631 38),
     (.virt 11, .wire 3631 39),
@@ -21949,15 +21909,15 @@ noncomputable def privateBatchWrapper4.copies3135 : List (Target × Target) := [
     (.wire 2620 18, .wire 3632 3),
     (.wire 3631 0, .wire 3632 4),
     (.wire 3631 1, .wire 3632 5),
-    (.virt 12274, .wire 3632 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100352..100384`. -/
-noncomputable def privateBatchWrapper4.copies3136 : List (Target × Target) := [
+    (.virt 12274, .wire 3632 6),
     (.virt 11, .wire 3632 7),
     (.virt 12273, .wire 3632 8),
     (.virt 11, .wire 3632 9),
-    (.virt 12272, .wire 3632 10),
+    (.virt 12272, .wire 3632 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100320..100352`. -/
+noncomputable def privateBatchWrapper4.copies3135 : List (Target × Target) := [
     (.virt 11, .wire 3632 11),
     (.virt 12271, .wire 3632 12),
     (.virt 11, .wire 3632 13),
@@ -21985,15 +21945,15 @@ noncomputable def privateBatchWrapper4.copies3136 : List (Target × Target) := [
     (.virt 11, .wire 3632 35),
     (.virt 12259, .wire 3632 36),
     (.virt 11, .wire 3632 37),
-    (.virt 12258, .wire 3632 38)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100384..100416`. -/
-noncomputable def privateBatchWrapper4.copies3137 : List (Target × Target) := [
+    (.virt 12258, .wire 3632 38),
     (.virt 11, .wire 3632 39),
     (.virt 12213, .wire 3632 40),
     (.virt 11, .wire 3632 41),
-    (.virt 12212, .wire 3632 42),
+    (.virt 12212, .wire 3632 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100352..100384`. -/
+noncomputable def privateBatchWrapper4.copies3136 : List (Target × Target) := [
     (.virt 11, .wire 3632 43),
     (.virt 12211, .wire 3632 44),
     (.virt 11, .wire 3632 45),
@@ -22021,15 +21981,15 @@ noncomputable def privateBatchWrapper4.copies3137 : List (Target × Target) := [
     (.virt 11, .wire 3633 9),
     (.virt 12201, .wire 3633 10),
     (.virt 11, .wire 3633 11),
-    (.virt 12200, .wire 3633 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100416..100448`. -/
-noncomputable def privateBatchWrapper4.copies3138 : List (Target × Target) := [
+    (.virt 12200, .wire 3633 12),
     (.virt 11, .wire 3633 13),
     (.virt 12199, .wire 3633 14),
     (.virt 11, .wire 3633 15),
-    (.virt 12198, .wire 3633 16),
+    (.virt 12198, .wire 3633 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100384..100416`. -/
+noncomputable def privateBatchWrapper4.copies3137 : List (Target × Target) := [
     (.virt 11, .wire 3633 17),
     (.virt 12197, .wire 3633 18),
     (.virt 11, .wire 3633 19),
@@ -22057,15 +22017,15 @@ noncomputable def privateBatchWrapper4.copies3138 : List (Target × Target) := [
     (.virt 11, .wire 3633 41),
     (.virt 12185, .wire 3633 42),
     (.virt 11, .wire 3633 43),
-    (.virt 12184, .wire 3633 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100448..100480`. -/
-noncomputable def privateBatchWrapper4.copies3139 : List (Target × Target) := [
+    (.virt 12184, .wire 3633 44),
     (.virt 11, .wire 3633 45),
     (.virt 12183, .wire 3633 46),
     (.virt 11, .wire 3633 47),
-    (.virt 12182, .wire 3633 48),
+    (.virt 12182, .wire 3633 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100416..100448`. -/
+noncomputable def privateBatchWrapper4.copies3138 : List (Target × Target) := [
     (.virt 11, .wire 3633 49),
     (.virt 12181, .wire 3633 50),
     (.virt 11, .wire 3633 51),
@@ -22093,15 +22053,15 @@ noncomputable def privateBatchWrapper4.copies3139 : List (Target × Target) := [
     (.virt 11, .wire 3634 15),
     (.virt 12171, .wire 3634 16),
     (.virt 11, .wire 3634 17),
-    (.virt 12170, .wire 3634 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100480..100512`. -/
-noncomputable def privateBatchWrapper4.copies3140 : List (Target × Target) := [
+    (.virt 12170, .wire 3634 18),
     (.virt 11, .wire 3634 19),
     (.virt 12169, .wire 3634 20),
     (.virt 11, .wire 3634 21),
-    (.virt 12168, .wire 3634 22),
+    (.virt 12168, .wire 3634 22)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100448..100480`. -/
+noncomputable def privateBatchWrapper4.copies3139 : List (Target × Target) := [
     (.virt 11, .wire 3634 23),
     (.virt 12167, .wire 3634 24),
     (.virt 11, .wire 3634 25),
@@ -22129,15 +22089,15 @@ noncomputable def privateBatchWrapper4.copies3140 : List (Target × Target) := [
     (.virt 11, .wire 3634 47),
     (.virt 12155, .wire 3634 48),
     (.virt 11, .wire 3634 49),
-    (.virt 12154, .wire 3634 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100512..100544`. -/
-noncomputable def privateBatchWrapper4.copies3141 : List (Target × Target) := [
+    (.virt 12154, .wire 3634 50),
     (.virt 11, .wire 3634 51),
     (.virt 12153, .wire 3634 52),
     (.virt 11, .wire 3634 53),
-    (.virt 12152, .wire 3634 54),
+    (.virt 12152, .wire 3634 54)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100480..100512`. -/
+noncomputable def privateBatchWrapper4.copies3140 : List (Target × Target) := [
     (.virt 11, .wire 3634 55),
     (.virt 12151, .wire 3634 56),
     (.virt 11, .wire 3634 57),
@@ -22165,15 +22125,15 @@ noncomputable def privateBatchWrapper4.copies3141 : List (Target × Target) := [
     (.virt 11, .wire 3635 21),
     (.virt 12141, .wire 3635 22),
     (.virt 11, .wire 3635 23),
-    (.virt 12140, .wire 3635 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100544..100576`. -/
-noncomputable def privateBatchWrapper4.copies3142 : List (Target × Target) := [
+    (.virt 12140, .wire 3635 24),
     (.virt 11, .wire 3635 25),
     (.virt 12139, .wire 3635 26),
     (.virt 11, .wire 3635 27),
-    (.virt 12138, .wire 3635 28),
+    (.virt 12138, .wire 3635 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100512..100544`. -/
+noncomputable def privateBatchWrapper4.copies3141 : List (Target × Target) := [
     (.virt 11, .wire 3635 29),
     (.virt 12137, .wire 3635 30),
     (.virt 11, .wire 3635 31),
@@ -22201,15 +22161,15 @@ noncomputable def privateBatchWrapper4.copies3142 : List (Target × Target) := [
     (.virt 11, .wire 3635 53),
     (.virt 12125, .wire 3635 54),
     (.virt 11, .wire 3635 55),
-    (.virt 12124, .wire 3635 56)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100576..100608`. -/
-noncomputable def privateBatchWrapper4.copies3143 : List (Target × Target) := [
+    (.virt 12124, .wire 3635 56),
     (.virt 11, .wire 3635 57),
     (.virt 12123, .wire 3635 58),
     (.virt 11, .wire 3635 59),
-    (.wire 2620 19, .wire 3636 2),
+    (.wire 2620 19, .wire 3636 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100544..100576`. -/
+noncomputable def privateBatchWrapper4.copies3142 : List (Target × Target) := [
     (.wire 2620 18, .wire 3636 3),
     (.wire 3635 0, .wire 3636 4),
     (.wire 3635 1, .wire 3636 5),
@@ -22237,15 +22197,15 @@ noncomputable def privateBatchWrapper4.copies3143 : List (Target × Target) := [
     (.virt 11, .wire 3636 27),
     (.virt 12111, .wire 3636 28),
     (.virt 11, .wire 3636 29),
-    (.virt 12110, .wire 3636 30)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100608..100640`. -/
-noncomputable def privateBatchWrapper4.copies3144 : List (Target × Target) := [
+    (.virt 12110, .wire 3636 30),
     (.virt 11, .wire 3636 31),
     (.virt 12109, .wire 3636 32),
     (.virt 11, .wire 3636 33),
-    (.virt 12108, .wire 3636 34),
+    (.virt 12108, .wire 3636 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100576..100608`. -/
+noncomputable def privateBatchWrapper4.copies3143 : List (Target × Target) := [
     (.virt 11, .wire 3636 35),
     (.virt 12107, .wire 3636 36),
     (.virt 11, .wire 3636 37),
@@ -22273,15 +22233,15 @@ noncomputable def privateBatchWrapper4.copies3144 : List (Target × Target) := [
     (.virt 11, .wire 3636 59),
     (.wire 2620 19, .wire 3637 2),
     (.wire 2620 18, .wire 3637 3),
-    (.wire 3636 0, .wire 3637 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100640..100672`. -/
-noncomputable def privateBatchWrapper4.copies3145 : List (Target × Target) := [
+    (.wire 3636 0, .wire 3637 4),
     (.wire 3636 1, .wire 3637 5),
     (.virt 12095, .wire 3637 6),
     (.virt 11, .wire 3637 7),
-    (.virt 12094, .wire 3637 8),
+    (.virt 12094, .wire 3637 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100608..100640`. -/
+noncomputable def privateBatchWrapper4.copies3144 : List (Target × Target) := [
     (.virt 11, .wire 3637 9),
     (.virt 12093, .wire 3637 10),
     (.virt 11, .wire 3637 11),
@@ -22309,15 +22269,15 @@ noncomputable def privateBatchWrapper4.copies3145 : List (Target × Target) := [
     (.virt 11, .wire 3637 33),
     (.virt 12081, .wire 3637 34),
     (.virt 11, .wire 3637 35),
-    (.virt 12080, .wire 3637 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100672..100704`. -/
-noncomputable def privateBatchWrapper4.copies3146 : List (Target × Target) := [
+    (.virt 12080, .wire 3637 36),
     (.virt 11, .wire 3637 37),
     (.virt 12079, .wire 3637 38),
     (.virt 11, .wire 3637 39),
-    (.virt 12034, .wire 3637 40),
+    (.virt 12034, .wire 3637 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100640..100672`. -/
+noncomputable def privateBatchWrapper4.copies3145 : List (Target × Target) := [
     (.virt 11, .wire 3637 41),
     (.virt 12033, .wire 3637 42),
     (.virt 11, .wire 3637 43),
@@ -22345,15 +22305,15 @@ noncomputable def privateBatchWrapper4.copies3146 : List (Target × Target) := [
     (.virt 11, .wire 3638 7),
     (.virt 12023, .wire 3638 8),
     (.virt 11, .wire 3638 9),
-    (.virt 12022, .wire 3638 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100704..100736`. -/
-noncomputable def privateBatchWrapper4.copies3147 : List (Target × Target) := [
+    (.virt 12022, .wire 3638 10),
     (.virt 11, .wire 3638 11),
     (.virt 12021, .wire 3638 12),
     (.virt 11, .wire 3638 13),
-    (.virt 12020, .wire 3638 14),
+    (.virt 12020, .wire 3638 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100672..100704`. -/
+noncomputable def privateBatchWrapper4.copies3146 : List (Target × Target) := [
     (.virt 11, .wire 3638 15),
     (.virt 12019, .wire 3638 16),
     (.virt 11, .wire 3638 17),
@@ -22381,15 +22341,15 @@ noncomputable def privateBatchWrapper4.copies3147 : List (Target × Target) := [
     (.virt 11, .wire 3638 39),
     (.virt 12007, .wire 3638 40),
     (.virt 11, .wire 3638 41),
-    (.virt 12006, .wire 3638 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100736..100768`. -/
-noncomputable def privateBatchWrapper4.copies3148 : List (Target × Target) := [
+    (.virt 12006, .wire 3638 42),
     (.virt 11, .wire 3638 43),
     (.virt 12005, .wire 3638 44),
     (.virt 11, .wire 3638 45),
-    (.virt 12004, .wire 3638 46),
+    (.virt 12004, .wire 3638 46)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100704..100736`. -/
+noncomputable def privateBatchWrapper4.copies3147 : List (Target × Target) := [
     (.virt 11, .wire 3638 47),
     (.virt 12003, .wire 3638 48),
     (.virt 11, .wire 3638 49),
@@ -22417,15 +22377,15 @@ noncomputable def privateBatchWrapper4.copies3148 : List (Target × Target) := [
     (.virt 11, .wire 3639 13),
     (.virt 11993, .wire 3639 14),
     (.virt 11, .wire 3639 15),
-    (.virt 11992, .wire 3639 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100768..100800`. -/
-noncomputable def privateBatchWrapper4.copies3149 : List (Target × Target) := [
+    (.virt 11992, .wire 3639 16),
     (.virt 11, .wire 3639 17),
     (.virt 11991, .wire 3639 18),
     (.virt 11, .wire 3639 19),
-    (.virt 11990, .wire 3639 20),
+    (.virt 11990, .wire 3639 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100736..100768`. -/
+noncomputable def privateBatchWrapper4.copies3148 : List (Target × Target) := [
     (.virt 11, .wire 3639 21),
     (.virt 11989, .wire 3639 22),
     (.virt 11, .wire 3639 23),
@@ -22453,15 +22413,15 @@ noncomputable def privateBatchWrapper4.copies3149 : List (Target × Target) := [
     (.virt 11, .wire 3639 45),
     (.virt 11977, .wire 3639 46),
     (.virt 11, .wire 3639 47),
-    (.virt 11976, .wire 3639 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100800..100832`. -/
-noncomputable def privateBatchWrapper4.copies3150 : List (Target × Target) := [
+    (.virt 11976, .wire 3639 48),
     (.virt 11, .wire 3639 49),
     (.virt 11975, .wire 3639 50),
     (.virt 11, .wire 3639 51),
-    (.virt 11974, .wire 3639 52),
+    (.virt 11974, .wire 3639 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100768..100800`. -/
+noncomputable def privateBatchWrapper4.copies3149 : List (Target × Target) := [
     (.virt 11, .wire 3639 53),
     (.virt 11973, .wire 3639 54),
     (.virt 11, .wire 3639 55),
@@ -22489,15 +22449,15 @@ noncomputable def privateBatchWrapper4.copies3150 : List (Target × Target) := [
     (.wire 3530 17, .virt 11),
     (.wire 3529 30, .wire 3530 18),
     (.wire 3529 31, .wire 3530 19),
-    (.virt 18379, .wire 3530 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100832..100864`. -/
-noncomputable def privateBatchWrapper4.copies3151 : List (Target × Target) := [
+    (.virt 18379, .wire 3530 20),
     (.virt 18380, .wire 3530 21),
     (.wire 2620 19, .wire 3531 8),
     (.wire 2620 18, .wire 3531 9),
-    (.virt 12260, .wire 3531 10),
+    (.virt 12260, .wire 3531 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100800..100832`. -/
+noncomputable def privateBatchWrapper4.copies3150 : List (Target × Target) := [
     (.virt 11, .wire 3531 11),
     (.virt 12259, .wire 3531 12),
     (.virt 11, .wire 3531 13),
@@ -22525,15 +22485,15 @@ noncomputable def privateBatchWrapper4.copies3151 : List (Target × Target) := [
     (.wire 3530 23, .wire 3530 27),
     (.wire 3529 54, .wire 3530 30),
     (.wire 3529 55, .wire 3530 31),
-    (.virt 18381, .wire 3530 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100864..100896`. -/
-noncomputable def privateBatchWrapper4.copies3152 : List (Target × Target) := [
+    (.virt 18381, .wire 3530 32),
     (.virt 18382, .wire 3530 33),
     (.wire 3530 34, .virt 13),
     (.wire 3530 35, .virt 11),
-    (.wire 3529 46, .wire 3531 24),
+    (.wire 3529 46, .wire 3531 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100832..100864`. -/
+noncomputable def privateBatchWrapper4.copies3151 : List (Target × Target) := [
     (.wire 3529 47, .wire 3531 25),
     (.virt 18381, .wire 3531 26),
     (.virt 18382, .wire 3531 27),
@@ -22561,15 +22521,15 @@ noncomputable def privateBatchWrapper4.copies3152 : List (Target × Target) := [
     (.virt 12414, .wire 3629 48),
     (.virt 12416, .wire 3629 49),
     (.virt 12418, .wire 3629 50),
-    (.virt 12420, .wire 3629 51)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100896..100928`. -/
-noncomputable def privateBatchWrapper4.copies3153 : List (Target × Target) := [
+    (.virt 12420, .wire 3629 51),
     (.virt 12422, .wire 3629 52),
     (.virt 12424, .wire 3629 53),
     (.wire 3549 19, .wire 3629 36),
-    (.virt 18383, .wire 3629 37),
+    (.virt 18383, .wire 3629 37)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100864..100896`. -/
+noncomputable def privateBatchWrapper4.copies3152 : List (Target × Target) := [
     (.virt 12395, .wire 3640 2),
     (.virt 12397, .wire 3640 3),
     (.virt 12399, .wire 3640 4),
@@ -22597,15 +22557,15 @@ noncomputable def privateBatchWrapper4.copies3153 : List (Target × Target) := [
     (.wire 3547 3, .wire 2512 17),
     (.wire 2511 19, .wire 2512 18),
     (.wire 2512 19, .wire 2513 16),
-    (.wire 3547 2, .wire 2513 17)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100928..100960`. -/
-noncomputable def privateBatchWrapper4.copies3154 : List (Target × Target) := [
+    (.wire 3547 2, .wire 2513 17),
     (.wire 2512 19, .wire 2513 18),
     (.wire 2513 19, .wire 2498 36),
     (.wire 3547 1, .wire 2498 37),
-    (.wire 2513 19, .wire 2498 38),
+    (.wire 2513 19, .wire 2498 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100896..100928`. -/
+noncomputable def privateBatchWrapper4.copies3153 : List (Target × Target) := [
     (.wire 2498 39, .wire 3434 40),
     (.wire 3434 39, .wire 3434 41),
     (.wire 2498 39, .wire 3434 42),
@@ -22633,15 +22593,15 @@ noncomputable def privateBatchWrapper4.copies3154 : List (Target × Target) := [
     (.virt 12404, .wire 3641 21),
     (.virt 12405, .wire 3641 22),
     (.virt 12420, .wire 3641 23),
-    (.virt 12421, .wire 3641 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100960..100992`. -/
-noncomputable def privateBatchWrapper4.copies3155 : List (Target × Target) := [
+    (.virt 12421, .wire 3641 24),
     (.virt 12400, .wire 3641 25),
     (.virt 12401, .wire 3641 26),
     (.virt 12416, .wire 3641 27),
-    (.virt 12417, .wire 3641 28),
+    (.virt 12417, .wire 3641 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100928..100960`. -/
+noncomputable def privateBatchWrapper4.copies3154 : List (Target × Target) := [
     (.virt 12408, .wire 3641 29),
     (.virt 12409, .wire 3641 30),
     (.virt 12424, .wire 3641 31),
@@ -22669,15 +22629,15 @@ noncomputable def privateBatchWrapper4.copies3155 : List (Target × Target) := [
     (.virt 12406, .wire 3643 4),
     (.virt 12407, .wire 3643 5),
     (.virt 12408, .wire 3643 6),
-    (.virt 12409, .wire 3643 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `100992..101024`. -/
-noncomputable def privateBatchWrapper4.copies3156 : List (Target × Target) := [
+    (.virt 12409, .wire 3643 7),
     (.wire 3642 20, .wire 3643 8),
     (.wire 3642 21, .wire 3643 9),
     (.wire 3642 22, .wire 3643 10),
-    (.wire 3642 23, .wire 3643 11),
+    (.wire 3642 23, .wire 3643 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100960..100992`. -/
+noncomputable def privateBatchWrapper4.copies3155 : List (Target × Target) := [
     (.virt 11, .wire 3644 24),
     (.virt 12410, .wire 3644 0),
     (.virt 12411, .wire 3644 1),
@@ -22705,15 +22665,15 @@ noncomputable def privateBatchWrapper4.copies3156 : List (Target × Target) := [
     (.wire 3644 22, .wire 3645 10),
     (.wire 3644 23, .wire 3645 11),
     (.wire 3547 5, .wire 3646 24),
-    (.wire 3645 12, .wire 3646 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101024..101056`. -/
-noncomputable def privateBatchWrapper4.copies3157 : List (Target × Target) := [
+    (.wire 3645 12, .wire 3646 0),
     (.wire 3645 13, .wire 3646 1),
     (.wire 3645 14, .wire 3646 2),
     (.wire 3645 15, .wire 3646 3),
-    (.virt 12426, .wire 3646 4),
+    (.virt 12426, .wire 3646 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `100992..101024`. -/
+noncomputable def privateBatchWrapper4.copies3156 : List (Target × Target) := [
     (.virt 12427, .wire 3646 5),
     (.virt 12428, .wire 3646 6),
     (.virt 12429, .wire 3646 7),
@@ -22741,15 +22701,15 @@ noncomputable def privateBatchWrapper4.copies3157 : List (Target × Target) := [
     (.wire 3647 15, .wire 3648 3),
     (.virt 12434, .wire 3648 4),
     (.virt 12435, .wire 3648 5),
-    (.virt 12436, .wire 3648 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101056..101088`. -/
-noncomputable def privateBatchWrapper4.copies3158 : List (Target × Target) := [
+    (.virt 12436, .wire 3648 6),
     (.virt 12437, .wire 3648 7),
     (.virt 11, .wire 3648 8),
     (.virt 11, .wire 3648 9),
-    (.virt 11, .wire 3648 10),
+    (.virt 11, .wire 3648 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101024..101056`. -/
+noncomputable def privateBatchWrapper4.copies3157 : List (Target × Target) := [
     (.virt 11, .wire 3648 11),
     (.wire 3547 8, .wire 3649 24),
     (.wire 3648 12, .wire 3649 0),
@@ -22777,15 +22737,15 @@ noncomputable def privateBatchWrapper4.copies3158 : List (Target × Target) := [
     (.virt 11, .wire 3650 9),
     (.virt 11, .wire 3650 10),
     (.virt 11, .wire 3650 11),
-    (.wire 3547 10, .wire 3651 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101088..101120`. -/
-noncomputable def privateBatchWrapper4.copies3159 : List (Target × Target) := [
+    (.wire 3547 10, .wire 3651 24),
     (.wire 3650 12, .wire 3651 0),
     (.wire 3650 13, .wire 3651 1),
     (.wire 3650 14, .wire 3651 2),
-    (.wire 3650 15, .wire 3651 3),
+    (.wire 3650 15, .wire 3651 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101056..101088`. -/
+noncomputable def privateBatchWrapper4.copies3158 : List (Target × Target) := [
     (.virt 12446, .wire 3651 4),
     (.virt 12447, .wire 3651 5),
     (.virt 12448, .wire 3651 6),
@@ -22813,15 +22773,15 @@ noncomputable def privateBatchWrapper4.copies3159 : List (Target × Target) := [
     (.virt 10470, .wire 3640 23),
     (.virt 10474, .wire 3640 24),
     (.virt 10478, .wire 3640 25),
-    (.virt 10482, .wire 3640 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101120..101152`. -/
-noncomputable def privateBatchWrapper4.copies3160 : List (Target × Target) := [
+    (.virt 10482, .wire 3640 26),
     (.virt 10486, .wire 3640 27),
     (.virt 10490, .wire 3640 28),
     (.virt 10494, .wire 3640 29),
-    (.virt 10498, .wire 3640 30),
+    (.virt 10498, .wire 3640 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101088..101120`. -/
+noncomputable def privateBatchWrapper4.copies3159 : List (Target × Target) := [
     (.virt 10502, .wire 3640 31),
     (.virt 10506, .wire 3640 32),
     (.virt 10510, .wire 3640 33),
@@ -22849,15 +22809,15 @@ noncomputable def privateBatchWrapper4.copies3160 : List (Target × Target) := [
     (.wire 3549 7, .wire 3640 36),
     (.virt 18386, .wire 3640 37),
     (.virt 18386, .wire 3652 13),
-    (.virt 10460, .wire 3653 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101152..101184`. -/
-noncomputable def privateBatchWrapper4.copies3161 : List (Target × Target) := [
+    (.virt 10460, .wire 3653 2),
     (.virt 10464, .wire 3653 3),
     (.virt 10468, .wire 3653 4),
     (.virt 10472, .wire 3653 5),
-    (.virt 10476, .wire 3653 6),
+    (.virt 10476, .wire 3653 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101120..101152`. -/
+noncomputable def privateBatchWrapper4.copies3160 : List (Target × Target) := [
     (.virt 10480, .wire 3653 7),
     (.virt 10484, .wire 3653 8),
     (.virt 10488, .wire 3653 9),
@@ -22885,15 +22845,15 @@ noncomputable def privateBatchWrapper4.copies3161 : List (Target × Target) := [
     (.virt 10501, .wire 3653 30),
     (.virt 10505, .wire 3653 31),
     (.virt 10509, .wire 3653 32),
-    (.virt 10513, .wire 3653 33)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101184..101216`. -/
-noncomputable def privateBatchWrapper4.copies3162 : List (Target × Target) := [
+    (.virt 10513, .wire 3653 33),
     (.virt 10517, .wire 3653 34),
     (.virt 10521, .wire 3653 35),
     (.wire 3549 7, .wire 3653 18),
-    (.virt 18388, .wire 3653 19),
+    (.virt 18388, .wire 3653 19)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101152..101184`. -/
+noncomputable def privateBatchWrapper4.copies3161 : List (Target × Target) := [
     (.virt 18388, .wire 3652 15),
     (.wire 3434 39, .wire 3434 44),
     (.wire 3434 39, .wire 3434 45),
@@ -22921,15 +22881,15 @@ noncomputable def privateBatchWrapper4.copies3162 : List (Target × Target) := [
     (.virt 11, .wire 3654 13),
     (.virt 11, .wire 3654 14),
     (.virt 11, .wire 3654 15),
-    (.virt 11, .wire 3654 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101216..101248`. -/
-noncomputable def privateBatchWrapper4.copies3163 : List (Target × Target) := [
+    (.virt 11, .wire 3654 16),
     (.virt 11, .wire 3654 17),
     (.virt 11, .wire 3654 18),
     (.virt 11, .wire 3654 19),
-    (.virt 11, .wire 3654 20),
+    (.virt 11, .wire 3654 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101184..101216`. -/
+noncomputable def privateBatchWrapper4.copies3162 : List (Target × Target) := [
     (.virt 11, .wire 3654 21),
     (.virt 11, .wire 3654 22),
     (.virt 11, .wire 3654 23),
@@ -22957,15 +22917,15 @@ noncomputable def privateBatchWrapper4.copies3163 : List (Target × Target) := [
     (.virt 18265, .wire 3654 45),
     (.virt 18262, .wire 3654 46),
     (.virt 18263, .wire 3654 47),
-    (.virt 18260, .wire 3654 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101248..101280`. -/
-noncomputable def privateBatchWrapper4.copies3164 : List (Target × Target) := [
+    (.virt 18260, .wire 3654 48),
     (.virt 18261, .wire 3654 49),
     (.virt 18258, .wire 3654 50),
     (.virt 18259, .wire 3654 51),
-    (.virt 18256, .wire 3654 52),
+    (.virt 18256, .wire 3654 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101216..101248`. -/
+noncomputable def privateBatchWrapper4.copies3163 : List (Target × Target) := [
     (.virt 18257, .wire 3654 53),
     (.virt 18254, .wire 3654 54),
     (.virt 18255, .wire 3654 55),
@@ -22993,15 +22953,15 @@ noncomputable def privateBatchWrapper4.copies3164 : List (Target × Target) := [
     (.wire 3656 21, .virt 11),
     (.wire 3656 22, .virt 11),
     (.wire 3656 23, .virt 11),
-    (.wire 3656 24, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101280..101312`. -/
-noncomputable def privateBatchWrapper4.copies3165 : List (Target × Target) := [
+    (.wire 3656 24, .virt 11),
     (.wire 3656 25, .virt 11),
     (.wire 3656 26, .virt 11),
     (.wire 3656 27, .virt 11),
-    (.wire 3656 28, .virt 11),
+    (.wire 3656 28, .virt 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101248..101280`. -/
+noncomputable def privateBatchWrapper4.copies3164 : List (Target × Target) := [
     (.wire 3656 29, .virt 11),
     (.wire 3656 30, .virt 11),
     (.wire 3656 31, .virt 11),
@@ -23029,15 +22989,15 @@ noncomputable def privateBatchWrapper4.copies3165 : List (Target × Target) := [
     (.wire 3656 53, .virt 11),
     (.wire 3656 54, .virt 11),
     (.wire 3656 55, .virt 11),
-    (.wire 3656 56, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101312..101344`. -/
-noncomputable def privateBatchWrapper4.copies3166 : List (Target × Target) := [
+    (.wire 3656 56, .virt 11),
     (.wire 3656 57, .virt 11),
     (.wire 3656 58, .virt 11),
     (.wire 3656 59, .virt 11),
-    (.virt 9343, .wire 3549 20),
+    (.virt 9343, .wire 3549 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101280..101312`. -/
+noncomputable def privateBatchWrapper4.copies3165 : List (Target × Target) := [
     (.wire 3656 0, .wire 3549 21),
     (.wire 3655 0, .wire 3549 22),
     (.wire 3549 23, .wire 2633 14),
@@ -23065,15 +23025,15 @@ noncomputable def privateBatchWrapper4.copies3166 : List (Target × Target) := [
     (.virt 11, .wire 3657 11),
     (.virt 11, .wire 3658 24),
     (.virt 12462, .wire 3658 0),
-    (.virt 12463, .wire 3658 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101344..101376`. -/
-noncomputable def privateBatchWrapper4.copies3167 : List (Target × Target) := [
+    (.virt 12463, .wire 3658 1),
     (.virt 12464, .wire 3658 2),
     (.virt 12465, .wire 3658 3),
     (.virt 12466, .wire 3658 4),
-    (.virt 12467, .wire 3658 5),
+    (.virt 12467, .wire 3658 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101312..101344`. -/
+noncomputable def privateBatchWrapper4.copies3166 : List (Target × Target) := [
     (.virt 12468, .wire 3658 6),
     (.virt 12469, .wire 3658 7),
     (.wire 3657 20, .wire 3658 8),
@@ -23101,15 +23061,15 @@ noncomputable def privateBatchWrapper4.copies3167 : List (Target × Target) := [
     (.virt 12482, .wire 3660 4),
     (.virt 12483, .wire 3660 5),
     (.virt 12484, .wire 3660 6),
-    (.virt 12485, .wire 3660 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101376..101408`. -/
-noncomputable def privateBatchWrapper4.copies3168 : List (Target × Target) := [
+    (.virt 12485, .wire 3660 7),
     (.wire 3659 20, .wire 3660 8),
     (.wire 3659 21, .wire 3660 9),
     (.wire 3659 22, .wire 3660 10),
-    (.wire 3659 23, .wire 3660 11),
+    (.wire 3659 23, .wire 3660 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101344..101376`. -/
+noncomputable def privateBatchWrapper4.copies3167 : List (Target × Target) := [
     (.virt 11, .wire 3661 24),
     (.virt 12486, .wire 3661 0),
     (.virt 12487, .wire 3661 1),
@@ -23137,15 +23097,15 @@ noncomputable def privateBatchWrapper4.copies3168 : List (Target × Target) := [
     (.wire 3661 22, .wire 3662 10),
     (.wire 3661 23, .wire 3662 11),
     (.virt 11, .wire 3663 24),
-    (.virt 12502, .wire 3663 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101408..101440`. -/
-noncomputable def privateBatchWrapper4.copies3169 : List (Target × Target) := [
+    (.virt 12502, .wire 3663 0),
     (.virt 12503, .wire 3663 1),
     (.virt 12504, .wire 3663 2),
     (.virt 12505, .wire 3663 3),
-    (.virt 12506, .wire 3663 4),
+    (.virt 12506, .wire 3663 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101376..101408`. -/
+noncomputable def privateBatchWrapper4.copies3168 : List (Target × Target) := [
     (.virt 12507, .wire 3663 5),
     (.virt 12508, .wire 3663 6),
     (.virt 12509, .wire 3663 7),
@@ -23173,15 +23133,15 @@ noncomputable def privateBatchWrapper4.copies3169 : List (Target × Target) := [
     (.wire 3664 15, .wire 3665 3),
     (.virt 12518, .wire 3665 4),
     (.virt 12519, .wire 3665 5),
-    (.virt 12520, .wire 3665 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101440..101472`. -/
-noncomputable def privateBatchWrapper4.copies3170 : List (Target × Target) := [
+    (.virt 12520, .wire 3665 6),
     (.virt 12521, .wire 3665 7),
     (.virt 11, .wire 3665 8),
     (.virt 11, .wire 3665 9),
-    (.virt 11, .wire 3665 10),
+    (.virt 11, .wire 3665 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101408..101440`. -/
+noncomputable def privateBatchWrapper4.copies3169 : List (Target × Target) := [
     (.virt 11, .wire 3665 11),
     (.wire 3655 2, .wire 3666 24),
     (.wire 3665 12, .wire 3666 0),
@@ -23209,15 +23169,15 @@ noncomputable def privateBatchWrapper4.copies3170 : List (Target × Target) := [
     (.virt 11, .wire 3667 9),
     (.virt 11, .wire 3667 10),
     (.virt 11, .wire 3667 11),
-    (.wire 3655 4, .wire 3668 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101472..101504`. -/
-noncomputable def privateBatchWrapper4.copies3171 : List (Target × Target) := [
+    (.wire 3655 4, .wire 3668 24),
     (.wire 3667 12, .wire 3668 0),
     (.wire 3667 13, .wire 3668 1),
     (.wire 3667 14, .wire 3668 2),
-    (.wire 3667 15, .wire 3668 3),
+    (.wire 3667 15, .wire 3668 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101440..101472`. -/
+noncomputable def privateBatchWrapper4.copies3170 : List (Target × Target) := [
     (.virt 12530, .wire 3668 4),
     (.virt 12531, .wire 3668 5),
     (.virt 12532, .wire 3668 6),
@@ -23245,15 +23205,15 @@ noncomputable def privateBatchWrapper4.copies3171 : List (Target × Target) := [
     (.wire 3669 14, .wire 3670 2),
     (.wire 3669 15, .wire 3670 3),
     (.virt 12538, .wire 3670 4),
-    (.virt 12539, .wire 3670 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101504..101536`. -/
-noncomputable def privateBatchWrapper4.copies3172 : List (Target × Target) := [
+    (.virt 12539, .wire 3670 5),
     (.virt 12540, .wire 3670 6),
     (.virt 12541, .wire 3670 7),
     (.virt 11, .wire 3670 8),
-    (.virt 11, .wire 3670 9),
+    (.virt 11, .wire 3670 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101472..101504`. -/
+noncomputable def privateBatchWrapper4.copies3171 : List (Target × Target) := [
     (.virt 11, .wire 3670 10),
     (.virt 11, .wire 3670 11),
     (.wire 3655 7, .wire 3671 24),
@@ -23281,15 +23241,15 @@ noncomputable def privateBatchWrapper4.copies3172 : List (Target × Target) := [
     (.virt 11, .wire 3672 8),
     (.virt 11, .wire 3672 9),
     (.virt 11, .wire 3672 10),
-    (.virt 11, .wire 3672 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101536..101568`. -/
-noncomputable def privateBatchWrapper4.copies3173 : List (Target × Target) := [
+    (.virt 11, .wire 3672 11),
     (.wire 3655 9, .wire 3673 24),
     (.wire 3672 12, .wire 3673 0),
     (.wire 3672 13, .wire 3673 1),
-    (.wire 3672 14, .wire 3673 2),
+    (.wire 3672 14, .wire 3673 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101504..101536`. -/
+noncomputable def privateBatchWrapper4.copies3172 : List (Target × Target) := [
     (.wire 3672 15, .wire 3673 3),
     (.virt 12550, .wire 3673 4),
     (.virt 12551, .wire 3673 5),
@@ -23317,15 +23277,15 @@ noncomputable def privateBatchWrapper4.copies3173 : List (Target × Target) := [
     (.wire 3674 13, .wire 3675 1),
     (.wire 3674 14, .wire 3675 2),
     (.wire 3674 15, .wire 3675 3),
-    (.virt 12558, .wire 3675 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101568..101600`. -/
-noncomputable def privateBatchWrapper4.copies3174 : List (Target × Target) := [
+    (.virt 12558, .wire 3675 4),
     (.virt 12559, .wire 3675 5),
     (.virt 12560, .wire 3675 6),
     (.virt 12561, .wire 3675 7),
-    (.virt 11, .wire 3675 8),
+    (.virt 11, .wire 3675 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101536..101568`. -/
+noncomputable def privateBatchWrapper4.copies3173 : List (Target × Target) := [
     (.virt 11, .wire 3675 9),
     (.virt 11, .wire 3675 10),
     (.virt 11, .wire 3675 11),
@@ -23353,15 +23313,15 @@ noncomputable def privateBatchWrapper4.copies3174 : List (Target × Target) := [
     (.virt 206, .wire 3676 4),
     (.virt 210, .wire 3676 5),
     (.virt 214, .wire 3676 6),
-    (.virt 218, .wire 3676 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101600..101632`. -/
-noncomputable def privateBatchWrapper4.copies3175 : List (Target × Target) := [
+    (.virt 218, .wire 3676 7),
     (.virt 222, .wire 3676 8),
     (.virt 226, .wire 3676 9),
     (.virt 230, .wire 3676 10),
-    (.virt 234, .wire 3676 11),
+    (.virt 234, .wire 3676 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101568..101600`. -/
+noncomputable def privateBatchWrapper4.copies3174 : List (Target × Target) := [
     (.virt 238, .wire 3676 12),
     (.virt 242, .wire 3676 13),
     (.virt 246, .wire 3676 14),
@@ -23389,15 +23349,15 @@ noncomputable def privateBatchWrapper4.copies3175 : List (Target × Target) := [
     (.virt 259, .wire 3676 35),
     (.wire 3549 35, .wire 3676 18),
     (.virt 18391, .wire 3676 19),
-    (.virt 18391, .wire 3675 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101632..101664`. -/
-noncomputable def privateBatchWrapper4.copies3176 : List (Target × Target) := [
+    (.virt 18391, .wire 3675 14),
     (.virt 200, .wire 3676 38),
     (.virt 204, .wire 3676 39),
     (.virt 208, .wire 3676 40),
-    (.virt 212, .wire 3676 41),
+    (.virt 212, .wire 3676 41)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101600..101632`. -/
+noncomputable def privateBatchWrapper4.copies3175 : List (Target × Target) := [
     (.virt 216, .wire 3676 42),
     (.virt 220, .wire 3676 43),
     (.virt 224, .wire 3676 44),
@@ -23425,15 +23385,15 @@ noncomputable def privateBatchWrapper4.copies3176 : List (Target × Target) := [
     (.virt 9349, .wire 3677 8),
     (.virt 11, .wire 3677 9),
     (.virt 11, .wire 3677 10),
-    (.virt 11, .wire 3677 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101664..101696`. -/
-noncomputable def privateBatchWrapper4.copies3177 : List (Target × Target) := [
+    (.virt 11, .wire 3677 11),
     (.virt 11, .wire 3678 24),
     (.virt 12570, .wire 3678 0),
     (.virt 12571, .wire 3678 1),
-    (.virt 12572, .wire 3678 2),
+    (.virt 12572, .wire 3678 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101632..101664`. -/
+noncomputable def privateBatchWrapper4.copies3176 : List (Target × Target) := [
     (.virt 12573, .wire 3678 3),
     (.virt 12574, .wire 3678 4),
     (.virt 12575, .wire 3678 5),
@@ -23461,15 +23421,15 @@ noncomputable def privateBatchWrapper4.copies3177 : List (Target × Target) := [
     (.virt 12587, .wire 3680 1),
     (.virt 12588, .wire 3680 2),
     (.virt 12589, .wire 3680 3),
-    (.virt 12590, .wire 3680 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101696..101728`. -/
-noncomputable def privateBatchWrapper4.copies3178 : List (Target × Target) := [
+    (.virt 12590, .wire 3680 4),
     (.virt 12591, .wire 3680 5),
     (.virt 12592, .wire 3680 6),
     (.virt 12593, .wire 3680 7),
-    (.wire 3679 20, .wire 3680 8),
+    (.wire 3679 20, .wire 3680 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101664..101696`. -/
+noncomputable def privateBatchWrapper4.copies3177 : List (Target × Target) := [
     (.wire 3679 21, .wire 3680 9),
     (.wire 3679 22, .wire 3680 10),
     (.wire 3679 23, .wire 3680 11),
@@ -23497,15 +23457,15 @@ noncomputable def privateBatchWrapper4.copies3178 : List (Target × Target) := [
     (.virt 12609, .wire 3682 7),
     (.wire 3681 20, .wire 3682 8),
     (.wire 3681 21, .wire 3682 9),
-    (.wire 3681 22, .wire 3682 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101728..101760`. -/
-noncomputable def privateBatchWrapper4.copies3179 : List (Target × Target) := [
+    (.wire 3681 22, .wire 3682 10),
     (.wire 3681 23, .wire 3682 11),
     (.virt 11, .wire 3683 24),
     (.virt 12610, .wire 3683 0),
-    (.virt 12611, .wire 3683 1),
+    (.virt 12611, .wire 3683 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101696..101728`. -/
+noncomputable def privateBatchWrapper4.copies3178 : List (Target × Target) := [
     (.virt 12612, .wire 3683 2),
     (.virt 12613, .wire 3683 3),
     (.virt 12614, .wire 3683 4),
@@ -23533,15 +23493,15 @@ noncomputable def privateBatchWrapper4.copies3179 : List (Target × Target) := [
     (.virt 12626, .wire 3685 0),
     (.virt 12627, .wire 3685 1),
     (.virt 12628, .wire 3685 2),
-    (.virt 12629, .wire 3685 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101760..101792`. -/
-noncomputable def privateBatchWrapper4.copies3180 : List (Target × Target) := [
+    (.virt 12629, .wire 3685 3),
     (.virt 12630, .wire 3685 4),
     (.virt 12631, .wire 3685 5),
     (.virt 12632, .wire 3685 6),
-    (.virt 12633, .wire 3685 7),
+    (.virt 12633, .wire 3685 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101728..101760`. -/
+noncomputable def privateBatchWrapper4.copies3179 : List (Target × Target) := [
     (.wire 3684 20, .wire 3685 8),
     (.wire 3684 21, .wire 3685 9),
     (.wire 3684 22, .wire 3685 10),
@@ -23569,15 +23529,15 @@ noncomputable def privateBatchWrapper4.copies3180 : List (Target × Target) := [
     (.virt 12648, .wire 3687 6),
     (.virt 12649, .wire 3687 7),
     (.wire 3686 20, .wire 3687 8),
-    (.wire 3686 21, .wire 3687 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101792..101824`. -/
-noncomputable def privateBatchWrapper4.copies3181 : List (Target × Target) := [
+    (.wire 3686 21, .wire 3687 9),
     (.wire 3686 22, .wire 3687 10),
     (.wire 3686 23, .wire 3687 11),
     (.virt 11, .wire 3688 24),
-    (.virt 12650, .wire 3688 0),
+    (.virt 12650, .wire 3688 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101760..101792`. -/
+noncomputable def privateBatchWrapper4.copies3180 : List (Target × Target) := [
     (.virt 12651, .wire 3688 1),
     (.virt 12652, .wire 3688 2),
     (.virt 12653, .wire 3688 3),
@@ -23605,15 +23565,15 @@ noncomputable def privateBatchWrapper4.copies3181 : List (Target × Target) := [
     (.virt 11, .wire 3690 24),
     (.virt 12666, .wire 3690 0),
     (.virt 12667, .wire 3690 1),
-    (.virt 12668, .wire 3690 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101824..101856`. -/
-noncomputable def privateBatchWrapper4.copies3182 : List (Target × Target) := [
+    (.virt 12668, .wire 3690 2),
     (.virt 12669, .wire 3690 3),
     (.virt 12670, .wire 3690 4),
     (.virt 12671, .wire 3690 5),
-    (.virt 12672, .wire 3690 6),
+    (.virt 12672, .wire 3690 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101792..101824`. -/
+noncomputable def privateBatchWrapper4.copies3181 : List (Target × Target) := [
     (.virt 12673, .wire 3690 7),
     (.wire 3689 20, .wire 3690 8),
     (.wire 3689 21, .wire 3690 9),
@@ -23641,15 +23601,15 @@ noncomputable def privateBatchWrapper4.copies3182 : List (Target × Target) := [
     (.virt 12687, .wire 3692 5),
     (.virt 12688, .wire 3692 6),
     (.virt 12689, .wire 3692 7),
-    (.wire 3691 20, .wire 3692 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101856..101888`. -/
-noncomputable def privateBatchWrapper4.copies3183 : List (Target × Target) := [
+    (.wire 3691 20, .wire 3692 8),
     (.wire 3691 21, .wire 3692 9),
     (.wire 3691 22, .wire 3692 10),
     (.wire 3691 23, .wire 3692 11),
-    (.virt 11, .wire 3693 24),
+    (.virt 11, .wire 3693 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101824..101856`. -/
+noncomputable def privateBatchWrapper4.copies3182 : List (Target × Target) := [
     (.virt 12690, .wire 3693 0),
     (.virt 12691, .wire 3693 1),
     (.virt 12692, .wire 3693 2),
@@ -23677,15 +23637,15 @@ noncomputable def privateBatchWrapper4.copies3183 : List (Target × Target) := [
     (.virt 11, .wire 3694 11),
     (.wire 3655 2, .wire 3695 24),
     (.wire 3694 12, .wire 3695 0),
-    (.wire 3694 13, .wire 3695 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101888..101920`. -/
-noncomputable def privateBatchWrapper4.copies3184 : List (Target × Target) := [
+    (.wire 3694 13, .wire 3695 1),
     (.wire 3694 14, .wire 3695 2),
     (.wire 3694 15, .wire 3695 3),
     (.virt 12701, .wire 3695 4),
-    (.virt 12702, .wire 3695 5),
+    (.virt 12702, .wire 3695 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101856..101888`. -/
+noncomputable def privateBatchWrapper4.copies3183 : List (Target × Target) := [
     (.virt 12703, .wire 3695 6),
     (.virt 12704, .wire 3695 7),
     (.virt 11, .wire 3695 8),
@@ -23713,15 +23673,15 @@ noncomputable def privateBatchWrapper4.copies3184 : List (Target × Target) := [
     (.virt 12709, .wire 3697 4),
     (.virt 12710, .wire 3697 5),
     (.virt 12711, .wire 3697 6),
-    (.virt 12712, .wire 3697 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101920..101952`. -/
-noncomputable def privateBatchWrapper4.copies3185 : List (Target × Target) := [
+    (.virt 12712, .wire 3697 7),
     (.virt 11, .wire 3697 8),
     (.virt 11, .wire 3697 9),
     (.virt 11, .wire 3697 10),
-    (.virt 11, .wire 3697 11),
+    (.virt 11, .wire 3697 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101888..101920`. -/
+noncomputable def privateBatchWrapper4.copies3184 : List (Target × Target) := [
     (.wire 3655 5, .wire 3698 24),
     (.wire 3697 12, .wire 3698 0),
     (.wire 3697 13, .wire 3698 1),
@@ -23749,15 +23709,15 @@ noncomputable def privateBatchWrapper4.copies3185 : List (Target × Target) := [
     (.virt 11, .wire 3699 10),
     (.virt 11, .wire 3699 11),
     (.wire 3655 7, .wire 3700 24),
-    (.wire 3699 12, .wire 3700 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101952..101984`. -/
-noncomputable def privateBatchWrapper4.copies3186 : List (Target × Target) := [
+    (.wire 3699 12, .wire 3700 0),
     (.wire 3699 13, .wire 3700 1),
     (.wire 3699 14, .wire 3700 2),
     (.wire 3699 15, .wire 3700 3),
-    (.virt 12721, .wire 3700 4),
+    (.virt 12721, .wire 3700 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101920..101952`. -/
+noncomputable def privateBatchWrapper4.copies3185 : List (Target × Target) := [
     (.virt 12722, .wire 3700 5),
     (.virt 12723, .wire 3700 6),
     (.virt 12724, .wire 3700 7),
@@ -23785,15 +23745,15 @@ noncomputable def privateBatchWrapper4.copies3186 : List (Target × Target) := [
     (.wire 3701 15, .wire 3702 3),
     (.virt 12729, .wire 3702 4),
     (.virt 12730, .wire 3702 5),
-    (.virt 12731, .wire 3702 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `101984..102016`. -/
-noncomputable def privateBatchWrapper4.copies3187 : List (Target × Target) := [
+    (.virt 12731, .wire 3702 6),
     (.virt 12732, .wire 3702 7),
     (.virt 11, .wire 3702 8),
     (.virt 11, .wire 3702 9),
-    (.virt 11, .wire 3702 10),
+    (.virt 11, .wire 3702 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101952..101984`. -/
+noncomputable def privateBatchWrapper4.copies3186 : List (Target × Target) := [
     (.virt 11, .wire 3702 11),
     (.wire 3655 10, .wire 3703 24),
     (.wire 3702 12, .wire 3703 0),
@@ -23821,15 +23781,15 @@ noncomputable def privateBatchWrapper4.copies3187 : List (Target × Target) := [
     (.virt 11, .wire 3704 9),
     (.virt 11, .wire 3704 10),
     (.virt 11, .wire 3704 11),
-    (.virt 9766, .wire 3705 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102016..102048`. -/
-noncomputable def privateBatchWrapper4.copies3188 : List (Target × Target) := [
+    (.virt 9766, .wire 3705 2),
     (.virt 9770, .wire 3705 3),
     (.virt 9774, .wire 3705 4),
     (.virt 9778, .wire 3705 5),
-    (.virt 9782, .wire 3705 6),
+    (.virt 9782, .wire 3705 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `101984..102016`. -/
+noncomputable def privateBatchWrapper4.copies3187 : List (Target × Target) := [
     (.virt 9786, .wire 3705 7),
     (.virt 9790, .wire 3705 8),
     (.virt 9794, .wire 3705 9),
@@ -23857,15 +23817,15 @@ noncomputable def privateBatchWrapper4.copies3188 : List (Target × Target) := [
     (.virt 9807, .wire 3705 30),
     (.virt 9811, .wire 3705 31),
     (.virt 9815, .wire 3705 32),
-    (.virt 9819, .wire 3705 33)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102048..102080`. -/
-noncomputable def privateBatchWrapper4.copies3189 : List (Target × Target) := [
+    (.virt 9819, .wire 3705 33),
     (.virt 9823, .wire 3705 34),
     (.virt 9827, .wire 3705 35),
     (.wire 3549 35, .wire 3705 18),
-    (.virt 18394, .wire 3705 19),
+    (.virt 18394, .wire 3705 19)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102016..102048`. -/
+noncomputable def privateBatchWrapper4.copies3188 : List (Target × Target) := [
     (.virt 18394, .wire 3704 13),
     (.virt 9768, .wire 3705 38),
     (.virt 9772, .wire 3705 39),
@@ -23893,15 +23853,15 @@ noncomputable def privateBatchWrapper4.copies3189 : List (Target × Target) := [
     (.virt 9785, .wire 3706 6),
     (.virt 9789, .wire 3706 7),
     (.virt 9793, .wire 3706 8),
-    (.virt 9797, .wire 3706 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102080..102112`. -/
-noncomputable def privateBatchWrapper4.copies3190 : List (Target × Target) := [
+    (.virt 9797, .wire 3706 9),
     (.virt 9801, .wire 3706 10),
     (.virt 9805, .wire 3706 11),
     (.virt 9809, .wire 3706 12),
-    (.virt 9813, .wire 3706 13),
+    (.virt 9813, .wire 3706 13)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102048..102080`. -/
+noncomputable def privateBatchWrapper4.copies3189 : List (Target × Target) := [
     (.virt 9817, .wire 3706 14),
     (.virt 9821, .wire 3706 15),
     (.virt 9825, .wire 3706 16),
@@ -23929,15 +23889,15 @@ noncomputable def privateBatchWrapper4.copies3190 : List (Target × Target) := [
     (.virt 12752, .wire 3708 3),
     (.virt 12753, .wire 3708 4),
     (.virt 12754, .wire 3708 5),
-    (.virt 12755, .wire 3708 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102112..102144`. -/
-noncomputable def privateBatchWrapper4.copies3191 : List (Target × Target) := [
+    (.virt 12755, .wire 3708 6),
     (.virt 12756, .wire 3708 7),
     (.wire 3707 20, .wire 3708 8),
     (.wire 3707 21, .wire 3708 9),
-    (.wire 3707 22, .wire 3708 10),
+    (.wire 3707 22, .wire 3708 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102080..102112`. -/
+noncomputable def privateBatchWrapper4.copies3190 : List (Target × Target) := [
     (.wire 3707 23, .wire 3708 11),
     (.virt 11, .wire 3709 24),
     (.virt 12757, .wire 3709 0),
@@ -23965,15 +23925,15 @@ noncomputable def privateBatchWrapper4.copies3191 : List (Target × Target) := [
     (.virt 11, .wire 3710 9),
     (.virt 11, .wire 3710 10),
     (.virt 11, .wire 3710 11),
-    (.wire 3655 2, .wire 3711 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102144..102176`. -/
-noncomputable def privateBatchWrapper4.copies3192 : List (Target × Target) := [
+    (.wire 3655 2, .wire 3711 24),
     (.wire 3710 12, .wire 3711 0),
     (.wire 3710 13, .wire 3711 1),
     (.wire 3710 14, .wire 3711 2),
-    (.wire 3710 15, .wire 3711 3),
+    (.wire 3710 15, .wire 3711 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102112..102144`. -/
+noncomputable def privateBatchWrapper4.copies3191 : List (Target × Target) := [
     (.virt 12769, .wire 3711 4),
     (.virt 12770, .wire 3711 5),
     (.virt 12771, .wire 3711 6),
@@ -24001,15 +23961,15 @@ noncomputable def privateBatchWrapper4.copies3192 : List (Target × Target) := [
     (.wire 3712 14, .wire 3713 2),
     (.wire 3712 15, .wire 3713 3),
     (.virt 12777, .wire 3713 4),
-    (.virt 12778, .wire 3713 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102176..102208`. -/
-noncomputable def privateBatchWrapper4.copies3193 : List (Target × Target) := [
+    (.virt 12778, .wire 3713 5),
     (.virt 12779, .wire 3713 6),
     (.virt 12780, .wire 3713 7),
     (.virt 11, .wire 3713 8),
-    (.virt 11, .wire 3713 9),
+    (.virt 11, .wire 3713 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102144..102176`. -/
+noncomputable def privateBatchWrapper4.copies3192 : List (Target × Target) := [
     (.virt 11, .wire 3713 10),
     (.virt 11, .wire 3713 11),
     (.wire 3655 5, .wire 3714 24),
@@ -24037,15 +23997,15 @@ noncomputable def privateBatchWrapper4.copies3193 : List (Target × Target) := [
     (.virt 11, .wire 3715 8),
     (.virt 11, .wire 3715 9),
     (.virt 11, .wire 3715 10),
-    (.virt 11, .wire 3715 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102208..102240`. -/
-noncomputable def privateBatchWrapper4.copies3194 : List (Target × Target) := [
+    (.virt 11, .wire 3715 11),
     (.wire 3655 7, .wire 3716 24),
     (.wire 3715 12, .wire 3716 0),
     (.wire 3715 13, .wire 3716 1),
-    (.wire 3715 14, .wire 3716 2),
+    (.wire 3715 14, .wire 3716 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102176..102208`. -/
+noncomputable def privateBatchWrapper4.copies3193 : List (Target × Target) := [
     (.wire 3715 15, .wire 3716 3),
     (.virt 12789, .wire 3716 4),
     (.virt 12790, .wire 3716 5),
@@ -24073,15 +24033,15 @@ noncomputable def privateBatchWrapper4.copies3194 : List (Target × Target) := [
     (.wire 3717 13, .wire 3718 1),
     (.wire 3717 14, .wire 3718 2),
     (.wire 3717 15, .wire 3718 3),
-    (.virt 12797, .wire 3718 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102240..102272`. -/
-noncomputable def privateBatchWrapper4.copies3195 : List (Target × Target) := [
+    (.virt 12797, .wire 3718 4),
     (.virt 12798, .wire 3718 5),
     (.virt 12799, .wire 3718 6),
     (.virt 12800, .wire 3718 7),
-    (.virt 11, .wire 3718 8),
+    (.virt 11, .wire 3718 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102208..102240`. -/
+noncomputable def privateBatchWrapper4.copies3194 : List (Target × Target) := [
     (.virt 11, .wire 3718 9),
     (.virt 11, .wire 3718 10),
     (.virt 11, .wire 3718 11),
@@ -24109,15 +24069,15 @@ noncomputable def privateBatchWrapper4.copies3195 : List (Target × Target) := [
     (.virt 12808, .wire 3720 7),
     (.virt 11, .wire 3720 8),
     (.virt 11, .wire 3720 9),
-    (.virt 11, .wire 3720 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102272..102304`. -/
-noncomputable def privateBatchWrapper4.copies3196 : List (Target × Target) := [
+    (.virt 11, .wire 3720 10),
     (.virt 11, .wire 3720 11),
     (.virt 9830, .wire 3706 20),
     (.virt 9834, .wire 3706 21),
-    (.virt 9838, .wire 3706 22),
+    (.virt 9838, .wire 3706 22)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102240..102272`. -/
+noncomputable def privateBatchWrapper4.copies3195 : List (Target × Target) := [
     (.virt 9842, .wire 3706 23),
     (.virt 9846, .wire 3706 24),
     (.virt 9850, .wire 3706 25),
@@ -24145,15 +24105,15 @@ noncomputable def privateBatchWrapper4.copies3196 : List (Target × Target) := [
     (.virt 9863, .wire 3706 46),
     (.virt 9867, .wire 3706 47),
     (.virt 9871, .wire 3706 48),
-    (.virt 9875, .wire 3706 49)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102304..102336`. -/
-noncomputable def privateBatchWrapper4.copies3197 : List (Target × Target) := [
+    (.virt 9875, .wire 3706 49),
     (.virt 9879, .wire 3706 50),
     (.virt 9883, .wire 3706 51),
     (.virt 9887, .wire 3706 52),
-    (.virt 9891, .wire 3706 53),
+    (.virt 9891, .wire 3706 53)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102272..102304`. -/
+noncomputable def privateBatchWrapper4.copies3196 : List (Target × Target) := [
     (.wire 3549 35, .wire 3706 36),
     (.virt 18398, .wire 3706 37),
     (.virt 18398, .wire 3720 13),
@@ -24181,15 +24141,15 @@ noncomputable def privateBatchWrapper4.copies3197 : List (Target × Target) := [
     (.virt 9841, .wire 3721 22),
     (.virt 9845, .wire 3721 23),
     (.virt 9849, .wire 3721 24),
-    (.virt 9853, .wire 3721 25)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102336..102368`. -/
-noncomputable def privateBatchWrapper4.copies3198 : List (Target × Target) := [
+    (.virt 9853, .wire 3721 25),
     (.virt 9857, .wire 3721 26),
     (.virt 9861, .wire 3721 27),
     (.virt 9865, .wire 3721 28),
-    (.virt 9869, .wire 3721 29),
+    (.virt 9869, .wire 3721 29)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102304..102336`. -/
+noncomputable def privateBatchWrapper4.copies3197 : List (Target × Target) := [
     (.virt 9873, .wire 3721 30),
     (.virt 9877, .wire 3721 31),
     (.virt 9881, .wire 3721 32),
@@ -24217,15 +24177,15 @@ noncomputable def privateBatchWrapper4.copies3198 : List (Target × Target) := [
     (.virt 12818, .wire 3723 1),
     (.virt 12819, .wire 3723 2),
     (.virt 12820, .wire 3723 3),
-    (.virt 12821, .wire 3723 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102368..102400`. -/
-noncomputable def privateBatchWrapper4.copies3199 : List (Target × Target) := [
+    (.virt 12821, .wire 3723 4),
     (.virt 12822, .wire 3723 5),
     (.virt 12823, .wire 3723 6),
     (.virt 12824, .wire 3723 7),
-    (.wire 3722 20, .wire 3723 8),
+    (.wire 3722 20, .wire 3723 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102336..102368`. -/
+noncomputable def privateBatchWrapper4.copies3198 : List (Target × Target) := [
     (.wire 3722 21, .wire 3723 9),
     (.wire 3722 22, .wire 3723 10),
     (.wire 3722 23, .wire 3723 11),
@@ -24253,15 +24213,15 @@ noncomputable def privateBatchWrapper4.copies3199 : List (Target × Target) := [
     (.virt 12836, .wire 3725 7),
     (.virt 11, .wire 3725 8),
     (.virt 11, .wire 3725 9),
-    (.virt 11, .wire 3725 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102400..102432`. -/
-noncomputable def privateBatchWrapper4.copies3200 : List (Target × Target) := [
+    (.virt 11, .wire 3725 10),
     (.virt 11, .wire 3725 11),
     (.wire 3655 2, .wire 3726 24),
     (.wire 3725 12, .wire 3726 0),
-    (.wire 3725 13, .wire 3726 1),
+    (.wire 3725 13, .wire 3726 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102368..102400`. -/
+noncomputable def privateBatchWrapper4.copies3199 : List (Target × Target) := [
     (.wire 3725 14, .wire 3726 2),
     (.wire 3725 15, .wire 3726 3),
     (.virt 12837, .wire 3726 4),
@@ -24289,15 +24249,15 @@ noncomputable def privateBatchWrapper4.copies3200 : List (Target × Target) := [
     (.wire 3727 12, .wire 3728 0),
     (.wire 3727 13, .wire 3728 1),
     (.wire 3727 14, .wire 3728 2),
-    (.wire 3727 15, .wire 3728 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102432..102464`. -/
-noncomputable def privateBatchWrapper4.copies3201 : List (Target × Target) := [
+    (.wire 3727 15, .wire 3728 3),
     (.virt 12845, .wire 3728 4),
     (.virt 12846, .wire 3728 5),
     (.virt 12847, .wire 3728 6),
-    (.virt 12848, .wire 3728 7),
+    (.virt 12848, .wire 3728 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102400..102432`. -/
+noncomputable def privateBatchWrapper4.copies3200 : List (Target × Target) := [
     (.virt 11, .wire 3728 8),
     (.virt 11, .wire 3728 9),
     (.virt 11, .wire 3728 10),
@@ -24325,15 +24285,15 @@ noncomputable def privateBatchWrapper4.copies3201 : List (Target × Target) := [
     (.virt 12855, .wire 3730 6),
     (.virt 12856, .wire 3730 7),
     (.virt 11, .wire 3730 8),
-    (.virt 11, .wire 3730 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102464..102496`. -/
-noncomputable def privateBatchWrapper4.copies3202 : List (Target × Target) := [
+    (.virt 11, .wire 3730 9),
     (.virt 11, .wire 3730 10),
     (.virt 11, .wire 3730 11),
     (.wire 3655 7, .wire 3731 24),
-    (.wire 3730 12, .wire 3731 0),
+    (.wire 3730 12, .wire 3731 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102432..102464`. -/
+noncomputable def privateBatchWrapper4.copies3201 : List (Target × Target) := [
     (.wire 3730 13, .wire 3731 1),
     (.wire 3730 14, .wire 3731 2),
     (.wire 3730 15, .wire 3731 3),
@@ -24361,15 +24321,15 @@ noncomputable def privateBatchWrapper4.copies3202 : List (Target × Target) := [
     (.wire 3655 9, .wire 3733 24),
     (.wire 3732 12, .wire 3733 0),
     (.wire 3732 13, .wire 3733 1),
-    (.wire 3732 14, .wire 3733 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102496..102528`. -/
-noncomputable def privateBatchWrapper4.copies3203 : List (Target × Target) := [
+    (.wire 3732 14, .wire 3733 2),
     (.wire 3732 15, .wire 3733 3),
     (.virt 12865, .wire 3733 4),
     (.virt 12866, .wire 3733 5),
-    (.virt 12867, .wire 3733 6),
+    (.virt 12867, .wire 3733 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102464..102496`. -/
+noncomputable def privateBatchWrapper4.copies3202 : List (Target × Target) := [
     (.virt 12868, .wire 3733 7),
     (.virt 11, .wire 3733 8),
     (.virt 11, .wire 3733 9),
@@ -24397,15 +24357,15 @@ noncomputable def privateBatchWrapper4.copies3203 : List (Target × Target) := [
     (.virt 12874, .wire 3735 5),
     (.virt 12875, .wire 3735 6),
     (.virt 12876, .wire 3735 7),
-    (.virt 11, .wire 3735 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102528..102560`. -/
-noncomputable def privateBatchWrapper4.copies3204 : List (Target × Target) := [
+    (.virt 11, .wire 3735 8),
     (.virt 11, .wire 3735 9),
     (.virt 11, .wire 3735 10),
     (.virt 11, .wire 3735 11),
-    (.virt 9894, .wire 3721 38),
+    (.virt 9894, .wire 3721 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102496..102528`. -/
+noncomputable def privateBatchWrapper4.copies3203 : List (Target × Target) := [
     (.virt 9898, .wire 3721 39),
     (.virt 9902, .wire 3721 40),
     (.virt 9906, .wire 3721 41),
@@ -24433,15 +24393,15 @@ noncomputable def privateBatchWrapper4.copies3204 : List (Target × Target) := [
     (.virt 9919, .wire 3736 8),
     (.virt 9923, .wire 3736 9),
     (.virt 9927, .wire 3736 10),
-    (.virt 9931, .wire 3736 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102560..102592`. -/
-noncomputable def privateBatchWrapper4.copies3205 : List (Target × Target) := [
+    (.virt 9931, .wire 3736 11),
     (.virt 9935, .wire 3736 12),
     (.virt 9939, .wire 3736 13),
     (.virt 9943, .wire 3736 14),
-    (.virt 9947, .wire 3736 15),
+    (.virt 9947, .wire 3736 15)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102528..102560`. -/
+noncomputable def privateBatchWrapper4.copies3204 : List (Target × Target) := [
     (.virt 9951, .wire 3736 16),
     (.virt 9955, .wire 3736 17),
     (.wire 3549 35, .wire 3736 0),
@@ -24469,15 +24429,15 @@ noncomputable def privateBatchWrapper4.copies3205 : List (Target × Target) := [
     (.virt 9897, .wire 3736 38),
     (.virt 9901, .wire 3736 39),
     (.virt 9905, .wire 3736 40),
-    (.virt 9909, .wire 3736 41)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102592..102624`. -/
-noncomputable def privateBatchWrapper4.copies3206 : List (Target × Target) := [
+    (.virt 9909, .wire 3736 41),
     (.virt 9913, .wire 3736 42),
     (.virt 9917, .wire 3736 43),
     (.virt 9921, .wire 3736 44),
-    (.virt 9925, .wire 3736 45),
+    (.virt 9925, .wire 3736 45)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102560..102592`. -/
+noncomputable def privateBatchWrapper4.copies3205 : List (Target × Target) := [
     (.virt 9929, .wire 3736 46),
     (.virt 9933, .wire 3736 47),
     (.virt 9937, .wire 3736 48),
@@ -24505,15 +24465,15 @@ noncomputable def privateBatchWrapper4.copies3206 : List (Target × Target) := [
     (.wire 3655 11, .wire 2488 21),
     (.wire 2487 23, .wire 2488 22),
     (.wire 2488 23, .wire 2489 20),
-    (.wire 3655 10, .wire 2489 21)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102624..102656`. -/
-noncomputable def privateBatchWrapper4.copies3207 : List (Target × Target) := [
+    (.wire 3655 10, .wire 2489 21),
     (.wire 2488 23, .wire 2489 22),
     (.wire 2489 23, .wire 2490 20),
     (.wire 3655 9, .wire 2490 21),
-    (.wire 2489 23, .wire 2490 22),
+    (.wire 2489 23, .wire 2490 22)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102592..102624`. -/
+noncomputable def privateBatchWrapper4.copies3206 : List (Target × Target) := [
     (.wire 2490 23, .wire 2491 20),
     (.wire 3655 8, .wire 2491 21),
     (.wire 2490 23, .wire 2491 22),
@@ -24541,15 +24501,15 @@ noncomputable def privateBatchWrapper4.copies3207 : List (Target × Target) := [
     (.virt 9283, .wire 3737 0),
     (.wire 2498 43, .wire 3737 1),
     (.virt 9283, .wire 3737 2),
-    (.wire 2620 19, .wire 3738 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102656..102688`. -/
-noncomputable def privateBatchWrapper4.copies3208 : List (Target × Target) := [
+    (.wire 2620 19, .wire 3738 2),
     (.wire 2620 18, .wire 3738 3),
     (.virt 11, .wire 3738 4),
     (.virt 11, .wire 3738 5),
-    (.virt 11, .wire 3738 6),
+    (.virt 11, .wire 3738 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102624..102656`. -/
+noncomputable def privateBatchWrapper4.copies3207 : List (Target × Target) := [
     (.virt 11, .wire 3738 7),
     (.virt 11, .wire 3738 8),
     (.virt 11, .wire 3738 9),
@@ -24577,15 +24537,15 @@ noncomputable def privateBatchWrapper4.copies3208 : List (Target × Target) := [
     (.virt 11, .wire 3738 31),
     (.virt 11, .wire 3738 32),
     (.virt 11, .wire 3738 33),
-    (.virt 11, .wire 3738 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102688..102720`. -/
-noncomputable def privateBatchWrapper4.copies3209 : List (Target × Target) := [
+    (.virt 11, .wire 3738 34),
     (.virt 11, .wire 3738 35),
     (.virt 11, .wire 3738 36),
     (.virt 11, .wire 3738 37),
-    (.virt 11, .wire 3738 38),
+    (.virt 11, .wire 3738 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102656..102688`. -/
+noncomputable def privateBatchWrapper4.copies3208 : List (Target × Target) := [
     (.virt 11, .wire 3738 39),
     (.virt 11, .wire 3738 40),
     (.virt 11, .wire 3738 41),
@@ -24613,15 +24573,15 @@ noncomputable def privateBatchWrapper4.copies3209 : List (Target × Target) := [
     (.wire 3738 1, .wire 3739 5),
     (.virt 12828, .wire 3739 6),
     (.virt 11, .wire 3739 7),
-    (.virt 12827, .wire 3739 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102720..102752`. -/
-noncomputable def privateBatchWrapper4.copies3210 : List (Target × Target) := [
+    (.virt 12827, .wire 3739 8),
     (.virt 11, .wire 3739 9),
     (.virt 12826, .wire 3739 10),
     (.virt 11, .wire 3739 11),
-    (.virt 12825, .wire 3739 12),
+    (.virt 12825, .wire 3739 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102688..102720`. -/
+noncomputable def privateBatchWrapper4.copies3209 : List (Target × Target) := [
     (.virt 11, .wire 3739 13),
     (.virt 12824, .wire 3739 14),
     (.virt 11, .wire 3739 15),
@@ -24649,15 +24609,15 @@ noncomputable def privateBatchWrapper4.copies3210 : List (Target × Target) := [
     (.virt 11, .wire 3739 37),
     (.virt 12812, .wire 3739 38),
     (.virt 11, .wire 3739 39),
-    (.virt 12811, .wire 3739 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102752..102784`. -/
-noncomputable def privateBatchWrapper4.copies3211 : List (Target × Target) := [
+    (.virt 12811, .wire 3739 40),
     (.virt 11, .wire 3739 41),
     (.virt 12810, .wire 3739 42),
     (.virt 11, .wire 3739 43),
-    (.virt 12809, .wire 3739 44),
+    (.virt 12809, .wire 3739 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102720..102752`. -/
+noncomputable def privateBatchWrapper4.copies3210 : List (Target × Target) := [
     (.virt 11, .wire 3739 45),
     (.virt 12764, .wire 3739 46),
     (.virt 11, .wire 3739 47),
@@ -24685,15 +24645,15 @@ noncomputable def privateBatchWrapper4.copies3211 : List (Target × Target) := [
     (.virt 11, .wire 3740 11),
     (.virt 12754, .wire 3740 12),
     (.virt 11, .wire 3740 13),
-    (.virt 12753, .wire 3740 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102784..102816`. -/
-noncomputable def privateBatchWrapper4.copies3212 : List (Target × Target) := [
+    (.virt 12753, .wire 3740 14),
     (.virt 11, .wire 3740 15),
     (.virt 12752, .wire 3740 16),
     (.virt 11, .wire 3740 17),
-    (.virt 12751, .wire 3740 18),
+    (.virt 12751, .wire 3740 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102752..102784`. -/
+noncomputable def privateBatchWrapper4.copies3211 : List (Target × Target) := [
     (.virt 11, .wire 3740 19),
     (.virt 12750, .wire 3740 20),
     (.virt 11, .wire 3740 21),
@@ -24721,15 +24681,15 @@ noncomputable def privateBatchWrapper4.copies3212 : List (Target × Target) := [
     (.virt 11, .wire 3740 43),
     (.virt 12694, .wire 3740 44),
     (.virt 11, .wire 3740 45),
-    (.virt 12693, .wire 3740 46)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102816..102848`. -/
-noncomputable def privateBatchWrapper4.copies3213 : List (Target × Target) := [
+    (.virt 12693, .wire 3740 46),
     (.virt 11, .wire 3740 47),
     (.virt 12692, .wire 3740 48),
     (.virt 11, .wire 3740 49),
-    (.virt 12691, .wire 3740 50),
+    (.virt 12691, .wire 3740 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102784..102816`. -/
+noncomputable def privateBatchWrapper4.copies3212 : List (Target × Target) := [
     (.virt 11, .wire 3740 51),
     (.virt 12690, .wire 3740 52),
     (.virt 11, .wire 3740 53),
@@ -24757,15 +24717,15 @@ noncomputable def privateBatchWrapper4.copies3213 : List (Target × Target) := [
     (.virt 11, .wire 3741 17),
     (.virt 12680, .wire 3741 18),
     (.virt 11, .wire 3741 19),
-    (.virt 12679, .wire 3741 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102848..102880`. -/
-noncomputable def privateBatchWrapper4.copies3214 : List (Target × Target) := [
+    (.virt 12679, .wire 3741 20),
     (.virt 11, .wire 3741 21),
     (.virt 12678, .wire 3741 22),
     (.virt 11, .wire 3741 23),
-    (.virt 12677, .wire 3741 24),
+    (.virt 12677, .wire 3741 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102816..102848`. -/
+noncomputable def privateBatchWrapper4.copies3213 : List (Target × Target) := [
     (.virt 11, .wire 3741 25),
     (.virt 12676, .wire 3741 26),
     (.virt 11, .wire 3741 27),
@@ -24793,15 +24753,15 @@ noncomputable def privateBatchWrapper4.copies3214 : List (Target × Target) := [
     (.virt 11, .wire 3741 49),
     (.virt 12664, .wire 3741 50),
     (.virt 11, .wire 3741 51),
-    (.virt 12663, .wire 3741 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102880..102912`. -/
-noncomputable def privateBatchWrapper4.copies3215 : List (Target × Target) := [
+    (.virt 12663, .wire 3741 52),
     (.virt 11, .wire 3741 53),
     (.virt 12662, .wire 3741 54),
     (.virt 11, .wire 3741 55),
-    (.virt 12661, .wire 3741 56),
+    (.virt 12661, .wire 3741 56)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102848..102880`. -/
+noncomputable def privateBatchWrapper4.copies3214 : List (Target × Target) := [
     (.virt 11, .wire 3741 57),
     (.virt 12660, .wire 3741 58),
     (.virt 11, .wire 3741 59),
@@ -24829,15 +24789,15 @@ noncomputable def privateBatchWrapper4.copies3215 : List (Target × Target) := [
     (.virt 11, .wire 3742 23),
     (.virt 12650, .wire 3742 24),
     (.virt 11, .wire 3742 25),
-    (.virt 12649, .wire 3742 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102912..102944`. -/
-noncomputable def privateBatchWrapper4.copies3216 : List (Target × Target) := [
+    (.virt 12649, .wire 3742 26),
     (.virt 11, .wire 3742 27),
     (.virt 12648, .wire 3742 28),
     (.virt 11, .wire 3742 29),
-    (.virt 12647, .wire 3742 30),
+    (.virt 12647, .wire 3742 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102880..102912`. -/
+noncomputable def privateBatchWrapper4.copies3215 : List (Target × Target) := [
     (.virt 11, .wire 3742 31),
     (.virt 12646, .wire 3742 32),
     (.virt 11, .wire 3742 33),
@@ -24865,15 +24825,15 @@ noncomputable def privateBatchWrapper4.copies3216 : List (Target × Target) := [
     (.virt 11, .wire 3742 55),
     (.virt 12634, .wire 3742 56),
     (.virt 11, .wire 3742 57),
-    (.virt 12633, .wire 3742 58)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102944..102976`. -/
-noncomputable def privateBatchWrapper4.copies3217 : List (Target × Target) := [
+    (.virt 12633, .wire 3742 58),
     (.virt 11, .wire 3742 59),
     (.wire 2620 19, .wire 3743 2),
     (.wire 2620 18, .wire 3743 3),
-    (.wire 3742 0, .wire 3743 4),
+    (.wire 3742 0, .wire 3743 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102912..102944`. -/
+noncomputable def privateBatchWrapper4.copies3216 : List (Target × Target) := [
     (.wire 3742 1, .wire 3743 5),
     (.virt 12632, .wire 3743 6),
     (.virt 11, .wire 3743 7),
@@ -24901,15 +24861,15 @@ noncomputable def privateBatchWrapper4.copies3217 : List (Target × Target) := [
     (.virt 11, .wire 3743 29),
     (.virt 12620, .wire 3743 30),
     (.virt 11, .wire 3743 31),
-    (.virt 12619, .wire 3743 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `102976..103008`. -/
-noncomputable def privateBatchWrapper4.copies3218 : List (Target × Target) := [
+    (.virt 12619, .wire 3743 32),
     (.virt 11, .wire 3743 33),
     (.virt 12618, .wire 3743 34),
     (.virt 11, .wire 3743 35),
-    (.virt 12617, .wire 3743 36),
+    (.virt 12617, .wire 3743 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102944..102976`. -/
+noncomputable def privateBatchWrapper4.copies3217 : List (Target × Target) := [
     (.virt 11, .wire 3743 37),
     (.virt 12616, .wire 3743 38),
     (.virt 11, .wire 3743 39),
@@ -24937,15 +24897,15 @@ noncomputable def privateBatchWrapper4.copies3218 : List (Target × Target) := [
     (.wire 2620 18, .wire 3744 3),
     (.wire 3743 0, .wire 3744 4),
     (.wire 3743 1, .wire 3744 5),
-    (.virt 12605, .wire 3744 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103008..103040`. -/
-noncomputable def privateBatchWrapper4.copies3219 : List (Target × Target) := [
+    (.virt 12605, .wire 3744 6),
     (.virt 11, .wire 3744 7),
     (.virt 12604, .wire 3744 8),
     (.virt 11, .wire 3744 9),
-    (.virt 12603, .wire 3744 10),
+    (.virt 12603, .wire 3744 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `102976..103008`. -/
+noncomputable def privateBatchWrapper4.copies3218 : List (Target × Target) := [
     (.virt 11, .wire 3744 11),
     (.virt 12602, .wire 3744 12),
     (.virt 11, .wire 3744 13),
@@ -24973,15 +24933,15 @@ noncomputable def privateBatchWrapper4.copies3219 : List (Target × Target) := [
     (.virt 11, .wire 3744 35),
     (.virt 12590, .wire 3744 36),
     (.virt 11, .wire 3744 37),
-    (.virt 12589, .wire 3744 38)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103040..103072`. -/
-noncomputable def privateBatchWrapper4.copies3220 : List (Target × Target) := [
+    (.virt 12589, .wire 3744 38),
     (.virt 11, .wire 3744 39),
     (.virt 12588, .wire 3744 40),
     (.virt 11, .wire 3744 41),
-    (.virt 12587, .wire 3744 42),
+    (.virt 12587, .wire 3744 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103008..103040`. -/
+noncomputable def privateBatchWrapper4.copies3219 : List (Target × Target) := [
     (.virt 11, .wire 3744 43),
     (.virt 12586, .wire 3744 44),
     (.virt 11, .wire 3744 45),
@@ -25009,15 +24969,15 @@ noncomputable def privateBatchWrapper4.copies3220 : List (Target × Target) := [
     (.virt 11, .wire 3745 9),
     (.virt 12576, .wire 3745 10),
     (.virt 11, .wire 3745 11),
-    (.virt 12575, .wire 3745 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103072..103104`. -/
-noncomputable def privateBatchWrapper4.copies3221 : List (Target × Target) := [
+    (.virt 12575, .wire 3745 12),
     (.virt 11, .wire 3745 13),
     (.virt 12574, .wire 3745 14),
     (.virt 11, .wire 3745 15),
-    (.virt 12573, .wire 3745 16),
+    (.virt 12573, .wire 3745 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103040..103072`. -/
+noncomputable def privateBatchWrapper4.copies3220 : List (Target × Target) := [
     (.virt 11, .wire 3745 17),
     (.virt 12572, .wire 3745 18),
     (.virt 11, .wire 3745 19),
@@ -25045,15 +25005,15 @@ noncomputable def privateBatchWrapper4.copies3221 : List (Target × Target) := [
     (.virt 11, .wire 3745 41),
     (.virt 12516, .wire 3745 42),
     (.virt 11, .wire 3745 43),
-    (.virt 12515, .wire 3745 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103104..103136`. -/
-noncomputable def privateBatchWrapper4.copies3222 : List (Target × Target) := [
+    (.virt 12515, .wire 3745 44),
     (.virt 11, .wire 3745 45),
     (.virt 12514, .wire 3745 46),
     (.virt 11, .wire 3745 47),
-    (.virt 12513, .wire 3745 48),
+    (.virt 12513, .wire 3745 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103072..103104`. -/
+noncomputable def privateBatchWrapper4.copies3221 : List (Target × Target) := [
     (.virt 11, .wire 3745 49),
     (.virt 12512, .wire 3745 50),
     (.virt 11, .wire 3745 51),
@@ -25081,15 +25041,15 @@ noncomputable def privateBatchWrapper4.copies3222 : List (Target × Target) := [
     (.virt 11, .wire 3746 15),
     (.virt 12502, .wire 3746 16),
     (.virt 11, .wire 3746 17),
-    (.virt 12501, .wire 3746 18)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103136..103168`. -/
-noncomputable def privateBatchWrapper4.copies3223 : List (Target × Target) := [
+    (.virt 12501, .wire 3746 18),
     (.virt 11, .wire 3746 19),
     (.virt 12500, .wire 3746 20),
     (.virt 11, .wire 3746 21),
-    (.virt 12499, .wire 3746 22),
+    (.virt 12499, .wire 3746 22)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103104..103136`. -/
+noncomputable def privateBatchWrapper4.copies3222 : List (Target × Target) := [
     (.virt 11, .wire 3746 23),
     (.virt 12498, .wire 3746 24),
     (.virt 11, .wire 3746 25),
@@ -25117,15 +25077,15 @@ noncomputable def privateBatchWrapper4.copies3223 : List (Target × Target) := [
     (.virt 11, .wire 3746 47),
     (.virt 12486, .wire 3746 48),
     (.virt 11, .wire 3746 49),
-    (.virt 12485, .wire 3746 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103168..103200`. -/
-noncomputable def privateBatchWrapper4.copies3224 : List (Target × Target) := [
+    (.virt 12485, .wire 3746 50),
     (.virt 11, .wire 3746 51),
     (.virt 12484, .wire 3746 52),
     (.virt 11, .wire 3746 53),
-    (.virt 12483, .wire 3746 54),
+    (.virt 12483, .wire 3746 54)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103136..103168`. -/
+noncomputable def privateBatchWrapper4.copies3223 : List (Target × Target) := [
     (.virt 11, .wire 3746 55),
     (.virt 12482, .wire 3746 56),
     (.virt 11, .wire 3746 57),
@@ -25153,15 +25113,15 @@ noncomputable def privateBatchWrapper4.copies3224 : List (Target × Target) := [
     (.virt 11, .wire 3747 21),
     (.virt 12472, .wire 3747 22),
     (.virt 11, .wire 3747 23),
-    (.virt 12471, .wire 3747 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103200..103232`. -/
-noncomputable def privateBatchWrapper4.copies3225 : List (Target × Target) := [
+    (.virt 12471, .wire 3747 24),
     (.virt 11, .wire 3747 25),
     (.virt 12470, .wire 3747 26),
     (.virt 11, .wire 3747 27),
-    (.virt 12469, .wire 3747 28),
+    (.virt 12469, .wire 3747 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103168..103200`. -/
+noncomputable def privateBatchWrapper4.copies3224 : List (Target × Target) := [
     (.virt 11, .wire 3747 29),
     (.virt 12468, .wire 3747 30),
     (.virt 11, .wire 3747 31),
@@ -25189,15 +25149,15 @@ noncomputable def privateBatchWrapper4.copies3225 : List (Target × Target) := [
     (.virt 11, .wire 3747 53),
     (.virt 12456, .wire 3747 54),
     (.virt 11, .wire 3747 55),
-    (.virt 12455, .wire 3747 56)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103232..103264`. -/
-noncomputable def privateBatchWrapper4.copies3226 : List (Target × Target) := [
+    (.virt 12455, .wire 3747 56),
     (.virt 11, .wire 3747 57),
     (.virt 12454, .wire 3747 58),
     (.virt 11, .wire 3747 59),
-    (.virt 13, .wire 3748 0),
+    (.virt 13, .wire 3748 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103200..103232`. -/
+noncomputable def privateBatchWrapper4.copies3225 : List (Target × Target) := [
     (.virt 11, .wire 3748 1),
     (.wire 3747 0, .wire 3748 2),
     (.wire 3747 1, .wire 3748 3),
@@ -25225,15 +25185,15 @@ noncomputable def privateBatchWrapper4.copies3226 : List (Target × Target) := [
     (.virt 11, .wire 3531 35),
     (.virt 12742, .wire 3531 36),
     (.virt 11, .wire 3531 37),
-    (.wire 2620 19, .wire 3531 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103264..103296`. -/
-noncomputable def privateBatchWrapper4.copies3227 : List (Target × Target) := [
+    (.wire 2620 19, .wire 3531 40),
     (.wire 2620 18, .wire 3531 41),
     (.wire 3531 38, .wire 3531 42),
     (.wire 3531 39, .wire 3531 43),
-    (.virt 12741, .wire 3531 44),
+    (.virt 12741, .wire 3531 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103232..103264`. -/
+noncomputable def privateBatchWrapper4.copies3226 : List (Target × Target) := [
     (.virt 11, .wire 3531 45),
     (.virt 13, .wire 3748 16),
     (.virt 11, .wire 3748 17),
@@ -25261,15 +25221,15 @@ noncomputable def privateBatchWrapper4.copies3227 : List (Target × Target) := [
     (.wire 3748 23, .wire 3531 49),
     (.virt 18407, .wire 3531 50),
     (.virt 18408, .wire 3531 51),
-    (.wire 3530 52, .wire 3531 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103296..103328`. -/
-noncomputable def privateBatchWrapper4.copies3228 : List (Target × Target) := [
+    (.wire 3530 52, .wire 3531 52),
     (.wire 3530 53, .wire 3531 53),
     (.virt 8786, .wire 3549 36),
     (.wire 3655 4, .wire 3549 37),
-    (.wire 3655 3, .wire 3549 38),
+    (.wire 3655 3, .wire 3549 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103264..103296`. -/
+noncomputable def privateBatchWrapper4.copies3227 : List (Target × Target) := [
     (.virt 8786, .wire 3549 40),
     (.wire 3549 39, .wire 3549 41),
     (.wire 3655 2, .wire 3549 42),
@@ -25297,15 +25257,15 @@ noncomputable def privateBatchWrapper4.copies3228 : List (Target × Target) := [
     (.virt 12878, .wire 3749 20),
     (.virt 12880, .wire 3749 21),
     (.virt 12882, .wire 3749 22),
-    (.virt 12884, .wire 3749 23)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103328..103360`. -/
-noncomputable def privateBatchWrapper4.copies3229 : List (Target × Target) := [
+    (.virt 12884, .wire 3749 23),
     (.virt 12886, .wire 3749 24),
     (.virt 12888, .wire 3749 25),
     (.virt 12890, .wire 3749 26),
-    (.virt 12892, .wire 3749 27),
+    (.virt 12892, .wire 3749 27)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103296..103328`. -/
+noncomputable def privateBatchWrapper4.copies3228 : List (Target × Target) := [
     (.virt 12894, .wire 3749 28),
     (.virt 12896, .wire 3749 29),
     (.virt 12898, .wire 3749 30),
@@ -25333,15 +25293,15 @@ noncomputable def privateBatchWrapper4.copies3229 : List (Target × Target) := [
     (.wire 2498 47, .wire 3737 4),
     (.wire 3737 3, .wire 3737 5),
     (.wire 2498 47, .wire 3737 6),
-    (.wire 3737 7, .wire 3750 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103360..103392`. -/
-noncomputable def privateBatchWrapper4.copies3230 : List (Target × Target) := [
+    (.wire 3737 7, .wire 3750 0),
     (.virt 12877, .wire 3750 1),
     (.virt 12878, .wire 3750 2),
     (.virt 12893, .wire 3750 3),
-    (.virt 12894, .wire 3750 4),
+    (.virt 12894, .wire 3750 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103328..103360`. -/
+noncomputable def privateBatchWrapper4.copies3229 : List (Target × Target) := [
     (.virt 12885, .wire 3750 5),
     (.virt 12886, .wire 3750 6),
     (.virt 12901, .wire 3750 7),
@@ -25369,15 +25329,15 @@ noncomputable def privateBatchWrapper4.copies3230 : List (Target × Target) := [
     (.virt 12891, .wire 3750 29),
     (.virt 12892, .wire 3750 30),
     (.virt 12907, .wire 3750 31),
-    (.virt 12908, .wire 3750 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103392..103424`. -/
-noncomputable def privateBatchWrapper4.copies3231 : List (Target × Target) := [
+    (.virt 12908, .wire 3750 32),
     (.wire 2628 19, .wire 3750 33),
     (.wire 2628 18, .wire 3750 34),
     (.virt 11, .wire 3751 24),
-    (.virt 12877, .wire 3751 0),
+    (.virt 12877, .wire 3751 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103360..103392`. -/
+noncomputable def privateBatchWrapper4.copies3230 : List (Target × Target) := [
     (.virt 12878, .wire 3751 1),
     (.virt 12879, .wire 3751 2),
     (.virt 12880, .wire 3751 3),
@@ -25405,15 +25365,15 @@ noncomputable def privateBatchWrapper4.copies3231 : List (Target × Target) := [
     (.virt 11, .wire 3753 24),
     (.virt 12893, .wire 3753 0),
     (.virt 12894, .wire 3753 1),
-    (.virt 12895, .wire 3753 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103424..103456`. -/
-noncomputable def privateBatchWrapper4.copies3232 : List (Target × Target) := [
+    (.virt 12895, .wire 3753 2),
     (.virt 12896, .wire 3753 3),
     (.virt 12897, .wire 3753 4),
     (.virt 12898, .wire 3753 5),
-    (.virt 12899, .wire 3753 6),
+    (.virt 12899, .wire 3753 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103392..103424`. -/
+noncomputable def privateBatchWrapper4.copies3231 : List (Target × Target) := [
     (.virt 12900, .wire 3753 7),
     (.wire 3752 20, .wire 3753 8),
     (.wire 3752 21, .wire 3753 9),
@@ -25441,15 +25401,15 @@ noncomputable def privateBatchWrapper4.copies3232 : List (Target × Target) := [
     (.virt 12910, .wire 3755 5),
     (.virt 12911, .wire 3755 6),
     (.virt 12912, .wire 3755 7),
-    (.virt 11, .wire 3755 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103456..103488`. -/
-noncomputable def privateBatchWrapper4.copies3233 : List (Target × Target) := [
+    (.virt 11, .wire 3755 8),
     (.virt 11, .wire 3755 9),
     (.virt 11, .wire 3755 10),
     (.virt 11, .wire 3755 11),
-    (.wire 3655 6, .wire 3756 24),
+    (.wire 3655 6, .wire 3756 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103424..103456`. -/
+noncomputable def privateBatchWrapper4.copies3232 : List (Target × Target) := [
     (.wire 3755 12, .wire 3756 0),
     (.wire 3755 13, .wire 3756 1),
     (.wire 3755 14, .wire 3756 2),
@@ -25477,15 +25437,15 @@ noncomputable def privateBatchWrapper4.copies3233 : List (Target × Target) := [
     (.virt 11, .wire 3757 11),
     (.wire 3655 8, .wire 3758 24),
     (.wire 3757 12, .wire 3758 0),
-    (.wire 3757 13, .wire 3758 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103488..103520`. -/
-noncomputable def privateBatchWrapper4.copies3234 : List (Target × Target) := [
+    (.wire 3757 13, .wire 3758 1),
     (.wire 3757 14, .wire 3758 2),
     (.wire 3757 15, .wire 3758 3),
     (.virt 12921, .wire 3758 4),
-    (.virt 12922, .wire 3758 5),
+    (.virt 12922, .wire 3758 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103456..103488`. -/
+noncomputable def privateBatchWrapper4.copies3233 : List (Target × Target) := [
     (.virt 12923, .wire 3758 6),
     (.virt 12924, .wire 3758 7),
     (.virt 11, .wire 3758 8),
@@ -25513,15 +25473,15 @@ noncomputable def privateBatchWrapper4.copies3234 : List (Target × Target) := [
     (.virt 12929, .wire 3760 4),
     (.virt 12930, .wire 3760 5),
     (.virt 12931, .wire 3760 6),
-    (.virt 12932, .wire 3760 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103520..103552`. -/
-noncomputable def privateBatchWrapper4.copies3235 : List (Target × Target) := [
+    (.virt 12932, .wire 3760 7),
     (.virt 11, .wire 3760 8),
     (.virt 11, .wire 3760 9),
     (.virt 11, .wire 3760 10),
-    (.virt 11, .wire 3760 11),
+    (.virt 11, .wire 3760 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103488..103520`. -/
+noncomputable def privateBatchWrapper4.copies3234 : List (Target × Target) := [
     (.wire 3655 11, .wire 3761 24),
     (.wire 3760 12, .wire 3761 0),
     (.wire 3760 13, .wire 3761 1),
@@ -25549,15 +25509,15 @@ noncomputable def privateBatchWrapper4.copies3235 : List (Target × Target) := [
     (.virt 10502, .wire 3749 49),
     (.virt 10506, .wire 3749 50),
     (.virt 10510, .wire 3749 51),
-    (.virt 10514, .wire 3749 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103552..103584`. -/
-noncomputable def privateBatchWrapper4.copies3236 : List (Target × Target) := [
+    (.virt 10514, .wire 3749 52),
     (.virt 10518, .wire 3749 53),
     (.wire 3549 35, .wire 3749 36),
     (.virt 18411, .wire 3749 37),
-    (.virt 18411, .wire 3761 12),
+    (.virt 18411, .wire 3761 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103520..103552`. -/
+noncomputable def privateBatchWrapper4.copies3235 : List (Target × Target) := [
     (.virt 10459, .wire 3762 2),
     (.virt 10463, .wire 3762 3),
     (.virt 10467, .wire 3762 4),
@@ -25585,15 +25545,15 @@ noncomputable def privateBatchWrapper4.copies3236 : List (Target × Target) := [
     (.virt 10480, .wire 3762 25),
     (.virt 10484, .wire 3762 26),
     (.virt 10488, .wire 3762 27),
-    (.virt 10492, .wire 3762 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103584..103616`. -/
-noncomputable def privateBatchWrapper4.copies3237 : List (Target × Target) := [
+    (.virt 10492, .wire 3762 28),
     (.virt 10496, .wire 3762 29),
     (.virt 10500, .wire 3762 30),
     (.virt 10504, .wire 3762 31),
-    (.virt 10508, .wire 3762 32),
+    (.virt 10508, .wire 3762 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103552..103584`. -/
+noncomputable def privateBatchWrapper4.copies3236 : List (Target × Target) := [
     (.virt 10512, .wire 3762 33),
     (.virt 10516, .wire 3762 34),
     (.virt 10520, .wire 3762 35),
@@ -25621,15 +25581,15 @@ noncomputable def privateBatchWrapper4.copies3237 : List (Target × Target) := [
     (.virt 18414, .wire 3761 15),
     (.wire 3737 3, .wire 3737 8),
     (.wire 3737 3, .wire 3737 9),
-    (.wire 3737 3, .wire 3737 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103616..103648`. -/
-noncomputable def privateBatchWrapper4.copies3238 : List (Target × Target) := [
+    (.wire 3737 3, .wire 3737 10),
     (.wire 3737 11, .wire 3737 12),
     (.wire 3737 11, .wire 3737 13),
     (.wire 3737 11, .wire 3737 14),
-    (.wire 3737 15, .wire 3737 16),
+    (.wire 3737 15, .wire 3737 16)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103584..103616`. -/
+noncomputable def privateBatchWrapper4.copies3237 : List (Target × Target) := [
     (.wire 3737 15, .wire 3737 17),
     (.wire 3737 15, .wire 3737 18),
     (.wire 3737 19, .wire 3737 20),
@@ -25657,15 +25617,15 @@ noncomputable def privateBatchWrapper4.copies3238 : List (Target × Target) := [
     (.virt 11, .wire 3763 21),
     (.virt 11, .wire 3763 22),
     (.virt 11, .wire 3763 23),
-    (.virt 11, .wire 3763 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103648..103680`. -/
-noncomputable def privateBatchWrapper4.copies3239 : List (Target × Target) := [
+    (.virt 11, .wire 3763 24),
     (.virt 11, .wire 3763 25),
     (.virt 11, .wire 3763 26),
     (.virt 11, .wire 3763 27),
-    (.virt 18280, .wire 3763 28),
+    (.virt 18280, .wire 3763 28)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103616..103648`. -/
+noncomputable def privateBatchWrapper4.copies3238 : List (Target × Target) := [
     (.virt 18281, .wire 3763 29),
     (.virt 18278, .wire 3763 30),
     (.virt 18279, .wire 3763 31),
@@ -25693,15 +25653,15 @@ noncomputable def privateBatchWrapper4.copies3239 : List (Target × Target) := [
     (.virt 18257, .wire 3763 53),
     (.virt 18254, .wire 3763 54),
     (.virt 18255, .wire 3763 55),
-    (.virt 18252, .wire 3763 56)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103680..103712`. -/
-noncomputable def privateBatchWrapper4.copies3240 : List (Target × Target) := [
+    (.virt 18252, .wire 3763 56),
     (.virt 18253, .wire 3763 57),
     (.virt 18250, .wire 3763 58),
     (.virt 18251, .wire 3763 59),
-    (.wire 3763 0, .wire 3750 35),
+    (.wire 3763 0, .wire 3750 35)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103648..103680`. -/
+noncomputable def privateBatchWrapper4.copies3239 : List (Target × Target) := [
     (.wire 3763 1, .wire 3750 36),
     (.wire 3765 6, .virt 11),
     (.wire 3765 7, .virt 11),
@@ -25729,15 +25689,15 @@ noncomputable def privateBatchWrapper4.copies3240 : List (Target × Target) := [
     (.wire 3765 29, .virt 11),
     (.wire 3765 30, .virt 11),
     (.wire 3765 31, .virt 11),
-    (.wire 3765 32, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103712..103744`. -/
-noncomputable def privateBatchWrapper4.copies3241 : List (Target × Target) := [
+    (.wire 3765 32, .virt 11),
     (.wire 3765 33, .virt 11),
     (.wire 3765 34, .virt 11),
     (.wire 3765 35, .virt 11),
-    (.wire 3765 36, .virt 11),
+    (.wire 3765 36, .virt 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103680..103712`. -/
+noncomputable def privateBatchWrapper4.copies3240 : List (Target × Target) := [
     (.wire 3765 37, .virt 11),
     (.wire 3765 38, .virt 11),
     (.wire 3765 39, .virt 11),
@@ -25765,15 +25725,15 @@ noncomputable def privateBatchWrapper4.copies3241 : List (Target × Target) := [
     (.wire 3765 0, .wire 3549 49),
     (.wire 3764 0, .wire 3549 50),
     (.wire 3549 51, .wire 2633 13),
-    (.virt 8786, .wire 3549 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103744..103776`. -/
-noncomputable def privateBatchWrapper4.copies3242 : List (Target × Target) := [
+    (.virt 8786, .wire 3549 52),
     (.wire 3764 15, .wire 3549 53),
     (.wire 3764 14, .wire 3549 54),
     (.virt 8786, .wire 3549 56),
-    (.wire 3549 55, .wire 3549 57),
+    (.wire 3549 55, .wire 3549 57)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103712..103744`. -/
+noncomputable def privateBatchWrapper4.copies3241 : List (Target × Target) := [
     (.wire 3764 13, .wire 3549 58),
     (.virt 8786, .wire 3766 0),
     (.wire 3549 59, .wire 3766 1),
@@ -25801,15 +25761,15 @@ noncomputable def privateBatchWrapper4.copies3242 : List (Target × Target) := [
     (.virt 12951, .wire 3768 6),
     (.virt 12952, .wire 3768 7),
     (.wire 3767 20, .wire 3768 8),
-    (.wire 3767 21, .wire 3768 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103776..103808`. -/
-noncomputable def privateBatchWrapper4.copies3243 : List (Target × Target) := [
+    (.wire 3767 21, .wire 3768 9),
     (.wire 3767 22, .wire 3768 10),
     (.wire 3767 23, .wire 3768 11),
     (.virt 11, .wire 3769 24),
-    (.virt 12953, .wire 3769 0),
+    (.virt 12953, .wire 3769 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103744..103776`. -/
+noncomputable def privateBatchWrapper4.copies3242 : List (Target × Target) := [
     (.virt 12954, .wire 3769 1),
     (.virt 12955, .wire 3769 2),
     (.virt 12956, .wire 3769 3),
@@ -25837,15 +25797,15 @@ noncomputable def privateBatchWrapper4.copies3243 : List (Target × Target) := [
     (.virt 11, .wire 3771 24),
     (.virt 12969, .wire 3771 0),
     (.virt 12970, .wire 3771 1),
-    (.virt 12971, .wire 3771 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103808..103840`. -/
-noncomputable def privateBatchWrapper4.copies3244 : List (Target × Target) := [
+    (.virt 12971, .wire 3771 2),
     (.virt 12972, .wire 3771 3),
     (.virt 12973, .wire 3771 4),
     (.virt 12974, .wire 3771 5),
-    (.virt 12975, .wire 3771 6),
+    (.virt 12975, .wire 3771 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103776..103808`. -/
+noncomputable def privateBatchWrapper4.copies3243 : List (Target × Target) := [
     (.virt 12976, .wire 3771 7),
     (.wire 3770 20, .wire 3771 8),
     (.wire 3770 21, .wire 3771 9),
@@ -25873,15 +25833,15 @@ noncomputable def privateBatchWrapper4.copies3244 : List (Target × Target) := [
     (.virt 12990, .wire 3773 5),
     (.virt 12991, .wire 3773 6),
     (.virt 12992, .wire 3773 7),
-    (.wire 3772 20, .wire 3773 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103840..103872`. -/
-noncomputable def privateBatchWrapper4.copies3245 : List (Target × Target) := [
+    (.wire 3772 20, .wire 3773 8),
     (.wire 3772 21, .wire 3773 9),
     (.wire 3772 22, .wire 3773 10),
     (.wire 3772 23, .wire 3773 11),
-    (.virt 11, .wire 3774 24),
+    (.virt 11, .wire 3774 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103808..103840`. -/
+noncomputable def privateBatchWrapper4.copies3244 : List (Target × Target) := [
     (.virt 12993, .wire 3774 0),
     (.virt 12994, .wire 3774 1),
     (.virt 12995, .wire 3774 2),
@@ -25909,15 +25869,15 @@ noncomputable def privateBatchWrapper4.copies3245 : List (Target × Target) := [
     (.virt 11, .wire 3775 11),
     (.wire 3764 2, .wire 3776 24),
     (.wire 3775 12, .wire 3776 0),
-    (.wire 3775 13, .wire 3776 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103872..103904`. -/
-noncomputable def privateBatchWrapper4.copies3246 : List (Target × Target) := [
+    (.wire 3775 13, .wire 3776 1),
     (.wire 3775 14, .wire 3776 2),
     (.wire 3775 15, .wire 3776 3),
     (.virt 13005, .wire 3776 4),
-    (.virt 13006, .wire 3776 5),
+    (.virt 13006, .wire 3776 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103840..103872`. -/
+noncomputable def privateBatchWrapper4.copies3245 : List (Target × Target) := [
     (.virt 13007, .wire 3776 6),
     (.virt 13008, .wire 3776 7),
     (.virt 11, .wire 3776 8),
@@ -25945,15 +25905,15 @@ noncomputable def privateBatchWrapper4.copies3246 : List (Target × Target) := [
     (.virt 13013, .wire 3778 4),
     (.virt 13014, .wire 3778 5),
     (.virt 13015, .wire 3778 6),
-    (.virt 13016, .wire 3778 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103904..103936`. -/
-noncomputable def privateBatchWrapper4.copies3247 : List (Target × Target) := [
+    (.virt 13016, .wire 3778 7),
     (.virt 11, .wire 3778 8),
     (.virt 11, .wire 3778 9),
     (.virt 11, .wire 3778 10),
-    (.virt 11, .wire 3778 11),
+    (.virt 11, .wire 3778 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103872..103904`. -/
+noncomputable def privateBatchWrapper4.copies3246 : List (Target × Target) := [
     (.wire 3764 5, .wire 3779 24),
     (.wire 3778 12, .wire 3779 0),
     (.wire 3778 13, .wire 3779 1),
@@ -25981,15 +25941,15 @@ noncomputable def privateBatchWrapper4.copies3247 : List (Target × Target) := [
     (.virt 11, .wire 3780 10),
     (.virt 11, .wire 3780 11),
     (.wire 3764 7, .wire 3781 24),
-    (.wire 3780 12, .wire 3781 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103936..103968`. -/
-noncomputable def privateBatchWrapper4.copies3248 : List (Target × Target) := [
+    (.wire 3780 12, .wire 3781 0),
     (.wire 3780 13, .wire 3781 1),
     (.wire 3780 14, .wire 3781 2),
     (.wire 3780 15, .wire 3781 3),
-    (.virt 13025, .wire 3781 4),
+    (.virt 13025, .wire 3781 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103904..103936`. -/
+noncomputable def privateBatchWrapper4.copies3247 : List (Target × Target) := [
     (.virt 13026, .wire 3781 5),
     (.virt 13027, .wire 3781 6),
     (.virt 13028, .wire 3781 7),
@@ -26017,15 +25977,15 @@ noncomputable def privateBatchWrapper4.copies3248 : List (Target × Target) := [
     (.wire 3782 15, .wire 3783 3),
     (.virt 13033, .wire 3783 4),
     (.virt 13034, .wire 3783 5),
-    (.virt 13035, .wire 3783 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `103968..104000`. -/
-noncomputable def privateBatchWrapper4.copies3249 : List (Target × Target) := [
+    (.virt 13035, .wire 3783 6),
     (.virt 13036, .wire 3783 7),
     (.virt 11, .wire 3783 8),
     (.virt 11, .wire 3783 9),
-    (.virt 11, .wire 3783 10),
+    (.virt 11, .wire 3783 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103936..103968`. -/
+noncomputable def privateBatchWrapper4.copies3248 : List (Target × Target) := [
     (.virt 11, .wire 3783 11),
     (.wire 3764 10, .wire 3784 24),
     (.wire 3783 12, .wire 3784 0),
@@ -26053,15 +26013,15 @@ noncomputable def privateBatchWrapper4.copies3249 : List (Target × Target) := [
     (.virt 11, .wire 3785 9),
     (.virt 11, .wire 3785 10),
     (.virt 11, .wire 3785 11),
-    (.virt 197, .wire 3786 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104000..104032`. -/
-noncomputable def privateBatchWrapper4.copies3250 : List (Target × Target) := [
+    (.virt 197, .wire 3786 2),
     (.virt 201, .wire 3786 3),
     (.virt 205, .wire 3786 4),
     (.virt 209, .wire 3786 5),
-    (.virt 213, .wire 3786 6),
+    (.virt 213, .wire 3786 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `103968..104000`. -/
+noncomputable def privateBatchWrapper4.copies3249 : List (Target × Target) := [
     (.virt 217, .wire 3786 7),
     (.virt 221, .wire 3786 8),
     (.virt 225, .wire 3786 9),
@@ -26089,15 +26049,15 @@ noncomputable def privateBatchWrapper4.copies3250 : List (Target × Target) := [
     (.virt 238, .wire 3786 30),
     (.virt 242, .wire 3786 31),
     (.virt 246, .wire 3786 32),
-    (.virt 250, .wire 3786 33)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104032..104064`. -/
-noncomputable def privateBatchWrapper4.copies3251 : List (Target × Target) := [
+    (.virt 250, .wire 3786 33),
     (.virt 254, .wire 3786 34),
     (.virt 258, .wire 3786 35),
     (.wire 3766 3, .wire 3786 18),
-    (.virt 18416, .wire 3786 19),
+    (.virt 18416, .wire 3786 19)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104000..104032`. -/
+noncomputable def privateBatchWrapper4.copies3250 : List (Target × Target) := [
     (.virt 18416, .wire 3785 13),
     (.virt 199, .wire 3786 38),
     (.virt 203, .wire 3786 39),
@@ -26125,15 +26085,15 @@ noncomputable def privateBatchWrapper4.copies3251 : List (Target × Target) := [
     (.virt 216, .wire 3787 6),
     (.virt 220, .wire 3787 7),
     (.virt 224, .wire 3787 8),
-    (.virt 228, .wire 3787 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104064..104096`. -/
-noncomputable def privateBatchWrapper4.copies3252 : List (Target × Target) := [
+    (.virt 228, .wire 3787 9),
     (.virt 232, .wire 3787 10),
     (.virt 236, .wire 3787 11),
     (.virt 240, .wire 3787 12),
-    (.virt 244, .wire 3787 13),
+    (.virt 244, .wire 3787 13)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104032..104064`. -/
+noncomputable def privateBatchWrapper4.copies3251 : List (Target × Target) := [
     (.virt 248, .wire 3787 14),
     (.virt 252, .wire 3787 15),
     (.virt 256, .wire 3787 16),
@@ -26161,15 +26121,15 @@ noncomputable def privateBatchWrapper4.copies3252 : List (Target × Target) := [
     (.virt 13056, .wire 3789 3),
     (.virt 13057, .wire 3789 4),
     (.virt 13058, .wire 3789 5),
-    (.virt 13059, .wire 3789 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104096..104128`. -/
-noncomputable def privateBatchWrapper4.copies3253 : List (Target × Target) := [
+    (.virt 13059, .wire 3789 6),
     (.virt 13060, .wire 3789 7),
     (.wire 3788 20, .wire 3789 8),
     (.wire 3788 21, .wire 3789 9),
-    (.wire 3788 22, .wire 3789 10),
+    (.wire 3788 22, .wire 3789 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104064..104096`. -/
+noncomputable def privateBatchWrapper4.copies3252 : List (Target × Target) := [
     (.wire 3788 23, .wire 3789 11),
     (.virt 11, .wire 3790 24),
     (.virt 13061, .wire 3790 0),
@@ -26197,15 +26157,15 @@ noncomputable def privateBatchWrapper4.copies3253 : List (Target × Target) := [
     (.wire 3790 21, .wire 3791 9),
     (.wire 3790 22, .wire 3791 10),
     (.wire 3790 23, .wire 3791 11),
-    (.virt 11, .wire 3792 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104128..104160`. -/
-noncomputable def privateBatchWrapper4.copies3254 : List (Target × Target) := [
+    (.virt 11, .wire 3792 24),
     (.virt 13077, .wire 3792 0),
     (.virt 13078, .wire 3792 1),
     (.virt 13079, .wire 3792 2),
-    (.virt 13080, .wire 3792 3),
+    (.virt 13080, .wire 3792 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104096..104128`. -/
+noncomputable def privateBatchWrapper4.copies3253 : List (Target × Target) := [
     (.virt 13081, .wire 3792 4),
     (.virt 13082, .wire 3792 5),
     (.virt 13083, .wire 3792 6),
@@ -26233,15 +26193,15 @@ noncomputable def privateBatchWrapper4.copies3254 : List (Target × Target) := [
     (.virt 13095, .wire 3794 2),
     (.virt 13096, .wire 3794 3),
     (.virt 13097, .wire 3794 4),
-    (.virt 13098, .wire 3794 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104160..104192`. -/
-noncomputable def privateBatchWrapper4.copies3255 : List (Target × Target) := [
+    (.virt 13098, .wire 3794 5),
     (.virt 13099, .wire 3794 6),
     (.virt 13100, .wire 3794 7),
     (.wire 3793 20, .wire 3794 8),
-    (.wire 3793 21, .wire 3794 9),
+    (.wire 3793 21, .wire 3794 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104128..104160`. -/
+noncomputable def privateBatchWrapper4.copies3254 : List (Target × Target) := [
     (.wire 3793 22, .wire 3794 10),
     (.wire 3793 23, .wire 3794 11),
     (.virt 11, .wire 3795 24),
@@ -26269,15 +26229,15 @@ noncomputable def privateBatchWrapper4.copies3255 : List (Target × Target) := [
     (.wire 3795 20, .wire 3796 8),
     (.wire 3795 21, .wire 3796 9),
     (.wire 3795 22, .wire 3796 10),
-    (.wire 3795 23, .wire 3796 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104192..104224`. -/
-noncomputable def privateBatchWrapper4.copies3256 : List (Target × Target) := [
+    (.wire 3795 23, .wire 3796 11),
     (.virt 11, .wire 3797 24),
     (.virt 13117, .wire 3797 0),
     (.virt 13118, .wire 3797 1),
-    (.virt 13119, .wire 3797 2),
+    (.virt 13119, .wire 3797 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104160..104192`. -/
+noncomputable def privateBatchWrapper4.copies3255 : List (Target × Target) := [
     (.virt 13120, .wire 3797 3),
     (.virt 13121, .wire 3797 4),
     (.virt 13122, .wire 3797 5),
@@ -26305,15 +26265,15 @@ noncomputable def privateBatchWrapper4.copies3256 : List (Target × Target) := [
     (.virt 13134, .wire 3799 1),
     (.virt 13135, .wire 3799 2),
     (.virt 13136, .wire 3799 3),
-    (.virt 13137, .wire 3799 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104224..104256`. -/
-noncomputable def privateBatchWrapper4.copies3257 : List (Target × Target) := [
+    (.virt 13137, .wire 3799 4),
     (.virt 13138, .wire 3799 5),
     (.virt 13139, .wire 3799 6),
     (.virt 13140, .wire 3799 7),
-    (.wire 3798 20, .wire 3799 8),
+    (.wire 3798 20, .wire 3799 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104192..104224`. -/
+noncomputable def privateBatchWrapper4.copies3256 : List (Target × Target) := [
     (.wire 3798 21, .wire 3799 9),
     (.wire 3798 22, .wire 3799 10),
     (.wire 3798 23, .wire 3799 11),
@@ -26341,15 +26301,15 @@ noncomputable def privateBatchWrapper4.copies3257 : List (Target × Target) := [
     (.virt 13156, .wire 3801 7),
     (.wire 3800 20, .wire 3801 8),
     (.wire 3800 21, .wire 3801 9),
-    (.wire 3800 22, .wire 3801 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104256..104288`. -/
-noncomputable def privateBatchWrapper4.copies3258 : List (Target × Target) := [
+    (.wire 3800 22, .wire 3801 10),
     (.wire 3800 23, .wire 3801 11),
     (.virt 11, .wire 3802 24),
     (.virt 13157, .wire 3802 0),
-    (.virt 13158, .wire 3802 1),
+    (.virt 13158, .wire 3802 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104224..104256`. -/
+noncomputable def privateBatchWrapper4.copies3257 : List (Target × Target) := [
     (.virt 13159, .wire 3802 2),
     (.virt 13160, .wire 3802 3),
     (.virt 13161, .wire 3802 4),
@@ -26377,15 +26337,15 @@ noncomputable def privateBatchWrapper4.copies3258 : List (Target × Target) := [
     (.virt 13173, .wire 3804 0),
     (.virt 13174, .wire 3804 1),
     (.virt 13175, .wire 3804 2),
-    (.virt 13176, .wire 3804 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104288..104320`. -/
-noncomputable def privateBatchWrapper4.copies3259 : List (Target × Target) := [
+    (.virt 13176, .wire 3804 3),
     (.virt 13177, .wire 3804 4),
     (.virt 13178, .wire 3804 5),
     (.virt 13179, .wire 3804 6),
-    (.wire 3803 19, .wire 3804 7),
+    (.wire 3803 19, .wire 3804 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104256..104288`. -/
+noncomputable def privateBatchWrapper4.copies3258 : List (Target × Target) := [
     (.wire 3803 20, .wire 3804 8),
     (.wire 3803 21, .wire 3804 9),
     (.wire 3803 22, .wire 3804 10),
@@ -26413,15 +26373,15 @@ noncomputable def privateBatchWrapper4.copies3259 : List (Target × Target) := [
     (.virt 13186, .wire 3806 6),
     (.virt 13187, .wire 3806 7),
     (.virt 11, .wire 3806 8),
-    (.virt 11, .wire 3806 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104320..104352`. -/
-noncomputable def privateBatchWrapper4.copies3260 : List (Target × Target) := [
+    (.virt 11, .wire 3806 9),
     (.virt 11, .wire 3806 10),
     (.virt 11, .wire 3806 11),
     (.wire 3764 3, .wire 3807 24),
-    (.wire 3806 12, .wire 3807 0),
+    (.wire 3806 12, .wire 3807 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104288..104320`. -/
+noncomputable def privateBatchWrapper4.copies3259 : List (Target × Target) := [
     (.wire 3806 13, .wire 3807 1),
     (.wire 3806 14, .wire 3807 2),
     (.wire 3806 15, .wire 3807 3),
@@ -26449,15 +26409,15 @@ noncomputable def privateBatchWrapper4.copies3260 : List (Target × Target) := [
     (.wire 3764 5, .wire 3809 24),
     (.wire 3808 12, .wire 3809 0),
     (.wire 3808 13, .wire 3809 1),
-    (.wire 3808 14, .wire 3809 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104352..104384`. -/
-noncomputable def privateBatchWrapper4.copies3261 : List (Target × Target) := [
+    (.wire 3808 14, .wire 3809 2),
     (.wire 3808 15, .wire 3809 3),
     (.virt 13196, .wire 3809 4),
     (.virt 13197, .wire 3809 5),
-    (.virt 13198, .wire 3809 6),
+    (.virt 13198, .wire 3809 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104320..104352`. -/
+noncomputable def privateBatchWrapper4.copies3260 : List (Target × Target) := [
     (.virt 13199, .wire 3809 7),
     (.virt 11, .wire 3809 8),
     (.virt 11, .wire 3809 9),
@@ -26485,15 +26445,15 @@ noncomputable def privateBatchWrapper4.copies3261 : List (Target × Target) := [
     (.virt 13205, .wire 3811 5),
     (.virt 13206, .wire 3811 6),
     (.virt 13207, .wire 3811 7),
-    (.virt 11, .wire 3811 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104384..104416`. -/
-noncomputable def privateBatchWrapper4.copies3262 : List (Target × Target) := [
+    (.virt 11, .wire 3811 8),
     (.virt 11, .wire 3811 9),
     (.virt 11, .wire 3811 10),
     (.virt 11, .wire 3811 11),
-    (.wire 3764 8, .wire 3812 24),
+    (.wire 3764 8, .wire 3812 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104352..104384`. -/
+noncomputable def privateBatchWrapper4.copies3261 : List (Target × Target) := [
     (.wire 3811 12, .wire 3812 0),
     (.wire 3811 13, .wire 3812 1),
     (.wire 3811 14, .wire 3812 2),
@@ -26521,15 +26481,15 @@ noncomputable def privateBatchWrapper4.copies3262 : List (Target × Target) := [
     (.virt 11, .wire 3813 11),
     (.wire 3764 10, .wire 3814 24),
     (.wire 3813 12, .wire 3814 0),
-    (.wire 3813 13, .wire 3814 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104416..104448`. -/
-noncomputable def privateBatchWrapper4.copies3263 : List (Target × Target) := [
+    (.wire 3813 13, .wire 3814 1),
     (.wire 3813 14, .wire 3814 2),
     (.wire 3813 15, .wire 3814 3),
     (.virt 13216, .wire 3814 4),
-    (.virt 13217, .wire 3814 5),
+    (.virt 13217, .wire 3814 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104384..104416`. -/
+noncomputable def privateBatchWrapper4.copies3262 : List (Target × Target) := [
     (.virt 13218, .wire 3814 6),
     (.virt 13219, .wire 3814 7),
     (.virt 11, .wire 3814 8),
@@ -26557,15 +26517,15 @@ noncomputable def privateBatchWrapper4.copies3263 : List (Target × Target) := [
     (.virt 9786, .wire 3787 25),
     (.virt 9790, .wire 3787 26),
     (.virt 9794, .wire 3787 27),
-    (.virt 9798, .wire 3787 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104448..104480`. -/
-noncomputable def privateBatchWrapper4.copies3264 : List (Target × Target) := [
+    (.virt 9798, .wire 3787 28),
     (.virt 9802, .wire 3787 29),
     (.virt 9806, .wire 3787 30),
     (.virt 9810, .wire 3787 31),
-    (.virt 9814, .wire 3787 32),
+    (.virt 9814, .wire 3787 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104416..104448`. -/
+noncomputable def privateBatchWrapper4.copies3263 : List (Target × Target) := [
     (.virt 9818, .wire 3787 33),
     (.virt 9822, .wire 3787 34),
     (.virt 9826, .wire 3787 35),
@@ -26593,15 +26553,15 @@ noncomputable def privateBatchWrapper4.copies3264 : List (Target × Target) := [
     (.virt 18420, .wire 3815 13),
     (.virt 9768, .wire 3816 2),
     (.virt 9772, .wire 3816 3),
-    (.virt 9776, .wire 3816 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104480..104512`. -/
-noncomputable def privateBatchWrapper4.copies3265 : List (Target × Target) := [
+    (.virt 9776, .wire 3816 4),
     (.virt 9780, .wire 3816 5),
     (.virt 9784, .wire 3816 6),
     (.virt 9788, .wire 3816 7),
-    (.virt 9792, .wire 3816 8),
+    (.virt 9792, .wire 3816 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104448..104480`. -/
+noncomputable def privateBatchWrapper4.copies3264 : List (Target × Target) := [
     (.virt 9796, .wire 3816 9),
     (.virt 9800, .wire 3816 10),
     (.virt 9804, .wire 3816 11),
@@ -26629,15 +26589,15 @@ noncomputable def privateBatchWrapper4.copies3265 : List (Target × Target) := [
     (.virt 9817, .wire 3816 32),
     (.virt 9821, .wire 3816 33),
     (.virt 9825, .wire 3816 34),
-    (.virt 9829, .wire 3816 35)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104512..104544`. -/
-noncomputable def privateBatchWrapper4.copies3266 : List (Target × Target) := [
+    (.virt 9829, .wire 3816 35),
     (.wire 3766 3, .wire 3816 18),
     (.virt 18422, .wire 3816 19),
     (.virt 18422, .wire 3815 15),
-    (.virt 11, .wire 3817 24),
+    (.virt 11, .wire 3817 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104480..104512`. -/
+noncomputable def privateBatchWrapper4.copies3265 : List (Target × Target) := [
     (.virt 13224, .wire 3817 0),
     (.virt 13225, .wire 3817 1),
     (.virt 13226, .wire 3817 2),
@@ -26665,15 +26625,15 @@ noncomputable def privateBatchWrapper4.copies3266 : List (Target × Target) := [
     (.wire 3817 23, .wire 3818 11),
     (.virt 11, .wire 3819 24),
     (.virt 13240, .wire 3819 0),
-    (.virt 13241, .wire 3819 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104544..104576`. -/
-noncomputable def privateBatchWrapper4.copies3267 : List (Target × Target) := [
+    (.virt 13241, .wire 3819 1),
     (.virt 13242, .wire 3819 2),
     (.virt 13243, .wire 3819 3),
     (.virt 13244, .wire 3819 4),
-    (.virt 13245, .wire 3819 5),
+    (.virt 13245, .wire 3819 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104512..104544`. -/
+noncomputable def privateBatchWrapper4.copies3266 : List (Target × Target) := [
     (.virt 13246, .wire 3819 6),
     (.virt 13247, .wire 3819 7),
     (.wire 3818 20, .wire 3819 8),
@@ -26701,15 +26661,15 @@ noncomputable def privateBatchWrapper4.copies3267 : List (Target × Target) := [
     (.virt 13252, .wire 3821 4),
     (.virt 13253, .wire 3821 5),
     (.virt 13254, .wire 3821 6),
-    (.virt 13255, .wire 3821 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104576..104608`. -/
-noncomputable def privateBatchWrapper4.copies3268 : List (Target × Target) := [
+    (.virt 13255, .wire 3821 7),
     (.virt 11, .wire 3821 8),
     (.virt 11, .wire 3821 9),
     (.virt 11, .wire 3821 10),
-    (.virt 11, .wire 3821 11),
+    (.virt 11, .wire 3821 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104544..104576`. -/
+noncomputable def privateBatchWrapper4.copies3267 : List (Target × Target) := [
     (.wire 3764 3, .wire 3822 24),
     (.wire 3821 12, .wire 3822 0),
     (.wire 3821 13, .wire 3822 1),
@@ -26737,15 +26697,15 @@ noncomputable def privateBatchWrapper4.copies3268 : List (Target × Target) := [
     (.virt 11, .wire 3823 10),
     (.virt 11, .wire 3823 11),
     (.wire 3764 5, .wire 3824 24),
-    (.wire 3823 12, .wire 3824 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104608..104640`. -/
-noncomputable def privateBatchWrapper4.copies3269 : List (Target × Target) := [
+    (.wire 3823 12, .wire 3824 0),
     (.wire 3823 13, .wire 3824 1),
     (.wire 3823 14, .wire 3824 2),
     (.wire 3823 15, .wire 3824 3),
-    (.virt 13264, .wire 3824 4),
+    (.virt 13264, .wire 3824 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104576..104608`. -/
+noncomputable def privateBatchWrapper4.copies3268 : List (Target × Target) := [
     (.virt 13265, .wire 3824 5),
     (.virt 13266, .wire 3824 6),
     (.virt 13267, .wire 3824 7),
@@ -26773,15 +26733,15 @@ noncomputable def privateBatchWrapper4.copies3269 : List (Target × Target) := [
     (.wire 3825 15, .wire 3826 3),
     (.virt 13272, .wire 3826 4),
     (.virt 13273, .wire 3826 5),
-    (.virt 13274, .wire 3826 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104640..104672`. -/
-noncomputable def privateBatchWrapper4.copies3270 : List (Target × Target) := [
+    (.virt 13274, .wire 3826 6),
     (.virt 13275, .wire 3826 7),
     (.virt 11, .wire 3826 8),
     (.virt 11, .wire 3826 9),
-    (.virt 11, .wire 3826 10),
+    (.virt 11, .wire 3826 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104608..104640`. -/
+noncomputable def privateBatchWrapper4.copies3269 : List (Target × Target) := [
     (.virt 11, .wire 3826 11),
     (.wire 3764 8, .wire 3827 24),
     (.wire 3826 12, .wire 3827 0),
@@ -26809,15 +26769,15 @@ noncomputable def privateBatchWrapper4.copies3270 : List (Target × Target) := [
     (.virt 11, .wire 3828 9),
     (.virt 11, .wire 3828 10),
     (.virt 11, .wire 3828 11),
-    (.wire 3764 10, .wire 3829 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104672..104704`. -/
-noncomputable def privateBatchWrapper4.copies3271 : List (Target × Target) := [
+    (.wire 3764 10, .wire 3829 24),
     (.wire 3828 12, .wire 3829 0),
     (.wire 3828 13, .wire 3829 1),
     (.wire 3828 14, .wire 3829 2),
-    (.wire 3828 15, .wire 3829 3),
+    (.wire 3828 15, .wire 3829 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104640..104672`. -/
+noncomputable def privateBatchWrapper4.copies3270 : List (Target × Target) := [
     (.virt 13284, .wire 3829 4),
     (.virt 13285, .wire 3829 5),
     (.virt 13286, .wire 3829 6),
@@ -26845,15 +26805,15 @@ noncomputable def privateBatchWrapper4.copies3271 : List (Target × Target) := [
     (.virt 9842, .wire 3816 41),
     (.virt 9846, .wire 3816 42),
     (.virt 9850, .wire 3816 43),
-    (.virt 9854, .wire 3816 44)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104704..104736`. -/
-noncomputable def privateBatchWrapper4.copies3272 : List (Target × Target) := [
+    (.virt 9854, .wire 3816 44),
     (.virt 9858, .wire 3816 45),
     (.virt 9862, .wire 3816 46),
     (.virt 9866, .wire 3816 47),
-    (.virt 9870, .wire 3816 48),
+    (.virt 9870, .wire 3816 48)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104672..104704`. -/
+noncomputable def privateBatchWrapper4.copies3271 : List (Target × Target) := [
     (.virt 9874, .wire 3816 49),
     (.virt 9878, .wire 3816 50),
     (.virt 9882, .wire 3816 51),
@@ -26881,15 +26841,15 @@ noncomputable def privateBatchWrapper4.copies3272 : List (Target × Target) := [
     (.wire 3766 3, .wire 3831 0),
     (.virt 18424, .wire 3831 1),
     (.virt 18424, .wire 3830 13),
-    (.virt 9832, .wire 3831 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104736..104768`. -/
-noncomputable def privateBatchWrapper4.copies3273 : List (Target × Target) := [
+    (.virt 9832, .wire 3831 20),
     (.virt 9836, .wire 3831 21),
     (.virt 9840, .wire 3831 22),
     (.virt 9844, .wire 3831 23),
-    (.virt 9848, .wire 3831 24),
+    (.virt 9848, .wire 3831 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104704..104736`. -/
+noncomputable def privateBatchWrapper4.copies3272 : List (Target × Target) := [
     (.virt 9852, .wire 3831 25),
     (.virt 9856, .wire 3831 26),
     (.virt 9860, .wire 3831 27),
@@ -26917,15 +26877,15 @@ noncomputable def privateBatchWrapper4.copies3273 : List (Target × Target) := [
     (.virt 9873, .wire 3831 48),
     (.virt 9877, .wire 3831 49),
     (.virt 9881, .wire 3831 50),
-    (.virt 9885, .wire 3831 51)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104768..104800`. -/
-noncomputable def privateBatchWrapper4.copies3274 : List (Target × Target) := [
+    (.virt 9885, .wire 3831 51),
     (.virt 9889, .wire 3831 52),
     (.virt 9893, .wire 3831 53),
     (.wire 3766 3, .wire 3831 36),
-    (.virt 18426, .wire 3831 37),
+    (.virt 18426, .wire 3831 37)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104736..104768`. -/
+noncomputable def privateBatchWrapper4.copies3273 : List (Target × Target) := [
     (.virt 18426, .wire 3830 15),
     (.virt 11, .wire 3832 24),
     (.virt 13292, .wire 3832 0),
@@ -26953,15 +26913,15 @@ noncomputable def privateBatchWrapper4.copies3274 : List (Target × Target) := [
     (.wire 3832 21, .wire 3833 9),
     (.wire 3832 22, .wire 3833 10),
     (.wire 3832 23, .wire 3833 11),
-    (.virt 11, .wire 3834 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104800..104832`. -/
-noncomputable def privateBatchWrapper4.copies3275 : List (Target × Target) := [
+    (.virt 11, .wire 3834 24),
     (.virt 13308, .wire 3834 0),
     (.virt 13309, .wire 3834 1),
     (.virt 13310, .wire 3834 2),
-    (.virt 13311, .wire 3834 3),
+    (.virt 13311, .wire 3834 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104768..104800`. -/
+noncomputable def privateBatchWrapper4.copies3274 : List (Target × Target) := [
     (.virt 13312, .wire 3834 4),
     (.virt 13313, .wire 3834 5),
     (.virt 13314, .wire 3834 6),
@@ -26989,15 +26949,15 @@ noncomputable def privateBatchWrapper4.copies3275 : List (Target × Target) := [
     (.wire 3835 14, .wire 3836 2),
     (.wire 3835 15, .wire 3836 3),
     (.virt 13320, .wire 3836 4),
-    (.virt 13321, .wire 3836 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104832..104864`. -/
-noncomputable def privateBatchWrapper4.copies3276 : List (Target × Target) := [
+    (.virt 13321, .wire 3836 5),
     (.virt 13322, .wire 3836 6),
     (.virt 13323, .wire 3836 7),
     (.virt 11, .wire 3836 8),
-    (.virt 11, .wire 3836 9),
+    (.virt 11, .wire 3836 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104800..104832`. -/
+noncomputable def privateBatchWrapper4.copies3275 : List (Target × Target) := [
     (.virt 11, .wire 3836 10),
     (.virt 11, .wire 3836 11),
     (.wire 3764 3, .wire 3837 24),
@@ -27025,15 +26985,15 @@ noncomputable def privateBatchWrapper4.copies3276 : List (Target × Target) := [
     (.virt 11, .wire 3838 8),
     (.virt 11, .wire 3838 9),
     (.virt 11, .wire 3838 10),
-    (.virt 11, .wire 3838 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104864..104896`. -/
-noncomputable def privateBatchWrapper4.copies3277 : List (Target × Target) := [
+    (.virt 11, .wire 3838 11),
     (.wire 3764 5, .wire 3839 24),
     (.wire 3838 12, .wire 3839 0),
     (.wire 3838 13, .wire 3839 1),
-    (.wire 3838 14, .wire 3839 2),
+    (.wire 3838 14, .wire 3839 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104832..104864`. -/
+noncomputable def privateBatchWrapper4.copies3276 : List (Target × Target) := [
     (.wire 3838 15, .wire 3839 3),
     (.virt 13332, .wire 3839 4),
     (.virt 13333, .wire 3839 5),
@@ -27061,15 +27021,15 @@ noncomputable def privateBatchWrapper4.copies3277 : List (Target × Target) := [
     (.wire 3840 13, .wire 3841 1),
     (.wire 3840 14, .wire 3841 2),
     (.wire 3840 15, .wire 3841 3),
-    (.virt 13340, .wire 3841 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104896..104928`. -/
-noncomputable def privateBatchWrapper4.copies3278 : List (Target × Target) := [
+    (.virt 13340, .wire 3841 4),
     (.virt 13341, .wire 3841 5),
     (.virt 13342, .wire 3841 6),
     (.virt 13343, .wire 3841 7),
-    (.virt 11, .wire 3841 8),
+    (.virt 11, .wire 3841 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104864..104896`. -/
+noncomputable def privateBatchWrapper4.copies3277 : List (Target × Target) := [
     (.virt 11, .wire 3841 9),
     (.virt 11, .wire 3841 10),
     (.virt 11, .wire 3841 11),
@@ -27097,15 +27057,15 @@ noncomputable def privateBatchWrapper4.copies3278 : List (Target × Target) := [
     (.virt 13351, .wire 3843 7),
     (.virt 11, .wire 3843 8),
     (.virt 11, .wire 3843 9),
-    (.virt 11, .wire 3843 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104928..104960`. -/
-noncomputable def privateBatchWrapper4.copies3279 : List (Target × Target) := [
+    (.virt 11, .wire 3843 10),
     (.virt 11, .wire 3843 11),
     (.wire 3764 10, .wire 3844 24),
     (.wire 3843 12, .wire 3844 0),
-    (.wire 3843 13, .wire 3844 1),
+    (.wire 3843 13, .wire 3844 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104896..104928`. -/
+noncomputable def privateBatchWrapper4.copies3278 : List (Target × Target) := [
     (.wire 3843 14, .wire 3844 2),
     (.wire 3843 15, .wire 3844 3),
     (.virt 13352, .wire 3844 4),
@@ -27133,15 +27093,15 @@ noncomputable def privateBatchWrapper4.copies3279 : List (Target × Target) := [
     (.virt 9898, .wire 3846 3),
     (.virt 9902, .wire 3846 4),
     (.virt 9906, .wire 3846 5),
-    (.virt 9910, .wire 3846 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104960..104992`. -/
-noncomputable def privateBatchWrapper4.copies3280 : List (Target × Target) := [
+    (.virt 9910, .wire 3846 6),
     (.virt 9914, .wire 3846 7),
     (.virt 9918, .wire 3846 8),
     (.virt 9922, .wire 3846 9),
-    (.virt 9926, .wire 3846 10),
+    (.virt 9926, .wire 3846 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104928..104960`. -/
+noncomputable def privateBatchWrapper4.copies3279 : List (Target × Target) := [
     (.virt 9930, .wire 3846 11),
     (.virt 9934, .wire 3846 12),
     (.virt 9938, .wire 3846 13),
@@ -27169,15 +27129,15 @@ noncomputable def privateBatchWrapper4.copies3280 : List (Target × Target) := [
     (.virt 9951, .wire 3846 34),
     (.virt 9955, .wire 3846 35),
     (.wire 3766 3, .wire 3846 18),
-    (.virt 18428, .wire 3846 19)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `104992..105024`. -/
-noncomputable def privateBatchWrapper4.copies3281 : List (Target × Target) := [
+    (.virt 18428, .wire 3846 19),
     (.virt 18428, .wire 3845 13),
     (.virt 9896, .wire 3846 38),
     (.virt 9900, .wire 3846 39),
-    (.virt 9904, .wire 3846 40),
+    (.virt 9904, .wire 3846 40)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104960..104992`. -/
+noncomputable def privateBatchWrapper4.copies3280 : List (Target × Target) := [
     (.virt 9908, .wire 3846 41),
     (.virt 9912, .wire 3846 42),
     (.virt 9916, .wire 3846 43),
@@ -27205,15 +27165,15 @@ noncomputable def privateBatchWrapper4.copies3281 : List (Target × Target) := [
     (.virt 9929, .wire 3847 10),
     (.virt 9933, .wire 3847 11),
     (.virt 9937, .wire 3847 12),
-    (.virt 9941, .wire 3847 13)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105024..105056`. -/
-noncomputable def privateBatchWrapper4.copies3282 : List (Target × Target) := [
+    (.virt 9941, .wire 3847 13),
     (.virt 9945, .wire 3847 14),
     (.virt 9949, .wire 3847 15),
     (.virt 9953, .wire 3847 16),
-    (.virt 9957, .wire 3847 17),
+    (.virt 9957, .wire 3847 17)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `104992..105024`. -/
+noncomputable def privateBatchWrapper4.copies3281 : List (Target × Target) := [
     (.wire 3766 3, .wire 3847 0),
     (.virt 18430, .wire 3847 1),
     (.virt 18430, .wire 3845 15),
@@ -27241,15 +27201,15 @@ noncomputable def privateBatchWrapper4.copies3282 : List (Target × Target) := [
     (.wire 2490 27, .wire 2491 24),
     (.wire 3764 8, .wire 2491 25),
     (.wire 2490 27, .wire 2491 26),
-    (.wire 2491 27, .wire 2492 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105056..105088`. -/
-noncomputable def privateBatchWrapper4.copies3283 : List (Target × Target) := [
+    (.wire 2491 27, .wire 2492 24),
     (.wire 3764 7, .wire 2492 25),
     (.wire 2491 27, .wire 2492 26),
     (.wire 2492 27, .wire 2493 24),
-    (.wire 3764 6, .wire 2493 25),
+    (.wire 3764 6, .wire 2493 25)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105024..105056`. -/
+noncomputable def privateBatchWrapper4.copies3282 : List (Target × Target) := [
     (.wire 2492 27, .wire 2493 26),
     (.wire 2493 27, .wire 2494 24),
     (.wire 3764 5, .wire 2494 25),
@@ -27277,15 +27237,15 @@ noncomputable def privateBatchWrapper4.copies3283 : List (Target × Target) := [
     (.virt 11, .wire 3848 7),
     (.virt 11, .wire 3848 8),
     (.virt 11, .wire 3848 9),
-    (.virt 11, .wire 3848 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105088..105120`. -/
-noncomputable def privateBatchWrapper4.copies3284 : List (Target × Target) := [
+    (.virt 11, .wire 3848 10),
     (.virt 11, .wire 3848 11),
     (.virt 11, .wire 3848 12),
     (.virt 11, .wire 3848 13),
-    (.virt 11, .wire 3848 14),
+    (.virt 11, .wire 3848 14)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105056..105088`. -/
+noncomputable def privateBatchWrapper4.copies3283 : List (Target × Target) := [
     (.virt 11, .wire 3848 15),
     (.virt 11, .wire 3848 16),
     (.virt 11, .wire 3848 17),
@@ -27313,15 +27273,15 @@ noncomputable def privateBatchWrapper4.copies3284 : List (Target × Target) := [
     (.virt 11, .wire 3848 39),
     (.virt 11, .wire 3848 40),
     (.virt 11, .wire 3848 41),
-    (.virt 11, .wire 3848 42)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105120..105152`. -/
-noncomputable def privateBatchWrapper4.copies3285 : List (Target × Target) := [
+    (.virt 11, .wire 3848 42),
     (.virt 11, .wire 3848 43),
     (.virt 11, .wire 3848 44),
     (.virt 11, .wire 3848 45),
-    (.virt 11, .wire 3848 46),
+    (.virt 11, .wire 3848 46)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105088..105120`. -/
+noncomputable def privateBatchWrapper4.copies3284 : List (Target × Target) := [
     (.virt 11, .wire 3848 47),
     (.virt 11, .wire 3848 48),
     (.virt 11, .wire 3848 49),
@@ -27349,15 +27309,15 @@ noncomputable def privateBatchWrapper4.copies3285 : List (Target × Target) := [
     (.virt 11, .wire 3849 13),
     (.virt 13307, .wire 3849 14),
     (.virt 11, .wire 3849 15),
-    (.virt 13306, .wire 3849 16)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105152..105184`. -/
-noncomputable def privateBatchWrapper4.copies3286 : List (Target × Target) := [
+    (.virt 13306, .wire 3849 16),
     (.virt 11, .wire 3849 17),
     (.virt 13305, .wire 3849 18),
     (.virt 11, .wire 3849 19),
-    (.virt 13304, .wire 3849 20),
+    (.virt 13304, .wire 3849 20)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105120..105152`. -/
+noncomputable def privateBatchWrapper4.copies3285 : List (Target × Target) := [
     (.virt 11, .wire 3849 21),
     (.virt 13303, .wire 3849 22),
     (.virt 11, .wire 3849 23),
@@ -27385,15 +27345,15 @@ noncomputable def privateBatchWrapper4.copies3286 : List (Target × Target) := [
     (.virt 11, .wire 3849 45),
     (.virt 13247, .wire 3849 46),
     (.virt 11, .wire 3849 47),
-    (.virt 13246, .wire 3849 48)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105184..105216`. -/
-noncomputable def privateBatchWrapper4.copies3287 : List (Target × Target) := [
+    (.virt 13246, .wire 3849 48),
     (.virt 11, .wire 3849 49),
     (.virt 13245, .wire 3849 50),
     (.virt 11, .wire 3849 51),
-    (.virt 13244, .wire 3849 52),
+    (.virt 13244, .wire 3849 52)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105152..105184`. -/
+noncomputable def privateBatchWrapper4.copies3286 : List (Target × Target) := [
     (.virt 11, .wire 3849 53),
     (.virt 13243, .wire 3849 54),
     (.virt 11, .wire 3849 55),
@@ -27421,15 +27381,15 @@ noncomputable def privateBatchWrapper4.copies3287 : List (Target × Target) := [
     (.virt 11, .wire 3850 19),
     (.virt 13233, .wire 3850 20),
     (.virt 11, .wire 3850 21),
-    (.virt 13232, .wire 3850 22)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105216..105248`. -/
-noncomputable def privateBatchWrapper4.copies3288 : List (Target × Target) := [
+    (.virt 13232, .wire 3850 22),
     (.virt 11, .wire 3850 23),
     (.virt 13231, .wire 3850 24),
     (.virt 11, .wire 3850 25),
-    (.virt 13230, .wire 3850 26),
+    (.virt 13230, .wire 3850 26)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105184..105216`. -/
+noncomputable def privateBatchWrapper4.copies3287 : List (Target × Target) := [
     (.virt 11, .wire 3850 27),
     (.virt 13229, .wire 3850 28),
     (.virt 11, .wire 3850 29),
@@ -27457,15 +27417,15 @@ noncomputable def privateBatchWrapper4.copies3288 : List (Target × Target) := [
     (.virt 11, .wire 3850 51),
     (.virt 13173, .wire 3850 52),
     (.virt 11, .wire 3850 53),
-    (.virt 13172, .wire 3850 54)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105248..105280`. -/
-noncomputable def privateBatchWrapper4.copies3289 : List (Target × Target) := [
+    (.virt 13172, .wire 3850 54),
     (.virt 11, .wire 3850 55),
     (.virt 13171, .wire 3850 56),
     (.virt 11, .wire 3850 57),
-    (.virt 13170, .wire 3850 58),
+    (.virt 13170, .wire 3850 58)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105216..105248`. -/
+noncomputable def privateBatchWrapper4.copies3288 : List (Target × Target) := [
     (.virt 11, .wire 3850 59),
     (.wire 2620 19, .wire 3851 2),
     (.wire 2620 18, .wire 3851 3),
@@ -27493,15 +27453,15 @@ noncomputable def privateBatchWrapper4.copies3289 : List (Target × Target) := [
     (.virt 11, .wire 3851 25),
     (.virt 13159, .wire 3851 26),
     (.virt 11, .wire 3851 27),
-    (.virt 13158, .wire 3851 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105280..105312`. -/
-noncomputable def privateBatchWrapper4.copies3290 : List (Target × Target) := [
+    (.virt 13158, .wire 3851 28),
     (.virt 11, .wire 3851 29),
     (.virt 13157, .wire 3851 30),
     (.virt 11, .wire 3851 31),
-    (.virt 13156, .wire 3851 32),
+    (.virt 13156, .wire 3851 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105248..105280`. -/
+noncomputable def privateBatchWrapper4.copies3289 : List (Target × Target) := [
     (.virt 11, .wire 3851 33),
     (.virt 13155, .wire 3851 34),
     (.virt 11, .wire 3851 35),
@@ -27529,15 +27489,15 @@ noncomputable def privateBatchWrapper4.copies3290 : List (Target × Target) := [
     (.virt 11, .wire 3851 57),
     (.virt 13143, .wire 3851 58),
     (.virt 11, .wire 3851 59),
-    (.wire 2620 19, .wire 3852 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105312..105344`. -/
-noncomputable def privateBatchWrapper4.copies3291 : List (Target × Target) := [
+    (.wire 2620 19, .wire 3852 2),
     (.wire 2620 18, .wire 3852 3),
     (.wire 3851 0, .wire 3852 4),
     (.wire 3851 1, .wire 3852 5),
-    (.virt 13142, .wire 3852 6),
+    (.virt 13142, .wire 3852 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105280..105312`. -/
+noncomputable def privateBatchWrapper4.copies3290 : List (Target × Target) := [
     (.virt 11, .wire 3852 7),
     (.virt 13141, .wire 3852 8),
     (.virt 11, .wire 3852 9),
@@ -27565,15 +27525,15 @@ noncomputable def privateBatchWrapper4.copies3291 : List (Target × Target) := [
     (.virt 11, .wire 3852 31),
     (.virt 13129, .wire 3852 32),
     (.virt 11, .wire 3852 33),
-    (.virt 13128, .wire 3852 34)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105344..105376`. -/
-noncomputable def privateBatchWrapper4.copies3292 : List (Target × Target) := [
+    (.virt 13128, .wire 3852 34),
     (.virt 11, .wire 3852 35),
     (.virt 13127, .wire 3852 36),
     (.virt 11, .wire 3852 37),
-    (.virt 13126, .wire 3852 38),
+    (.virt 13126, .wire 3852 38)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105312..105344`. -/
+noncomputable def privateBatchWrapper4.copies3291 : List (Target × Target) := [
     (.virt 11, .wire 3852 39),
     (.virt 13125, .wire 3852 40),
     (.virt 11, .wire 3852 41),
@@ -27601,15 +27561,15 @@ noncomputable def privateBatchWrapper4.copies3292 : List (Target × Target) := [
     (.wire 3852 1, .wire 3853 5),
     (.virt 13115, .wire 3853 6),
     (.virt 11, .wire 3853 7),
-    (.virt 13114, .wire 3853 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105376..105408`. -/
-noncomputable def privateBatchWrapper4.copies3293 : List (Target × Target) := [
+    (.virt 13114, .wire 3853 8),
     (.virt 11, .wire 3853 9),
     (.virt 13113, .wire 3853 10),
     (.virt 11, .wire 3853 11),
-    (.virt 13112, .wire 3853 12),
+    (.virt 13112, .wire 3853 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105344..105376`. -/
+noncomputable def privateBatchWrapper4.copies3292 : List (Target × Target) := [
     (.virt 11, .wire 3853 13),
     (.virt 13111, .wire 3853 14),
     (.virt 11, .wire 3853 15),
@@ -27637,15 +27597,15 @@ noncomputable def privateBatchWrapper4.copies3293 : List (Target × Target) := [
     (.virt 11, .wire 3853 37),
     (.virt 13099, .wire 3853 38),
     (.virt 11, .wire 3853 39),
-    (.virt 13098, .wire 3853 40)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105408..105440`. -/
-noncomputable def privateBatchWrapper4.copies3294 : List (Target × Target) := [
+    (.virt 13098, .wire 3853 40),
     (.virt 11, .wire 3853 41),
     (.virt 13097, .wire 3853 42),
     (.virt 11, .wire 3853 43),
-    (.virt 13096, .wire 3853 44),
+    (.virt 13096, .wire 3853 44)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105376..105408`. -/
+noncomputable def privateBatchWrapper4.copies3293 : List (Target × Target) := [
     (.virt 11, .wire 3853 45),
     (.virt 13095, .wire 3853 46),
     (.virt 11, .wire 3853 47),
@@ -27673,15 +27633,15 @@ noncomputable def privateBatchWrapper4.copies3294 : List (Target × Target) := [
     (.virt 11, .wire 3854 11),
     (.virt 13085, .wire 3854 12),
     (.virt 11, .wire 3854 13),
-    (.virt 13084, .wire 3854 14)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105440..105472`. -/
-noncomputable def privateBatchWrapper4.copies3295 : List (Target × Target) := [
+    (.virt 13084, .wire 3854 14),
     (.virt 11, .wire 3854 15),
     (.virt 13083, .wire 3854 16),
     (.virt 11, .wire 3854 17),
-    (.virt 13082, .wire 3854 18),
+    (.virt 13082, .wire 3854 18)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105408..105440`. -/
+noncomputable def privateBatchWrapper4.copies3294 : List (Target × Target) := [
     (.virt 11, .wire 3854 19),
     (.virt 13081, .wire 3854 20),
     (.virt 11, .wire 3854 21),
@@ -27709,15 +27669,15 @@ noncomputable def privateBatchWrapper4.copies3295 : List (Target × Target) := [
     (.virt 11, .wire 3854 43),
     (.virt 13069, .wire 3854 44),
     (.virt 11, .wire 3854 45),
-    (.virt 13068, .wire 3854 46)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105472..105504`. -/
-noncomputable def privateBatchWrapper4.copies3296 : List (Target × Target) := [
+    (.virt 13068, .wire 3854 46),
     (.virt 11, .wire 3854 47),
     (.virt 13067, .wire 3854 48),
     (.virt 11, .wire 3854 49),
-    (.virt 13066, .wire 3854 50),
+    (.virt 13066, .wire 3854 50)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105440..105472`. -/
+noncomputable def privateBatchWrapper4.copies3295 : List (Target × Target) := [
     (.virt 11, .wire 3854 51),
     (.virt 13065, .wire 3854 52),
     (.virt 11, .wire 3854 53),
@@ -27745,15 +27705,15 @@ noncomputable def privateBatchWrapper4.copies3296 : List (Target × Target) := [
     (.virt 11, .wire 3855 17),
     (.virt 13055, .wire 3855 18),
     (.virt 11, .wire 3855 19),
-    (.virt 13054, .wire 3855 20)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105504..105536`. -/
-noncomputable def privateBatchWrapper4.copies3297 : List (Target × Target) := [
+    (.virt 13054, .wire 3855 20),
     (.virt 11, .wire 3855 21),
     (.virt 13053, .wire 3855 22),
     (.virt 11, .wire 3855 23),
-    (.virt 13052, .wire 3855 24),
+    (.virt 13052, .wire 3855 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105472..105504`. -/
+noncomputable def privateBatchWrapper4.copies3296 : List (Target × Target) := [
     (.virt 11, .wire 3855 25),
     (.virt 13051, .wire 3855 26),
     (.virt 11, .wire 3855 27),
@@ -27781,15 +27741,15 @@ noncomputable def privateBatchWrapper4.copies3297 : List (Target × Target) := [
     (.virt 11, .wire 3855 49),
     (.virt 12995, .wire 3855 50),
     (.virt 11, .wire 3855 51),
-    (.virt 12994, .wire 3855 52)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105536..105568`. -/
-noncomputable def privateBatchWrapper4.copies3298 : List (Target × Target) := [
+    (.virt 12994, .wire 3855 52),
     (.virt 11, .wire 3855 53),
     (.virt 12993, .wire 3855 54),
     (.virt 11, .wire 3855 55),
-    (.virt 12992, .wire 3855 56),
+    (.virt 12992, .wire 3855 56)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105504..105536`. -/
+noncomputable def privateBatchWrapper4.copies3297 : List (Target × Target) := [
     (.virt 11, .wire 3855 57),
     (.virt 12991, .wire 3855 58),
     (.virt 11, .wire 3855 59),
@@ -27817,15 +27777,15 @@ noncomputable def privateBatchWrapper4.copies3298 : List (Target × Target) := [
     (.virt 11, .wire 3856 23),
     (.virt 12981, .wire 3856 24),
     (.virt 11, .wire 3856 25),
-    (.virt 12980, .wire 3856 26)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105568..105600`. -/
-noncomputable def privateBatchWrapper4.copies3299 : List (Target × Target) := [
+    (.virt 12980, .wire 3856 26),
     (.virt 11, .wire 3856 27),
     (.virt 12979, .wire 3856 28),
     (.virt 11, .wire 3856 29),
-    (.virt 12978, .wire 3856 30),
+    (.virt 12978, .wire 3856 30)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105536..105568`. -/
+noncomputable def privateBatchWrapper4.copies3298 : List (Target × Target) := [
     (.virt 11, .wire 3856 31),
     (.virt 12977, .wire 3856 32),
     (.virt 11, .wire 3856 33),
@@ -27853,15 +27813,15 @@ noncomputable def privateBatchWrapper4.copies3299 : List (Target × Target) := [
     (.virt 11, .wire 3856 55),
     (.virt 12965, .wire 3856 56),
     (.virt 11, .wire 3856 57),
-    (.virt 12964, .wire 3856 58)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105600..105632`. -/
-noncomputable def privateBatchWrapper4.copies3300 : List (Target × Target) := [
+    (.virt 12964, .wire 3856 58),
     (.virt 11, .wire 3856 59),
     (.wire 2620 19, .wire 3857 2),
     (.wire 2620 18, .wire 3857 3),
-    (.wire 3856 0, .wire 3857 4),
+    (.wire 3856 0, .wire 3857 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105568..105600`. -/
+noncomputable def privateBatchWrapper4.copies3299 : List (Target × Target) := [
     (.wire 3856 1, .wire 3857 5),
     (.virt 12963, .wire 3857 6),
     (.virt 11, .wire 3857 7),
@@ -27889,15 +27849,15 @@ noncomputable def privateBatchWrapper4.copies3300 : List (Target × Target) := [
     (.virt 11, .wire 3857 29),
     (.virt 12951, .wire 3857 30),
     (.virt 11, .wire 3857 31),
-    (.virt 12950, .wire 3857 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105632..105664`. -/
-noncomputable def privateBatchWrapper4.copies3301 : List (Target × Target) := [
+    (.virt 12950, .wire 3857 32),
     (.virt 11, .wire 3857 33),
     (.virt 12949, .wire 3857 34),
     (.virt 11, .wire 3857 35),
-    (.virt 12948, .wire 3857 36),
+    (.virt 12948, .wire 3857 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105600..105632`. -/
+noncomputable def privateBatchWrapper4.copies3300 : List (Target × Target) := [
     (.virt 11, .wire 3857 37),
     (.virt 12947, .wire 3857 38),
     (.virt 11, .wire 3857 39),
@@ -27925,15 +27885,15 @@ noncomputable def privateBatchWrapper4.copies3301 : List (Target × Target) := [
     (.virt 11, .wire 3748 33),
     (.wire 3857 0, .wire 3748 34),
     (.wire 3857 1, .wire 3748 35),
-    (.wire 3216 0, .wire 3748 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105664..105696`. -/
-noncomputable def privateBatchWrapper4.copies3302 : List (Target × Target) := [
+    (.wire 3216 0, .wire 3748 36),
     (.wire 3216 1, .wire 3748 37),
     (.virt 13, .wire 3748 40),
     (.virt 11, .wire 3748 41),
-    (.wire 3737 27, .wire 3748 42),
+    (.wire 3737 27, .wire 3748 42)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105632..105664`. -/
+noncomputable def privateBatchWrapper4.copies3301 : List (Target × Target) := [
     (.virt 11, .wire 3748 43),
     (.wire 2557 19, .wire 3748 44),
     (.wire 2557 18, .wire 3748 45),
@@ -27961,15 +27921,15 @@ noncomputable def privateBatchWrapper4.copies3302 : List (Target × Target) := [
     (.virt 11, .wire 3859 13),
     (.virt 13, .wire 3748 48),
     (.virt 11, .wire 3748 49),
-    (.wire 3859 14, .wire 3748 50)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105696..105728`. -/
-noncomputable def privateBatchWrapper4.copies3303 : List (Target × Target) := [
+    (.wire 3859 14, .wire 3748 50),
     (.wire 3859 15, .wire 3748 51),
     (.wire 3205 46, .wire 3748 52),
     (.wire 3205 47, .wire 3748 53),
-    (.virt 13, .wire 3860 0),
+    (.virt 13, .wire 3860 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105664..105696`. -/
+noncomputable def privateBatchWrapper4.copies3302 : List (Target × Target) := [
     (.virt 11, .wire 3860 1),
     (.wire 3737 27, .wire 3860 2),
     (.virt 11, .wire 3860 3),
@@ -27997,15 +27957,15 @@ noncomputable def privateBatchWrapper4.copies3303 : List (Target × Target) := [
     (.virt 8786, .wire 3766 8),
     (.wire 3766 7, .wire 3766 9),
     (.wire 3764 2, .wire 3766 10),
-    (.virt 8786, .wire 3766 12)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105728..105760`. -/
-noncomputable def privateBatchWrapper4.copies3304 : List (Target × Target) := [
+    (.virt 8786, .wire 3766 12),
     (.wire 3766 11, .wire 3766 13),
     (.wire 3764 1, .wire 3766 14),
     (.virt 13360, .wire 3847 20),
-    (.virt 13362, .wire 3847 21),
+    (.virt 13362, .wire 3847 21)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105696..105728`. -/
+noncomputable def privateBatchWrapper4.copies3303 : List (Target × Target) := [
     (.virt 13364, .wire 3847 22),
     (.virt 13366, .wire 3847 23),
     (.virt 13368, .wire 3847 24),
@@ -28033,15 +27993,15 @@ noncomputable def privateBatchWrapper4.copies3304 : List (Target × Target) := [
     (.virt 13377, .wire 3847 46),
     (.virt 13379, .wire 3847 47),
     (.virt 13381, .wire 3847 48),
-    (.virt 13383, .wire 3847 49)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105760..105792`. -/
-noncomputable def privateBatchWrapper4.copies3305 : List (Target × Target) := [
+    (.virt 13383, .wire 3847 49),
     (.virt 13385, .wire 3847 50),
     (.virt 13387, .wire 3847 51),
     (.virt 13389, .wire 3847 52),
-    (.virt 13391, .wire 3847 53),
+    (.virt 13391, .wire 3847 53)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105728..105760`. -/
+noncomputable def privateBatchWrapper4.copies3304 : List (Target × Target) := [
     (.wire 3766 15, .wire 3847 36),
     (.virt 18436, .wire 3847 37),
     (.virt 18435, .wire 3859 22),
@@ -28069,15 +28029,15 @@ noncomputable def privateBatchWrapper4.copies3305 : List (Target × Target) := [
     (.virt 13368, .wire 3861 5),
     (.virt 13369, .wire 3861 6),
     (.virt 13384, .wire 3861 7),
-    (.virt 13385, .wire 3861 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105792..105824`. -/
-noncomputable def privateBatchWrapper4.copies3306 : List (Target × Target) := [
+    (.virt 13385, .wire 3861 8),
     (.virt 13364, .wire 3861 9),
     (.virt 13365, .wire 3861 10),
     (.virt 13380, .wire 3861 11),
-    (.virt 13381, .wire 3861 12),
+    (.virt 13381, .wire 3861 12)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105760..105792`. -/
+noncomputable def privateBatchWrapper4.copies3305 : List (Target × Target) := [
     (.virt 13372, .wire 3861 13),
     (.virt 13373, .wire 3861 14),
     (.virt 13388, .wire 3861 15),
@@ -28105,15 +28065,15 @@ noncomputable def privateBatchWrapper4.copies3306 : List (Target × Target) := [
     (.virt 13361, .wire 3862 1),
     (.virt 13362, .wire 3862 2),
     (.virt 13363, .wire 3862 3),
-    (.virt 13364, .wire 3862 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105824..105856`. -/
-noncomputable def privateBatchWrapper4.copies3307 : List (Target × Target) := [
+    (.virt 13364, .wire 3862 4),
     (.virt 13365, .wire 3862 5),
     (.virt 13366, .wire 3862 6),
     (.virt 13367, .wire 3862 7),
-    (.virt 9371, .wire 3862 8),
+    (.virt 9371, .wire 3862 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105792..105824`. -/
+noncomputable def privateBatchWrapper4.copies3306 : List (Target × Target) := [
     (.virt 11, .wire 3862 9),
     (.virt 11, .wire 3862 10),
     (.virt 11, .wire 3862 11),
@@ -28141,15 +28101,15 @@ noncomputable def privateBatchWrapper4.copies3307 : List (Target × Target) := [
     (.virt 13383, .wire 3864 7),
     (.wire 3863 20, .wire 3864 8),
     (.wire 3863 21, .wire 3864 9),
-    (.wire 3863 22, .wire 3864 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105856..105888`. -/
-noncomputable def privateBatchWrapper4.copies3308 : List (Target × Target) := [
+    (.wire 3863 22, .wire 3864 10),
     (.wire 3863 23, .wire 3864 11),
     (.virt 11, .wire 3865 24),
     (.virt 13384, .wire 3865 0),
-    (.virt 13385, .wire 3865 1),
+    (.virt 13385, .wire 3865 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105824..105856`. -/
+noncomputable def privateBatchWrapper4.copies3307 : List (Target × Target) := [
     (.virt 13386, .wire 3865 2),
     (.virt 13387, .wire 3865 3),
     (.virt 13388, .wire 3865 4),
@@ -28177,15 +28137,15 @@ noncomputable def privateBatchWrapper4.copies3308 : List (Target × Target) := [
     (.wire 3866 12, .wire 3867 0),
     (.wire 3866 13, .wire 3867 1),
     (.wire 3866 14, .wire 3867 2),
-    (.wire 3866 15, .wire 3867 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105888..105920`. -/
-noncomputable def privateBatchWrapper4.copies3309 : List (Target × Target) := [
+    (.wire 3866 15, .wire 3867 3),
     (.virt 13396, .wire 3867 4),
     (.virt 13397, .wire 3867 5),
     (.virt 13398, .wire 3867 6),
-    (.virt 13399, .wire 3867 7),
+    (.virt 13399, .wire 3867 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105856..105888`. -/
+noncomputable def privateBatchWrapper4.copies3308 : List (Target × Target) := [
     (.virt 11, .wire 3867 8),
     (.virt 11, .wire 3867 9),
     (.virt 11, .wire 3867 10),
@@ -28213,15 +28173,15 @@ noncomputable def privateBatchWrapper4.copies3309 : List (Target × Target) := [
     (.virt 13406, .wire 3869 6),
     (.virt 13407, .wire 3869 7),
     (.virt 11, .wire 3869 8),
-    (.virt 11, .wire 3869 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105920..105952`. -/
-noncomputable def privateBatchWrapper4.copies3310 : List (Target × Target) := [
+    (.virt 11, .wire 3869 9),
     (.virt 11, .wire 3869 10),
     (.virt 11, .wire 3869 11),
     (.wire 3764 9, .wire 3870 24),
-    (.wire 3869 12, .wire 3870 0),
+    (.wire 3869 12, .wire 3870 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105888..105920`. -/
+noncomputable def privateBatchWrapper4.copies3309 : List (Target × Target) := [
     (.wire 3869 13, .wire 3870 1),
     (.wire 3869 14, .wire 3870 2),
     (.wire 3869 15, .wire 3870 3),
@@ -28249,15 +28209,15 @@ noncomputable def privateBatchWrapper4.copies3310 : List (Target × Target) := [
     (.wire 3764 11, .wire 3872 24),
     (.wire 3871 12, .wire 3872 0),
     (.wire 3871 13, .wire 3872 1),
-    (.wire 3871 14, .wire 3872 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105952..105984`. -/
-noncomputable def privateBatchWrapper4.copies3311 : List (Target × Target) := [
+    (.wire 3871 14, .wire 3872 2),
     (.wire 3871 15, .wire 3872 3),
     (.virt 13416, .wire 3872 4),
     (.virt 13417, .wire 3872 5),
-    (.virt 13418, .wire 3872 6),
+    (.virt 13418, .wire 3872 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105920..105952`. -/
+noncomputable def privateBatchWrapper4.copies3310 : List (Target × Target) := [
     (.virt 13419, .wire 3872 7),
     (.virt 11, .wire 3872 8),
     (.virt 11, .wire 3872 9),
@@ -28285,15 +28245,15 @@ noncomputable def privateBatchWrapper4.copies3311 : List (Target × Target) := [
     (.virt 10459, .wire 3873 20),
     (.virt 10463, .wire 3873 21),
     (.virt 10467, .wire 3873 22),
-    (.virt 10471, .wire 3873 23)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `105984..106016`. -/
-noncomputable def privateBatchWrapper4.copies3312 : List (Target × Target) := [
+    (.virt 10471, .wire 3873 23),
     (.virt 10475, .wire 3873 24),
     (.virt 10479, .wire 3873 25),
     (.virt 10483, .wire 3873 26),
-    (.virt 10487, .wire 3873 27),
+    (.virt 10487, .wire 3873 27)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105952..105984`. -/
+noncomputable def privateBatchWrapper4.copies3311 : List (Target × Target) := [
     (.virt 10491, .wire 3873 28),
     (.virt 10495, .wire 3873 29),
     (.virt 10499, .wire 3873 30),
@@ -28321,15 +28281,15 @@ noncomputable def privateBatchWrapper4.copies3312 : List (Target × Target) := [
     (.virt 10512, .wire 3873 51),
     (.virt 10516, .wire 3873 52),
     (.virt 10520, .wire 3873 53),
-    (.wire 3766 3, .wire 3873 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106016..106048`. -/
-noncomputable def privateBatchWrapper4.copies3313 : List (Target × Target) := [
+    (.wire 3766 3, .wire 3873 36),
     (.virt 18439, .wire 3873 37),
     (.virt 18439, .wire 3872 14),
     (.virt 10461, .wire 3874 2),
-    (.virt 10465, .wire 3874 3),
+    (.virt 10465, .wire 3874 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `105984..106016`. -/
+noncomputable def privateBatchWrapper4.copies3312 : List (Target × Target) := [
     (.virt 10469, .wire 3874 4),
     (.virt 10473, .wire 3874 5),
     (.virt 10477, .wire 3874 6),
@@ -28357,15 +28317,15 @@ noncomputable def privateBatchWrapper4.copies3313 : List (Target × Target) := [
     (.wire 3737 39, .wire 3737 41),
     (.wire 3737 39, .wire 3737 42),
     (.wire 3737 43, .wire 3737 44),
-    (.wire 3737 43, .wire 3737 45)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106048..106080`. -/
-noncomputable def privateBatchWrapper4.copies3314 : List (Target × Target) := [
+    (.wire 3737 43, .wire 3737 45),
     (.wire 3737 43, .wire 3737 46),
     (.wire 3737 47, .wire 3875 2),
     (.virt 11, .wire 3875 3),
-    (.virt 11, .wire 3875 4),
+    (.virt 11, .wire 3875 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106016..106048`. -/
+noncomputable def privateBatchWrapper4.copies3313 : List (Target × Target) := [
     (.virt 11, .wire 3875 5),
     (.virt 11, .wire 3875 6),
     (.virt 11, .wire 3875 7),
@@ -28393,15 +28353,15 @@ noncomputable def privateBatchWrapper4.copies3314 : List (Target × Target) := [
     (.virt 18281, .wire 3875 29),
     (.virt 18278, .wire 3875 30),
     (.virt 18279, .wire 3875 31),
-    (.virt 18276, .wire 3875 32)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106080..106112`. -/
-noncomputable def privateBatchWrapper4.copies3315 : List (Target × Target) := [
+    (.virt 18276, .wire 3875 32),
     (.virt 18277, .wire 3875 33),
     (.virt 18274, .wire 3875 34),
     (.virt 18275, .wire 3875 35),
-    (.virt 18272, .wire 3875 36),
+    (.virt 18272, .wire 3875 36)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106048..106080`. -/
+noncomputable def privateBatchWrapper4.copies3314 : List (Target × Target) := [
     (.virt 18273, .wire 3875 37),
     (.virt 18270, .wire 3875 38),
     (.virt 18271, .wire 3875 39),
@@ -28429,15 +28389,15 @@ noncomputable def privateBatchWrapper4.copies3315 : List (Target × Target) := [
     (.wire 3875 1, .wire 3861 36),
     (.wire 3877 6, .virt 11),
     (.wire 3877 7, .virt 11),
-    (.wire 3877 8, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106112..106144`. -/
-noncomputable def privateBatchWrapper4.copies3316 : List (Target × Target) := [
+    (.wire 3877 8, .virt 11),
     (.wire 3877 9, .virt 11),
     (.wire 3877 10, .virt 11),
     (.wire 3877 11, .virt 11),
-    (.wire 3877 12, .virt 11),
+    (.wire 3877 12, .virt 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106080..106112`. -/
+noncomputable def privateBatchWrapper4.copies3315 : List (Target × Target) := [
     (.wire 3877 13, .virt 11),
     (.wire 3877 14, .virt 11),
     (.wire 3877 15, .virt 11),
@@ -28465,15 +28425,15 @@ noncomputable def privateBatchWrapper4.copies3316 : List (Target × Target) := [
     (.wire 3877 37, .virt 11),
     (.wire 3877 38, .virt 11),
     (.wire 3877 39, .virt 11),
-    (.wire 3877 40, .virt 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106144..106176`. -/
-noncomputable def privateBatchWrapper4.copies3317 : List (Target × Target) := [
+    (.wire 3877 40, .virt 11),
     (.wire 3877 41, .virt 11),
     (.wire 3877 42, .virt 11),
     (.wire 3877 43, .virt 11),
-    (.wire 3877 44, .virt 11),
+    (.wire 3877 44, .virt 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106112..106144`. -/
+noncomputable def privateBatchWrapper4.copies3316 : List (Target × Target) := [
     (.wire 3877 45, .virt 11),
     (.wire 3877 46, .virt 11),
     (.wire 3877 47, .virt 11),
@@ -28501,15 +28461,15 @@ noncomputable def privateBatchWrapper4.copies3317 : List (Target × Target) := [
     (.wire 3876 13, .wire 3766 26),
     (.virt 8786, .wire 3766 28),
     (.wire 3766 27, .wire 3766 29),
-    (.wire 3876 12, .wire 3766 30)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106176..106208`. -/
-noncomputable def privateBatchWrapper4.copies3318 : List (Target × Target) := [
+    (.wire 3876 12, .wire 3766 30),
     (.virt 11, .wire 3878 24),
     (.virt 13420, .wire 3878 0),
     (.virt 13421, .wire 3878 1),
-    (.virt 13422, .wire 3878 2),
+    (.virt 13422, .wire 3878 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106144..106176`. -/
+noncomputable def privateBatchWrapper4.copies3317 : List (Target × Target) := [
     (.virt 13423, .wire 3878 3),
     (.virt 13424, .wire 3878 4),
     (.virt 13425, .wire 3878 5),
@@ -28537,15 +28497,15 @@ noncomputable def privateBatchWrapper4.copies3318 : List (Target × Target) := [
     (.virt 13437, .wire 3880 1),
     (.virt 13438, .wire 3880 2),
     (.virt 13439, .wire 3880 3),
-    (.virt 13440, .wire 3880 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106208..106240`. -/
-noncomputable def privateBatchWrapper4.copies3319 : List (Target × Target) := [
+    (.virt 13440, .wire 3880 4),
     (.virt 13441, .wire 3880 5),
     (.virt 13442, .wire 3880 6),
     (.virt 13443, .wire 3880 7),
-    (.wire 3879 20, .wire 3880 8),
+    (.wire 3879 20, .wire 3880 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106176..106208`. -/
+noncomputable def privateBatchWrapper4.copies3318 : List (Target × Target) := [
     (.wire 3879 21, .wire 3880 9),
     (.wire 3879 22, .wire 3880 10),
     (.wire 3879 23, .wire 3880 11),
@@ -28573,15 +28533,15 @@ noncomputable def privateBatchWrapper4.copies3319 : List (Target × Target) := [
     (.virt 13459, .wire 3882 7),
     (.wire 3881 20, .wire 3882 8),
     (.wire 3881 21, .wire 3882 9),
-    (.wire 3881 22, .wire 3882 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106240..106272`. -/
-noncomputable def privateBatchWrapper4.copies3320 : List (Target × Target) := [
+    (.wire 3881 22, .wire 3882 10),
     (.wire 3881 23, .wire 3882 11),
     (.virt 11, .wire 3883 24),
     (.virt 13460, .wire 3883 0),
-    (.virt 13461, .wire 3883 1),
+    (.virt 13461, .wire 3883 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106208..106240`. -/
+noncomputable def privateBatchWrapper4.copies3319 : List (Target × Target) := [
     (.virt 13462, .wire 3883 2),
     (.virt 13463, .wire 3883 3),
     (.virt 13464, .wire 3883 4),
@@ -28609,15 +28569,15 @@ noncomputable def privateBatchWrapper4.copies3320 : List (Target × Target) := [
     (.virt 13476, .wire 3885 0),
     (.virt 13477, .wire 3885 1),
     (.virt 13478, .wire 3885 2),
-    (.virt 13479, .wire 3885 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106272..106304`. -/
-noncomputable def privateBatchWrapper4.copies3321 : List (Target × Target) := [
+    (.virt 13479, .wire 3885 3),
     (.virt 13480, .wire 3885 4),
     (.virt 13481, .wire 3885 5),
     (.virt 13482, .wire 3885 6),
-    (.virt 13483, .wire 3885 7),
+    (.virt 13483, .wire 3885 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106240..106272`. -/
+noncomputable def privateBatchWrapper4.copies3320 : List (Target × Target) := [
     (.wire 3884 20, .wire 3885 8),
     (.wire 3884 21, .wire 3885 9),
     (.wire 3884 22, .wire 3885 10),
@@ -28645,15 +28605,15 @@ noncomputable def privateBatchWrapper4.copies3321 : List (Target × Target) := [
     (.virt 13490, .wire 3887 6),
     (.virt 13491, .wire 3887 7),
     (.virt 11, .wire 3887 8),
-    (.virt 11, .wire 3887 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106304..106336`. -/
-noncomputable def privateBatchWrapper4.copies3322 : List (Target × Target) := [
+    (.virt 11, .wire 3887 9),
     (.virt 11, .wire 3887 10),
     (.virt 11, .wire 3887 11),
     (.wire 3876 3, .wire 3888 24),
-    (.wire 3887 12, .wire 3888 0),
+    (.wire 3887 12, .wire 3888 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106272..106304`. -/
+noncomputable def privateBatchWrapper4.copies3321 : List (Target × Target) := [
     (.wire 3887 13, .wire 3888 1),
     (.wire 3887 14, .wire 3888 2),
     (.wire 3887 15, .wire 3888 3),
@@ -28681,15 +28641,15 @@ noncomputable def privateBatchWrapper4.copies3322 : List (Target × Target) := [
     (.wire 3876 5, .wire 3890 24),
     (.wire 3889 12, .wire 3890 0),
     (.wire 3889 13, .wire 3890 1),
-    (.wire 3889 14, .wire 3890 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106336..106368`. -/
-noncomputable def privateBatchWrapper4.copies3323 : List (Target × Target) := [
+    (.wire 3889 14, .wire 3890 2),
     (.wire 3889 15, .wire 3890 3),
     (.virt 13500, .wire 3890 4),
     (.virt 13501, .wire 3890 5),
-    (.virt 13502, .wire 3890 6),
+    (.virt 13502, .wire 3890 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106304..106336`. -/
+noncomputable def privateBatchWrapper4.copies3322 : List (Target × Target) := [
     (.virt 13503, .wire 3890 7),
     (.virt 11, .wire 3890 8),
     (.virt 11, .wire 3890 9),
@@ -28717,15 +28677,15 @@ noncomputable def privateBatchWrapper4.copies3323 : List (Target × Target) := [
     (.virt 13509, .wire 3892 5),
     (.virt 13510, .wire 3892 6),
     (.virt 13511, .wire 3892 7),
-    (.virt 11, .wire 3892 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106368..106400`. -/
-noncomputable def privateBatchWrapper4.copies3324 : List (Target × Target) := [
+    (.virt 11, .wire 3892 8),
     (.virt 11, .wire 3892 9),
     (.virt 11, .wire 3892 10),
     (.virt 11, .wire 3892 11),
-    (.wire 3876 8, .wire 3893 24),
+    (.wire 3876 8, .wire 3893 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106336..106368`. -/
+noncomputable def privateBatchWrapper4.copies3323 : List (Target × Target) := [
     (.wire 3892 12, .wire 3893 0),
     (.wire 3892 13, .wire 3893 1),
     (.wire 3892 14, .wire 3893 2),
@@ -28753,15 +28713,15 @@ noncomputable def privateBatchWrapper4.copies3324 : List (Target × Target) := [
     (.virt 11, .wire 3894 11),
     (.wire 3876 10, .wire 3895 24),
     (.wire 3894 12, .wire 3895 0),
-    (.wire 3894 13, .wire 3895 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106400..106432`. -/
-noncomputable def privateBatchWrapper4.copies3325 : List (Target × Target) := [
+    (.wire 3894 13, .wire 3895 1),
     (.wire 3894 14, .wire 3895 2),
     (.wire 3894 15, .wire 3895 3),
     (.virt 13520, .wire 3895 4),
-    (.virt 13521, .wire 3895 5),
+    (.virt 13521, .wire 3895 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106368..106400`. -/
+noncomputable def privateBatchWrapper4.copies3324 : List (Target × Target) := [
     (.virt 13522, .wire 3895 6),
     (.virt 13523, .wire 3895 7),
     (.virt 11, .wire 3895 8),
@@ -28789,15 +28749,15 @@ noncomputable def privateBatchWrapper4.copies3325 : List (Target × Target) := [
     (.virt 217, .wire 3874 25),
     (.virt 221, .wire 3874 26),
     (.virt 225, .wire 3874 27),
-    (.virt 229, .wire 3874 28)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106432..106464`. -/
-noncomputable def privateBatchWrapper4.copies3326 : List (Target × Target) := [
+    (.virt 229, .wire 3874 28),
     (.virt 233, .wire 3874 29),
     (.virt 237, .wire 3874 30),
     (.virt 241, .wire 3874 31),
-    (.virt 245, .wire 3874 32),
+    (.virt 245, .wire 3874 32)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106400..106432`. -/
+noncomputable def privateBatchWrapper4.copies3325 : List (Target × Target) := [
     (.virt 249, .wire 3874 33),
     (.virt 253, .wire 3874 34),
     (.virt 257, .wire 3874 35),
@@ -28825,15 +28785,15 @@ noncomputable def privateBatchWrapper4.copies3326 : List (Target × Target) := [
     (.virt 18442, .wire 3896 13),
     (.virt 199, .wire 3897 2),
     (.virt 203, .wire 3897 3),
-    (.virt 207, .wire 3897 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106464..106496`. -/
-noncomputable def privateBatchWrapper4.copies3327 : List (Target × Target) := [
+    (.virt 207, .wire 3897 4),
     (.virt 211, .wire 3897 5),
     (.virt 215, .wire 3897 6),
     (.virt 219, .wire 3897 7),
-    (.virt 223, .wire 3897 8),
+    (.virt 223, .wire 3897 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106432..106464`. -/
+noncomputable def privateBatchWrapper4.copies3326 : List (Target × Target) := [
     (.virt 227, .wire 3897 9),
     (.virt 231, .wire 3897 10),
     (.virt 235, .wire 3897 11),
@@ -28861,15 +28821,15 @@ noncomputable def privateBatchWrapper4.copies3327 : List (Target × Target) := [
     (.virt 248, .wire 3897 32),
     (.virt 252, .wire 3897 33),
     (.virt 256, .wire 3897 34),
-    (.virt 260, .wire 3897 35)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106496..106528`. -/
-noncomputable def privateBatchWrapper4.copies3328 : List (Target × Target) := [
+    (.virt 260, .wire 3897 35),
     (.wire 3766 31, .wire 3897 18),
     (.virt 18444, .wire 3897 19),
     (.virt 18444, .wire 3896 15),
-    (.virt 11, .wire 3898 24),
+    (.virt 11, .wire 3898 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106464..106496`. -/
+noncomputable def privateBatchWrapper4.copies3327 : List (Target × Target) := [
     (.virt 13528, .wire 3898 0),
     (.virt 13529, .wire 3898 1),
     (.virt 13530, .wire 3898 2),
@@ -28897,15 +28857,15 @@ noncomputable def privateBatchWrapper4.copies3328 : List (Target × Target) := [
     (.wire 3898 23, .wire 3899 11),
     (.virt 11, .wire 3900 24),
     (.virt 13544, .wire 3900 0),
-    (.virt 13545, .wire 3900 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106528..106560`. -/
-noncomputable def privateBatchWrapper4.copies3329 : List (Target × Target) := [
+    (.virt 13545, .wire 3900 1),
     (.virt 13546, .wire 3900 2),
     (.virt 13547, .wire 3900 3),
     (.virt 13548, .wire 3900 4),
-    (.virt 13549, .wire 3900 5),
+    (.virt 13549, .wire 3900 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106496..106528`. -/
+noncomputable def privateBatchWrapper4.copies3328 : List (Target × Target) := [
     (.virt 13550, .wire 3900 6),
     (.virt 13551, .wire 3900 7),
     (.wire 3899 20, .wire 3900 8),
@@ -28933,15 +28893,15 @@ noncomputable def privateBatchWrapper4.copies3329 : List (Target × Target) := [
     (.virt 13564, .wire 3902 4),
     (.virt 13565, .wire 3902 5),
     (.virt 13566, .wire 3902 6),
-    (.virt 13567, .wire 3902 7)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106560..106592`. -/
-noncomputable def privateBatchWrapper4.copies3330 : List (Target × Target) := [
+    (.virt 13567, .wire 3902 7),
     (.wire 3901 20, .wire 3902 8),
     (.wire 3901 21, .wire 3902 9),
     (.wire 3901 22, .wire 3902 10),
-    (.wire 3901 23, .wire 3902 11),
+    (.wire 3901 23, .wire 3902 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106528..106560`. -/
+noncomputable def privateBatchWrapper4.copies3329 : List (Target × Target) := [
     (.virt 11, .wire 3903 24),
     (.virt 13568, .wire 3903 0),
     (.virt 13569, .wire 3903 1),
@@ -28969,15 +28929,15 @@ noncomputable def privateBatchWrapper4.copies3330 : List (Target × Target) := [
     (.wire 3903 22, .wire 3904 10),
     (.wire 3903 23, .wire 3904 11),
     (.virt 11, .wire 3905 24),
-    (.virt 13584, .wire 3905 0)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106592..106624`. -/
-noncomputable def privateBatchWrapper4.copies3331 : List (Target × Target) := [
+    (.virt 13584, .wire 3905 0),
     (.virt 13585, .wire 3905 1),
     (.virt 13586, .wire 3905 2),
     (.virt 13587, .wire 3905 3),
-    (.virt 13588, .wire 3905 4),
+    (.virt 13588, .wire 3905 4)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106560..106592`. -/
+noncomputable def privateBatchWrapper4.copies3330 : List (Target × Target) := [
     (.virt 13589, .wire 3905 5),
     (.virt 13590, .wire 3905 6),
     (.virt 13591, .wire 3905 7),
@@ -29005,15 +28965,15 @@ noncomputable def privateBatchWrapper4.copies3331 : List (Target × Target) := [
     (.virt 13603, .wire 3907 3),
     (.virt 13604, .wire 3907 4),
     (.virt 13605, .wire 3907 5),
-    (.virt 13606, .wire 3907 6)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106624..106656`. -/
-noncomputable def privateBatchWrapper4.copies3332 : List (Target × Target) := [
+    (.virt 13606, .wire 3907 6),
     (.virt 13607, .wire 3907 7),
     (.wire 3906 20, .wire 3907 8),
     (.wire 3906 21, .wire 3907 9),
-    (.wire 3906 22, .wire 3907 10),
+    (.wire 3906 22, .wire 3907 10)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106592..106624`. -/
+noncomputable def privateBatchWrapper4.copies3331 : List (Target × Target) := [
     (.wire 3906 23, .wire 3907 11),
     (.virt 11, .wire 3908 24),
     (.virt 13608, .wire 3908 0),
@@ -29041,15 +29001,15 @@ noncomputable def privateBatchWrapper4.copies3332 : List (Target × Target) := [
     (.wire 3908 21, .wire 3909 9),
     (.wire 3908 22, .wire 3909 10),
     (.wire 3908 23, .wire 3909 11),
-    (.virt 11, .wire 3910 24)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106656..106688`. -/
-noncomputable def privateBatchWrapper4.copies3333 : List (Target × Target) := [
+    (.virt 11, .wire 3910 24),
     (.virt 13624, .wire 3910 0),
     (.virt 13625, .wire 3910 1),
     (.virt 13626, .wire 3910 2),
-    (.virt 13627, .wire 3910 3),
+    (.virt 13627, .wire 3910 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106624..106656`. -/
+noncomputable def privateBatchWrapper4.copies3332 : List (Target × Target) := [
     (.virt 13628, .wire 3910 4),
     (.virt 13629, .wire 3910 5),
     (.virt 13630, .wire 3910 6),
@@ -29077,15 +29037,15 @@ noncomputable def privateBatchWrapper4.copies3333 : List (Target × Target) := [
     (.virt 13642, .wire 3912 2),
     (.virt 13643, .wire 3912 3),
     (.virt 13644, .wire 3912 4),
-    (.virt 13645, .wire 3912 5)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106688..106720`. -/
-noncomputable def privateBatchWrapper4.copies3334 : List (Target × Target) := [
+    (.virt 13645, .wire 3912 5),
     (.virt 13646, .wire 3912 6),
     (.virt 13647, .wire 3912 7),
     (.wire 3911 20, .wire 3912 8),
-    (.wire 3911 21, .wire 3912 9),
+    (.wire 3911 21, .wire 3912 9)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106656..106688`. -/
+noncomputable def privateBatchWrapper4.copies3333 : List (Target × Target) := [
     (.wire 3911 22, .wire 3912 10),
     (.wire 3911 23, .wire 3912 11),
     (.virt 11, .wire 3913 24),
@@ -29113,15 +29073,15 @@ noncomputable def privateBatchWrapper4.copies3334 : List (Target × Target) := [
     (.wire 3913 20, .wire 3914 8),
     (.wire 3913 21, .wire 3914 9),
     (.wire 3913 22, .wire 3914 10),
-    (.wire 3913 23, .wire 3914 11)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106720..106752`. -/
-noncomputable def privateBatchWrapper4.copies3335 : List (Target × Target) := [
+    (.wire 3913 23, .wire 3914 11),
     (.wire 3876 1, .wire 3915 24),
     (.wire 3914 12, .wire 3915 0),
     (.wire 3914 13, .wire 3915 1),
-    (.wire 3914 14, .wire 3915 2),
+    (.wire 3914 14, .wire 3915 2)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106688..106720`. -/
+noncomputable def privateBatchWrapper4.copies3334 : List (Target × Target) := [
     (.wire 3914 15, .wire 3915 3),
     (.virt 13663, .wire 3915 4),
     (.virt 13664, .wire 3915 5),
@@ -29149,15 +29109,15 @@ noncomputable def privateBatchWrapper4.copies3335 : List (Target × Target) := [
     (.wire 3916 13, .wire 3917 1),
     (.wire 3916 14, .wire 3917 2),
     (.wire 3916 15, .wire 3917 3),
-    (.virt 13671, .wire 3917 4)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106752..106784`. -/
-noncomputable def privateBatchWrapper4.copies3336 : List (Target × Target) := [
+    (.virt 13671, .wire 3917 4),
     (.virt 13672, .wire 3917 5),
     (.virt 13673, .wire 3917 6),
     (.virt 13674, .wire 3917 7),
-    (.virt 11, .wire 3917 8),
+    (.virt 11, .wire 3917 8)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106720..106752`. -/
+noncomputable def privateBatchWrapper4.copies3335 : List (Target × Target) := [
     (.virt 11, .wire 3917 9),
     (.virt 11, .wire 3917 10),
     (.virt 11, .wire 3917 11),
@@ -29185,15 +29145,15 @@ noncomputable def privateBatchWrapper4.copies3336 : List (Target × Target) := [
     (.virt 13682, .wire 3919 7),
     (.virt 11, .wire 3919 8),
     (.virt 11, .wire 3919 9),
-    (.virt 11, .wire 3919 10)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106784..106816`. -/
-noncomputable def privateBatchWrapper4.copies3337 : List (Target × Target) := [
+    (.virt 11, .wire 3919 10),
     (.virt 11, .wire 3919 11),
     (.wire 3876 6, .wire 3920 24),
     (.wire 3919 12, .wire 3920 0),
-    (.wire 3919 13, .wire 3920 1),
+    (.wire 3919 13, .wire 3920 1)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106752..106784`. -/
+noncomputable def privateBatchWrapper4.copies3336 : List (Target × Target) := [
     (.wire 3919 14, .wire 3920 2),
     (.wire 3919 15, .wire 3920 3),
     (.virt 13683, .wire 3920 4),
@@ -29221,15 +29181,15 @@ noncomputable def privateBatchWrapper4.copies3337 : List (Target × Target) := [
     (.wire 3921 12, .wire 3922 0),
     (.wire 3921 13, .wire 3922 1),
     (.wire 3921 14, .wire 3922 2),
-    (.wire 3921 15, .wire 3922 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106816..106848`. -/
-noncomputable def privateBatchWrapper4.copies3338 : List (Target × Target) := [
+    (.wire 3921 15, .wire 3922 3),
     (.virt 13691, .wire 3922 4),
     (.virt 13692, .wire 3922 5),
     (.virt 13693, .wire 3922 6),
-    (.virt 13694, .wire 3922 7),
+    (.virt 13694, .wire 3922 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106784..106816`. -/
+noncomputable def privateBatchWrapper4.copies3337 : List (Target × Target) := [
     (.virt 11, .wire 3922 8),
     (.virt 11, .wire 3922 9),
     (.virt 11, .wire 3922 10),
@@ -29257,15 +29217,15 @@ noncomputable def privateBatchWrapper4.copies3338 : List (Target × Target) := [
     (.virt 13701, .wire 3924 6),
     (.virt 13702, .wire 3924 7),
     (.virt 11, .wire 3924 8),
-    (.virt 11, .wire 3924 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106848..106880`. -/
-noncomputable def privateBatchWrapper4.copies3339 : List (Target × Target) := [
+    (.virt 11, .wire 3924 9),
     (.virt 11, .wire 3924 10),
     (.virt 11, .wire 3924 11),
     (.wire 3876 11, .wire 3925 24),
-    (.wire 3924 12, .wire 3925 0),
+    (.wire 3924 12, .wire 3925 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106816..106848`. -/
+noncomputable def privateBatchWrapper4.copies3338 : List (Target × Target) := [
     (.wire 3924 13, .wire 3925 1),
     (.wire 3924 14, .wire 3925 2),
     (.wire 3924 15, .wire 3925 3),
@@ -29293,15 +29253,15 @@ noncomputable def privateBatchWrapper4.copies3339 : List (Target × Target) := [
     (.virt 9818, .wire 3897 51),
     (.virt 9822, .wire 3897 52),
     (.virt 9826, .wire 3897 53),
-    (.wire 3766 31, .wire 3897 36)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106880..106912`. -/
-noncomputable def privateBatchWrapper4.copies3340 : List (Target × Target) := [
+    (.wire 3766 31, .wire 3897 36),
     (.virt 18445, .wire 3897 37),
     (.virt 18445, .wire 3925 12),
     (.virt 9767, .wire 3926 2),
-    (.virt 9771, .wire 3926 3),
+    (.virt 9771, .wire 3926 3)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106848..106880`. -/
+noncomputable def privateBatchWrapper4.copies3339 : List (Target × Target) := [
     (.virt 9775, .wire 3926 4),
     (.virt 9779, .wire 3926 5),
     (.virt 9783, .wire 3926 6),
@@ -29329,15 +29289,15 @@ noncomputable def privateBatchWrapper4.copies3340 : List (Target × Target) := [
     (.virt 9796, .wire 3926 27),
     (.virt 9800, .wire 3926 28),
     (.virt 9804, .wire 3926 29),
-    (.virt 9808, .wire 3926 30)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106912..106944`. -/
-noncomputable def privateBatchWrapper4.copies3341 : List (Target × Target) := [
+    (.virt 9808, .wire 3926 30),
     (.virt 9812, .wire 3926 31),
     (.virt 9816, .wire 3926 32),
     (.virt 9820, .wire 3926 33),
-    (.virt 9824, .wire 3926 34),
+    (.virt 9824, .wire 3926 34)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106880..106912`. -/
+noncomputable def privateBatchWrapper4.copies3340 : List (Target × Target) := [
     (.virt 9828, .wire 3926 35),
     (.wire 3766 31, .wire 3926 18),
     (.virt 18447, .wire 3926 19),
@@ -29365,15 +29325,15 @@ noncomputable def privateBatchWrapper4.copies3341 : List (Target × Target) := [
     (.virt 13707, .wire 3927 0),
     (.virt 13708, .wire 3927 1),
     (.virt 13709, .wire 3927 2),
-    (.virt 13710, .wire 3927 3)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106944..106976`. -/
-noncomputable def privateBatchWrapper4.copies3342 : List (Target × Target) := [
+    (.virt 13710, .wire 3927 3),
     (.virt 13711, .wire 3927 4),
     (.virt 13712, .wire 3927 5),
     (.virt 13713, .wire 3927 6),
-    (.virt 13714, .wire 3927 7),
+    (.virt 13714, .wire 3927 7)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106912..106944`. -/
+noncomputable def privateBatchWrapper4.copies3341 : List (Target × Target) := [
     (.virt 9354, .wire 3927 8),
     (.virt 11, .wire 3927 9),
     (.virt 11, .wire 3927 10),
@@ -29401,15 +29361,15 @@ noncomputable def privateBatchWrapper4.copies3342 : List (Target × Target) := [
     (.virt 13729, .wire 3929 6),
     (.virt 13730, .wire 3929 7),
     (.wire 3928 20, .wire 3929 8),
-    (.wire 3928 21, .wire 3929 9)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `106976..107008`. -/
-noncomputable def privateBatchWrapper4.copies3343 : List (Target × Target) := [
+    (.wire 3928 21, .wire 3929 9),
     (.wire 3928 22, .wire 3929 10),
     (.wire 3928 23, .wire 3929 11),
     (.wire 3876 1, .wire 3930 24),
-    (.wire 3929 12, .wire 3930 0),
+    (.wire 3929 12, .wire 3930 0)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106944..106976`. -/
+noncomputable def privateBatchWrapper4.copies3342 : List (Target × Target) := [
     (.wire 3929 13, .wire 3930 1),
     (.wire 3929 14, .wire 3930 2),
     (.wire 3929 15, .wire 3930 3),
@@ -29437,15 +29397,15 @@ noncomputable def privateBatchWrapper4.copies3343 : List (Target × Target) := [
     (.wire 3876 3, .wire 3932 24),
     (.wire 3931 12, .wire 3932 0),
     (.wire 3931 13, .wire 3932 1),
-    (.wire 3931 14, .wire 3932 2)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `107008..107040`. -/
-noncomputable def privateBatchWrapper4.copies3344 : List (Target × Target) := [
+    (.wire 3931 14, .wire 3932 2),
     (.wire 3931 15, .wire 3932 3),
     (.virt 13739, .wire 3932 4),
     (.virt 13740, .wire 3932 5),
-    (.virt 13741, .wire 3932 6),
+    (.virt 13741, .wire 3932 6)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `106976..107008`. -/
+noncomputable def privateBatchWrapper4.copies3343 : List (Target × Target) := [
     (.virt 13742, .wire 3932 7),
     (.virt 11, .wire 3932 8),
     (.virt 11, .wire 3932 9),
@@ -29473,15 +29433,15 @@ noncomputable def privateBatchWrapper4.copies3344 : List (Target × Target) := [
     (.virt 13748, .wire 3934 5),
     (.virt 13749, .wire 3934 6),
     (.virt 13750, .wire 3934 7),
-    (.virt 11, .wire 3934 8)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `107040..107072`. -/
-noncomputable def privateBatchWrapper4.copies3345 : List (Target × Target) := [
+    (.virt 11, .wire 3934 8),
     (.virt 11, .wire 3934 9),
     (.virt 11, .wire 3934 10),
     (.virt 11, .wire 3934 11),
-    (.wire 3876 6, .wire 3935 24),
+    (.wire 3876 6, .wire 3935 24)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `107008..107040`. -/
+noncomputable def privateBatchWrapper4.copies3344 : List (Target × Target) := [
     (.wire 3934 12, .wire 3935 0),
     (.wire 3934 13, .wire 3935 1),
     (.wire 3934 14, .wire 3935 2),
@@ -29509,15 +29469,15 @@ noncomputable def privateBatchWrapper4.copies3345 : List (Target × Target) := [
     (.virt 11, .wire 3936 11),
     (.wire 3876 8, .wire 3937 24),
     (.wire 3936 12, .wire 3937 0),
-    (.wire 3936 13, .wire 3937 1)
-  ]
-
-/-- `privateBatchWrapper4.copies`, items `107072..107104`. -/
-noncomputable def privateBatchWrapper4.copies3346 : List (Target × Target) := [
+    (.wire 3936 13, .wire 3937 1),
     (.wire 3936 14, .wire 3937 2),
     (.wire 3936 15, .wire 3937 3),
     (.virt 13759, .wire 3937 4),
-    (.virt 13760, .wire 3937 5),
+    (.virt 13760, .wire 3937 5)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `107040..107072`. -/
+noncomputable def privateBatchWrapper4.copies3345 : List (Target × Target) := [
     (.virt 13761, .wire 3937 6),
     (.virt 13762, .wire 3937 7),
     (.virt 11, .wire 3937 8),
@@ -29545,7 +29505,47 @@ noncomputable def privateBatchWrapper4.copies3346 : List (Target × Target) := [
     (.virt 13767, .wire 3939 4),
     (.virt 13768, .wire 3939 5),
     (.virt 13769, .wire 3939 6),
-    (.virt 13770, .wire 3939 7)
+    (.virt 13770, .wire 3939 7),
+    (.virt 11, .wire 3939 8),
+    (.virt 11, .wire 3939 9),
+    (.virt 11, .wire 3939 10),
+    (.virt 11, .wire 3939 11)
+  ]
+
+/-- `privateBatchWrapper4.copies`, items `107072..107104`. -/
+noncomputable def privateBatchWrapper4.copies3346 : List (Target × Target) := [
+    (.wire 3876 11, .wire 3940 24),
+    (.wire 3939 12, .wire 3940 0),
+    (.wire 3939 13, .wire 3940 1),
+    (.wire 3939 14, .wire 3940 2),
+    (.wire 3939 15, .wire 3940 3),
+    (.virt 13771, .wire 3940 4),
+    (.virt 13772, .wire 3940 5),
+    (.virt 13773, .wire 3940 6),
+    (.virt 13774, .wire 3940 7),
+    (.virt 11, .wire 3940 8),
+    (.virt 11, .wire 3940 9),
+    (.virt 11, .wire 3940 10),
+    (.virt 11, .wire 3940 11),
+    (.virt 9830, .wire 3941 2),
+    (.virt 9834, .wire 3941 3),
+    (.virt 9838, .wire 3941 4),
+    (.virt 9842, .wire 3941 5),
+    (.virt 9846, .wire 3941 6),
+    (.virt 9850, .wire 3941 7),
+    (.virt 9854, .wire 3941 8),
+    (.virt 9858, .wire 3941 9),
+    (.virt 9862, .wire 3941 10),
+    (.virt 9866, .wire 3941 11),
+    (.virt 9870, .wire 3941 12),
+    (.virt 9874, .wire 3941 13),
+    (.virt 9878, .wire 3941 14),
+    (.virt 9882, .wire 3941 15),
+    (.virt 9886, .wire 3941 16),
+    (.virt 9890, .wire 3941 17),
+    (.wire 3766 31, .wire 3941 0),
+    (.virt 18449, .wire 3941 1),
+    (.virt 18449, .wire 3940 12)
   ]
 
 end Plonky2Spec.Generated

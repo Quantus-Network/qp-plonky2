@@ -40,9 +40,10 @@ fn slots(n: usize) -> usize {
 /// The gadget calls `build_private_batch_constraints` makes for `n` leaves and `m` exit
 /// slots: dummy checks (7 per leaf), the header scan (9), consistency (10), input total
 /// (2), exit-amount range checks with the output total (2 per slot), the fee comparator
-/// (7), uniqueness (`n + 11·n(n−1)/2`) and dummy nullifiers (6 per leaf).
+/// (7), dummy nullifiers with nullifier selects (6 per leaf), and pairwise emitted-nullifier
+/// uniqueness (`8·n(n−1)/2`).
 fn expected_calls(n: usize, m: usize) -> usize {
-    7 * n + 9 * n + 10 * n + 2 * n + 2 * m + 7 + (n + 11 * n * (n - 1) / 2) + 6 * n
+    7 * n + 9 * n + 10 * n + 2 * n + 2 * m + 7 + 6 * n + 8 * n * (n - 1) / 2
 }
 
 /// The vendored copies must be the files at the pinned `wormholeSpec` revision. The lake
@@ -149,12 +150,14 @@ fn shape_rejects_perturbed_traces() {
         err.contains("call 0: expected is_equal for dummy check of leaf 0 limb 0"),
         "{err}"
     );
-    // Drop the last call: the nullifier selects are incomplete.
+    // Drop the last call: the emitted-nullifier uniqueness checks are incomplete.
     let mut short = wrapper(2);
     short.calls.pop();
     let err = Shape::read(&short).unwrap_err();
     assert!(
-        err.contains("call 91: expected nullifier select limb 3 of leaf 1, but the trace ends"),
+        err.contains(
+            "call 86: expected connect(emitted_collision(0, 1), zero), but the trace ends"
+        ),
         "{err}"
     );
     // An exit amount that lost its range check: the free witness is unbounded.

@@ -20,7 +20,7 @@ open Plonky2Spec (IsBool bselect band bnot bselect_true bselect_false Digest4 Fe
   feeCheck_complete)
 open Plonky2Spec.Poseidon2 (St)
 open WormholeSpec (Digest RandomOracle LeafPublic PrivateBatchOutput isDummyPrivateBatch
-  buildNullifiers nullifiersReplaced RPrivateBatch realNullifiersDistinct maskedInputTotal
+  buildNullifiers nullifiersReplaced RPrivateBatch emittedNullifiersDistinct maskedInputTotal
   outputExitTotal slotsTotal privateBatchFeeOk feeDenominator inRange
   metadataConsistent referenceFromFirstReal goldilocks Felt)
 
@@ -131,8 +131,7 @@ structure PrivateBatchConstraints (perm : St p → St p)
   hreal : ∀ t ∈ rows, valDigest t.1.real = t.2.1.nullifier
   hnull : out.nullifiers = (rows.map (fun t => t.1.sel)).map valDigest
   hcol : ∀ (i j : ℕ) (hi : i < rows.length) (hj : j < rows.length), i < j →
-    ∃ eq : ZMod p, (eq = 1 ↔ rows[i].1.real = rows[j].1.real) ∧
-      band (band (bnot rows[i].1.isDummy) (bnot rows[j].1.isDummy)) eq = 0
+    ∃ eq : ZMod p, (eq = 1 ↔ rows[i].1.sel = rows[j].1.sel) ∧ eq = 0
   hlen : rows.length ≤ 64
   h32 : ∀ q ∈ rows.map (fun t => t.2.1), inRange 32 q.inputAmount
   hslots : ∀ s ∈ out.exitSlots, inRange 32 s.amount
@@ -223,37 +222,23 @@ theorem honestRows_sel (perm : St p → St p) (leaves : List LeafPublic) (us : L
           congr 1
           exact ih us
 
-/-- The pairwise uniqueness constraints are satisfiable from `realNullifiersDistinct`: the
-    honest equality flag is `1` exactly on equal real lanes, and two real slots never have
-    equal lanes. (The converse of `uniqueness_val_bridge`.) -/
-theorem hcol_of_distinct (rows : List (SlotRow p))
-    (hb : ∀ t ∈ rows, IsBool t.1.isDummy)
-    (hd : ∀ t ∈ rows, t.1.isDummy = 1 ↔ isDummyPrivateBatch t.2.1)
-    (hreal : ∀ t ∈ rows, valDigest t.1.real = t.2.1.nullifier)
-    (hdist : realNullifiersDistinct (rows.map (fun t => t.2.1))) :
+/-- The pairwise uniqueness constraints are satisfiable from `emittedNullifiersDistinct`:
+    the honest equality flag is `0` on every distinct pair of emitted nullifiers.
+    (The converse of `uniqueness_val_bridge`.) -/
+theorem hcol_of_distinct (rows : List (SlotRow p)) {out : PrivateBatchOutput}
+    (hnull : out.nullifiers = (rows.map (fun t => t.1.sel)).map valDigest)
+    (hdist : emittedNullifiersDistinct out) :
     ∀ (i j : ℕ) (hi : i < rows.length) (hj : j < rows.length), i < j →
-      ∃ eq : ZMod p, (eq = 1 ↔ rows[i].1.real = rows[j].1.real) ∧
-        band (band (bnot rows[i].1.isDummy) (bnot rows[j].1.isDummy)) eq = 0 := by
+      ∃ eq : ZMod p, (eq = 1 ↔ rows[i].1.sel = rows[j].1.sel) ∧ eq = 0 := by
   intro i j hi hj hij
-  unfold realNullifiersDistinct at hdist
-  rw [List.pairwise_iff_getElem] at hdist
-  have hpair := hdist i j (by simpa using hi) (by simpa using hj) hij
-  simp only [List.getElem_map] at hpair
-  have hmi := List.getElem_mem hi
-  have hmj := List.getElem_mem hj
-  refine ⟨if rows[i].1.real = rows[j].1.real then 1 else 0, by split <;> simp_all, ?_⟩
-  rcases hb _ hmi with hi0 | hi1
-  · rcases hb _ hmj with hj0 | hj1
-    · have hri : ¬ isDummyPrivateBatch rows[i].2.1 := fun h =>
-        absurd ((hd _ hmi).mpr h) (by rw [hi0]; exact zero_ne_one)
-      have hrj : ¬ isDummyPrivateBatch rows[j].2.1 := fun h =>
-        absurd ((hd _ hmj).mpr h) (by rw [hj0]; exact zero_ne_one)
-      have hne : rows[i].1.real ≠ rows[j].1.real := fun h =>
-        hpair hri hrj (by rw [← hreal _ hmi, ← hreal _ hmj, h])
-      rw [if_neg hne]
-      simp [band]
-    · simp [band, bnot, hj1]
-  · simp [band, bnot, hi1]
+  unfold emittedNullifiersDistinct List.Nodup at hdist
+  rw [hnull, List.pairwise_iff_getElem] at hdist
+  have hne_val : valDigest rows[i].1.sel ≠ valDigest rows[j].1.sel := by
+    have hpair := hdist i j (by simpa using hi) (by simpa using hj) hij
+    simpa only [List.getElem_map] using hpair
+  have hne : rows[i].1.sel ≠ rows[j].1.sel := fun h => hne_val (congrArg valDigest h)
+  refine ⟨0, ?_, rfl⟩
+  exact ⟨fun h0 => absurd h0 zero_ne_one, fun hsel => absurd hsel hne⟩
 
 /-! ### The assumptions record and the completeness theorem -/
 
@@ -334,6 +319,10 @@ theorem private_batch_complete (perm : St p → St p) {leaves : List LeafPublic}
     ZMod.val_natCast_of_lt hinLt
   have houtVal : ((outputExitTotal out : ℕ) : ZMod p).val = outputExitTotal out :=
     ZMod.val_natCast_of_lt houtLt
+  have hnull :
+      out.nullifiers = ((honestRows (p := p) perm leaves us).map (fun t => t.1.sel)).map valDigest := by
+    rw [honestRows_sel, ← nullifiersReplaced_eq_build _ _ _ _ h.2.2.1,
+      map_valDigest_castDigest (RPrivateBatch_nullifiers_canonical perm ha.nullCanon h)]
   refine ⟨honestRows perm leaves us, (out.volumeFeeBps : ZMod p),
     (maskedInputTotal leaves : ZMod p), (outputExitTotal out : ZMod p), hL, hU, ?_⟩
   refine
@@ -341,8 +330,8 @@ theorem private_batch_complete (perm : St p → St p) {leaves : List LeafPublic}
       hd := hd
       hdnull := ?_
       hreal := hreal
-      hnull := ?_
-      hcol := hcol_of_distinct _ hb hd hreal (by rw [hL]; exact h.2.2.2.2.2.2.1)
+      hnull := hnull
+      hcol := hcol_of_distinct _ hnull h.2.2.2.2.2.2.1
       hlen := by rw [honestRows_length perm ha.uslen]; exact ha.leafCap
       h32 := by rw [hL]; exact ha.ranges32
       hslots := hslots
@@ -357,8 +346,6 @@ theorem private_batch_complete (perm : St p → St p) {leaves : List LeafPublic}
   · intro t ht
     rw [(hmem t ht).1]
     exact valDigest_castDigest (spongeRO_dummyNull_canonical perm _)
-  · rw [honestRows_sel, ← nullifiersReplaced_eq_build _ _ _ _ h.2.2.1,
-      map_valDigest_castDigest (RPrivateBatch_nullifiers_canonical perm ha.nullCanon h)]
   · have hass : FeeCheck.Assumptions ((out.volumeFeeBps : ℕ) : ZMod p)
         ((maskedInputTotal leaves : ℕ) : ZMod p) ((outputExitTotal out : ℕ) : ZMod p) :=
       { rhsBound := by

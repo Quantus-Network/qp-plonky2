@@ -36,7 +36,7 @@ version = "git#v4.30.0"
 [[require]]
 name = "wormholeSpec"
 git = "https://github.com/Quantus-Network/qp-zk-circuits.git"
-rev = "bc3c87ee0c8203023d4d4f8be30709fa1dcacada"
+rev = "cd73a399493f75a39536c69016d763ca228c632f"
 subDir = "formal"
 
 [[lean_lib]]

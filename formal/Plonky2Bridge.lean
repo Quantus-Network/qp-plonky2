@@ -188,10 +188,10 @@ theorem field_collision_gives_spongeH_collision (perm : St p → St p) {x y : Li
   constraint model (PLAN §9 gap (a)); here it is the explicit hypothesis boundary. -/
 
 open Plonky2Spec (IsBool bselect band bnot nullifier_replacement match_contribution scanStep
-  firstRealVal scanFirst_correct Digest4 FeeCheck feeCheck_sound uniqueness_pair_dummy)
+  firstRealVal scanFirst_correct Digest4 FeeCheck feeCheck_sound)
 open WormholeSpec (LeafPublic PrivateBatchOutput isDummyPrivateBatch buildNullifiers
   RPrivateBatch PrivateBatchCircuit private_batch_bridge
-  metadataConsistent referenceFromFirstReal realNullifiersDistinct privateBatchFeeOk
+  metadataConsistent referenceFromFirstReal emittedNullifiersDistinct privateBatchFeeOk
   maskedInputTotal realLeaves realNullifiers rawInputTotal
   outputExitTotal RPrivateBatch_settlement_le_input RPrivateBatch_settles_distinct_spends
   LeafWitness Rleaf ExitSlot isDummyInner inRange
@@ -319,36 +319,27 @@ theorem nullifiers_val_bridge (perm : St p → St p) (rows : List (SlotRow p))
   intro t ht
   exact nullifier_slot_bridge perm (hb t ht) (hd t ht) (hdnull t ht) (hreal t ht)
 
-/-! ### Real-nullifier uniqueness across `.val` -/
+/-! ### Emitted-nullifier uniqueness across `.val` -/
 
-/-- **Uniqueness bridge.** The pairwise `and(and(is_real_i, is_real_j), digest_eq) = 0`
+/-- **Uniqueness bridge.** The pairwise `bytes_digest_eq(emitted_i, emitted_j) = 0`
     constraints over all `i < j` (with each `digest_eq` flag correct, `bytesDigestEq_spec`)
-    give the spec's `realNullifiersDistinct` on the decoded children: two real slots cannot
-    decode to the same nullifier, since `valDigest` is injective. -/
-theorem uniqueness_val_bridge (rows : List (SlotRow p))
-    (hb : ∀ t ∈ rows, IsBool t.1.isDummy)
-    (hd : ∀ t ∈ rows, t.1.isDummy = 1 ↔ isDummyPrivateBatch t.2.1)
-    (hreal : ∀ t ∈ rows, valDigest t.1.real = t.2.1.nullifier)
+    give the spec's `emittedNullifiersDistinct` (`out.nullifiers.Nodup`), since `valDigest`
+    is injective. -/
+theorem uniqueness_val_bridge (rows : List (SlotRow p)) {out : PrivateBatchOutput}
+    (hnull : out.nullifiers = (rows.map (fun t => t.1.sel)).map valDigest)
     (hcol : ∀ (i j : ℕ) (hi : i < rows.length) (hj : j < rows.length), i < j →
-      ∃ eq : ZMod p, (eq = 1 ↔ rows[i].1.real = rows[j].1.real) ∧
-        band (band (bnot rows[i].1.isDummy) (bnot rows[j].1.isDummy)) eq = 0) :
-    realNullifiersDistinct (rows.map (fun t => t.2.1)) := by
-  unfold realNullifiersDistinct
-  rw [List.pairwise_iff_getElem]
-  intro i j hi hj hij
+      ∃ eq : ZMod p, (eq = 1 ↔ rows[i].1.sel = rows[j].1.sel) ∧ eq = 0) :
+    emittedNullifiersDistinct out := by
+  unfold emittedNullifiersDistinct List.Nodup
+  rw [hnull, List.pairwise_iff_getElem]
+  intro i j hi hj hij heqnull
   have hi' : i < rows.length := by simpa using hi
   have hj' : j < rows.length := by simpa using hj
-  simp only [List.getElem_map]
-  intro hri hrj heqnull
+  simp only [List.getElem_map] at heqnull
   obtain ⟨eq, heq, hcon⟩ := hcol i j hi' hj' hij
-  have hmi := List.getElem_mem hi'
-  have hmj := List.getElem_mem hj'
-  have hdi : rows[i].1.isDummy ≠ 1 := fun h1 => hri ((hd _ hmi).mp h1)
-  have hdj : rows[j].1.isDummy ≠ 1 := fun h1 => hrj ((hd _ hmj).mp h1)
-  apply uniqueness_pair_dummy (hb _ hmi) (hb _ hmj) heq hcon hdi hdj
-  apply valDigest_injective
-  rw [hreal _ hmi, hreal _ hmj]
-  exact heqnull
+  have h1 : eq = 1 := heq.mpr (valDigest_injective heqnull)
+  rw [hcon] at h1
+  exact zero_ne_one h1
 
 /-! ### The fee comparator across `.val` -/
 
@@ -417,8 +408,7 @@ theorem private_batch_val (perm : St p → St p) (hpg : WormholeSpec.goldilocks 
     (hnull : out.nullifiers = (rows.map (fun t => t.1.sel)).map valDigest)
     -- uniqueness loop
     (hcol : ∀ (i j : ℕ) (hi : i < rows.length) (hj : j < rows.length), i < j →
-      ∃ eq : ZMod p, (eq = 1 ↔ rows[i].1.real = rows[j].1.real) ∧
-        band (band (bnot rows[i].1.isDummy) (bnot rows[j].1.isDummy)) eq = 0)
+      ∃ eq : ZMod p, (eq = 1 ↔ rows[i].1.sel = rows[j].1.sel) ∧ eq = 0)
     -- fee comparator and exit slots
     (hlen : rows.length ≤ 64)
     (h32 : ∀ q ∈ rows.map (fun t => t.2.1), inRange 32 q.inputAmount)
@@ -440,7 +430,7 @@ theorem private_batch_val (perm : St p → St p) (hpg : WormholeSpec.goldilocks 
       feeOk := fee_val_bridge hpg (by simpa using hlen) h32 hslots hslotsLen hfee hin hout hfc
       metaOk := hmeta
       ref := href
-      nullsDistinct := uniqueness_val_bridge rows hb hd hreal hcol
+      nullsDistinct := uniqueness_val_bridge rows hnull hcol
       numSlots := hnum }
 
 /-! ## End-to-end private-batch soundness over the verified sponge (the trust stack, assembled)
@@ -484,8 +474,7 @@ theorem private_batch_end_to_end (perm : St p → St p) (hpg : WormholeSpec.gold
     (hreal : ∀ t ∈ rows, valDigest t.1.real = t.2.1.nullifier)
     (hnull : out.nullifiers = (rows.map (fun t => t.1.sel)).map valDigest)
     (hcol : ∀ (i j : ℕ) (hi : i < rows.length) (hj : j < rows.length), i < j →
-      ∃ eq : ZMod p, (eq = 1 ↔ rows[i].1.real = rows[j].1.real) ∧
-        band (band (bnot rows[i].1.isDummy) (bnot rows[j].1.isDummy)) eq = 0)
+      ∃ eq : ZMod p, (eq = 1 ↔ rows[i].1.sel = rows[j].1.sel) ∧ eq = 0)
     (hlen : rows.length ≤ 64)
     (hslots : ∀ s ∈ out.exitSlots, inRange 32 s.amount)
     (hslotsLen : out.exitSlots.length ≤ 64)
