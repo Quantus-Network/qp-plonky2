@@ -49,12 +49,12 @@ noncomputable def privateBatchWrapper2 (p : ℕ) : Circuit p where
     ⟨.baseSum2 59, []⟩,  -- row 14
     ⟨.baseSum2 59, []⟩,  -- row 15
     ⟨.baseSum2 59, []⟩,  -- row 16
-    ⟨.arithmetic 15, [1, 0]⟩,  -- row 17
-    ⟨.arithmetic 15, [1, (-1)]⟩,  -- row 18
+    ⟨.poseidon2, []⟩,  -- row 17
+    ⟨.poseidon2, []⟩,  -- row 18
     ⟨.poseidon2, []⟩,  -- row 19
     ⟨.poseidon2, []⟩,  -- row 20
-    ⟨.poseidon2, []⟩,  -- row 21
-    ⟨.poseidon2, []⟩,  -- row 22
+    ⟨.arithmetic 15, [1, (-1)]⟩,  -- row 21
+    ⟨.arithmetic 15, [1, 0]⟩,  -- row 22
     ⟨.arithmetic 15, [1, (-1)]⟩,  -- row 23
     ⟨.poseidon, []⟩,  -- row 24
     ⟨.poseidon, []⟩,  -- row 25
@@ -5019,14 +5019,14 @@ noncomputable def privateBatchWrapper2 (p : ℕ) : Circuit p where
     .virt 32,
     .virt 33,
     .virt 34,
-    .wire 18 11,
-    .wire 18 19,
-    .wire 18 27,
-    .wire 18 35,
-    .wire 18 43,
-    .wire 18 51,
-    .wire 18 59,
-    .wire 23 7
+    .wire 11 23,
+    .wire 11 31,
+    .wire 11 39,
+    .wire 11 47,
+    .wire 11 55,
+    .wire 21 3,
+    .wire 21 11,
+    .wire 21 19
   ]
 
 end Plonky2Spec.Generated

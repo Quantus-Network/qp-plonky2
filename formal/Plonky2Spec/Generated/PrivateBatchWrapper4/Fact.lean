@@ -3036,48 +3036,12 @@ theorem privateBatchWrapper4_f126 (a : Assignment p) (h : Satisfies (privateBatc
     )
   rwa [c1018] at hr
 
-theorem privateBatchWrapper4_f127 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 7 11) = bnot (a (.wire 3 19)) := by
-  have c260 := (privateBatchWrapper4_copies8 a h).2.2.2.2.1
-  have c261 := (privateBatchWrapper4_copies8 a h).2.2.2.2.2.1
-  have c262 := (privateBatchWrapper4_copies8 a h).2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_7_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row7 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_7_2
-  simp only [← c260, k3, ← c261, k3, ← c262] at e_7_2
-  have hr := e_7_2
-  simp only [bnot]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f128 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 7 35) = bnot (a (.wire 5 3)) := by
-  have c278 := (privateBatchWrapper4_copies8 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c279 := (privateBatchWrapper4_copies8 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c280 := (privateBatchWrapper4_copies8 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_7_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row7 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_7_8
-  simp only [← c278, k3, ← c279, k3, ← c280] at e_7_8
-  have hr := e_7_8
-  simp only [bnot]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f129 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 17 51) = band (a (.wire 7 11)) (a (.wire 7 35)) := by
+theorem privateBatchWrapper4_f127 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
+    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
+    (a (.wire 26 12) = spongeHash perm [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71)] 0 ∧ a (.wire 26 13) = spongeHash perm [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71)] 1 ∧ a (.wire 26 14) = spongeHash perm [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71)] 2 ∧ a (.wire 26 15) = spongeHash perm [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71)] 3) := by
   have c1019 := (privateBatchWrapper4_copies31 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1020 := (privateBatchWrapper4_copies31 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1021 := (privateBatchWrapper4_copies31 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_17_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row17 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_17_12
-  simp only [← c1019, ← c1020, ← c1021] at e_17_12
-  have hr := e_17_12
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f130 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 1)) (a (.virt 15)) (a (.virt 149)) (a (.virt 150)) := by
   have c1022 := (privateBatchWrapper4_copies31 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1023 := (privateBatchWrapper4_copies31 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1024 := (privateBatchWrapper4_copies32 a h).1
@@ -3087,6 +3051,20 @@ theorem privateBatchWrapper4_f130 (a : Assignment p) (h : Satisfies (privateBatc
   have c1028 := (privateBatchWrapper4_copies32 a h).2.2.2.2.1
   have c1029 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.1
   have c1030 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have hin0 : poseidon2In a 26 = addBlock (fun _ => 0) [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71), 1, 0, 0, 0] :=
+    poseidon2In_first c1019.symm c1020.symm c1021.symm c1022.symm (c1023.symm.trans k3) (c1024.symm.trans k1) (c1025.symm.trans k1) (c1026.symm.trans k1) (c1027.symm.trans k1) (c1028.symm.trans k1) (c1029.symm.trans k1) (c1030.symm.trans k1)
+  have hout0 := poseidon2Row_absorb perm hp (row := 26) rfl rfl hin0
+  have hpad : pad10 [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71)] =
+      [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71), 1, 0, 0, 0] ++ [] := by
+    simp [pad10, rate, List.replicate]
+  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
+  exact ⟨rfl, rfl, rfl, rfl⟩
+
+theorem privateBatchWrapper4_f128 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
+    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
+    (a (.wire 27 12) = spongeHash perm [a (.wire 26 12), a (.wire 26 13), a (.wire 26 14), a (.wire 26 15)] 0 ∧ a (.wire 27 13) = spongeHash perm [a (.wire 26 12), a (.wire 26 13), a (.wire 26 14), a (.wire 26 15)] 1 ∧ a (.wire 27 14) = spongeHash perm [a (.wire 26 12), a (.wire 26 13), a (.wire 26 14), a (.wire 26 15)] 2 ∧ a (.wire 27 15) = spongeHash perm [a (.wire 26 12), a (.wire 26 13), a (.wire 26 14), a (.wire 26 15)] 3) := by
   have c1031 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.1
   have c1032 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.1
   have c1033 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.1
@@ -3095,127 +3073,126 @@ theorem privateBatchWrapper4_f130 (a : Assignment p) (h : Satisfies (privateBatc
   have c1036 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1037 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1038 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_17_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row17 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_17_13
-  simp only [← c1028, ← c1029, ← c1030] at e_17_13
-  have e_17_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row17 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_17_14
-  simp only [← c1031, ← c1032, ← c1033] at e_17_14
-  have e_18_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row18 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_18_12
-  simp only [← c1022, k3, ← c1023, k3, ← c1024] at e_18_12
-  have e_18_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row18 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_18_13
-  simp only [← c1025, ← c1026, k3, ← c1027] at e_18_13
-  have e_18_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row18 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_18_14
-  simp only [← c1034, ← c1035, k3, ← c1036] at e_18_14
-  refine ⟨?_, ?_⟩
-  · have hc := e_17_13
-    simp only [e_18_13] at hc
-    linear_combination c1037.trans k1 - hc
-  · have hc := e_18_14
-    simp only [e_18_12, e_17_14, e_18_13] at hc
-    linear_combination c1038.trans k1 - hc
-
-theorem privateBatchWrapper4_f131 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 2)) (a (.virt 16)) (a (.virt 151)) (a (.virt 152)) := by
   have c1039 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1040 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1041 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1042 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have hin0 : poseidon2In a 27 = addBlock (fun _ => 0) [a (.wire 26 12), a (.wire 26 13), a (.wire 26 14), a (.wire 26 15), 1, 0, 0, 0] :=
+    poseidon2In_first c1031.symm c1032.symm c1033.symm c1034.symm (c1035.symm.trans k3) (c1036.symm.trans k1) (c1037.symm.trans k1) (c1038.symm.trans k1) (c1039.symm.trans k1) (c1040.symm.trans k1) (c1041.symm.trans k1) (c1042.symm.trans k1)
+  have hout0 := poseidon2Row_absorb perm hp (row := 27) rfl rfl hin0
+  have hpad : pad10 [a (.wire 26 12), a (.wire 26 13), a (.wire 26 14), a (.wire 26 15)] =
+      [a (.wire 26 12), a (.wire 26 13), a (.wire 26 14), a (.wire 26 15), 1, 0, 0, 0] ++ [] := by
+    simp [pad10, rate, List.replicate]
+  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
+  exact ⟨rfl, rfl, rfl, rfl⟩
+
+theorem privateBatchWrapper4_f129 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 18 55) = bselect (a (.wire 3 19)) (a (.wire 27 12)) (a (.virt 1)) := by
   have c1043 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1044 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1045 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1046 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1047 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1048 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_18_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row18 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_18_12
+  simp only [← c1043, ← c1044, ← c1045] at e_18_12
+  have e_18_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row18 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_18_13
+  simp only [← c1046, ← c1047, ← c1048] at e_18_13
+  have hr := e_18_13
+  simp only [e_18_12] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f130 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 28 3) = bselect (a (.wire 3 19)) (a (.wire 27 13)) (a (.virt 2)) := by
   have c1049 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1050 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1051 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1052 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1053 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1054 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1055 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_26_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_0
-  simp only [← c1039, k3, ← c1040, k3, ← c1041] at e_26_0
-  have e_26_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_1
-  simp only [← c1042, ← c1043, k3, ← c1044] at e_26_1
-  have e_26_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_2
-  simp only [← c1051, ← c1052, k3, ← c1053] at e_26_2
-  have e_27_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_0
-  simp only [← c1045, ← c1046, ← c1047] at e_27_0
-  have e_27_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_1
-  simp only [← c1048, ← c1049, ← c1050] at e_27_1
-  refine ⟨?_, ?_⟩
-  · have hc := e_27_0
-    simp only [e_26_1] at hc
-    linear_combination c1054.trans k1 - hc
-  · have hc := e_26_2
-    simp only [e_26_0, e_27_1, e_26_1] at hc
-    linear_combination c1055.trans k1 - hc
+  have e_18_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row18 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_18_14
+  simp only [← c1049, ← c1050, ← c1051] at e_18_14
+  have e_28_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_0
+  simp only [← c1052, ← c1053, ← c1054] at e_28_0
+  have hr := e_28_0
+  simp only [e_18_14] at hr
+  simp only [bselect]
+  linear_combination hr
 
-theorem privateBatchWrapper4_f132 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 3)) (a (.virt 17)) (a (.virt 153)) (a (.virt 154)) := by
+theorem privateBatchWrapper4_f131 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 28 11) = bselect (a (.wire 3 19)) (a (.wire 27 14)) (a (.virt 3)) := by
+  have c1055 := (privateBatchWrapper4_copies32 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1056 := (privateBatchWrapper4_copies33 a h).1
   have c1057 := (privateBatchWrapper4_copies33 a h).2.1
   have c1058 := (privateBatchWrapper4_copies33 a h).2.2.1
   have c1059 := (privateBatchWrapper4_copies33 a h).2.2.2.1
   have c1060 := (privateBatchWrapper4_copies33 a h).2.2.2.2.1
+  have e_28_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_1
+  simp only [← c1055, ← c1056, ← c1057] at e_28_1
+  have e_28_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_2
+  simp only [← c1058, ← c1059, ← c1060] at e_28_2
+  have hr := e_28_2
+  simp only [e_28_1] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f132 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 28 19) = bselect (a (.wire 3 19)) (a (.wire 27 15)) (a (.virt 4)) := by
   have c1061 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.1
   have c1062 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.1
   have c1063 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.1
   have c1064 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.1
   have c1065 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.1
   have c1066 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.1
+  have e_28_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_3
+  simp only [← c1061, ← c1062, ← c1063] at e_28_3
+  have e_28_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_4
+  simp only [← c1064, ← c1065, ← c1066] at e_28_4
+  have hr := e_28_4
+  simp only [e_28_3] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f133 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
+    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
+    (a (.wire 29 12) = spongeHash perm [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75)] 0 ∧ a (.wire 29 13) = spongeHash perm [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75)] 1 ∧ a (.wire 29 14) = spongeHash perm [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75)] 2 ∧ a (.wire 29 15) = spongeHash perm [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75)] 3) := by
   have c1067 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1068 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1069 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1070 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1071 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1072 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_26_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_3
-  simp only [← c1056, k3, ← c1057, k3, ← c1058] at e_26_3
-  have e_26_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_4
-  simp only [← c1059, ← c1060, k3, ← c1061] at e_26_4
-  have e_26_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_5
-  simp only [← c1068, ← c1069, k3, ← c1070] at e_26_5
-  have e_27_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_2
-  simp only [← c1062, ← c1063, ← c1064] at e_27_2
-  have e_27_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_3
-  simp only [← c1065, ← c1066, ← c1067] at e_27_3
-  refine ⟨?_, ?_⟩
-  · have hc := e_27_2
-    simp only [e_26_4] at hc
-    linear_combination c1071.trans k1 - hc
-  · have hc := e_26_5
-    simp only [e_26_3, e_27_3, e_26_4] at hc
-    linear_combination c1072.trans k1 - hc
-
-theorem privateBatchWrapper4_f133 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 4)) (a (.virt 18)) (a (.virt 155)) (a (.virt 156)) := by
   have c1073 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1074 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1075 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1076 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1077 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1078 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have hin0 : poseidon2In a 29 = addBlock (fun _ => 0) [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75), 1, 0, 0, 0] :=
+    poseidon2In_first c1067.symm c1068.symm c1069.symm c1070.symm (c1071.symm.trans k3) (c1072.symm.trans k1) (c1073.symm.trans k1) (c1074.symm.trans k1) (c1075.symm.trans k1) (c1076.symm.trans k1) (c1077.symm.trans k1) (c1078.symm.trans k1)
+  have hout0 := poseidon2Row_absorb perm hp (row := 29) rfl rfl hin0
+  have hpad : pad10 [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75)] =
+      [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75), 1, 0, 0, 0] ++ [] := by
+    simp [pad10, rate, List.replicate]
+  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
+  exact ⟨rfl, rfl, rfl, rfl⟩
+
+theorem privateBatchWrapper4_f134 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
+    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
+    (a (.wire 30 12) = spongeHash perm [a (.wire 29 12), a (.wire 29 13), a (.wire 29 14), a (.wire 29 15)] 0 ∧ a (.wire 30 13) = spongeHash perm [a (.wire 29 12), a (.wire 29 13), a (.wire 29 14), a (.wire 29 15)] 1 ∧ a (.wire 30 14) = spongeHash perm [a (.wire 29 12), a (.wire 29 13), a (.wire 29 14), a (.wire 29 15)] 2 ∧ a (.wire 30 15) = spongeHash perm [a (.wire 29 12), a (.wire 29 13), a (.wire 29 14), a (.wire 29 15)] 3) := by
   have c1079 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1080 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1081 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3227,121 +3204,97 @@ theorem privateBatchWrapper4_f133 (a : Assignment p) (h : Satisfies (privateBatc
   have c1087 := (privateBatchWrapper4_copies33 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1088 := (privateBatchWrapper4_copies34 a h).1
   have c1089 := (privateBatchWrapper4_copies34 a h).2.1
+  have c1090 := (privateBatchWrapper4_copies34 a h).2.2.1
   have hk := privateBatchWrapper4_consts a h
   obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_26_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_6
-  simp only [← c1073, k3, ← c1074, k3, ← c1075] at e_26_6
-  have e_26_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_7
-  simp only [← c1076, ← c1077, k3, ← c1078] at e_26_7
-  have e_26_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_8
-  simp only [← c1085, ← c1086, k3, ← c1087] at e_26_8
-  have e_27_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_4
-  simp only [← c1079, ← c1080, ← c1081] at e_27_4
-  have e_27_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_5
-  simp only [← c1082, ← c1083, ← c1084] at e_27_5
-  refine ⟨?_, ?_⟩
-  · have hc := e_27_4
-    simp only [e_26_7] at hc
-    linear_combination c1088.trans k1 - hc
-  · have hc := e_26_8
-    simp only [e_26_6, e_27_5, e_26_7] at hc
-    linear_combination c1089.trans k1 - hc
-
-theorem privateBatchWrapper4_f134 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 27 27) = band (a (.virt 149)) (a (.virt 151)) := by
-  have c1090 := (privateBatchWrapper4_copies34 a h).2.2.1
-  have c1091 := (privateBatchWrapper4_copies34 a h).2.2.2.1
-  have c1092 := (privateBatchWrapper4_copies34 a h).2.2.2.2.1
-  have e_27_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_6
-  simp only [← c1090, ← c1091, ← c1092] at e_27_6
-  have hr := e_27_6
-  simp only [band]
-  linear_combination hr
+  have hin0 : poseidon2In a 30 = addBlock (fun _ => 0) [a (.wire 29 12), a (.wire 29 13), a (.wire 29 14), a (.wire 29 15), 1, 0, 0, 0] :=
+    poseidon2In_first c1079.symm c1080.symm c1081.symm c1082.symm (c1083.symm.trans k3) (c1084.symm.trans k1) (c1085.symm.trans k1) (c1086.symm.trans k1) (c1087.symm.trans k1) (c1088.symm.trans k1) (c1089.symm.trans k1) (c1090.symm.trans k1)
+  have hout0 := poseidon2Row_absorb perm hp (row := 30) rfl rfl hin0
+  have hpad : pad10 [a (.wire 29 12), a (.wire 29 13), a (.wire 29 14), a (.wire 29 15)] =
+      [a (.wire 29 12), a (.wire 29 13), a (.wire 29 14), a (.wire 29 15), 1, 0, 0, 0] ++ [] := by
+    simp [pad10, rate, List.replicate]
+  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
+  exact ⟨rfl, rfl, rfl, rfl⟩
 
 theorem privateBatchWrapper4_f135 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 27 31) = band (a (.virt 153)) (a (.virt 155)) := by
+    a (.wire 28 27) = bselect (a (.wire 5 3)) (a (.wire 30 12)) (a (.virt 15)) := by
+  have c1091 := (privateBatchWrapper4_copies34 a h).2.2.2.1
+  have c1092 := (privateBatchWrapper4_copies34 a h).2.2.2.2.1
   have c1093 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.1
   have c1094 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.1
   have c1095 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.1
-  have e_27_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_7
-  simp only [← c1093, ← c1094, ← c1095] at e_27_7
-  have hr := e_27_7
-  simp only [band]
+  have c1096 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.1
+  have e_28_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_5
+  simp only [← c1091, ← c1092, ← c1093] at e_28_5
+  have e_28_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_6
+  simp only [← c1094, ← c1095, ← c1096] at e_28_6
+  have hr := e_28_6
+  simp only [e_28_5] at hr
+  simp only [bselect]
   linear_combination hr
 
 theorem privateBatchWrapper4_f136 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 27 35) = band (a (.wire 27 27)) (a (.wire 27 31)) := by
-  have c1096 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.1
+    a (.wire 28 35) = bselect (a (.wire 5 3)) (a (.wire 30 13)) (a (.virt 16)) := by
   have c1097 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.1
   have c1098 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.1
-  have e_27_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_8
-  simp only [← c1096, ← c1097, ← c1098] at e_27_8
-  have hr := e_27_8
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f137 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 27 39) = band (a (.wire 17 51)) (a (.wire 27 35)) := by
   have c1099 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1100 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1101 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_27_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_9
-  simp only [← c1099, ← c1100, ← c1101] at e_27_9
-  have hr := e_27_9
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f138 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 27 39) = a (.virt 11) := by
   have c1102 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  exact c1102
-
-theorem privateBatchWrapper4_f139 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 8 23) = bnot (a (.wire 5 47)) := by
-  have c323 := (privateBatchWrapper4_copies10 a h).2.2.2.1
-  have c324 := (privateBatchWrapper4_copies10 a h).2.2.2.2.1
-  have c325 := (privateBatchWrapper4_copies10 a h).2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_8_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row8 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_8_5
-  simp only [← c323, k3, ← c324, k3, ← c325] at e_8_5
-  have hr := e_8_5
-  simp only [bnot]
+  have e_28_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_7
+  simp only [← c1097, ← c1098, ← c1099] at e_28_7
+  have e_28_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_8
+  simp only [← c1100, ← c1101, ← c1102] at e_28_8
+  have hr := e_28_8
+  simp only [e_28_7] at hr
+  simp only [bselect]
   linear_combination hr
 
-theorem privateBatchWrapper4_f140 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 27 43) = band (a (.wire 7 11)) (a (.wire 8 23)) := by
+theorem privateBatchWrapper4_f137 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 28 43) = bselect (a (.wire 5 3)) (a (.wire 30 14)) (a (.virt 17)) := by
   have c1103 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1104 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1105 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_27_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_10
-  simp only [← c1103, ← c1104, ← c1105] at e_27_10
-  have hr := e_27_10
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f141 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 1)) (a (.virt 26)) (a (.virt 157)) (a (.virt 158)) := by
   have c1106 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1107 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1108 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_28_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_9
+  simp only [← c1103, ← c1104, ← c1105] at e_28_9
+  have e_28_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_10
+  simp only [← c1106, ← c1107, ← c1108] at e_28_10
+  have hr := e_28_10
+  simp only [e_28_9] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f138 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 28 51) = bselect (a (.wire 5 3)) (a (.wire 30 15)) (a (.virt 18)) := by
   have c1109 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1110 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1111 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1112 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1113 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1114 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_28_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_11
+  simp only [← c1109, ← c1110, ← c1111] at e_28_11
+  have e_28_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_12
+  simp only [← c1112, ← c1113, ← c1114] at e_28_12
+  have hr := e_28_12
+  simp only [e_28_11] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f139 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
+    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
+    (a (.wire 31 12) = spongeHash perm [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79)] 0 ∧ a (.wire 31 13) = spongeHash perm [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79)] 1 ∧ a (.wire 31 14) = spongeHash perm [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79)] 2 ∧ a (.wire 31 15) = spongeHash perm [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79)] 3) := by
   have c1115 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1116 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1117 := (privateBatchWrapper4_copies34 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3350,37 +3303,24 @@ theorem privateBatchWrapper4_f141 (a : Assignment p) (h : Satisfies (privateBatc
   have c1120 := (privateBatchWrapper4_copies35 a h).1
   have c1121 := (privateBatchWrapper4_copies35 a h).2.1
   have c1122 := (privateBatchWrapper4_copies35 a h).2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_26_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_9
-  simp only [← c1106, k3, ← c1107, k3, ← c1108] at e_26_9
-  have e_26_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_10
-  simp only [← c1109, ← c1110, k3, ← c1111] at e_26_10
-  have e_26_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_11
-  simp only [← c1118, ← c1119, k3, ← c1120] at e_26_11
-  have e_27_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_11
-  simp only [← c1112, ← c1113, ← c1114] at e_27_11
-  have e_27_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_12
-  simp only [← c1115, ← c1116, ← c1117] at e_27_12
-  refine ⟨?_, ?_⟩
-  · have hc := e_27_11
-    simp only [e_26_10] at hc
-    linear_combination c1121.trans k1 - hc
-  · have hc := e_26_11
-    simp only [e_26_9, e_27_12, e_26_10] at hc
-    linear_combination c1122.trans k1 - hc
-
-theorem privateBatchWrapper4_f142 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 2)) (a (.virt 27)) (a (.virt 159)) (a (.virt 160)) := by
   have c1123 := (privateBatchWrapper4_copies35 a h).2.2.2.1
   have c1124 := (privateBatchWrapper4_copies35 a h).2.2.2.2.1
   have c1125 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.1
   have c1126 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have hin0 : poseidon2In a 31 = addBlock (fun _ => 0) [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79), 1, 0, 0, 0] :=
+    poseidon2In_first c1115.symm c1116.symm c1117.symm c1118.symm (c1119.symm.trans k3) (c1120.symm.trans k1) (c1121.symm.trans k1) (c1122.symm.trans k1) (c1123.symm.trans k1) (c1124.symm.trans k1) (c1125.symm.trans k1) (c1126.symm.trans k1)
+  have hout0 := poseidon2Row_absorb perm hp (row := 31) rfl rfl hin0
+  have hpad : pad10 [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79)] =
+      [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79), 1, 0, 0, 0] ++ [] := by
+    simp [pad10, rate, List.replicate]
+  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
+  exact ⟨rfl, rfl, rfl, rfl⟩
+
+theorem privateBatchWrapper4_f140 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
+    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
+    (a (.wire 32 12) = spongeHash perm [a (.wire 31 12), a (.wire 31 13), a (.wire 31 14), a (.wire 31 15)] 0 ∧ a (.wire 32 13) = spongeHash perm [a (.wire 31 12), a (.wire 31 13), a (.wire 31 14), a (.wire 31 15)] 1 ∧ a (.wire 32 14) = spongeHash perm [a (.wire 31 12), a (.wire 31 13), a (.wire 31 14), a (.wire 31 15)] 2 ∧ a (.wire 32 15) = spongeHash perm [a (.wire 31 12), a (.wire 31 13), a (.wire 31 14), a (.wire 31 15)] 3) := by
   have c1127 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.1
   have c1128 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.1
   have c1129 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.1
@@ -3393,84 +3333,96 @@ theorem privateBatchWrapper4_f142 (a : Assignment p) (h : Satisfies (privateBatc
   have c1136 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1137 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1138 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1139 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have hk := privateBatchWrapper4_consts a h
   obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_26_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_12
-  simp only [← c1123, k3, ← c1124, k3, ← c1125] at e_26_12
-  have e_26_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_13
-  simp only [← c1126, ← c1127, k3, ← c1128] at e_26_13
-  have e_26_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row26 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_26_14
-  simp only [← c1135, ← c1136, k3, ← c1137] at e_26_14
-  have e_27_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_13
-  simp only [← c1129, ← c1130, ← c1131] at e_27_13
-  have e_27_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row27 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_27_14
-  simp only [← c1132, ← c1133, ← c1134] at e_27_14
-  refine ⟨?_, ?_⟩
-  · have hc := e_27_13
-    simp only [e_26_13] at hc
-    linear_combination c1138.trans k1 - hc
-  · have hc := e_26_14
-    simp only [e_26_12, e_27_14, e_26_13] at hc
-    linear_combination c1139.trans k1 - hc
+  have hin0 : poseidon2In a 32 = addBlock (fun _ => 0) [a (.wire 31 12), a (.wire 31 13), a (.wire 31 14), a (.wire 31 15), 1, 0, 0, 0] :=
+    poseidon2In_first c1127.symm c1128.symm c1129.symm c1130.symm (c1131.symm.trans k3) (c1132.symm.trans k1) (c1133.symm.trans k1) (c1134.symm.trans k1) (c1135.symm.trans k1) (c1136.symm.trans k1) (c1137.symm.trans k1) (c1138.symm.trans k1)
+  have hout0 := poseidon2Row_absorb perm hp (row := 32) rfl rfl hin0
+  have hpad : pad10 [a (.wire 31 12), a (.wire 31 13), a (.wire 31 14), a (.wire 31 15)] =
+      [a (.wire 31 12), a (.wire 31 13), a (.wire 31 14), a (.wire 31 15), 1, 0, 0, 0] ++ [] := by
+    simp [pad10, rate, List.replicate]
+  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
+  exact ⟨rfl, rfl, rfl, rfl⟩
 
-theorem privateBatchWrapper4_f143 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 3)) (a (.virt 28)) (a (.virt 161)) (a (.virt 162)) := by
+theorem privateBatchWrapper4_f141 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 28 59) = bselect (a (.wire 5 47)) (a (.wire 32 12)) (a (.virt 26)) := by
+  have c1139 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1140 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1141 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1142 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1143 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1144 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_28_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_13
+  simp only [← c1139, ← c1140, ← c1141] at e_28_13
+  have e_28_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row28 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_14
+  simp only [← c1142, ← c1143, ← c1144] at e_28_14
+  have hr := e_28_14
+  simp only [e_28_13] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f142 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 33 7) = bselect (a (.wire 5 47)) (a (.wire 32 13)) (a (.virt 27)) := by
   have c1145 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1146 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1147 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1148 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1149 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1150 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_33_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_0
+  simp only [← c1145, ← c1146, ← c1147] at e_33_0
+  have e_33_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_1
+  simp only [← c1148, ← c1149, ← c1150] at e_33_1
+  have hr := e_33_1
+  simp only [e_33_0] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f143 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 33 15) = bselect (a (.wire 5 47)) (a (.wire 32 14)) (a (.virt 28)) := by
   have c1151 := (privateBatchWrapper4_copies35 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1152 := (privateBatchWrapper4_copies36 a h).1
   have c1153 := (privateBatchWrapper4_copies36 a h).2.1
   have c1154 := (privateBatchWrapper4_copies36 a h).2.2.1
   have c1155 := (privateBatchWrapper4_copies36 a h).2.2.2.1
   have c1156 := (privateBatchWrapper4_copies36 a h).2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_28_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_0
-  simp only [← c1140, k3, ← c1141, k3, ← c1142] at e_28_0
-  have e_28_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_1
-  simp only [← c1143, ← c1144, k3, ← c1145] at e_28_1
-  have e_28_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_2
-  simp only [← c1152, ← c1153, k3, ← c1154] at e_28_2
-  have e_29_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_0
-  simp only [← c1146, ← c1147, ← c1148] at e_29_0
-  have e_29_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_1
-  simp only [← c1149, ← c1150, ← c1151] at e_29_1
-  refine ⟨?_, ?_⟩
-  · have hc := e_29_0
-    simp only [e_28_1] at hc
-    linear_combination c1155.trans k1 - hc
-  · have hc := e_28_2
-    simp only [e_28_0, e_29_1, e_28_1] at hc
-    linear_combination c1156.trans k1 - hc
+  have e_33_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_2
+  simp only [← c1151, ← c1152, ← c1153] at e_33_2
+  have e_33_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_3
+  simp only [← c1154, ← c1155, ← c1156] at e_33_3
+  have hr := e_33_3
+  simp only [e_33_2] at hr
+  simp only [bselect]
+  linear_combination hr
 
 theorem privateBatchWrapper4_f144 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 4)) (a (.virt 29)) (a (.virt 163)) (a (.virt 164)) := by
+    a (.wire 33 23) = bselect (a (.wire 5 47)) (a (.wire 32 15)) (a (.virt 29)) := by
   have c1157 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.1
   have c1158 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.1
   have c1159 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.1
   have c1160 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.1
   have c1161 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.1
   have c1162 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.1
+  have e_33_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_4
+  simp only [← c1157, ← c1158, ← c1159] at e_33_4
+  have e_33_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_5
+  simp only [← c1160, ← c1161, ← c1162] at e_33_5
+  have hr := e_33_5
+  simp only [e_33_4] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f145 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
+    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
+    (a (.wire 34 12) = spongeHash perm [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83)] 0 ∧ a (.wire 34 13) = spongeHash perm [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83)] 1 ∧ a (.wire 34 14) = spongeHash perm [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83)] 2 ∧ a (.wire 34 15) = spongeHash perm [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83)] 3) := by
   have c1163 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1164 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1165 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3482,160 +3434,122 @@ theorem privateBatchWrapper4_f144 (a : Assignment p) (h : Satisfies (privateBatc
   have c1171 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1172 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1173 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have c1174 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have hk := privateBatchWrapper4_consts a h
   obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_28_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_3
-  simp only [← c1157, k3, ← c1158, k3, ← c1159] at e_28_3
-  have e_28_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_4
-  simp only [← c1160, ← c1161, k3, ← c1162] at e_28_4
-  have e_28_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_5
-  simp only [← c1169, ← c1170, k3, ← c1171] at e_28_5
-  have e_29_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_2
-  simp only [← c1163, ← c1164, ← c1165] at e_29_2
-  have e_29_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_3
-  simp only [← c1166, ← c1167, ← c1168] at e_29_3
-  refine ⟨?_, ?_⟩
-  · have hc := e_29_2
-    simp only [e_28_4] at hc
-    linear_combination c1172.trans k1 - hc
-  · have hc := e_28_5
-    simp only [e_28_3, e_29_3, e_28_4] at hc
-    linear_combination c1173.trans k1 - hc
+  have hin0 : poseidon2In a 34 = addBlock (fun _ => 0) [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83), 1, 0, 0, 0] :=
+    poseidon2In_first c1163.symm c1164.symm c1165.symm c1166.symm (c1167.symm.trans k3) (c1168.symm.trans k1) (c1169.symm.trans k1) (c1170.symm.trans k1) (c1171.symm.trans k1) (c1172.symm.trans k1) (c1173.symm.trans k1) (c1174.symm.trans k1)
+  have hout0 := poseidon2Row_absorb perm hp (row := 34) rfl rfl hin0
+  have hpad : pad10 [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83)] =
+      [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83), 1, 0, 0, 0] ++ [] := by
+    simp [pad10, rate, List.replicate]
+  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
+  exact ⟨rfl, rfl, rfl, rfl⟩
 
-theorem privateBatchWrapper4_f145 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 29 19) = band (a (.virt 157)) (a (.virt 159)) := by
-  have c1174 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+theorem privateBatchWrapper4_f146 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
+    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
+    (a (.wire 35 12) = spongeHash perm [a (.wire 34 12), a (.wire 34 13), a (.wire 34 14), a (.wire 34 15)] 0 ∧ a (.wire 35 13) = spongeHash perm [a (.wire 34 12), a (.wire 34 13), a (.wire 34 14), a (.wire 34 15)] 1 ∧ a (.wire 35 14) = spongeHash perm [a (.wire 34 12), a (.wire 34 13), a (.wire 34 14), a (.wire 34 15)] 2 ∧ a (.wire 35 15) = spongeHash perm [a (.wire 34 12), a (.wire 34 13), a (.wire 34 14), a (.wire 34 15)] 3) := by
   have c1175 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1176 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_29_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_4
-  simp only [← c1174, ← c1175, ← c1176] at e_29_4
-  have hr := e_29_4
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f146 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 29 23) = band (a (.virt 161)) (a (.virt 163)) := by
   have c1177 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1178 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1179 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_29_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_5
-  simp only [← c1177, ← c1178, ← c1179] at e_29_5
-  have hr := e_29_5
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f147 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 29 27) = band (a (.wire 29 19)) (a (.wire 29 23)) := by
   have c1180 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1181 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1182 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_29_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_6
-  simp only [← c1180, ← c1181, ← c1182] at e_29_6
-  have hr := e_29_6
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f148 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 29 31) = band (a (.wire 27 43)) (a (.wire 29 27)) := by
   have c1183 := (privateBatchWrapper4_copies36 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1184 := (privateBatchWrapper4_copies37 a h).1
   have c1185 := (privateBatchWrapper4_copies37 a h).2.1
-  have e_29_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_7
-  simp only [← c1183, ← c1184, ← c1185] at e_29_7
-  have hr := e_29_7
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f149 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 29 31) = a (.virt 11) := by
   have c1186 := (privateBatchWrapper4_copies37 a h).2.2.1
-  exact c1186
-
-theorem privateBatchWrapper4_f150 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 10 11) = bnot (a (.wire 6 31)) := by
-  have c368 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c369 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c370 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have hk := privateBatchWrapper4_consts a h
   obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_10_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row10 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_10_2
-  simp only [← c368, k3, ← c369, k3, ← c370] at e_10_2
-  have hr := e_10_2
-  simp only [bnot]
-  linear_combination hr
+  have hin0 : poseidon2In a 35 = addBlock (fun _ => 0) [a (.wire 34 12), a (.wire 34 13), a (.wire 34 14), a (.wire 34 15), 1, 0, 0, 0] :=
+    poseidon2In_first c1175.symm c1176.symm c1177.symm c1178.symm (c1179.symm.trans k3) (c1180.symm.trans k1) (c1181.symm.trans k1) (c1182.symm.trans k1) (c1183.symm.trans k1) (c1184.symm.trans k1) (c1185.symm.trans k1) (c1186.symm.trans k1)
+  have hout0 := poseidon2Row_absorb perm hp (row := 35) rfl rfl hin0
+  have hpad : pad10 [a (.wire 34 12), a (.wire 34 13), a (.wire 34 14), a (.wire 34 15)] =
+      [a (.wire 34 12), a (.wire 34 13), a (.wire 34 14), a (.wire 34 15), 1, 0, 0, 0] ++ [] := by
+    simp [pad10, rate, List.replicate]
+  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
+  exact ⟨rfl, rfl, rfl, rfl⟩
 
-theorem privateBatchWrapper4_f151 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 29 35) = band (a (.wire 7 11)) (a (.wire 10 11)) := by
+theorem privateBatchWrapper4_f147 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 33 31) = bselect (a (.wire 6 31)) (a (.wire 35 12)) (a (.virt 37)) := by
   have c1187 := (privateBatchWrapper4_copies37 a h).2.2.2.1
   have c1188 := (privateBatchWrapper4_copies37 a h).2.2.2.2.1
   have c1189 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.1
-  have e_29_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_8
-  simp only [← c1187, ← c1188, ← c1189] at e_29_8
-  have hr := e_29_8
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f152 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 1)) (a (.virt 37)) (a (.virt 165)) (a (.virt 166)) := by
   have c1190 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.1
   have c1191 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.1
   have c1192 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.1
+  have e_33_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_6
+  simp only [← c1187, ← c1188, ← c1189] at e_33_6
+  have e_33_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_7
+  simp only [← c1190, ← c1191, ← c1192] at e_33_7
+  have hr := e_33_7
+  simp only [e_33_6] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f148 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 33 39) = bselect (a (.wire 6 31)) (a (.wire 35 13)) (a (.virt 38)) := by
   have c1193 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.1
   have c1194 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.1
   have c1195 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1196 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1197 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1198 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_33_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_8
+  simp only [← c1193, ← c1194, ← c1195] at e_33_8
+  have e_33_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_9
+  simp only [← c1196, ← c1197, ← c1198] at e_33_9
+  have hr := e_33_9
+  simp only [e_33_8] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f149 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 33 47) = bselect (a (.wire 6 31)) (a (.wire 35 14)) (a (.virt 39)) := by
   have c1199 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1200 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1201 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1202 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1203 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1204 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_33_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_10
+  simp only [← c1199, ← c1200, ← c1201] at e_33_10
+  have e_33_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_11
+  simp only [← c1202, ← c1203, ← c1204] at e_33_11
+  have hr := e_33_11
+  simp only [e_33_10] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f150 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 33 55) = bselect (a (.wire 6 31)) (a (.wire 35 15)) (a (.virt 40)) := by
   have c1205 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1206 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_28_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_6
-  simp only [← c1190, k3, ← c1191, k3, ← c1192] at e_28_6
-  have e_28_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_7
-  simp only [← c1193, ← c1194, k3, ← c1195] at e_28_7
-  have e_28_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_8
-  simp only [← c1202, ← c1203, k3, ← c1204] at e_28_8
-  have e_29_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_9
-  simp only [← c1196, ← c1197, ← c1198] at e_29_9
-  have e_29_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_10
-  simp only [← c1199, ← c1200, ← c1201] at e_29_10
-  refine ⟨?_, ?_⟩
-  · have hc := e_29_9
-    simp only [e_28_7] at hc
-    linear_combination c1205.trans k1 - hc
-  · have hc := e_28_8
-    simp only [e_28_6, e_29_10, e_28_7] at hc
-    linear_combination c1206.trans k1 - hc
-
-theorem privateBatchWrapper4_f153 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 2)) (a (.virt 38)) (a (.virt 167)) (a (.virt 168)) := by
   have c1207 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1208 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1209 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1210 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_33_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_12
+  simp only [← c1205, ← c1206, ← c1207] at e_33_12
+  have e_33_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_13
+  simp only [← c1208, ← c1209, ← c1210] at e_33_13
+  have hr := e_33_13
+  simp only [e_33_12] at hr
+  simp only [bselect]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f151 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 18 55)) (a (.wire 28 27)) (a (.virt 149)) (a (.virt 150)) := by
   have c1211 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1212 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1213 := (privateBatchWrapper4_copies37 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3649,37 +3563,37 @@ theorem privateBatchWrapper4_f153 (a : Assignment p) (h : Satisfies (privateBatc
   have c1221 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.1
   have c1222 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.1
   have c1223 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_28_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_9
-  simp only [← c1207, k3, ← c1208, k3, ← c1209] at e_28_9
-  have e_28_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_10
-  simp only [← c1210, ← c1211, k3, ← c1212] at e_28_10
-  have e_28_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_11
-  simp only [← c1219, ← c1220, k3, ← c1221] at e_28_11
-  have e_29_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_11
-  simp only [← c1213, ← c1214, ← c1215] at e_29_11
-  have e_29_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_12
-  simp only [← c1216, ← c1217, ← c1218] at e_29_12
-  refine ⟨?_, ?_⟩
-  · have hc := e_29_11
-    simp only [e_28_10] at hc
-    linear_combination c1222.trans k1 - hc
-  · have hc := e_28_11
-    simp only [e_28_9, e_29_12, e_28_10] at hc
-    linear_combination c1223.trans k1 - hc
-
-theorem privateBatchWrapper4_f154 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 3)) (a (.virt 39)) (a (.virt 169)) (a (.virt 170)) := by
   have c1224 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.1
   have c1225 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.1
   have c1226 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.1
   have c1227 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_17_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row17 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_17_12
+  simp only [← c1217, ← c1218, ← c1219] at e_17_12
+  have e_17_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row17 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_17_13
+  simp only [← c1220, ← c1221, ← c1222] at e_17_13
+  have e_33_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row33 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_14
+  simp only [← c1211, k3, ← c1212, k3, ← c1213] at e_33_14
+  have e_36_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_0
+  simp only [← c1214, ← c1215, k3, ← c1216] at e_36_0
+  have e_36_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_1
+  simp only [← c1223, ← c1224, k3, ← c1225] at e_36_1
+  refine ⟨?_, ?_⟩
+  · have hc := e_17_12
+    simp only [e_36_0] at hc
+    linear_combination c1226.trans k1 - hc
+  · have hc := e_36_1
+    simp only [e_33_14, e_17_13, e_36_0] at hc
+    linear_combination c1227.trans k1 - hc
+
+theorem privateBatchWrapper4_f152 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 3)) (a (.wire 28 35)) (a (.virt 151)) (a (.virt 152)) := by
   have c1228 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1229 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1230 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3693,37 +3607,37 @@ theorem privateBatchWrapper4_f154 (a : Assignment p) (h : Satisfies (privateBatc
   have c1238 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1239 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1240 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_28_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_12
-  simp only [← c1224, k3, ← c1225, k3, ← c1226] at e_28_12
-  have e_28_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_13
-  simp only [← c1227, ← c1228, k3, ← c1229] at e_28_13
-  have e_28_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row28 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_28_14
-  simp only [← c1236, ← c1237, k3, ← c1238] at e_28_14
-  have e_29_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_13
-  simp only [← c1230, ← c1231, ← c1232] at e_29_13
-  have e_29_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row29 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_29_14
-  simp only [← c1233, ← c1234, ← c1235] at e_29_14
-  refine ⟨?_, ?_⟩
-  · have hc := e_29_13
-    simp only [e_28_13] at hc
-    linear_combination c1239.trans k1 - hc
-  · have hc := e_28_14
-    simp only [e_28_12, e_29_14, e_28_13] at hc
-    linear_combination c1240.trans k1 - hc
-
-theorem privateBatchWrapper4_f155 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 4)) (a (.virt 40)) (a (.virt 171)) (a (.virt 172)) := by
   have c1241 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1242 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1243 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1244 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_17_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row17 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_17_14
+  simp only [← c1234, ← c1235, ← c1236] at e_17_14
+  have e_36_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_2
+  simp only [← c1228, k3, ← c1229, k3, ← c1230] at e_36_2
+  have e_36_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_3
+  simp only [← c1231, ← c1232, k3, ← c1233] at e_36_3
+  have e_36_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_4
+  simp only [← c1240, ← c1241, k3, ← c1242] at e_36_4
+  have e_37_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_0
+  simp only [← c1237, ← c1238, ← c1239] at e_37_0
+  refine ⟨?_, ?_⟩
+  · have hc := e_17_14
+    simp only [e_36_3] at hc
+    linear_combination c1243.trans k1 - hc
+  · have hc := e_36_4
+    simp only [e_36_2, e_37_0, e_36_3] at hc
+    linear_combination c1244.trans k1 - hc
+
+theorem privateBatchWrapper4_f153 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 11)) (a (.wire 28 43)) (a (.virt 153)) (a (.virt 154)) := by
   have c1245 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1246 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1247 := (privateBatchWrapper4_copies38 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
@@ -3737,170 +3651,124 @@ theorem privateBatchWrapper4_f155 (a : Assignment p) (h : Satisfies (privateBatc
   have c1255 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.1
   have c1256 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.1
   have c1257 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_30_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_0
-  simp only [← c1241, k3, ← c1242, k3, ← c1243] at e_30_0
-  have e_30_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_1
-  simp only [← c1244, ← c1245, k3, ← c1246] at e_30_1
-  have e_30_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_2
-  simp only [← c1253, ← c1254, k3, ← c1255] at e_30_2
-  have e_31_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_0
-  simp only [← c1247, ← c1248, ← c1249] at e_31_0
-  have e_31_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_1
-  simp only [← c1250, ← c1251, ← c1252] at e_31_1
-  refine ⟨?_, ?_⟩
-  · have hc := e_31_0
-    simp only [e_30_1] at hc
-    linear_combination c1256.trans k1 - hc
-  · have hc := e_30_2
-    simp only [e_30_0, e_31_1, e_30_1] at hc
-    linear_combination c1257.trans k1 - hc
-
-theorem privateBatchWrapper4_f156 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 31 11) = band (a (.virt 165)) (a (.virt 167)) := by
   have c1258 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.1
   have c1259 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1260 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_31_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_2
-  simp only [← c1258, ← c1259, ← c1260] at e_31_2
-  have hr := e_31_2
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f157 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 31 15) = band (a (.virt 169)) (a (.virt 171)) := by
   have c1261 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_36_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_5
+  simp only [← c1245, k3, ← c1246, k3, ← c1247] at e_36_5
+  have e_36_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_6
+  simp only [← c1248, ← c1249, k3, ← c1250] at e_36_6
+  have e_36_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_7
+  simp only [← c1257, ← c1258, k3, ← c1259] at e_36_7
+  have e_37_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_1
+  simp only [← c1251, ← c1252, ← c1253] at e_37_1
+  have e_37_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_2
+  simp only [← c1254, ← c1255, ← c1256] at e_37_2
+  refine ⟨?_, ?_⟩
+  · have hc := e_37_1
+    simp only [e_36_6] at hc
+    linear_combination c1260.trans k1 - hc
+  · have hc := e_36_7
+    simp only [e_36_5, e_37_2, e_36_6] at hc
+    linear_combination c1261.trans k1 - hc
+
+theorem privateBatchWrapper4_f154 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 19)) (a (.wire 28 51)) (a (.virt 155)) (a (.virt 156)) := by
   have c1262 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1263 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_31_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_3
-  simp only [← c1261, ← c1262, ← c1263] at e_31_3
-  have hr := e_31_3
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f158 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 31 19) = band (a (.wire 31 11)) (a (.wire 31 15)) := by
   have c1264 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1265 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1266 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_31_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_4
-  simp only [← c1264, ← c1265, ← c1266] at e_31_4
-  have hr := e_31_4
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f159 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 31 23) = band (a (.wire 29 35)) (a (.wire 31 19)) := by
   have c1267 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1268 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1269 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_31_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_5
-  simp only [← c1267, ← c1268, ← c1269] at e_31_5
-  have hr := e_31_5
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f160 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 31 23) = a (.virt 11) := by
   have c1270 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  exact c1270
-
-theorem privateBatchWrapper4_f161 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 7 35) = bnot (a (.wire 5 3)) := by
-  have c278 := (privateBatchWrapper4_copies8 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c279 := (privateBatchWrapper4_copies8 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c280 := (privateBatchWrapper4_copies8 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_7_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row7 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_7_8
-  simp only [← c278, k3, ← c279, k3, ← c280] at e_7_8
-  have hr := e_7_8
-  simp only [bnot]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f162 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 8 23) = bnot (a (.wire 5 47)) := by
-  have c323 := (privateBatchWrapper4_copies10 a h).2.2.2.1
-  have c324 := (privateBatchWrapper4_copies10 a h).2.2.2.2.1
-  have c325 := (privateBatchWrapper4_copies10 a h).2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_8_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row8 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_8_5
-  simp only [← c323, k3, ← c324, k3, ← c325] at e_8_5
-  have hr := e_8_5
-  simp only [bnot]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f163 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 31 27) = band (a (.wire 7 35)) (a (.wire 8 23)) := by
   have c1271 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1272 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1273 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_31_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_6
-  simp only [← c1271, ← c1272, ← c1273] at e_31_6
-  have hr := e_31_6
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f164 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 15)) (a (.virt 26)) (a (.virt 173)) (a (.virt 174)) := by
   have c1274 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1275 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1276 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1277 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1278 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_36_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_8
+  simp only [← c1262, k3, ← c1263, k3, ← c1264] at e_36_8
+  have e_36_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_9
+  simp only [← c1265, ← c1266, k3, ← c1267] at e_36_9
+  have e_36_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_10
+  simp only [← c1274, ← c1275, k3, ← c1276] at e_36_10
+  have e_37_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_3
+  simp only [← c1268, ← c1269, ← c1270] at e_37_3
+  have e_37_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_4
+  simp only [← c1271, ← c1272, ← c1273] at e_37_4
+  refine ⟨?_, ?_⟩
+  · have hc := e_37_3
+    simp only [e_36_9] at hc
+    linear_combination c1277.trans k1 - hc
+  · have hc := e_36_10
+    simp only [e_36_8, e_37_4, e_36_9] at hc
+    linear_combination c1278.trans k1 - hc
+
+theorem privateBatchWrapper4_f155 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 37 23) = band (a (.virt 149)) (a (.virt 151)) := by
   have c1279 := (privateBatchWrapper4_copies39 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1280 := (privateBatchWrapper4_copies40 a h).1
   have c1281 := (privateBatchWrapper4_copies40 a h).2.1
+  have e_37_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_5
+  simp only [← c1279, ← c1280, ← c1281] at e_37_5
+  have hr := e_37_5
+  simp only [band]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f156 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 37 27) = band (a (.virt 153)) (a (.virt 155)) := by
   have c1282 := (privateBatchWrapper4_copies40 a h).2.2.1
   have c1283 := (privateBatchWrapper4_copies40 a h).2.2.2.1
   have c1284 := (privateBatchWrapper4_copies40 a h).2.2.2.2.1
+  have e_37_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_6
+  simp only [← c1282, ← c1283, ← c1284] at e_37_6
+  have hr := e_37_6
+  simp only [band]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f157 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 37 31) = band (a (.wire 37 23)) (a (.wire 37 27)) := by
   have c1285 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.1
   have c1286 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.1
   have c1287 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.1
+  have e_37_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_7
+  simp only [← c1285, ← c1286, ← c1287] at e_37_7
+  have hr := e_37_7
+  simp only [band]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f158 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 37 31) = a (.virt 11) := by
   have c1288 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.1
+  exact c1288
+
+theorem privateBatchWrapper4_f159 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 18 55)) (a (.wire 28 59)) (a (.virt 157)) (a (.virt 158)) := by
   have c1289 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.1
   have c1290 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_30_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_3
-  simp only [← c1274, k3, ← c1275, k3, ← c1276] at e_30_3
-  have e_30_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_4
-  simp only [← c1277, ← c1278, k3, ← c1279] at e_30_4
-  have e_30_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_5
-  simp only [← c1286, ← c1287, k3, ← c1288] at e_30_5
-  have e_31_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_7
-  simp only [← c1280, ← c1281, ← c1282] at e_31_7
-  have e_31_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_8
-  simp only [← c1283, ← c1284, ← c1285] at e_31_8
-  refine ⟨?_, ?_⟩
-  · have hc := e_31_7
-    simp only [e_30_4] at hc
-    linear_combination c1289.trans k1 - hc
-  · have hc := e_30_5
-    simp only [e_30_3, e_31_8, e_30_4] at hc
-    linear_combination c1290.trans k1 - hc
-
-theorem privateBatchWrapper4_f165 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 16)) (a (.virt 27)) (a (.virt 175)) (a (.virt 176)) := by
   have c1291 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1292 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1293 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3916,35 +3784,35 @@ theorem privateBatchWrapper4_f165 (a : Assignment p) (h : Satisfies (privateBatc
   have c1303 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1304 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1305 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1306 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1307 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have hk := privateBatchWrapper4_consts a h
   obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_30_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_6
-  simp only [← c1291, k3, ← c1292, k3, ← c1293] at e_30_6
-  have e_30_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_7
-  simp only [← c1294, ← c1295, k3, ← c1296] at e_30_7
-  have e_30_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_8
-  simp only [← c1303, ← c1304, k3, ← c1305] at e_30_8
-  have e_31_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_9
-  simp only [← c1297, ← c1298, ← c1299] at e_31_9
-  have e_31_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_10
-  simp only [← c1300, ← c1301, ← c1302] at e_31_10
+  have e_36_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_11
+  simp only [← c1289, k3, ← c1290, k3, ← c1291] at e_36_11
+  have e_36_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_12
+  simp only [← c1292, ← c1293, k3, ← c1294] at e_36_12
+  have e_36_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_13
+  simp only [← c1301, ← c1302, k3, ← c1303] at e_36_13
+  have e_37_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_8
+  simp only [← c1295, ← c1296, ← c1297] at e_37_8
+  have e_37_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_9
+  simp only [← c1298, ← c1299, ← c1300] at e_37_9
   refine ⟨?_, ?_⟩
-  · have hc := e_31_9
-    simp only [e_30_7] at hc
-    linear_combination c1306.trans k1 - hc
-  · have hc := e_30_8
-    simp only [e_30_6, e_31_10, e_30_7] at hc
-    linear_combination c1307.trans k1 - hc
+  · have hc := e_37_8
+    simp only [e_36_12] at hc
+    linear_combination c1304.trans k1 - hc
+  · have hc := e_36_13
+    simp only [e_36_11, e_37_9, e_36_12] at hc
+    linear_combination c1305.trans k1 - hc
 
-theorem privateBatchWrapper4_f166 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 17)) (a (.virt 28)) (a (.virt 177)) (a (.virt 178)) := by
+theorem privateBatchWrapper4_f160 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 3)) (a (.wire 33 7)) (a (.virt 159)) (a (.virt 160)) := by
+  have c1306 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have c1307 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1308 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1309 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1310 := (privateBatchWrapper4_copies40 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3960,35 +3828,35 @@ theorem privateBatchWrapper4_f166 (a : Assignment p) (h : Satisfies (privateBatc
   have c1320 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.1
   have c1321 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.1
   have c1322 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.1
-  have c1323 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.1
-  have c1324 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have hk := privateBatchWrapper4_consts a h
   obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_30_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_9
-  simp only [← c1308, k3, ← c1309, k3, ← c1310] at e_30_9
-  have e_30_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_10
-  simp only [← c1311, ← c1312, k3, ← c1313] at e_30_10
-  have e_30_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_11
-  simp only [← c1320, ← c1321, k3, ← c1322] at e_30_11
-  have e_31_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_11
-  simp only [← c1314, ← c1315, ← c1316] at e_31_11
-  have e_31_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_12
-  simp only [← c1317, ← c1318, ← c1319] at e_31_12
+  have e_36_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row36 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_36_14
+  simp only [← c1306, k3, ← c1307, k3, ← c1308] at e_36_14
+  have e_37_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_10
+  simp only [← c1312, ← c1313, ← c1314] at e_37_10
+  have e_37_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_11
+  simp only [← c1315, ← c1316, ← c1317] at e_37_11
+  have e_38_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_0
+  simp only [← c1309, ← c1310, k3, ← c1311] at e_38_0
+  have e_38_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_1
+  simp only [← c1318, ← c1319, k3, ← c1320] at e_38_1
   refine ⟨?_, ?_⟩
-  · have hc := e_31_11
-    simp only [e_30_10] at hc
-    linear_combination c1323.trans k1 - hc
-  · have hc := e_30_11
-    simp only [e_30_9, e_31_12, e_30_10] at hc
-    linear_combination c1324.trans k1 - hc
+  · have hc := e_37_10
+    simp only [e_38_0] at hc
+    linear_combination c1321.trans k1 - hc
+  · have hc := e_38_1
+    simp only [e_36_14, e_37_11, e_38_0] at hc
+    linear_combination c1322.trans k1 - hc
 
-theorem privateBatchWrapper4_f167 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 18)) (a (.virt 29)) (a (.virt 179)) (a (.virt 180)) := by
+theorem privateBatchWrapper4_f161 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 11)) (a (.wire 33 15)) (a (.virt 161)) (a (.virt 162)) := by
+  have c1323 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.1
+  have c1324 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1325 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1326 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1327 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4004,123 +3872,118 @@ theorem privateBatchWrapper4_f167 (a : Assignment p) (h : Satisfies (privateBatc
   have c1337 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1338 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1339 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1340 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1341 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have hk := privateBatchWrapper4_consts a h
   obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_30_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_12
-  simp only [← c1325, k3, ← c1326, k3, ← c1327] at e_30_12
-  have e_30_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_13
-  simp only [← c1328, ← c1329, k3, ← c1330] at e_30_13
-  have e_30_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row30 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_30_14
-  simp only [← c1337, ← c1338, k3, ← c1339] at e_30_14
-  have e_31_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_13
-  simp only [← c1331, ← c1332, ← c1333] at e_31_13
-  have e_31_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row31 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_31_14
-  simp only [← c1334, ← c1335, ← c1336] at e_31_14
+  have e_37_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_12
+  simp only [← c1329, ← c1330, ← c1331] at e_37_12
+  have e_37_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_13
+  simp only [← c1332, ← c1333, ← c1334] at e_37_13
+  have e_38_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_2
+  simp only [← c1323, k3, ← c1324, k3, ← c1325] at e_38_2
+  have e_38_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_3
+  simp only [← c1326, ← c1327, k3, ← c1328] at e_38_3
+  have e_38_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_4
+  simp only [← c1335, ← c1336, k3, ← c1337] at e_38_4
   refine ⟨?_, ?_⟩
-  · have hc := e_31_13
-    simp only [e_30_13] at hc
-    linear_combination c1340.trans k1 - hc
-  · have hc := e_30_14
-    simp only [e_30_12, e_31_14, e_30_13] at hc
-    linear_combination c1341.trans k1 - hc
+  · have hc := e_37_12
+    simp only [e_38_3] at hc
+    linear_combination c1338.trans k1 - hc
+  · have hc := e_38_4
+    simp only [e_38_2, e_37_13, e_38_3] at hc
+    linear_combination c1339.trans k1 - hc
 
-theorem privateBatchWrapper4_f168 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 32 3) = band (a (.virt 173)) (a (.virt 175)) := by
+theorem privateBatchWrapper4_f162 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 19)) (a (.wire 33 23)) (a (.virt 163)) (a (.virt 164)) := by
+  have c1340 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have c1341 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1342 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1343 := (privateBatchWrapper4_copies41 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1344 := (privateBatchWrapper4_copies42 a h).1
-  have e_32_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_0
-  simp only [← c1342, ← c1343, ← c1344] at e_32_0
-  have hr := e_32_0
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f169 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 32 7) = band (a (.virt 177)) (a (.virt 179)) := by
   have c1345 := (privateBatchWrapper4_copies42 a h).2.1
   have c1346 := (privateBatchWrapper4_copies42 a h).2.2.1
   have c1347 := (privateBatchWrapper4_copies42 a h).2.2.2.1
-  have e_32_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_1
-  simp only [← c1345, ← c1346, ← c1347] at e_32_1
-  have hr := e_32_1
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f170 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 32 11) = band (a (.wire 32 3)) (a (.wire 32 7)) := by
   have c1348 := (privateBatchWrapper4_copies42 a h).2.2.2.2.1
   have c1349 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.1
   have c1350 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.1
-  have e_32_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_2
-  simp only [← c1348, ← c1349, ← c1350] at e_32_2
-  have hr := e_32_2
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f171 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 32 15) = band (a (.wire 31 27)) (a (.wire 32 11)) := by
   have c1351 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.1
   have c1352 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.1
   have c1353 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.1
-  have e_32_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_3
-  simp only [← c1351, ← c1352, ← c1353] at e_32_3
-  have hr := e_32_3
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f172 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 32 15) = a (.virt 11) := by
   have c1354 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.1
-  exact c1354
-
-theorem privateBatchWrapper4_f173 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 10 11) = bnot (a (.wire 6 31)) := by
-  have c368 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c369 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c370 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_10_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row10 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_10_2
-  simp only [← c368, k3, ← c369, k3, ← c370] at e_10_2
-  have hr := e_10_2
-  simp only [bnot]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f174 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 32 19) = band (a (.wire 7 35)) (a (.wire 10 11)) := by
   have c1355 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1356 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_37_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row37 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_37_14
+  simp only [← c1346, ← c1347, ← c1348] at e_37_14
+  have e_38_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_5
+  simp only [← c1340, k3, ← c1341, k3, ← c1342] at e_38_5
+  have e_38_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_6
+  simp only [← c1343, ← c1344, k3, ← c1345] at e_38_6
+  have e_38_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_7
+  simp only [← c1352, ← c1353, k3, ← c1354] at e_38_7
+  have e_39_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_0
+  simp only [← c1349, ← c1350, ← c1351] at e_39_0
+  refine ⟨?_, ?_⟩
+  · have hc := e_37_14
+    simp only [e_38_6] at hc
+    linear_combination c1355.trans k1 - hc
+  · have hc := e_38_7
+    simp only [e_38_5, e_39_0, e_38_6] at hc
+    linear_combination c1356.trans k1 - hc
+
+theorem privateBatchWrapper4_f163 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 39 7) = band (a (.virt 157)) (a (.virt 159)) := by
   have c1357 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_32_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_4
-  simp only [← c1355, ← c1356, ← c1357] at e_32_4
-  have hr := e_32_4
+  have c1358 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have c1359 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_39_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_1
+  simp only [← c1357, ← c1358, ← c1359] at e_39_1
+  have hr := e_39_1
   simp only [band]
   linear_combination hr
 
-theorem privateBatchWrapper4_f175 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 15)) (a (.virt 37)) (a (.virt 181)) (a (.virt 182)) := by
-  have c1358 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1359 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+theorem privateBatchWrapper4_f164 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 39 11) = band (a (.virt 161)) (a (.virt 163)) := by
   have c1360 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1361 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1362 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_39_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_2
+  simp only [← c1360, ← c1361, ← c1362] at e_39_2
+  have hr := e_39_2
+  simp only [band]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f165 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 39 15) = band (a (.wire 39 7)) (a (.wire 39 11)) := by
   have c1363 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1364 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1365 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_39_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_3
+  simp only [← c1363, ← c1364, ← c1365] at e_39_3
+  have hr := e_39_3
+  simp only [band]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f166 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 39 15) = a (.virt 11) := by
   have c1366 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  exact c1366
+
+theorem privateBatchWrapper4_f167 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 18 55)) (a (.wire 33 31)) (a (.virt 165)) (a (.virt 166)) := by
   have c1367 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1368 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1369 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4129,33 +3992,6 @@ theorem privateBatchWrapper4_f175 (a : Assignment p) (h : Satisfies (privateBatc
   have c1372 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1373 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1374 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_32_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_5
-  simp only [← c1364, ← c1365, ← c1366] at e_32_5
-  have e_32_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_6
-  simp only [← c1367, ← c1368, ← c1369] at e_32_6
-  have e_33_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_0
-  simp only [← c1358, k3, ← c1359, k3, ← c1360] at e_33_0
-  have e_33_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_1
-  simp only [← c1361, ← c1362, k3, ← c1363] at e_33_1
-  have e_33_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_2
-  simp only [← c1370, ← c1371, k3, ← c1372] at e_33_2
-  refine ⟨?_, ?_⟩
-  · have hc := e_32_5
-    simp only [e_33_1] at hc
-    linear_combination c1373.trans k1 - hc
-  · have hc := e_33_2
-    simp only [e_33_0, e_32_6, e_33_1] at hc
-    linear_combination c1374.trans k1 - hc
-
-theorem privateBatchWrapper4_f176 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 16)) (a (.virt 38)) (a (.virt 183)) (a (.virt 184)) := by
   have c1375 := (privateBatchWrapper4_copies42 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1376 := (privateBatchWrapper4_copies43 a h).1
   have c1377 := (privateBatchWrapper4_copies43 a h).2.1
@@ -4165,6 +4001,33 @@ theorem privateBatchWrapper4_f176 (a : Assignment p) (h : Satisfies (privateBatc
   have c1381 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.1
   have c1382 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.1
   have c1383 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_38_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_8
+  simp only [← c1367, k3, ← c1368, k3, ← c1369] at e_38_8
+  have e_38_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_9
+  simp only [← c1370, ← c1371, k3, ← c1372] at e_38_9
+  have e_38_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_10
+  simp only [← c1379, ← c1380, k3, ← c1381] at e_38_10
+  have e_39_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_4
+  simp only [← c1373, ← c1374, ← c1375] at e_39_4
+  have e_39_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_5
+  simp only [← c1376, ← c1377, ← c1378] at e_39_5
+  refine ⟨?_, ?_⟩
+  · have hc := e_39_4
+    simp only [e_38_9] at hc
+    linear_combination c1382.trans k1 - hc
+  · have hc := e_38_10
+    simp only [e_38_8, e_39_5, e_38_9] at hc
+    linear_combination c1383.trans k1 - hc
+
+theorem privateBatchWrapper4_f168 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 3)) (a (.wire 33 39)) (a (.virt 167)) (a (.virt 168)) := by
   have c1384 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.1
   have c1385 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.1
   have c1386 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.1
@@ -4173,33 +4036,6 @@ theorem privateBatchWrapper4_f176 (a : Assignment p) (h : Satisfies (privateBatc
   have c1389 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1390 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1391 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_32_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_7
-  simp only [← c1381, ← c1382, ← c1383] at e_32_7
-  have e_32_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_8
-  simp only [← c1384, ← c1385, ← c1386] at e_32_8
-  have e_33_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_3
-  simp only [← c1375, k3, ← c1376, k3, ← c1377] at e_33_3
-  have e_33_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_4
-  simp only [← c1378, ← c1379, k3, ← c1380] at e_33_4
-  have e_33_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_5
-  simp only [← c1387, ← c1388, k3, ← c1389] at e_33_5
-  refine ⟨?_, ?_⟩
-  · have hc := e_32_7
-    simp only [e_33_4] at hc
-    linear_combination c1390.trans k1 - hc
-  · have hc := e_33_5
-    simp only [e_33_3, e_32_8, e_33_4] at hc
-    linear_combination c1391.trans k1 - hc
-
-theorem privateBatchWrapper4_f177 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 17)) (a (.virt 39)) (a (.virt 185)) (a (.virt 186)) := by
   have c1392 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1393 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1394 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4209,6 +4045,33 @@ theorem privateBatchWrapper4_f177 (a : Assignment p) (h : Satisfies (privateBatc
   have c1398 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1399 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1400 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_38_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_11
+  simp only [← c1384, k3, ← c1385, k3, ← c1386] at e_38_11
+  have e_38_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_12
+  simp only [← c1387, ← c1388, k3, ← c1389] at e_38_12
+  have e_38_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_13
+  simp only [← c1396, ← c1397, k3, ← c1398] at e_38_13
+  have e_39_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_6
+  simp only [← c1390, ← c1391, ← c1392] at e_39_6
+  have e_39_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_7
+  simp only [← c1393, ← c1394, ← c1395] at e_39_7
+  refine ⟨?_, ?_⟩
+  · have hc := e_39_6
+    simp only [e_38_12] at hc
+    linear_combination c1399.trans k1 - hc
+  · have hc := e_38_13
+    simp only [e_38_11, e_39_7, e_38_12] at hc
+    linear_combination c1400.trans k1 - hc
+
+theorem privateBatchWrapper4_f169 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 11)) (a (.wire 33 47)) (a (.virt 169)) (a (.virt 170)) := by
   have c1401 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1402 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1403 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4217,33 +4080,6 @@ theorem privateBatchWrapper4_f177 (a : Assignment p) (h : Satisfies (privateBatc
   have c1406 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1407 := (privateBatchWrapper4_copies43 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1408 := (privateBatchWrapper4_copies44 a h).1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_32_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_9
-  simp only [← c1398, ← c1399, ← c1400] at e_32_9
-  have e_32_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_10
-  simp only [← c1401, ← c1402, ← c1403] at e_32_10
-  have e_33_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_6
-  simp only [← c1392, k3, ← c1393, k3, ← c1394] at e_33_6
-  have e_33_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_7
-  simp only [← c1395, ← c1396, k3, ← c1397] at e_33_7
-  have e_33_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_8
-  simp only [← c1404, ← c1405, k3, ← c1406] at e_33_8
-  refine ⟨?_, ?_⟩
-  · have hc := e_32_9
-    simp only [e_33_7] at hc
-    linear_combination c1407.trans k1 - hc
-  · have hc := e_33_8
-    simp only [e_33_6, e_32_10, e_33_7] at hc
-    linear_combination c1408.trans k1 - hc
-
-theorem privateBatchWrapper4_f178 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 18)) (a (.virt 40)) (a (.virt 187)) (a (.virt 188)) := by
   have c1409 := (privateBatchWrapper4_copies44 a h).2.1
   have c1410 := (privateBatchWrapper4_copies44 a h).2.2.1
   have c1411 := (privateBatchWrapper4_copies44 a h).2.2.2.1
@@ -4253,6 +4089,33 @@ theorem privateBatchWrapper4_f178 (a : Assignment p) (h : Satisfies (privateBatc
   have c1415 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.1
   have c1416 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.1
   have c1417 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_38_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row38 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_14
+  simp only [← c1401, k3, ← c1402, k3, ← c1403] at e_38_14
+  have e_39_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_8
+  simp only [← c1407, ← c1408, ← c1409] at e_39_8
+  have e_39_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_9
+  simp only [← c1410, ← c1411, ← c1412] at e_39_9
+  have e_40_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_0
+  simp only [← c1404, ← c1405, k3, ← c1406] at e_40_0
+  have e_40_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_1
+  simp only [← c1413, ← c1414, k3, ← c1415] at e_40_1
+  refine ⟨?_, ?_⟩
+  · have hc := e_39_8
+    simp only [e_40_0] at hc
+    linear_combination c1416.trans k1 - hc
+  · have hc := e_40_1
+    simp only [e_38_14, e_39_9, e_40_0] at hc
+    linear_combination c1417.trans k1 - hc
+
+theorem privateBatchWrapper4_f170 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 19)) (a (.wire 33 55)) (a (.virt 171)) (a (.virt 172)) := by
   have c1418 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.1
   have c1419 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1420 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4261,129 +4124,83 @@ theorem privateBatchWrapper4_f178 (a : Assignment p) (h : Satisfies (privateBatc
   have c1423 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1424 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1425 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_32_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_11
-  simp only [← c1415, ← c1416, ← c1417] at e_32_11
-  have e_32_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_12
-  simp only [← c1418, ← c1419, ← c1420] at e_32_12
-  have e_33_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_9
-  simp only [← c1409, k3, ← c1410, k3, ← c1411] at e_33_9
-  have e_33_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_10
-  simp only [← c1412, ← c1413, k3, ← c1414] at e_33_10
-  have e_33_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_11
-  simp only [← c1421, ← c1422, k3, ← c1423] at e_33_11
-  refine ⟨?_, ?_⟩
-  · have hc := e_32_11
-    simp only [e_33_10] at hc
-    linear_combination c1424.trans k1 - hc
-  · have hc := e_33_11
-    simp only [e_33_9, e_32_12, e_33_10] at hc
-    linear_combination c1425.trans k1 - hc
-
-theorem privateBatchWrapper4_f179 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 32 55) = band (a (.virt 181)) (a (.virt 183)) := by
   have c1426 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1427 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1428 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_32_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_13
-  simp only [← c1426, ← c1427, ← c1428] at e_32_13
-  have hr := e_32_13
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f180 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 32 59) = band (a (.virt 185)) (a (.virt 187)) := by
   have c1429 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1430 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1431 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_32_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row32 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_32_14
-  simp only [← c1429, ← c1430, ← c1431] at e_32_14
-  have hr := e_32_14
-  simp only [band]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f181 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 34 3) = band (a (.wire 32 55)) (a (.wire 32 59)) := by
   have c1432 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1433 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1434 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_34_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_0
-  simp only [← c1432, ← c1433, ← c1434] at e_34_0
-  have hr := e_34_0
-  simp only [band]
-  linear_combination hr
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_39_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_10
+  simp only [← c1424, ← c1425, ← c1426] at e_39_10
+  have e_39_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_11
+  simp only [← c1427, ← c1428, ← c1429] at e_39_11
+  have e_40_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_2
+  simp only [← c1418, k3, ← c1419, k3, ← c1420] at e_40_2
+  have e_40_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_3
+  simp only [← c1421, ← c1422, k3, ← c1423] at e_40_3
+  have e_40_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_4
+  simp only [← c1430, ← c1431, k3, ← c1432] at e_40_4
+  refine ⟨?_, ?_⟩
+  · have hc := e_39_10
+    simp only [e_40_3] at hc
+    linear_combination c1433.trans k1 - hc
+  · have hc := e_40_4
+    simp only [e_40_2, e_39_11, e_40_3] at hc
+    linear_combination c1434.trans k1 - hc
 
-theorem privateBatchWrapper4_f182 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 34 7) = band (a (.wire 32 19)) (a (.wire 34 3)) := by
+theorem privateBatchWrapper4_f171 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 39 51) = band (a (.virt 165)) (a (.virt 167)) := by
   have c1435 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1436 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1437 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_34_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_1
-  simp only [← c1435, ← c1436, ← c1437] at e_34_1
-  have hr := e_34_1
+  have e_39_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_12
+  simp only [← c1435, ← c1436, ← c1437] at e_39_12
+  have hr := e_39_12
   simp only [band]
   linear_combination hr
 
-theorem privateBatchWrapper4_f183 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 34 7) = a (.virt 11) := by
+theorem privateBatchWrapper4_f172 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 39 55) = band (a (.virt 169)) (a (.virt 171)) := by
   have c1438 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  exact c1438
-
-theorem privateBatchWrapper4_f184 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 8 23) = bnot (a (.wire 5 47)) := by
-  have c323 := (privateBatchWrapper4_copies10 a h).2.2.2.1
-  have c324 := (privateBatchWrapper4_copies10 a h).2.2.2.2.1
-  have c325 := (privateBatchWrapper4_copies10 a h).2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_8_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row8 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_8_5
-  simp only [← c323, k3, ← c324, k3, ← c325] at e_8_5
-  have hr := e_8_5
-  simp only [bnot]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f185 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 10 11) = bnot (a (.wire 6 31)) := by
-  have c368 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c369 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c370 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_10_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row10 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_10_2
-  simp only [← c368, k3, ← c369, k3, ← c370] at e_10_2
-  have hr := e_10_2
-  simp only [bnot]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f186 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 34 11) = band (a (.wire 8 23)) (a (.wire 10 11)) := by
   have c1439 := (privateBatchWrapper4_copies44 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1440 := (privateBatchWrapper4_copies45 a h).1
-  have c1441 := (privateBatchWrapper4_copies45 a h).2.1
-  have e_34_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_2
-  simp only [← c1439, ← c1440, ← c1441] at e_34_2
-  have hr := e_34_2
+  have e_39_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_13
+  simp only [← c1438, ← c1439, ← c1440] at e_39_13
+  have hr := e_39_13
   simp only [band]
   linear_combination hr
 
-theorem privateBatchWrapper4_f187 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 26)) (a (.virt 37)) (a (.virt 189)) (a (.virt 190)) := by
+theorem privateBatchWrapper4_f173 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 39 59) = band (a (.wire 39 51)) (a (.wire 39 55)) := by
+  have c1441 := (privateBatchWrapper4_copies45 a h).2.1
   have c1442 := (privateBatchWrapper4_copies45 a h).2.2.1
   have c1443 := (privateBatchWrapper4_copies45 a h).2.2.2.1
+  have e_39_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row39 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_39_14
+  simp only [← c1441, ← c1442, ← c1443] at e_39_14
+  have hr := e_39_14
+  simp only [band]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f174 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 39 59) = a (.virt 11) := by
   have c1444 := (privateBatchWrapper4_copies45 a h).2.2.2.2.1
+  exact c1444
+
+theorem privateBatchWrapper4_f175 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 27)) (a (.wire 28 59)) (a (.virt 173)) (a (.virt 174)) := by
   have c1445 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.1
   have c1446 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.1
   have c1447 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.2.1
@@ -4398,36 +4215,36 @@ theorem privateBatchWrapper4_f187 (a : Assignment p) (h : Satisfies (privateBatc
   have c1456 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1457 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1458 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_33_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_12
-  simp only [← c1442, k3, ← c1443, k3, ← c1444] at e_33_12
-  have e_33_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_13
-  simp only [← c1445, ← c1446, k3, ← c1447] at e_33_13
-  have e_33_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row33 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_33_14
-  simp only [← c1454, ← c1455, k3, ← c1456] at e_33_14
-  have e_34_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_3
-  simp only [← c1448, ← c1449, ← c1450] at e_34_3
-  have e_34_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_4
-  simp only [← c1451, ← c1452, ← c1453] at e_34_4
-  refine ⟨?_, ?_⟩
-  · have hc := e_34_3
-    simp only [e_33_13] at hc
-    linear_combination c1457.trans k1 - hc
-  · have hc := e_33_14
-    simp only [e_33_12, e_34_4, e_33_13] at hc
-    linear_combination c1458.trans k1 - hc
-
-theorem privateBatchWrapper4_f188 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 27)) (a (.virt 38)) (a (.virt 191)) (a (.virt 192)) := by
   have c1459 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1460 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1461 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_40_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_5
+  simp only [← c1445, k3, ← c1446, k3, ← c1447] at e_40_5
+  have e_40_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_6
+  simp only [← c1448, ← c1449, k3, ← c1450] at e_40_6
+  have e_40_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_7
+  simp only [← c1457, ← c1458, k3, ← c1459] at e_40_7
+  have e_41_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_0
+  simp only [← c1451, ← c1452, ← c1453] at e_41_0
+  have e_41_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_1
+  simp only [← c1454, ← c1455, ← c1456] at e_41_1
+  refine ⟨?_, ?_⟩
+  · have hc := e_41_0
+    simp only [e_40_6] at hc
+    linear_combination c1460.trans k1 - hc
+  · have hc := e_40_7
+    simp only [e_40_5, e_41_1, e_40_6] at hc
+    linear_combination c1461.trans k1 - hc
+
+theorem privateBatchWrapper4_f176 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 35)) (a (.wire 33 7)) (a (.virt 175)) (a (.virt 176)) := by
   have c1462 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1463 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1464 := (privateBatchWrapper4_copies45 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4442,36 +4259,36 @@ theorem privateBatchWrapper4_f188 (a : Assignment p) (h : Satisfies (privateBatc
   have c1473 := (privateBatchWrapper4_copies46 a h).2.1
   have c1474 := (privateBatchWrapper4_copies46 a h).2.2.1
   have c1475 := (privateBatchWrapper4_copies46 a h).2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_34_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_5
-  simp only [← c1465, ← c1466, ← c1467] at e_34_5
-  have e_34_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_6
-  simp only [← c1468, ← c1469, ← c1470] at e_34_6
-  have e_35_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_0
-  simp only [← c1459, k3, ← c1460, k3, ← c1461] at e_35_0
-  have e_35_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_1
-  simp only [← c1462, ← c1463, k3, ← c1464] at e_35_1
-  have e_35_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_2
-  simp only [← c1471, ← c1472, k3, ← c1473] at e_35_2
-  refine ⟨?_, ?_⟩
-  · have hc := e_34_5
-    simp only [e_35_1] at hc
-    linear_combination c1474.trans k1 - hc
-  · have hc := e_35_2
-    simp only [e_35_0, e_34_6, e_35_1] at hc
-    linear_combination c1475.trans k1 - hc
-
-theorem privateBatchWrapper4_f189 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 28)) (a (.virt 39)) (a (.virt 193)) (a (.virt 194)) := by
   have c1476 := (privateBatchWrapper4_copies46 a h).2.2.2.2.1
   have c1477 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.1
   have c1478 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_40_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_8
+  simp only [← c1462, k3, ← c1463, k3, ← c1464] at e_40_8
+  have e_40_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_9
+  simp only [← c1465, ← c1466, k3, ← c1467] at e_40_9
+  have e_40_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_10
+  simp only [← c1474, ← c1475, k3, ← c1476] at e_40_10
+  have e_41_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_2
+  simp only [← c1468, ← c1469, ← c1470] at e_41_2
+  have e_41_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_3
+  simp only [← c1471, ← c1472, ← c1473] at e_41_3
+  refine ⟨?_, ?_⟩
+  · have hc := e_41_2
+    simp only [e_40_9] at hc
+    linear_combination c1477.trans k1 - hc
+  · have hc := e_40_10
+    simp only [e_40_8, e_41_3, e_40_9] at hc
+    linear_combination c1478.trans k1 - hc
+
+theorem privateBatchWrapper4_f177 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 43)) (a (.wire 33 15)) (a (.virt 177)) (a (.virt 178)) := by
   have c1479 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.1
   have c1480 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.1
   have c1481 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.2.1
@@ -4486,36 +4303,36 @@ theorem privateBatchWrapper4_f189 (a : Assignment p) (h : Satisfies (privateBatc
   have c1490 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1491 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1492 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_34_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_7
-  simp only [← c1482, ← c1483, ← c1484] at e_34_7
-  have e_34_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_8
-  simp only [← c1485, ← c1486, ← c1487] at e_34_8
-  have e_35_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_3
-  simp only [← c1476, k3, ← c1477, k3, ← c1478] at e_35_3
-  have e_35_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_4
-  simp only [← c1479, ← c1480, k3, ← c1481] at e_35_4
-  have e_35_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_5
-  simp only [← c1488, ← c1489, k3, ← c1490] at e_35_5
-  refine ⟨?_, ?_⟩
-  · have hc := e_34_7
-    simp only [e_35_4] at hc
-    linear_combination c1491.trans k1 - hc
-  · have hc := e_35_5
-    simp only [e_35_3, e_34_8, e_35_4] at hc
-    linear_combination c1492.trans k1 - hc
-
-theorem privateBatchWrapper4_f190 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    IsEqual (a (.virt 29)) (a (.virt 40)) (a (.virt 195)) (a (.virt 196)) := by
   have c1493 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1494 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1495 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_40_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_11
+  simp only [← c1479, k3, ← c1480, k3, ← c1481] at e_40_11
+  have e_40_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_12
+  simp only [← c1482, ← c1483, k3, ← c1484] at e_40_12
+  have e_40_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_13
+  simp only [← c1491, ← c1492, k3, ← c1493] at e_40_13
+  have e_41_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_4
+  simp only [← c1485, ← c1486, ← c1487] at e_41_4
+  have e_41_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_5
+  simp only [← c1488, ← c1489, ← c1490] at e_41_5
+  refine ⟨?_, ?_⟩
+  · have hc := e_41_4
+    simp only [e_40_12] at hc
+    linear_combination c1494.trans k1 - hc
+  · have hc := e_40_13
+    simp only [e_40_11, e_41_5, e_40_12] at hc
+    linear_combination c1495.trans k1 - hc
+
+theorem privateBatchWrapper4_f178 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 51)) (a (.wire 33 23)) (a (.virt 179)) (a (.virt 180)) := by
   have c1496 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1497 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1498 := (privateBatchWrapper4_copies46 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4530,101 +4347,77 @@ theorem privateBatchWrapper4_f190 (a : Assignment p) (h : Satisfies (privateBatc
   have c1507 := (privateBatchWrapper4_copies47 a h).2.2.2.1
   have c1508 := (privateBatchWrapper4_copies47 a h).2.2.2.2.1
   have c1509 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_34_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_9
-  simp only [← c1499, ← c1500, ← c1501] at e_34_9
-  have e_34_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_10
-  simp only [← c1502, ← c1503, ← c1504] at e_34_10
-  have e_35_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_6
-  simp only [← c1493, k3, ← c1494, k3, ← c1495] at e_35_6
-  have e_35_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_7
-  simp only [← c1496, ← c1497, k3, ← c1498] at e_35_7
-  have e_35_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_8
-  simp only [← c1505, ← c1506, k3, ← c1507] at e_35_8
-  refine ⟨?_, ?_⟩
-  · have hc := e_34_9
-    simp only [e_35_7] at hc
-    linear_combination c1508.trans k1 - hc
-  · have hc := e_35_8
-    simp only [e_35_6, e_34_10, e_35_7] at hc
-    linear_combination c1509.trans k1 - hc
-
-theorem privateBatchWrapper4_f191 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 34 47) = band (a (.virt 189)) (a (.virt 191)) := by
   have c1510 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.1
   have c1511 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.1
   have c1512 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.1
-  have e_34_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_11
-  simp only [← c1510, ← c1511, ← c1512] at e_34_11
-  have hr := e_34_11
-  simp only [band]
-  linear_combination hr
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_40_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row40 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_40_14
+  simp only [← c1496, k3, ← c1497, k3, ← c1498] at e_40_14
+  have e_41_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_6
+  simp only [← c1502, ← c1503, ← c1504] at e_41_6
+  have e_41_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_7
+  simp only [← c1505, ← c1506, ← c1507] at e_41_7
+  have e_42_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_0
+  simp only [← c1499, ← c1500, k3, ← c1501] at e_42_0
+  have e_42_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_1
+  simp only [← c1508, ← c1509, k3, ← c1510] at e_42_1
+  refine ⟨?_, ?_⟩
+  · have hc := e_41_6
+    simp only [e_42_0] at hc
+    linear_combination c1511.trans k1 - hc
+  · have hc := e_42_1
+    simp only [e_40_14, e_41_7, e_42_0] at hc
+    linear_combination c1512.trans k1 - hc
 
-theorem privateBatchWrapper4_f192 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 34 51) = band (a (.virt 193)) (a (.virt 195)) := by
+theorem privateBatchWrapper4_f179 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 41 35) = band (a (.virt 173)) (a (.virt 175)) := by
   have c1513 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.1
   have c1514 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.1
   have c1515 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.1
-  have e_34_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_12
-  simp only [← c1513, ← c1514, ← c1515] at e_34_12
-  have hr := e_34_12
+  have e_41_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_8
+  simp only [← c1513, ← c1514, ← c1515] at e_41_8
+  have hr := e_41_8
   simp only [band]
   linear_combination hr
 
-theorem privateBatchWrapper4_f193 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 34 55) = band (a (.wire 34 47)) (a (.wire 34 51)) := by
+theorem privateBatchWrapper4_f180 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 41 39) = band (a (.virt 177)) (a (.virt 179)) := by
   have c1516 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1517 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1518 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_34_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_13
-  simp only [← c1516, ← c1517, ← c1518] at e_34_13
-  have hr := e_34_13
+  have e_41_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_9
+  simp only [← c1516, ← c1517, ← c1518] at e_41_9
+  have hr := e_41_9
   simp only [band]
   linear_combination hr
 
-theorem privateBatchWrapper4_f194 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 34 59) = band (a (.wire 34 11)) (a (.wire 34 55)) := by
+theorem privateBatchWrapper4_f181 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 41 43) = band (a (.wire 41 35)) (a (.wire 41 39)) := by
   have c1519 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1520 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1521 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_34_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row34 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_34_14
-  simp only [← c1519, ← c1520, ← c1521] at e_34_14
-  have hr := e_34_14
+  have e_41_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_10
+  simp only [← c1519, ← c1520, ← c1521] at e_41_10
+  have hr := e_41_10
   simp only [band]
   linear_combination hr
 
-theorem privateBatchWrapper4_f195 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 34 59) = a (.virt 11) := by
+theorem privateBatchWrapper4_f182 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 41 43) = a (.virt 11) := by
   have c1522 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   exact c1522
 
-theorem privateBatchWrapper4_f196 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 10 11) = bnot (a (.wire 6 31)) := by
-  have c368 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c369 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c370 := (privateBatchWrapper4_copies11 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have e_10_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row10 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_10_2
-  simp only [← c368, k3, ← c369, k3, ← c370] at e_10_2
-  have hr := e_10_2
-  simp only [bnot]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f197 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
-    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
-    (a (.wire 36 12) = spongeHash perm [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71)] 0 ∧ a (.wire 36 13) = spongeHash perm [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71)] 1 ∧ a (.wire 36 14) = spongeHash perm [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71)] 2 ∧ a (.wire 36 15) = spongeHash perm [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71)] 3) := by
+theorem privateBatchWrapper4_f183 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 27)) (a (.wire 33 31)) (a (.virt 181)) (a (.virt 182)) := by
   have c1523 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1524 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1525 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4637,25 +4430,38 @@ theorem privateBatchWrapper4_f197 (perm : St p → St p) (a : Assignment p) (h :
   have c1532 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1533 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1534 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have hin0 : poseidon2In a 36 = addBlock (fun _ => 0) [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71), 1, 0, 0, 0] :=
-    poseidon2In_first c1523.symm c1524.symm c1525.symm c1526.symm (c1527.symm.trans k3) (c1528.symm.trans k1) (c1529.symm.trans k1) (c1530.symm.trans k1) (c1531.symm.trans k1) (c1532.symm.trans k1) (c1533.symm.trans k1) (c1534.symm.trans k1)
-  have hout0 := poseidon2Row_absorb perm hp (row := 36) rfl rfl hin0
-  have hpad : pad10 [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71)] =
-      [a (.virt 68), a (.virt 69), a (.virt 70), a (.virt 71), 1, 0, 0, 0] ++ [] := by
-    simp [pad10, rate, List.replicate]
-  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
-  exact ⟨rfl, rfl, rfl, rfl⟩
-
-theorem privateBatchWrapper4_f198 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
-    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
-    (a (.wire 37 12) = spongeHash perm [a (.wire 36 12), a (.wire 36 13), a (.wire 36 14), a (.wire 36 15)] 0 ∧ a (.wire 37 13) = spongeHash perm [a (.wire 36 12), a (.wire 36 13), a (.wire 36 14), a (.wire 36 15)] 1 ∧ a (.wire 37 14) = spongeHash perm [a (.wire 36 12), a (.wire 36 13), a (.wire 36 14), a (.wire 36 15)] 2 ∧ a (.wire 37 15) = spongeHash perm [a (.wire 36 12), a (.wire 36 13), a (.wire 36 14), a (.wire 36 15)] 3) := by
   have c1535 := (privateBatchWrapper4_copies47 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1536 := (privateBatchWrapper4_copies48 a h).1
   have c1537 := (privateBatchWrapper4_copies48 a h).2.1
   have c1538 := (privateBatchWrapper4_copies48 a h).2.2.1
   have c1539 := (privateBatchWrapper4_copies48 a h).2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_41_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_11
+  simp only [← c1529, ← c1530, ← c1531] at e_41_11
+  have e_41_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_12
+  simp only [← c1532, ← c1533, ← c1534] at e_41_12
+  have e_42_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_2
+  simp only [← c1523, k3, ← c1524, k3, ← c1525] at e_42_2
+  have e_42_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_3
+  simp only [← c1526, ← c1527, k3, ← c1528] at e_42_3
+  have e_42_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_4
+  simp only [← c1535, ← c1536, k3, ← c1537] at e_42_4
+  refine ⟨?_, ?_⟩
+  · have hc := e_41_11
+    simp only [e_42_3] at hc
+    linear_combination c1538.trans k1 - hc
+  · have hc := e_42_4
+    simp only [e_42_2, e_41_12, e_42_3] at hc
+    linear_combination c1539.trans k1 - hc
+
+theorem privateBatchWrapper4_f184 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 35)) (a (.wire 33 39)) (a (.virt 183)) (a (.virt 184)) := by
   have c1540 := (privateBatchWrapper4_copies48 a h).2.2.2.2.1
   have c1541 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.1
   have c1542 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.1
@@ -4663,99 +4469,87 @@ theorem privateBatchWrapper4_f198 (perm : St p → St p) (a : Assignment p) (h :
   have c1544 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.1
   have c1545 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.1
   have c1546 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have hin0 : poseidon2In a 37 = addBlock (fun _ => 0) [a (.wire 36 12), a (.wire 36 13), a (.wire 36 14), a (.wire 36 15), 1, 0, 0, 0] :=
-    poseidon2In_first c1535.symm c1536.symm c1537.symm c1538.symm (c1539.symm.trans k3) (c1540.symm.trans k1) (c1541.symm.trans k1) (c1542.symm.trans k1) (c1543.symm.trans k1) (c1544.symm.trans k1) (c1545.symm.trans k1) (c1546.symm.trans k1)
-  have hout0 := poseidon2Row_absorb perm hp (row := 37) rfl rfl hin0
-  have hpad : pad10 [a (.wire 36 12), a (.wire 36 13), a (.wire 36 14), a (.wire 36 15)] =
-      [a (.wire 36 12), a (.wire 36 13), a (.wire 36 14), a (.wire 36 15), 1, 0, 0, 0] ++ [] := by
-    simp [pad10, rate, List.replicate]
-  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
-  exact ⟨rfl, rfl, rfl, rfl⟩
-
-theorem privateBatchWrapper4_f199 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 35 43) = bselect (a (.wire 3 19)) (a (.wire 37 12)) (a (.virt 1)) := by
   have c1547 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1548 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1549 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1550 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1551 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1552 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_35_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_9
-  simp only [← c1547, ← c1548, ← c1549] at e_35_9
-  have e_35_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_10
-  simp only [← c1550, ← c1551, ← c1552] at e_35_10
-  have hr := e_35_10
-  simp only [e_35_9] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f200 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 35 51) = bselect (a (.wire 3 19)) (a (.wire 37 13)) (a (.virt 2)) := by
   have c1553 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1554 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1555 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1556 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_41_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_13
+  simp only [← c1546, ← c1547, ← c1548] at e_41_13
+  have e_41_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row41 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_41_14
+  simp only [← c1549, ← c1550, ← c1551] at e_41_14
+  have e_42_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_5
+  simp only [← c1540, k3, ← c1541, k3, ← c1542] at e_42_5
+  have e_42_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_6
+  simp only [← c1543, ← c1544, k3, ← c1545] at e_42_6
+  have e_42_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_7
+  simp only [← c1552, ← c1553, k3, ← c1554] at e_42_7
+  refine ⟨?_, ?_⟩
+  · have hc := e_41_13
+    simp only [e_42_6] at hc
+    linear_combination c1555.trans k1 - hc
+  · have hc := e_42_7
+    simp only [e_42_5, e_41_14, e_42_6] at hc
+    linear_combination c1556.trans k1 - hc
+
+theorem privateBatchWrapper4_f185 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 43)) (a (.wire 33 47)) (a (.virt 185)) (a (.virt 186)) := by
   have c1557 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1558 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_35_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_11
-  simp only [← c1553, ← c1554, ← c1555] at e_35_11
-  have e_35_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_12
-  simp only [← c1556, ← c1557, ← c1558] at e_35_12
-  have hr := e_35_12
-  simp only [e_35_11] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f201 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 35 59) = bselect (a (.wire 3 19)) (a (.wire 37 14)) (a (.virt 3)) := by
   have c1559 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1560 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1561 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1562 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1563 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1564 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_35_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_13
-  simp only [← c1559, ← c1560, ← c1561] at e_35_13
-  have e_35_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row35 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_35_14
-  simp only [← c1562, ← c1563, ← c1564] at e_35_14
-  have hr := e_35_14
-  simp only [e_35_13] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f202 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 38 7) = bselect (a (.wire 3 19)) (a (.wire 37 15)) (a (.virt 4)) := by
   have c1565 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1566 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1567 := (privateBatchWrapper4_copies48 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1568 := (privateBatchWrapper4_copies49 a h).1
   have c1569 := (privateBatchWrapper4_copies49 a h).2.1
   have c1570 := (privateBatchWrapper4_copies49 a h).2.2.1
-  have e_38_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_0
-  simp only [← c1565, ← c1566, ← c1567] at e_38_0
-  have e_38_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_1
-  simp only [← c1568, ← c1569, ← c1570] at e_38_1
-  have hr := e_38_1
-  simp only [e_38_0] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f203 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
-    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
-    (a (.wire 39 12) = spongeHash perm [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75)] 0 ∧ a (.wire 39 13) = spongeHash perm [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75)] 1 ∧ a (.wire 39 14) = spongeHash perm [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75)] 2 ∧ a (.wire 39 15) = spongeHash perm [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75)] 3) := by
   have c1571 := (privateBatchWrapper4_copies49 a h).2.2.2.1
   have c1572 := (privateBatchWrapper4_copies49 a h).2.2.2.2.1
   have c1573 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_42_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_8
+  simp only [← c1557, k3, ← c1558, k3, ← c1559] at e_42_8
+  have e_42_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_9
+  simp only [← c1560, ← c1561, k3, ← c1562] at e_42_9
+  have e_42_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_10
+  simp only [← c1569, ← c1570, k3, ← c1571] at e_42_10
+  have e_43_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_0
+  simp only [← c1563, ← c1564, ← c1565] at e_43_0
+  have e_43_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_1
+  simp only [← c1566, ← c1567, ← c1568] at e_43_1
+  refine ⟨?_, ?_⟩
+  · have hc := e_43_0
+    simp only [e_42_9] at hc
+    linear_combination c1572.trans k1 - hc
+  · have hc := e_42_10
+    simp only [e_42_8, e_43_1, e_42_9] at hc
+    linear_combination c1573.trans k1 - hc
+
+theorem privateBatchWrapper4_f186 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 51)) (a (.wire 33 55)) (a (.virt 187)) (a (.virt 188)) := by
   have c1574 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.1
   have c1575 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.1
   have c1576 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.1
@@ -4765,20 +4559,6 @@ theorem privateBatchWrapper4_f203 (perm : St p → St p) (a : Assignment p) (h :
   have c1580 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1581 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1582 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have hin0 : poseidon2In a 39 = addBlock (fun _ => 0) [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75), 1, 0, 0, 0] :=
-    poseidon2In_first c1571.symm c1572.symm c1573.symm c1574.symm (c1575.symm.trans k3) (c1576.symm.trans k1) (c1577.symm.trans k1) (c1578.symm.trans k1) (c1579.symm.trans k1) (c1580.symm.trans k1) (c1581.symm.trans k1) (c1582.symm.trans k1)
-  have hout0 := poseidon2Row_absorb perm hp (row := 39) rfl rfl hin0
-  have hpad : pad10 [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75)] =
-      [a (.virt 72), a (.virt 73), a (.virt 74), a (.virt 75), 1, 0, 0, 0] ++ [] := by
-    simp [pad10, rate, List.replicate]
-  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
-  exact ⟨rfl, rfl, rfl, rfl⟩
-
-theorem privateBatchWrapper4_f204 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
-    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
-    (a (.wire 40 12) = spongeHash perm [a (.wire 39 12), a (.wire 39 13), a (.wire 39 14), a (.wire 39 15)] 0 ∧ a (.wire 40 13) = spongeHash perm [a (.wire 39 12), a (.wire 39 13), a (.wire 39 14), a (.wire 39 15)] 1 ∧ a (.wire 40 14) = spongeHash perm [a (.wire 39 12), a (.wire 39 13), a (.wire 39 14), a (.wire 39 15)] 2 ∧ a (.wire 40 15) = spongeHash perm [a (.wire 39 12), a (.wire 39 13), a (.wire 39 14), a (.wire 39 15)] 3) := by
   have c1583 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1584 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1585 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4787,100 +4567,119 @@ theorem privateBatchWrapper4_f204 (perm : St p → St p) (a : Assignment p) (h :
   have c1588 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1589 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1590 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_42_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_11
+  simp only [← c1574, k3, ← c1575, k3, ← c1576] at e_42_11
+  have e_42_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_12
+  simp only [← c1577, ← c1578, k3, ← c1579] at e_42_12
+  have e_42_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_13
+  simp only [← c1586, ← c1587, k3, ← c1588] at e_42_13
+  have e_43_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_2
+  simp only [← c1580, ← c1581, ← c1582] at e_43_2
+  have e_43_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_3
+  simp only [← c1583, ← c1584, ← c1585] at e_43_3
+  refine ⟨?_, ?_⟩
+  · have hc := e_43_2
+    simp only [e_42_12] at hc
+    linear_combination c1589.trans k1 - hc
+  · have hc := e_42_13
+    simp only [e_42_11, e_43_3, e_42_12] at hc
+    linear_combination c1590.trans k1 - hc
+
+theorem privateBatchWrapper4_f187 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 43 19) = band (a (.virt 181)) (a (.virt 183)) := by
   have c1591 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1592 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1593 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1594 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have hin0 : poseidon2In a 40 = addBlock (fun _ => 0) [a (.wire 39 12), a (.wire 39 13), a (.wire 39 14), a (.wire 39 15), 1, 0, 0, 0] :=
-    poseidon2In_first c1583.symm c1584.symm c1585.symm c1586.symm (c1587.symm.trans k3) (c1588.symm.trans k1) (c1589.symm.trans k1) (c1590.symm.trans k1) (c1591.symm.trans k1) (c1592.symm.trans k1) (c1593.symm.trans k1) (c1594.symm.trans k1)
-  have hout0 := poseidon2Row_absorb perm hp (row := 40) rfl rfl hin0
-  have hpad : pad10 [a (.wire 39 12), a (.wire 39 13), a (.wire 39 14), a (.wire 39 15)] =
-      [a (.wire 39 12), a (.wire 39 13), a (.wire 39 14), a (.wire 39 15), 1, 0, 0, 0] ++ [] := by
-    simp [pad10, rate, List.replicate]
-  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
-  exact ⟨rfl, rfl, rfl, rfl⟩
+  have e_43_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_4
+  simp only [← c1591, ← c1592, ← c1593] at e_43_4
+  have hr := e_43_4
+  simp only [band]
+  linear_combination hr
 
-theorem privateBatchWrapper4_f205 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 38 15) = bselect (a (.wire 5 3)) (a (.wire 40 12)) (a (.virt 15)) := by
+theorem privateBatchWrapper4_f188 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 43 23) = band (a (.virt 185)) (a (.virt 187)) := by
+  have c1594 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1595 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1596 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_43_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_5
+  simp only [← c1594, ← c1595, ← c1596] at e_43_5
+  have hr := e_43_5
+  simp only [band]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f189 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 43 27) = band (a (.wire 43 19)) (a (.wire 43 23)) := by
   have c1597 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1598 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1599 := (privateBatchWrapper4_copies49 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
-  have c1600 := (privateBatchWrapper4_copies50 a h).1
-  have e_38_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_2
-  simp only [← c1595, ← c1596, ← c1597] at e_38_2
-  have e_38_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_3
-  simp only [← c1598, ← c1599, ← c1600] at e_38_3
-  have hr := e_38_3
-  simp only [e_38_2] at hr
-  simp only [bselect]
+  have e_43_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_6
+  simp only [← c1597, ← c1598, ← c1599] at e_43_6
+  have hr := e_43_6
+  simp only [band]
   linear_combination hr
 
-theorem privateBatchWrapper4_f206 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 38 23) = bselect (a (.wire 5 3)) (a (.wire 40 13)) (a (.virt 16)) := by
+theorem privateBatchWrapper4_f190 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 43 27) = a (.virt 11) := by
+  have c1600 := (privateBatchWrapper4_copies50 a h).1
+  exact c1600
+
+theorem privateBatchWrapper4_f191 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 28 59)) (a (.wire 33 31)) (a (.virt 189)) (a (.virt 190)) := by
   have c1601 := (privateBatchWrapper4_copies50 a h).2.1
   have c1602 := (privateBatchWrapper4_copies50 a h).2.2.1
   have c1603 := (privateBatchWrapper4_copies50 a h).2.2.2.1
   have c1604 := (privateBatchWrapper4_copies50 a h).2.2.2.2.1
   have c1605 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.1
   have c1606 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.1
-  have e_38_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_4
-  simp only [← c1601, ← c1602, ← c1603] at e_38_4
-  have e_38_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_5
-  simp only [← c1604, ← c1605, ← c1606] at e_38_5
-  have hr := e_38_5
-  simp only [e_38_4] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f207 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 38 31) = bselect (a (.wire 5 3)) (a (.wire 40 14)) (a (.virt 17)) := by
   have c1607 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.1
   have c1608 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.1
   have c1609 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.1
   have c1610 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.1
   have c1611 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1612 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_38_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_6
-  simp only [← c1607, ← c1608, ← c1609] at e_38_6
-  have e_38_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_7
-  simp only [← c1610, ← c1611, ← c1612] at e_38_7
-  have hr := e_38_7
-  simp only [e_38_6] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f208 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 38 39) = bselect (a (.wire 5 3)) (a (.wire 40 15)) (a (.virt 18)) := by
   have c1613 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1614 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1615 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1616 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1617 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1618 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_38_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_8
-  simp only [← c1613, ← c1614, ← c1615] at e_38_8
-  have e_38_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_9
-  simp only [← c1616, ← c1617, ← c1618] at e_38_9
-  have hr := e_38_9
-  simp only [e_38_8] at hr
-  simp only [bselect]
-  linear_combination hr
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_42_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row42 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_42_14
+  simp only [← c1601, k3, ← c1602, k3, ← c1603] at e_42_14
+  have e_43_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_7
+  simp only [← c1607, ← c1608, ← c1609] at e_43_7
+  have e_43_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_8
+  simp only [← c1610, ← c1611, ← c1612] at e_43_8
+  have e_44_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_0
+  simp only [← c1604, ← c1605, k3, ← c1606] at e_44_0
+  have e_44_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_1
+  simp only [← c1613, ← c1614, k3, ← c1615] at e_44_1
+  refine ⟨?_, ?_⟩
+  · have hc := e_43_7
+    simp only [e_44_0] at hc
+    linear_combination c1616.trans k1 - hc
+  · have hc := e_44_1
+    simp only [e_42_14, e_43_8, e_44_0] at hc
+    linear_combination c1617.trans k1 - hc
 
-theorem privateBatchWrapper4_f209 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
-    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
-    (a (.wire 41 12) = spongeHash perm [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79)] 0 ∧ a (.wire 41 13) = spongeHash perm [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79)] 1 ∧ a (.wire 41 14) = spongeHash perm [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79)] 2 ∧ a (.wire 41 15) = spongeHash perm [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79)] 3) := by
+theorem privateBatchWrapper4_f192 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 33 7)) (a (.wire 33 39)) (a (.virt 191)) (a (.virt 192)) := by
+  have c1618 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1619 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1620 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1621 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4893,24 +4692,37 @@ theorem privateBatchWrapper4_f209 (perm : St p → St p) (a : Assignment p) (h :
   have c1628 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1629 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1630 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have hin0 : poseidon2In a 41 = addBlock (fun _ => 0) [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79), 1, 0, 0, 0] :=
-    poseidon2In_first c1619.symm c1620.symm c1621.symm c1622.symm (c1623.symm.trans k3) (c1624.symm.trans k1) (c1625.symm.trans k1) (c1626.symm.trans k1) (c1627.symm.trans k1) (c1628.symm.trans k1) (c1629.symm.trans k1) (c1630.symm.trans k1)
-  have hout0 := poseidon2Row_absorb perm hp (row := 41) rfl rfl hin0
-  have hpad : pad10 [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79)] =
-      [a (.virt 76), a (.virt 77), a (.virt 78), a (.virt 79), 1, 0, 0, 0] ++ [] := by
-    simp [pad10, rate, List.replicate]
-  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
-  exact ⟨rfl, rfl, rfl, rfl⟩
-
-theorem privateBatchWrapper4_f210 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
-    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
-    (a (.wire 42 12) = spongeHash perm [a (.wire 41 12), a (.wire 41 13), a (.wire 41 14), a (.wire 41 15)] 0 ∧ a (.wire 42 13) = spongeHash perm [a (.wire 41 12), a (.wire 41 13), a (.wire 41 14), a (.wire 41 15)] 1 ∧ a (.wire 42 14) = spongeHash perm [a (.wire 41 12), a (.wire 41 13), a (.wire 41 14), a (.wire 41 15)] 2 ∧ a (.wire 42 15) = spongeHash perm [a (.wire 41 12), a (.wire 41 13), a (.wire 41 14), a (.wire 41 15)] 3) := by
   have c1631 := (privateBatchWrapper4_copies50 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1632 := (privateBatchWrapper4_copies51 a h).1
   have c1633 := (privateBatchWrapper4_copies51 a h).2.1
   have c1634 := (privateBatchWrapper4_copies51 a h).2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_43_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_9
+  simp only [← c1624, ← c1625, ← c1626] at e_43_9
+  have e_43_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_10
+  simp only [← c1627, ← c1628, ← c1629] at e_43_10
+  have e_44_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_2
+  simp only [← c1618, k3, ← c1619, k3, ← c1620] at e_44_2
+  have e_44_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_3
+  simp only [← c1621, ← c1622, k3, ← c1623] at e_44_3
+  have e_44_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_4
+  simp only [← c1630, ← c1631, k3, ← c1632] at e_44_4
+  refine ⟨?_, ?_⟩
+  · have hc := e_43_9
+    simp only [e_44_3] at hc
+    linear_combination c1633.trans k1 - hc
+  · have hc := e_44_4
+    simp only [e_44_2, e_43_10, e_44_3] at hc
+    linear_combination c1634.trans k1 - hc
+
+theorem privateBatchWrapper4_f193 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 33 15)) (a (.wire 33 47)) (a (.virt 193)) (a (.virt 194)) := by
   have c1635 := (privateBatchWrapper4_copies51 a h).2.2.2.1
   have c1636 := (privateBatchWrapper4_copies51 a h).2.2.2.2.1
   have c1637 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.1
@@ -4919,219 +4731,123 @@ theorem privateBatchWrapper4_f210 (perm : St p → St p) (a : Assignment p) (h :
   have c1640 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.1
   have c1641 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.1
   have c1642 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have hin0 : poseidon2In a 42 = addBlock (fun _ => 0) [a (.wire 41 12), a (.wire 41 13), a (.wire 41 14), a (.wire 41 15), 1, 0, 0, 0] :=
-    poseidon2In_first c1631.symm c1632.symm c1633.symm c1634.symm (c1635.symm.trans k3) (c1636.symm.trans k1) (c1637.symm.trans k1) (c1638.symm.trans k1) (c1639.symm.trans k1) (c1640.symm.trans k1) (c1641.symm.trans k1) (c1642.symm.trans k1)
-  have hout0 := poseidon2Row_absorb perm hp (row := 42) rfl rfl hin0
-  have hpad : pad10 [a (.wire 41 12), a (.wire 41 13), a (.wire 41 14), a (.wire 41 15)] =
-      [a (.wire 41 12), a (.wire 41 13), a (.wire 41 14), a (.wire 41 15), 1, 0, 0, 0] ++ [] := by
-    simp [pad10, rate, List.replicate]
-  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
-  exact ⟨rfl, rfl, rfl, rfl⟩
-
-theorem privateBatchWrapper4_f211 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 38 47) = bselect (a (.wire 5 47)) (a (.wire 42 12)) (a (.virt 26)) := by
   have c1643 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1644 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1645 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1646 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1647 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1648 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_38_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_10
-  simp only [← c1643, ← c1644, ← c1645] at e_38_10
-  have e_38_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_11
-  simp only [← c1646, ← c1647, ← c1648] at e_38_11
-  have hr := e_38_11
-  simp only [e_38_10] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f212 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 38 55) = bselect (a (.wire 5 47)) (a (.wire 42 13)) (a (.virt 27)) := by
   have c1649 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1650 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1651 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_43_11 := arithEq_of_rows h (i := 11) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_11
+  simp only [← c1641, ← c1642, ← c1643] at e_43_11
+  have e_43_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_12
+  simp only [← c1644, ← c1645, ← c1646] at e_43_12
+  have e_44_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_5
+  simp only [← c1635, k3, ← c1636, k3, ← c1637] at e_44_5
+  have e_44_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_6
+  simp only [← c1638, ← c1639, k3, ← c1640] at e_44_6
+  have e_44_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_7
+  simp only [← c1647, ← c1648, k3, ← c1649] at e_44_7
+  refine ⟨?_, ?_⟩
+  · have hc := e_43_11
+    simp only [e_44_6] at hc
+    linear_combination c1650.trans k1 - hc
+  · have hc := e_44_7
+    simp only [e_44_5, e_43_12, e_44_6] at hc
+    linear_combination c1651.trans k1 - hc
+
+theorem privateBatchWrapper4_f194 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    IsEqual (a (.wire 33 23)) (a (.wire 33 55)) (a (.virt 195)) (a (.virt 196)) := by
   have c1652 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1653 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1654 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_38_12 := arithEq_of_rows h (i := 12) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_12
-  simp only [← c1649, ← c1650, ← c1651] at e_38_12
-  have e_38_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_13
-  simp only [← c1652, ← c1653, ← c1654] at e_38_13
-  have hr := e_38_13
-  simp only [e_38_12] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f213 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 43 3) = bselect (a (.wire 5 47)) (a (.wire 42 14)) (a (.virt 28)) := by
   have c1655 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1656 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1657 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1658 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1659 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1660 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_38_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row38 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_38_14
-  simp only [← c1655, ← c1656, ← c1657] at e_38_14
-  have e_43_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_0
-  simp only [← c1658, ← c1659, ← c1660] at e_43_0
-  have hr := e_43_0
-  simp only [e_38_14] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f214 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 43 11) = bselect (a (.wire 5 47)) (a (.wire 42 15)) (a (.virt 29)) := by
   have c1661 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1662 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1663 := (privateBatchWrapper4_copies51 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c1664 := (privateBatchWrapper4_copies52 a h).1
   have c1665 := (privateBatchWrapper4_copies52 a h).2.1
   have c1666 := (privateBatchWrapper4_copies52 a h).2.2.1
-  have e_43_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_1
-  simp only [← c1661, ← c1662, ← c1663] at e_43_1
-  have e_43_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_2
-  simp only [← c1664, ← c1665, ← c1666] at e_43_2
-  have hr := e_43_2
-  simp only [e_43_1] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f215 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
-    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
-    (a (.wire 44 12) = spongeHash perm [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83)] 0 ∧ a (.wire 44 13) = spongeHash perm [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83)] 1 ∧ a (.wire 44 14) = spongeHash perm [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83)] 2 ∧ a (.wire 44 15) = spongeHash perm [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83)] 3) := by
   have c1667 := (privateBatchWrapper4_copies52 a h).2.2.2.1
   have c1668 := (privateBatchWrapper4_copies52 a h).2.2.2.2.1
+  have hk := privateBatchWrapper4_consts a h
+  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
+  have e_43_13 := arithEq_of_rows h (i := 13) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_13
+  simp only [← c1658, ← c1659, ← c1660] at e_43_13
+  have e_43_14 := arithEq_of_rows h (i := 14) privateBatchWrapper4_row43 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_14
+  simp only [← c1661, ← c1662, ← c1663] at e_43_14
+  have e_44_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_8
+  simp only [← c1652, k3, ← c1653, k3, ← c1654] at e_44_8
+  have e_44_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_9
+  simp only [← c1655, ← c1656, k3, ← c1657] at e_44_9
+  have e_44_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row44 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_44_10
+  simp only [← c1664, ← c1665, k3, ← c1666] at e_44_10
+  refine ⟨?_, ?_⟩
+  · have hc := e_43_13
+    simp only [e_44_9] at hc
+    linear_combination c1667.trans k1 - hc
+  · have hc := e_44_10
+    simp only [e_44_8, e_43_14, e_44_9] at hc
+    linear_combination c1668.trans k1 - hc
+
+theorem privateBatchWrapper4_f195 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 45 3) = band (a (.virt 189)) (a (.virt 191)) := by
   have c1669 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.1
   have c1670 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.1
   have c1671 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.1
+  have e_45_0 := arithEq_of_rows h (i := 0) privateBatchWrapper4_row45 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_45_0
+  simp only [← c1669, ← c1670, ← c1671] at e_45_0
+  have hr := e_45_0
+  simp only [band]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f196 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 45 7) = band (a (.virt 193)) (a (.virt 195)) := by
   have c1672 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.1
   have c1673 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.1
   have c1674 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.1
+  have e_45_1 := arithEq_of_rows h (i := 1) privateBatchWrapper4_row45 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_45_1
+  simp only [← c1672, ← c1673, ← c1674] at e_45_1
+  have hr := e_45_1
+  simp only [band]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f197 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 45 11) = band (a (.wire 45 3)) (a (.wire 45 7)) := by
   have c1675 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c1676 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c1677 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have e_45_2 := arithEq_of_rows h (i := 2) privateBatchWrapper4_row45 (by decide)
+  simp only [Nat.reduceMul, Nat.reduceAdd] at e_45_2
+  simp only [← c1675, ← c1676, ← c1677] at e_45_2
+  have hr := e_45_2
+  simp only [band]
+  linear_combination hr
+
+theorem privateBatchWrapper4_f198 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
+    a (.wire 45 11) = a (.virt 11) := by
   have c1678 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have hin0 : poseidon2In a 44 = addBlock (fun _ => 0) [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83), 1, 0, 0, 0] :=
-    poseidon2In_first c1667.symm c1668.symm c1669.symm c1670.symm (c1671.symm.trans k3) (c1672.symm.trans k1) (c1673.symm.trans k1) (c1674.symm.trans k1) (c1675.symm.trans k1) (c1676.symm.trans k1) (c1677.symm.trans k1) (c1678.symm.trans k1)
-  have hout0 := poseidon2Row_absorb perm hp (row := 44) rfl rfl hin0
-  have hpad : pad10 [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83)] =
-      [a (.virt 80), a (.virt 81), a (.virt 82), a (.virt 83), 1, 0, 0, 0] ++ [] := by
-    simp [pad10, rate, List.replicate]
-  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
-  exact ⟨rfl, rfl, rfl, rfl⟩
-
-theorem privateBatchWrapper4_f216 (perm : St p → St p) (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a)
-    (hp : Poseidon2Rows perm (privateBatchWrapper4 p) a) :
-    (a (.wire 45 12) = spongeHash perm [a (.wire 44 12), a (.wire 44 13), a (.wire 44 14), a (.wire 44 15)] 0 ∧ a (.wire 45 13) = spongeHash perm [a (.wire 44 12), a (.wire 44 13), a (.wire 44 14), a (.wire 44 15)] 1 ∧ a (.wire 45 14) = spongeHash perm [a (.wire 44 12), a (.wire 44 13), a (.wire 44 14), a (.wire 44 15)] 2 ∧ a (.wire 45 15) = spongeHash perm [a (.wire 44 12), a (.wire 44 13), a (.wire 44 14), a (.wire 44 15)] 3) := by
-  have c1679 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1680 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1681 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1682 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1683 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1684 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1685 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1686 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1687 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1688 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1689 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1690 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have hk := privateBatchWrapper4_consts a h
-  obtain ⟨k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16, k17, k18, k19, k20, k21, k22, k23, k24, k25, k26, k27, k28, k29, k30, k31⟩ := hk.1.1.1.1
-  have hin0 : poseidon2In a 45 = addBlock (fun _ => 0) [a (.wire 44 12), a (.wire 44 13), a (.wire 44 14), a (.wire 44 15), 1, 0, 0, 0] :=
-    poseidon2In_first c1679.symm c1680.symm c1681.symm c1682.symm (c1683.symm.trans k3) (c1684.symm.trans k1) (c1685.symm.trans k1) (c1686.symm.trans k1) (c1687.symm.trans k1) (c1688.symm.trans k1) (c1689.symm.trans k1) (c1690.symm.trans k1)
-  have hout0 := poseidon2Row_absorb perm hp (row := 45) rfl rfl hin0
-  have hpad : pad10 [a (.wire 44 12), a (.wire 44 13), a (.wire 44 14), a (.wire 44 15)] =
-      [a (.wire 44 12), a (.wire 44 13), a (.wire 44 14), a (.wire 44 15), 1, 0, 0, 0] ++ [] := by
-    simp [pad10, rate, List.replicate]
-  rw [spongeHash, hpad, absorbMsg_block8, absorbMsg_nil, ← hout0]
-  exact ⟨rfl, rfl, rfl, rfl⟩
-
-theorem privateBatchWrapper4_f217 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 43 19) = bselect (a (.wire 6 31)) (a (.wire 45 12)) (a (.virt 37)) := by
-  have c1691 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1692 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1693 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1694 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1695 := (privateBatchWrapper4_copies52 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
-  have c1696 := (privateBatchWrapper4_copies53 a h).1
-  have e_43_3 := arithEq_of_rows h (i := 3) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_3
-  simp only [← c1691, ← c1692, ← c1693] at e_43_3
-  have e_43_4 := arithEq_of_rows h (i := 4) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_4
-  simp only [← c1694, ← c1695, ← c1696] at e_43_4
-  have hr := e_43_4
-  simp only [e_43_3] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f218 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 43 27) = bselect (a (.wire 6 31)) (a (.wire 45 13)) (a (.virt 38)) := by
-  have c1697 := (privateBatchWrapper4_copies53 a h).2.1
-  have c1698 := (privateBatchWrapper4_copies53 a h).2.2.1
-  have c1699 := (privateBatchWrapper4_copies53 a h).2.2.2.1
-  have c1700 := (privateBatchWrapper4_copies53 a h).2.2.2.2.1
-  have c1701 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.1
-  have c1702 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.1
-  have e_43_5 := arithEq_of_rows h (i := 5) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_5
-  simp only [← c1697, ← c1698, ← c1699] at e_43_5
-  have e_43_6 := arithEq_of_rows h (i := 6) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_6
-  simp only [← c1700, ← c1701, ← c1702] at e_43_6
-  have hr := e_43_6
-  simp only [e_43_5] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f219 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 43 35) = bselect (a (.wire 6 31)) (a (.wire 45 14)) (a (.virt 39)) := by
-  have c1703 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.1
-  have c1704 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.1
-  have c1705 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.2.1
-  have c1706 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.2.2.1
-  have c1707 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.2.2.2.1
-  have c1708 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_43_7 := arithEq_of_rows h (i := 7) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_7
-  simp only [← c1703, ← c1704, ← c1705] at e_43_7
-  have e_43_8 := arithEq_of_rows h (i := 8) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_8
-  simp only [← c1706, ← c1707, ← c1708] at e_43_8
-  have hr := e_43_8
-  simp only [e_43_7] at hr
-  simp only [bselect]
-  linear_combination hr
-
-theorem privateBatchWrapper4_f220 (a : Assignment p) (h : Satisfies (privateBatchWrapper4 p) a) :
-    a (.wire 43 43) = bselect (a (.wire 6 31)) (a (.wire 45 15)) (a (.virt 40)) := by
-  have c1709 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1710 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1711 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1712 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1713 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c1714 := (privateBatchWrapper4_copies53 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_43_9 := arithEq_of_rows h (i := 9) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_9
-  simp only [← c1709, ← c1710, ← c1711] at e_43_9
-  have e_43_10 := arithEq_of_rows h (i := 10) privateBatchWrapper4_row43 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_43_10
-  simp only [← c1712, ← c1713, ← c1714] at e_43_10
-  have hr := e_43_10
-  simp only [e_43_9] at hr
-  simp only [bselect]
-  linear_combination hr
+  exact c1678
 
 end Plonky2Spec.Generated

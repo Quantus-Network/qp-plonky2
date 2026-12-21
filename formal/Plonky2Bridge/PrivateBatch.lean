@@ -274,10 +274,9 @@ theorem slotsTotal_map_valSlot :
 
 /-! ### Nullifier uniqueness -/
 
-/-- One pairwise constraint: `and(and(not d_i, not d_j), bytes_digest_eq(null_i, null_j))`
-    connected to zero. -/
-def UniqCheck (x y : Digest4 p) (dx dy : ZMod p) : Prop :=
-  ∃ m, DigestEqW x y m ∧ band (band (bnot dx) (bnot dy)) m = 0
+/-- One pairwise constraint: `bytes_digest_eq(emitted_i, emitted_j)` connected to zero. -/
+def UniqCheck (x y : Digest4 p) : Prop :=
+  ∃ m, DigestEqW x y m ∧ m = 0
 
 /-! ### Composition -/
 
@@ -313,7 +312,7 @@ theorem private_batch_constraints_rows (perm : St p → St p) (hpg : WormholeSpe
     (hoExits : out.exitSlots = slots.map valSlot)
     -- the nullifier region and the uniqueness constraints
     (hoNulls : out.nullifiers = (rows.map fun r => r.slot.sel).map valDigest)
-    (hcol : rows.Pairwise fun r s => UniqCheck r.nullifier s.nullifier r.isDummy s.isDummy) :
+    (hcol : rows.Pairwise fun r s => UniqCheck r.slot.sel s.slot.sel) :
     PrivateBatchConstraints perm (rows.map LeafRow.toSlotRow) fee totalIn totalOut out := by
   have hb : ∀ r ∈ rows, IsBool r.isDummy := fun r hr => (dummyCheckL_spec (hdummy r hr)).1
   have hd : ∀ r ∈ rows, r.isDummy = 1 ↔ isDummyPrivateBatch r.leaf :=
@@ -351,11 +350,9 @@ theorem private_batch_constraints_rows (perm : St p → St p) (hpg : WormholeSpe
     intro i j hi hj hij
     rw [List.length_map] at hi hj
     obtain ⟨m, hm, hz⟩ := List.pairwise_iff_getElem.mp hcol i j hi hj hij
-    refine ⟨m, ?_, ?_⟩
-    · simp only [List.getElem_map]
-      exact (digestEqW_spec hm).2
-    · simp only [List.getElem_map]
-      exact hz
+    refine ⟨m, ?_, hz⟩
+    simp only [List.getElem_map]
+    exact (digestEqW_spec hm).2
   · -- the exit amounts are 32-bit
     intro s hs
     rw [hoExits] at hs
@@ -409,7 +406,7 @@ theorem private_batch_val_rows (perm : St p → St p) (hpg : WormholeSpec.goldil
     (hfc : FeeCheck fee totalIn totalOut)
     (hoExits : out.exitSlots = slots.map valSlot)
     (hoNulls : out.nullifiers = (rows.map fun r => r.slot.sel).map valDigest)
-    (hcol : rows.Pairwise fun r s => UniqCheck r.nullifier s.nullifier r.isDummy s.isDummy) :
+    (hcol : rows.Pairwise fun r s => UniqCheck r.slot.sel s.slot.sel) :
     RPrivateBatch (spongeRO perm) (rows.map LeafRow.leaf) (rows.map LeafRow.u) out := by
   have h := (private_batch_constraints_rows perm hpg rows hdummy hdnull hlen h32
     hblockRef hnumRef hcAsset hcBlock hoAsset hoFee hoBlock hoNum hoSlots hin hslots32 hslotsLen

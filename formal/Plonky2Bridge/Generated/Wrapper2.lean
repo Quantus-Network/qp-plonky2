@@ -4,7 +4,7 @@
   regenerate with `cargo run -p qp-plonky2-constraint-exporter --bin export-constraints`.
 
   Step 8e — `Generated/Wrapper2.lean` proves, from `Satisfies` on the wiring the real
-  `CircuitBuilder` emitted plus `Poseidon2Rows perm`, the meaning of each of the 92
+  `CircuitBuilder` emitted plus `Poseidon2Rows perm`, the meaning of each of the 87
   gadget calls `build_private_batch_constraints` made over 2 leaves and 2 exit slots.
   This module reads the spec objects off the named targets and public inputs (`row`,
   `leaves`, `us`, `slots`, `out`) and discharges every hypothesis of
@@ -52,14 +52,14 @@ noncomputable def row (a : Assignment p) : Fin 2 → LeafRow p
       blockNumber := a (leafPis 0 9), inputAmount := a (leafPis 0 10),
       dummyEq := ![a (.virt 44), a (.virt 46), a (.virt 48), a (.virt 50)]
       dummyInv := ![a (.virt 45), a (.virt 47), a (.virt 49), a (.virt 51)]
-      pre := fun j => a (preimage 0 j), dnull := fun j => a (.wire 20 (12 + j)) }
+      pre := fun j => a (preimage 0 j), dnull := fun j => a (.wire 18 (12 + j)) }
   | 1 =>
     { assetId := a (leafPis 1 0), nullifier := fun j => a (leafPis 1 ⟨1 + j, by omega⟩),
       blockHash := fun j => a (leafPis 1 ⟨5 + j, by omega⟩),
       blockNumber := a (leafPis 1 9), inputAmount := a (leafPis 1 10),
       dummyEq := ![a (.virt 52), a (.virt 54), a (.virt 56), a (.virt 58)]
       dummyInv := ![a (.virt 53), a (.virt 55), a (.virt 57), a (.virt 59)]
-      pre := fun j => a (preimage 1 j), dnull := fun j => a (.wire 22 (12 + j)) }
+      pre := fun j => a (preimage 1 j), dnull := fun j => a (.wire 20 (12 + j)) }
 
 noncomputable def rows (a : Assignment p) : List (LeafRow p) := [row a 0, row a 1]
 
@@ -197,31 +197,27 @@ theorem sound (perm : St p → St p) (hpg : WormholeSpec.goldilocks ≤ p)
   have fl := privateBatchWrapper2_f64 a h
   have fd := privateBatchWrapper2_f65 a h
   have fdr := privateBatchWrapper2_f66 a h
-  have un0_1 := privateBatchWrapper2_f67 a h
-  have um0_1 := privateBatchWrapper2_f68 a h
-  have ub0_1 := privateBatchWrapper2_f69 a h
-  have q0_1_0 := privateBatchWrapper2_f70 a h
-  have q0_1_1 := privateBatchWrapper2_f71 a h
-  have q0_1_2 := privateBatchWrapper2_f72 a h
-  have q0_1_3 := privateBatchWrapper2_f73 a h
-  have q0_1a := privateBatchWrapper2_f74 a h
-  have q0_1b := privateBatchWrapper2_f75 a h
-  have q0_1m := privateBatchWrapper2_f76 a h
-  have uc0_1 := privateBatchWrapper2_f77 a h
-  have uz0_1 := privateBatchWrapper2_f78 a h
+  have s0_0 := privateBatchWrapper2_f69 a h
+  have s0_1 := privateBatchWrapper2_f70 a h
+  have s0_2 := privateBatchWrapper2_f71 a h
+  have s0_3 := privateBatchWrapper2_f72 a h
+  have s1_0 := privateBatchWrapper2_f75 a h
+  have s1_1 := privateBatchWrapper2_f76 a h
+  have s1_2 := privateBatchWrapper2_f77 a h
+  have s1_3 := privateBatchWrapper2_f78 a h
+  have q0_1_0 := privateBatchWrapper2_f79 a h
+  have q0_1_1 := privateBatchWrapper2_f80 a h
+  have q0_1_2 := privateBatchWrapper2_f81 a h
+  have q0_1_3 := privateBatchWrapper2_f82 a h
+  have q0_1a := privateBatchWrapper2_f83 a h
+  have q0_1b := privateBatchWrapper2_f84 a h
+  have q0_1m := privateBatchWrapper2_f85 a h
+  have uz0_1 := privateBatchWrapper2_f86 a h
   rw [kzero] at uz0_1
-  have s0_0 := privateBatchWrapper2_f82 a h
-  have s0_1 := privateBatchWrapper2_f83 a h
-  have s0_2 := privateBatchWrapper2_f84 a h
-  have s0_3 := privateBatchWrapper2_f85 a h
-  have s1_0 := privateBatchWrapper2_f88 a h
-  have s1_1 := privateBatchWrapper2_f89 a h
-  have s1_2 := privateBatchWrapper2_f90 a h
-  have s1_3 := privateBatchWrapper2_f91 a h
-  obtain ⟨hi0_0, hi0_1, hi0_2, hi0_3⟩ := privateBatchWrapper2_f80 perm a h hp
-  obtain ⟨ho0_0, ho0_1, ho0_2, ho0_3⟩ := privateBatchWrapper2_f81 perm a h hp
-  obtain ⟨hi1_0, hi1_1, hi1_2, hi1_3⟩ := privateBatchWrapper2_f86 perm a h hp
-  obtain ⟨ho1_0, ho1_1, ho1_2, ho1_3⟩ := privateBatchWrapper2_f87 perm a h hp
+  obtain ⟨hi0_0, hi0_1, hi0_2, hi0_3⟩ := privateBatchWrapper2_f67 perm a h hp
+  obtain ⟨ho0_0, ho0_1, ho0_2, ho0_3⟩ := privateBatchWrapper2_f68 perm a h hp
+  obtain ⟨hi1_0, hi1_1, hi1_2, hi1_3⟩ := privateBatchWrapper2_f73 perm a h hp
+  obtain ⟨ho1_0, ho1_1, ho1_2, ho1_3⟩ := privateBatchWrapper2_f74 perm a h hp
 
   have hd0 : a (.wire 3 31) = (row a 0).isDummy := by rw [e0m, e0a, e0b]; rfl
   have hd1 : a (.wire 4 15) = (row a 1).isDummy := by rw [e1m, e1a, e1b]; rfl
@@ -269,15 +265,26 @@ theorem sound (perm : St p → St p) (hpg : WormholeSpec.goldilocks ≤ p)
       unfold feeDen; rw [Nat.cast_ofNat, ← kten, ← fc]; exact fcr
     · show rangeCheck (a (.wire 10 11) * (feeDen - a (.virt 25)) - a (.wire 10 15) * feeDen) 52
       unfold feeDen; rw [Nat.cast_ofNat, ← kten, ← fc, ← fl, ← fr, ← fd]; exact fdr
+  have hs0_0 : a (.wire 11 23) = (row a 0).slot.sel 0 := by rw [s0_0, hd0]; rfl
+  have hs0_1 : a (.wire 11 31) = (row a 0).slot.sel 1 := by rw [s0_1, hd0]; rfl
+  have hs0_2 : a (.wire 11 39) = (row a 0).slot.sel 2 := by rw [s0_2, hd0]; rfl
+  have hs0_3 : a (.wire 11 47) = (row a 0).slot.sel 3 := by rw [s0_3, hd0]; rfl
+  have hs1_0 : a (.wire 11 55) = (row a 1).slot.sel 0 := by rw [s1_0, hd1]; rfl
+  have hs1_1 : a (.wire 21 3) = (row a 1).slot.sel 1 := by rw [s1_1, hd1]; rfl
+  have hs1_2 : a (.wire 21 11) = (row a 1).slot.sel 2 := by rw [s1_2, hd1]; rfl
+  have hs1_3 : a (.wire 21 19) = (row a 1).slot.sel 3 := by rw [s1_3, hd1]; rfl
   have hnulls : (out a).nullifiers = ((rows a).map fun r => r.slot.sel).map valDigest := by
-    show ([⟨(a (.wire 18 11)).val, (a (.wire 18 19)).val, (a (.wire 18 27)).val, (a (.wire 18 35)).val⟩,
-      ⟨(a (.wire 18 43)).val, (a (.wire 18 51)).val, (a (.wire 18 59)).val, (a (.wire 23 7)).val⟩] : List Digest) = _
-    rw [s0_0, s0_1, s0_2, s0_3, s1_0, s1_1, s1_2, s1_3, hd0, hd1]
+    show ([⟨(a (.wire 11 23)).val, (a (.wire 11 31)).val, (a (.wire 11 39)).val, (a (.wire 11 47)).val⟩,
+      ⟨(a (.wire 11 55)).val, (a (.wire 21 3)).val, (a (.wire 21 11)).val, (a (.wire 21 19)).val⟩] : List Digest) = _
+    rw [hs0_0, hs0_1, hs0_2, hs0_3, hs1_0, hs1_1, hs1_2, hs1_3]
     rfl
-  have u0_1 : UniqCheck (row a 0).nullifier (row a 1).nullifier (row a 0).isDummy (row a 1).isDummy :=
-    ⟨a (.wire 17 43), ⟨![a (.virt 77), a (.virt 79), a (.virt 81), a (.virt 83)], ![a (.virt 78), a (.virt 80), a (.virt 82), a (.virt 84)], fun j => by fin_cases j <;> assumption, by rw [q0_1m, q0_1a, q0_1b]; rfl⟩, by
-      rw [← hd0, ← hd1, ← un0_1, ← um0_1, ← ub0_1, ← uc0_1]; exact uz0_1⟩
-  have hcol : (rows a).Pairwise fun r s => UniqCheck r.nullifier s.nullifier r.isDummy s.isDummy := by
+  have u0_1 : UniqCheck (row a 0).slot.sel (row a 1).slot.sel := by
+    rw [hs0_0, hs1_0] at q0_1_0
+    rw [hs0_1, hs1_1] at q0_1_1
+    rw [hs0_2, hs1_2] at q0_1_2
+    rw [hs0_3, hs1_3] at q0_1_3
+    exact ⟨a (.wire 22 39), ⟨![a (.virt 77), a (.virt 79), a (.virt 81), a (.virt 83)], ![a (.virt 78), a (.virt 80), a (.virt 82), a (.virt 84)], fun j => by fin_cases j <;> assumption, by rw [q0_1m, q0_1a, q0_1b]; rfl⟩, uz0_1⟩
+  have hcol : (rows a).Pairwise fun r s => UniqCheck r.slot.sel s.slot.sel := by
     unfold rows
     refine List.Pairwise.cons ?_ (List.Pairwise.cons ?_ (List.Pairwise.nil))
     · intro s hs
@@ -300,9 +307,9 @@ theorem sound (perm : St p → St p) (hpg : WormholeSpec.goldilocks ≤ p)
     · -- dummy nullifiers
       intro r hr
       rcases hmem r hr with rfl | rfl
-      · exact ⟨fun j => a (.wire 19 (12 + j)), fun j => by fin_cases j <;> assumption,
+      · exact ⟨fun j => a (.wire 17 (12 + j)), fun j => by fin_cases j <;> assumption,
           fun j => by fin_cases j <;> assumption⟩
-      · exact ⟨fun j => a (.wire 21 (12 + j)), fun j => by fin_cases j <;> assumption,
+      · exact ⟨fun j => a (.wire 19 (12 + j)), fun j => by fin_cases j <;> assumption,
           fun j => by fin_cases j <;> assumption⟩
     · -- asset consistency
       intro r hr
@@ -362,7 +369,7 @@ theorem end_to_end_wired (perm : St p → St p) (hpg : WormholeSpec.goldilocks �
 
 /-- The 26 public inputs in registration order. -/
 noncomputable def pi : Fin 26 → Target :=
-  ![.virt 13, .virt 0, .virt 25, .wire 5 43, .wire 5 51, .wire 5 59, .wire 6 7, .wire 6 15, .virt 30, .virt 26, .virt 27, .virt 28, .virt 29, .virt 35, .virt 31, .virt 32, .virt 33, .virt 34, .wire 18 11, .wire 18 19, .wire 18 27, .wire 18 35, .wire 18 43, .wire 18 51, .wire 18 59, .wire 23 7]
+  ![.virt 13, .virt 0, .virt 25, .wire 5 43, .wire 5 51, .wire 5 59, .wire 6 7, .wire 6 15, .virt 30, .virt 26, .virt 27, .virt 28, .virt 29, .virt 35, .virt 31, .virt 32, .virt 33, .virt 34, .wire 11 23, .wire 11 31, .wire 11 39, .wire 11 47, .wire 11 55, .wire 21 3, .wire 21 11, .wire 21 19]
 
 omit [Fact p.Prime] in
 set_option maxRecDepth 8192 in

@@ -4,7 +4,7 @@
   regenerate with `cargo run -p qp-plonky2-constraint-exporter --bin export-constraints`.
 
   Step 8e — `Generated/Wrapper8.lean` proves, from `Satisfies` on the wiring the real
-  `CircuitBuilder` emitted plus `Poseidon2Rows perm`, the meaning of each of the 659
+  `CircuitBuilder` emitted plus `Poseidon2Rows perm`, the meaning of each of the 567
   gadget calls `build_private_batch_constraints` made over 8 leaves and 32 exit slots.
   This module reads the spec objects off the named targets and public inputs (`row`,
   `leaves`, `us`, `slots`, `out`) and discharges every hypothesis of
@@ -58,56 +58,56 @@ noncomputable def row (a : Assignment p) : Fin 8 → LeafRow p
       blockNumber := a (leafPis 0 9), inputAmount := a (leafPis 0 10),
       dummyEq := ![a (.virt 284), a (.virt 286), a (.virt 288), a (.virt 290)]
       dummyInv := ![a (.virt 285), a (.virt 287), a (.virt 289), a (.virt 291)]
-      pre := fun j => a (preimage 0 j), dnull := fun j => a (.wire 120 (12 + j)) }
+      pre := fun j => a (preimage 0 j), dnull := fun j => a (.wire 73 (12 + j)) }
   | 1 =>
     { assetId := a (leafPis 1 0), nullifier := fun j => a (leafPis 1 ⟨1 + j, by omega⟩),
       blockHash := fun j => a (leafPis 1 ⟨5 + j, by omega⟩),
       blockNumber := a (leafPis 1 9), inputAmount := a (leafPis 1 10),
       dummyEq := ![a (.virt 292), a (.virt 294), a (.virt 296), a (.virt 298)]
       dummyInv := ![a (.virt 293), a (.virt 295), a (.virt 297), a (.virt 299)]
-      pre := fun j => a (preimage 1 j), dnull := fun j => a (.wire 122 (12 + j)) }
+      pre := fun j => a (preimage 1 j), dnull := fun j => a (.wire 76 (12 + j)) }
   | 2 =>
     { assetId := a (leafPis 2 0), nullifier := fun j => a (leafPis 2 ⟨1 + j, by omega⟩),
       blockHash := fun j => a (leafPis 2 ⟨5 + j, by omega⟩),
       blockNumber := a (leafPis 2 9), inputAmount := a (leafPis 2 10),
       dummyEq := ![a (.virt 300), a (.virt 302), a (.virt 304), a (.virt 306)]
       dummyInv := ![a (.virt 301), a (.virt 303), a (.virt 305), a (.virt 307)]
-      pre := fun j => a (preimage 2 j), dnull := fun j => a (.wire 125 (12 + j)) }
+      pre := fun j => a (preimage 2 j), dnull := fun j => a (.wire 78 (12 + j)) }
   | 3 =>
     { assetId := a (leafPis 3 0), nullifier := fun j => a (leafPis 3 ⟨1 + j, by omega⟩),
       blockHash := fun j => a (leafPis 3 ⟨5 + j, by omega⟩),
       blockNumber := a (leafPis 3 9), inputAmount := a (leafPis 3 10),
       dummyEq := ![a (.virt 308), a (.virt 310), a (.virt 312), a (.virt 314)]
       dummyInv := ![a (.virt 309), a (.virt 311), a (.virt 313), a (.virt 315)]
-      pre := fun j => a (preimage 3 j), dnull := fun j => a (.wire 127 (12 + j)) }
+      pre := fun j => a (preimage 3 j), dnull := fun j => a (.wire 81 (12 + j)) }
   | 4 =>
     { assetId := a (leafPis 4 0), nullifier := fun j => a (leafPis 4 ⟨1 + j, by omega⟩),
       blockHash := fun j => a (leafPis 4 ⟨5 + j, by omega⟩),
       blockNumber := a (leafPis 4 9), inputAmount := a (leafPis 4 10),
       dummyEq := ![a (.virt 316), a (.virt 318), a (.virt 320), a (.virt 322)]
       dummyInv := ![a (.virt 317), a (.virt 319), a (.virt 321), a (.virt 323)]
-      pre := fun j => a (preimage 4 j), dnull := fun j => a (.wire 130 (12 + j)) }
+      pre := fun j => a (preimage 4 j), dnull := fun j => a (.wire 83 (12 + j)) }
   | 5 =>
     { assetId := a (leafPis 5 0), nullifier := fun j => a (leafPis 5 ⟨1 + j, by omega⟩),
       blockHash := fun j => a (leafPis 5 ⟨5 + j, by omega⟩),
       blockNumber := a (leafPis 5 9), inputAmount := a (leafPis 5 10),
       dummyEq := ![a (.virt 324), a (.virt 326), a (.virt 328), a (.virt 330)]
       dummyInv := ![a (.virt 325), a (.virt 327), a (.virt 329), a (.virt 331)]
-      pre := fun j => a (preimage 5 j), dnull := fun j => a (.wire 132 (12 + j)) }
+      pre := fun j => a (preimage 5 j), dnull := fun j => a (.wire 86 (12 + j)) }
   | 6 =>
     { assetId := a (leafPis 6 0), nullifier := fun j => a (leafPis 6 ⟨1 + j, by omega⟩),
       blockHash := fun j => a (leafPis 6 ⟨5 + j, by omega⟩),
       blockNumber := a (leafPis 6 9), inputAmount := a (leafPis 6 10),
       dummyEq := ![a (.virt 332), a (.virt 334), a (.virt 336), a (.virt 338)]
       dummyInv := ![a (.virt 333), a (.virt 335), a (.virt 337), a (.virt 339)]
-      pre := fun j => a (preimage 6 j), dnull := fun j => a (.wire 135 (12 + j)) }
+      pre := fun j => a (preimage 6 j), dnull := fun j => a (.wire 89 (12 + j)) }
   | 7 =>
     { assetId := a (leafPis 7 0), nullifier := fun j => a (leafPis 7 ⟨1 + j, by omega⟩),
       blockHash := fun j => a (leafPis 7 ⟨5 + j, by omega⟩),
       blockNumber := a (leafPis 7 9), inputAmount := a (leafPis 7 10),
       dummyEq := ![a (.virt 340), a (.virt 342), a (.virt 344), a (.virt 346)]
       dummyInv := ![a (.virt 341), a (.virt 343), a (.virt 345), a (.virt 347)]
-      pre := fun j => a (preimage 7 j), dnull := fun j => a (.wire 137 (12 + j)) }
+      pre := fun j => a (preimage 7 j), dnull := fun j => a (.wire 91 (12 + j)) }
 
 noncomputable def rows (a : Assignment p) : List (LeafRow p) := [row a 0, row a 1, row a 2, row a 3, row a 4, row a 5, row a 6, row a 7]
 
@@ -569,418 +569,306 @@ theorem sound (perm : St p → St p) (hpg : WormholeSpec.goldilocks ≤ p)
   have fl := privateBatchWrapper8_f292 a h
   have fd := privateBatchWrapper8_f293 a h
   have fdr := privateBatchWrapper8_f294 a h
-  have un0_1 := privateBatchWrapper8_f295 a h
-  have um0_1 := privateBatchWrapper8_f296 a h
-  have ub0_1 := privateBatchWrapper8_f297 a h
-  have q0_1_0 := privateBatchWrapper8_f298 a h
-  have q0_1_1 := privateBatchWrapper8_f299 a h
-  have q0_1_2 := privateBatchWrapper8_f300 a h
-  have q0_1_3 := privateBatchWrapper8_f301 a h
-  have q0_1a := privateBatchWrapper8_f302 a h
-  have q0_1b := privateBatchWrapper8_f303 a h
-  have q0_1m := privateBatchWrapper8_f304 a h
-  have uc0_1 := privateBatchWrapper8_f305 a h
-  have uz0_1 := privateBatchWrapper8_f306 a h
+  have s0_0 := privateBatchWrapper8_f297 a h
+  have s0_1 := privateBatchWrapper8_f298 a h
+  have s0_2 := privateBatchWrapper8_f299 a h
+  have s0_3 := privateBatchWrapper8_f300 a h
+  have s1_0 := privateBatchWrapper8_f303 a h
+  have s1_1 := privateBatchWrapper8_f304 a h
+  have s1_2 := privateBatchWrapper8_f305 a h
+  have s1_3 := privateBatchWrapper8_f306 a h
+  have s2_0 := privateBatchWrapper8_f309 a h
+  have s2_1 := privateBatchWrapper8_f310 a h
+  have s2_2 := privateBatchWrapper8_f311 a h
+  have s2_3 := privateBatchWrapper8_f312 a h
+  have s3_0 := privateBatchWrapper8_f315 a h
+  have s3_1 := privateBatchWrapper8_f316 a h
+  have s3_2 := privateBatchWrapper8_f317 a h
+  have s3_3 := privateBatchWrapper8_f318 a h
+  have s4_0 := privateBatchWrapper8_f321 a h
+  have s4_1 := privateBatchWrapper8_f322 a h
+  have s4_2 := privateBatchWrapper8_f323 a h
+  have s4_3 := privateBatchWrapper8_f324 a h
+  have s5_0 := privateBatchWrapper8_f327 a h
+  have s5_1 := privateBatchWrapper8_f328 a h
+  have s5_2 := privateBatchWrapper8_f329 a h
+  have s5_3 := privateBatchWrapper8_f330 a h
+  have s6_0 := privateBatchWrapper8_f333 a h
+  have s6_1 := privateBatchWrapper8_f334 a h
+  have s6_2 := privateBatchWrapper8_f335 a h
+  have s6_3 := privateBatchWrapper8_f336 a h
+  have s7_0 := privateBatchWrapper8_f339 a h
+  have s7_1 := privateBatchWrapper8_f340 a h
+  have s7_2 := privateBatchWrapper8_f341 a h
+  have s7_3 := privateBatchWrapper8_f342 a h
+  have q0_1_0 := privateBatchWrapper8_f343 a h
+  have q0_1_1 := privateBatchWrapper8_f344 a h
+  have q0_1_2 := privateBatchWrapper8_f345 a h
+  have q0_1_3 := privateBatchWrapper8_f346 a h
+  have q0_1a := privateBatchWrapper8_f347 a h
+  have q0_1b := privateBatchWrapper8_f348 a h
+  have q0_1m := privateBatchWrapper8_f349 a h
+  have uz0_1 := privateBatchWrapper8_f350 a h
   rw [kzero] at uz0_1
-  have un0_2 := privateBatchWrapper8_f295 a h
-  have um0_2 := privateBatchWrapper8_f307 a h
-  have ub0_2 := privateBatchWrapper8_f308 a h
-  have q0_2_0 := privateBatchWrapper8_f309 a h
-  have q0_2_1 := privateBatchWrapper8_f310 a h
-  have q0_2_2 := privateBatchWrapper8_f311 a h
-  have q0_2_3 := privateBatchWrapper8_f312 a h
-  have q0_2a := privateBatchWrapper8_f313 a h
-  have q0_2b := privateBatchWrapper8_f314 a h
-  have q0_2m := privateBatchWrapper8_f315 a h
-  have uc0_2 := privateBatchWrapper8_f316 a h
-  have uz0_2 := privateBatchWrapper8_f317 a h
+  have q0_2_0 := privateBatchWrapper8_f351 a h
+  have q0_2_1 := privateBatchWrapper8_f352 a h
+  have q0_2_2 := privateBatchWrapper8_f353 a h
+  have q0_2_3 := privateBatchWrapper8_f354 a h
+  have q0_2a := privateBatchWrapper8_f355 a h
+  have q0_2b := privateBatchWrapper8_f356 a h
+  have q0_2m := privateBatchWrapper8_f357 a h
+  have uz0_2 := privateBatchWrapper8_f358 a h
   rw [kzero] at uz0_2
-  have un0_3 := privateBatchWrapper8_f295 a h
-  have um0_3 := privateBatchWrapper8_f318 a h
-  have ub0_3 := privateBatchWrapper8_f319 a h
-  have q0_3_0 := privateBatchWrapper8_f320 a h
-  have q0_3_1 := privateBatchWrapper8_f321 a h
-  have q0_3_2 := privateBatchWrapper8_f322 a h
-  have q0_3_3 := privateBatchWrapper8_f323 a h
-  have q0_3a := privateBatchWrapper8_f324 a h
-  have q0_3b := privateBatchWrapper8_f325 a h
-  have q0_3m := privateBatchWrapper8_f326 a h
-  have uc0_3 := privateBatchWrapper8_f327 a h
-  have uz0_3 := privateBatchWrapper8_f328 a h
+  have q0_3_0 := privateBatchWrapper8_f359 a h
+  have q0_3_1 := privateBatchWrapper8_f360 a h
+  have q0_3_2 := privateBatchWrapper8_f361 a h
+  have q0_3_3 := privateBatchWrapper8_f362 a h
+  have q0_3a := privateBatchWrapper8_f363 a h
+  have q0_3b := privateBatchWrapper8_f364 a h
+  have q0_3m := privateBatchWrapper8_f365 a h
+  have uz0_3 := privateBatchWrapper8_f366 a h
   rw [kzero] at uz0_3
-  have un0_4 := privateBatchWrapper8_f295 a h
-  have um0_4 := privateBatchWrapper8_f329 a h
-  have ub0_4 := privateBatchWrapper8_f330 a h
-  have q0_4_0 := privateBatchWrapper8_f331 a h
-  have q0_4_1 := privateBatchWrapper8_f332 a h
-  have q0_4_2 := privateBatchWrapper8_f333 a h
-  have q0_4_3 := privateBatchWrapper8_f334 a h
-  have q0_4a := privateBatchWrapper8_f335 a h
-  have q0_4b := privateBatchWrapper8_f336 a h
-  have q0_4m := privateBatchWrapper8_f337 a h
-  have uc0_4 := privateBatchWrapper8_f338 a h
-  have uz0_4 := privateBatchWrapper8_f339 a h
+  have q0_4_0 := privateBatchWrapper8_f367 a h
+  have q0_4_1 := privateBatchWrapper8_f368 a h
+  have q0_4_2 := privateBatchWrapper8_f369 a h
+  have q0_4_3 := privateBatchWrapper8_f370 a h
+  have q0_4a := privateBatchWrapper8_f371 a h
+  have q0_4b := privateBatchWrapper8_f372 a h
+  have q0_4m := privateBatchWrapper8_f373 a h
+  have uz0_4 := privateBatchWrapper8_f374 a h
   rw [kzero] at uz0_4
-  have un0_5 := privateBatchWrapper8_f295 a h
-  have um0_5 := privateBatchWrapper8_f340 a h
-  have ub0_5 := privateBatchWrapper8_f341 a h
-  have q0_5_0 := privateBatchWrapper8_f342 a h
-  have q0_5_1 := privateBatchWrapper8_f343 a h
-  have q0_5_2 := privateBatchWrapper8_f344 a h
-  have q0_5_3 := privateBatchWrapper8_f345 a h
-  have q0_5a := privateBatchWrapper8_f346 a h
-  have q0_5b := privateBatchWrapper8_f347 a h
-  have q0_5m := privateBatchWrapper8_f348 a h
-  have uc0_5 := privateBatchWrapper8_f349 a h
-  have uz0_5 := privateBatchWrapper8_f350 a h
+  have q0_5_0 := privateBatchWrapper8_f375 a h
+  have q0_5_1 := privateBatchWrapper8_f376 a h
+  have q0_5_2 := privateBatchWrapper8_f377 a h
+  have q0_5_3 := privateBatchWrapper8_f378 a h
+  have q0_5a := privateBatchWrapper8_f379 a h
+  have q0_5b := privateBatchWrapper8_f380 a h
+  have q0_5m := privateBatchWrapper8_f381 a h
+  have uz0_5 := privateBatchWrapper8_f382 a h
   rw [kzero] at uz0_5
-  have un0_6 := privateBatchWrapper8_f295 a h
-  have um0_6 := privateBatchWrapper8_f351 a h
-  have ub0_6 := privateBatchWrapper8_f352 a h
-  have q0_6_0 := privateBatchWrapper8_f353 a h
-  have q0_6_1 := privateBatchWrapper8_f354 a h
-  have q0_6_2 := privateBatchWrapper8_f355 a h
-  have q0_6_3 := privateBatchWrapper8_f356 a h
-  have q0_6a := privateBatchWrapper8_f357 a h
-  have q0_6b := privateBatchWrapper8_f358 a h
-  have q0_6m := privateBatchWrapper8_f359 a h
-  have uc0_6 := privateBatchWrapper8_f360 a h
-  have uz0_6 := privateBatchWrapper8_f361 a h
+  have q0_6_0 := privateBatchWrapper8_f383 a h
+  have q0_6_1 := privateBatchWrapper8_f384 a h
+  have q0_6_2 := privateBatchWrapper8_f385 a h
+  have q0_6_3 := privateBatchWrapper8_f386 a h
+  have q0_6a := privateBatchWrapper8_f387 a h
+  have q0_6b := privateBatchWrapper8_f388 a h
+  have q0_6m := privateBatchWrapper8_f389 a h
+  have uz0_6 := privateBatchWrapper8_f390 a h
   rw [kzero] at uz0_6
-  have un0_7 := privateBatchWrapper8_f295 a h
-  have um0_7 := privateBatchWrapper8_f362 a h
-  have ub0_7 := privateBatchWrapper8_f363 a h
-  have q0_7_0 := privateBatchWrapper8_f364 a h
-  have q0_7_1 := privateBatchWrapper8_f365 a h
-  have q0_7_2 := privateBatchWrapper8_f366 a h
-  have q0_7_3 := privateBatchWrapper8_f367 a h
-  have q0_7a := privateBatchWrapper8_f368 a h
-  have q0_7b := privateBatchWrapper8_f369 a h
-  have q0_7m := privateBatchWrapper8_f370 a h
-  have uc0_7 := privateBatchWrapper8_f371 a h
-  have uz0_7 := privateBatchWrapper8_f372 a h
+  have q0_7_0 := privateBatchWrapper8_f391 a h
+  have q0_7_1 := privateBatchWrapper8_f392 a h
+  have q0_7_2 := privateBatchWrapper8_f393 a h
+  have q0_7_3 := privateBatchWrapper8_f394 a h
+  have q0_7a := privateBatchWrapper8_f395 a h
+  have q0_7b := privateBatchWrapper8_f396 a h
+  have q0_7m := privateBatchWrapper8_f397 a h
+  have uz0_7 := privateBatchWrapper8_f398 a h
   rw [kzero] at uz0_7
-  have un1_2 := privateBatchWrapper8_f373 a h
-  have um1_2 := privateBatchWrapper8_f374 a h
-  have ub1_2 := privateBatchWrapper8_f375 a h
-  have q1_2_0 := privateBatchWrapper8_f376 a h
-  have q1_2_1 := privateBatchWrapper8_f377 a h
-  have q1_2_2 := privateBatchWrapper8_f378 a h
-  have q1_2_3 := privateBatchWrapper8_f379 a h
-  have q1_2a := privateBatchWrapper8_f380 a h
-  have q1_2b := privateBatchWrapper8_f381 a h
-  have q1_2m := privateBatchWrapper8_f382 a h
-  have uc1_2 := privateBatchWrapper8_f383 a h
-  have uz1_2 := privateBatchWrapper8_f384 a h
+  have q1_2_0 := privateBatchWrapper8_f399 a h
+  have q1_2_1 := privateBatchWrapper8_f400 a h
+  have q1_2_2 := privateBatchWrapper8_f401 a h
+  have q1_2_3 := privateBatchWrapper8_f402 a h
+  have q1_2a := privateBatchWrapper8_f403 a h
+  have q1_2b := privateBatchWrapper8_f404 a h
+  have q1_2m := privateBatchWrapper8_f405 a h
+  have uz1_2 := privateBatchWrapper8_f406 a h
   rw [kzero] at uz1_2
-  have un1_3 := privateBatchWrapper8_f373 a h
-  have um1_3 := privateBatchWrapper8_f385 a h
-  have ub1_3 := privateBatchWrapper8_f386 a h
-  have q1_3_0 := privateBatchWrapper8_f387 a h
-  have q1_3_1 := privateBatchWrapper8_f388 a h
-  have q1_3_2 := privateBatchWrapper8_f389 a h
-  have q1_3_3 := privateBatchWrapper8_f390 a h
-  have q1_3a := privateBatchWrapper8_f391 a h
-  have q1_3b := privateBatchWrapper8_f392 a h
-  have q1_3m := privateBatchWrapper8_f393 a h
-  have uc1_3 := privateBatchWrapper8_f394 a h
-  have uz1_3 := privateBatchWrapper8_f395 a h
+  have q1_3_0 := privateBatchWrapper8_f407 a h
+  have q1_3_1 := privateBatchWrapper8_f408 a h
+  have q1_3_2 := privateBatchWrapper8_f409 a h
+  have q1_3_3 := privateBatchWrapper8_f410 a h
+  have q1_3a := privateBatchWrapper8_f411 a h
+  have q1_3b := privateBatchWrapper8_f412 a h
+  have q1_3m := privateBatchWrapper8_f413 a h
+  have uz1_3 := privateBatchWrapper8_f414 a h
   rw [kzero] at uz1_3
-  have un1_4 := privateBatchWrapper8_f373 a h
-  have um1_4 := privateBatchWrapper8_f396 a h
-  have ub1_4 := privateBatchWrapper8_f397 a h
-  have q1_4_0 := privateBatchWrapper8_f398 a h
-  have q1_4_1 := privateBatchWrapper8_f399 a h
-  have q1_4_2 := privateBatchWrapper8_f400 a h
-  have q1_4_3 := privateBatchWrapper8_f401 a h
-  have q1_4a := privateBatchWrapper8_f402 a h
-  have q1_4b := privateBatchWrapper8_f403 a h
-  have q1_4m := privateBatchWrapper8_f404 a h
-  have uc1_4 := privateBatchWrapper8_f405 a h
-  have uz1_4 := privateBatchWrapper8_f406 a h
+  have q1_4_0 := privateBatchWrapper8_f415 a h
+  have q1_4_1 := privateBatchWrapper8_f416 a h
+  have q1_4_2 := privateBatchWrapper8_f417 a h
+  have q1_4_3 := privateBatchWrapper8_f418 a h
+  have q1_4a := privateBatchWrapper8_f419 a h
+  have q1_4b := privateBatchWrapper8_f420 a h
+  have q1_4m := privateBatchWrapper8_f421 a h
+  have uz1_4 := privateBatchWrapper8_f422 a h
   rw [kzero] at uz1_4
-  have un1_5 := privateBatchWrapper8_f373 a h
-  have um1_5 := privateBatchWrapper8_f407 a h
-  have ub1_5 := privateBatchWrapper8_f408 a h
-  have q1_5_0 := privateBatchWrapper8_f409 a h
-  have q1_5_1 := privateBatchWrapper8_f410 a h
-  have q1_5_2 := privateBatchWrapper8_f411 a h
-  have q1_5_3 := privateBatchWrapper8_f412 a h
-  have q1_5a := privateBatchWrapper8_f413 a h
-  have q1_5b := privateBatchWrapper8_f414 a h
-  have q1_5m := privateBatchWrapper8_f415 a h
-  have uc1_5 := privateBatchWrapper8_f416 a h
-  have uz1_5 := privateBatchWrapper8_f417 a h
+  have q1_5_0 := privateBatchWrapper8_f423 a h
+  have q1_5_1 := privateBatchWrapper8_f424 a h
+  have q1_5_2 := privateBatchWrapper8_f425 a h
+  have q1_5_3 := privateBatchWrapper8_f426 a h
+  have q1_5a := privateBatchWrapper8_f427 a h
+  have q1_5b := privateBatchWrapper8_f428 a h
+  have q1_5m := privateBatchWrapper8_f429 a h
+  have uz1_5 := privateBatchWrapper8_f430 a h
   rw [kzero] at uz1_5
-  have un1_6 := privateBatchWrapper8_f373 a h
-  have um1_6 := privateBatchWrapper8_f418 a h
-  have ub1_6 := privateBatchWrapper8_f419 a h
-  have q1_6_0 := privateBatchWrapper8_f420 a h
-  have q1_6_1 := privateBatchWrapper8_f421 a h
-  have q1_6_2 := privateBatchWrapper8_f422 a h
-  have q1_6_3 := privateBatchWrapper8_f423 a h
-  have q1_6a := privateBatchWrapper8_f424 a h
-  have q1_6b := privateBatchWrapper8_f425 a h
-  have q1_6m := privateBatchWrapper8_f426 a h
-  have uc1_6 := privateBatchWrapper8_f427 a h
-  have uz1_6 := privateBatchWrapper8_f428 a h
+  have q1_6_0 := privateBatchWrapper8_f431 a h
+  have q1_6_1 := privateBatchWrapper8_f432 a h
+  have q1_6_2 := privateBatchWrapper8_f433 a h
+  have q1_6_3 := privateBatchWrapper8_f434 a h
+  have q1_6a := privateBatchWrapper8_f435 a h
+  have q1_6b := privateBatchWrapper8_f436 a h
+  have q1_6m := privateBatchWrapper8_f437 a h
+  have uz1_6 := privateBatchWrapper8_f438 a h
   rw [kzero] at uz1_6
-  have un1_7 := privateBatchWrapper8_f373 a h
-  have um1_7 := privateBatchWrapper8_f429 a h
-  have ub1_7 := privateBatchWrapper8_f430 a h
-  have q1_7_0 := privateBatchWrapper8_f431 a h
-  have q1_7_1 := privateBatchWrapper8_f432 a h
-  have q1_7_2 := privateBatchWrapper8_f433 a h
-  have q1_7_3 := privateBatchWrapper8_f434 a h
-  have q1_7a := privateBatchWrapper8_f435 a h
-  have q1_7b := privateBatchWrapper8_f436 a h
-  have q1_7m := privateBatchWrapper8_f437 a h
-  have uc1_7 := privateBatchWrapper8_f438 a h
-  have uz1_7 := privateBatchWrapper8_f439 a h
+  have q1_7_0 := privateBatchWrapper8_f439 a h
+  have q1_7_1 := privateBatchWrapper8_f440 a h
+  have q1_7_2 := privateBatchWrapper8_f441 a h
+  have q1_7_3 := privateBatchWrapper8_f442 a h
+  have q1_7a := privateBatchWrapper8_f443 a h
+  have q1_7b := privateBatchWrapper8_f444 a h
+  have q1_7m := privateBatchWrapper8_f445 a h
+  have uz1_7 := privateBatchWrapper8_f446 a h
   rw [kzero] at uz1_7
-  have un2_3 := privateBatchWrapper8_f440 a h
-  have um2_3 := privateBatchWrapper8_f441 a h
-  have ub2_3 := privateBatchWrapper8_f442 a h
-  have q2_3_0 := privateBatchWrapper8_f443 a h
-  have q2_3_1 := privateBatchWrapper8_f444 a h
-  have q2_3_2 := privateBatchWrapper8_f445 a h
-  have q2_3_3 := privateBatchWrapper8_f446 a h
-  have q2_3a := privateBatchWrapper8_f447 a h
-  have q2_3b := privateBatchWrapper8_f448 a h
-  have q2_3m := privateBatchWrapper8_f449 a h
-  have uc2_3 := privateBatchWrapper8_f450 a h
-  have uz2_3 := privateBatchWrapper8_f451 a h
+  have q2_3_0 := privateBatchWrapper8_f447 a h
+  have q2_3_1 := privateBatchWrapper8_f448 a h
+  have q2_3_2 := privateBatchWrapper8_f449 a h
+  have q2_3_3 := privateBatchWrapper8_f450 a h
+  have q2_3a := privateBatchWrapper8_f451 a h
+  have q2_3b := privateBatchWrapper8_f452 a h
+  have q2_3m := privateBatchWrapper8_f453 a h
+  have uz2_3 := privateBatchWrapper8_f454 a h
   rw [kzero] at uz2_3
-  have un2_4 := privateBatchWrapper8_f440 a h
-  have um2_4 := privateBatchWrapper8_f452 a h
-  have ub2_4 := privateBatchWrapper8_f453 a h
-  have q2_4_0 := privateBatchWrapper8_f454 a h
-  have q2_4_1 := privateBatchWrapper8_f455 a h
-  have q2_4_2 := privateBatchWrapper8_f456 a h
-  have q2_4_3 := privateBatchWrapper8_f457 a h
-  have q2_4a := privateBatchWrapper8_f458 a h
-  have q2_4b := privateBatchWrapper8_f459 a h
-  have q2_4m := privateBatchWrapper8_f460 a h
-  have uc2_4 := privateBatchWrapper8_f461 a h
+  have q2_4_0 := privateBatchWrapper8_f455 a h
+  have q2_4_1 := privateBatchWrapper8_f456 a h
+  have q2_4_2 := privateBatchWrapper8_f457 a h
+  have q2_4_3 := privateBatchWrapper8_f458 a h
+  have q2_4a := privateBatchWrapper8_f459 a h
+  have q2_4b := privateBatchWrapper8_f460 a h
+  have q2_4m := privateBatchWrapper8_f461 a h
   have uz2_4 := privateBatchWrapper8_f462 a h
   rw [kzero] at uz2_4
-  have un2_5 := privateBatchWrapper8_f440 a h
-  have um2_5 := privateBatchWrapper8_f463 a h
-  have ub2_5 := privateBatchWrapper8_f464 a h
-  have q2_5_0 := privateBatchWrapper8_f465 a h
-  have q2_5_1 := privateBatchWrapper8_f466 a h
-  have q2_5_2 := privateBatchWrapper8_f467 a h
-  have q2_5_3 := privateBatchWrapper8_f468 a h
-  have q2_5a := privateBatchWrapper8_f469 a h
-  have q2_5b := privateBatchWrapper8_f470 a h
-  have q2_5m := privateBatchWrapper8_f471 a h
-  have uc2_5 := privateBatchWrapper8_f472 a h
-  have uz2_5 := privateBatchWrapper8_f473 a h
+  have q2_5_0 := privateBatchWrapper8_f463 a h
+  have q2_5_1 := privateBatchWrapper8_f464 a h
+  have q2_5_2 := privateBatchWrapper8_f465 a h
+  have q2_5_3 := privateBatchWrapper8_f466 a h
+  have q2_5a := privateBatchWrapper8_f467 a h
+  have q2_5b := privateBatchWrapper8_f468 a h
+  have q2_5m := privateBatchWrapper8_f469 a h
+  have uz2_5 := privateBatchWrapper8_f470 a h
   rw [kzero] at uz2_5
-  have un2_6 := privateBatchWrapper8_f440 a h
-  have um2_6 := privateBatchWrapper8_f474 a h
-  have ub2_6 := privateBatchWrapper8_f475 a h
-  have q2_6_0 := privateBatchWrapper8_f476 a h
-  have q2_6_1 := privateBatchWrapper8_f477 a h
-  have q2_6_2 := privateBatchWrapper8_f478 a h
-  have q2_6_3 := privateBatchWrapper8_f479 a h
-  have q2_6a := privateBatchWrapper8_f480 a h
-  have q2_6b := privateBatchWrapper8_f481 a h
-  have q2_6m := privateBatchWrapper8_f482 a h
-  have uc2_6 := privateBatchWrapper8_f483 a h
-  have uz2_6 := privateBatchWrapper8_f484 a h
+  have q2_6_0 := privateBatchWrapper8_f471 a h
+  have q2_6_1 := privateBatchWrapper8_f472 a h
+  have q2_6_2 := privateBatchWrapper8_f473 a h
+  have q2_6_3 := privateBatchWrapper8_f474 a h
+  have q2_6a := privateBatchWrapper8_f475 a h
+  have q2_6b := privateBatchWrapper8_f476 a h
+  have q2_6m := privateBatchWrapper8_f477 a h
+  have uz2_6 := privateBatchWrapper8_f478 a h
   rw [kzero] at uz2_6
-  have un2_7 := privateBatchWrapper8_f440 a h
-  have um2_7 := privateBatchWrapper8_f485 a h
-  have ub2_7 := privateBatchWrapper8_f486 a h
-  have q2_7_0 := privateBatchWrapper8_f487 a h
-  have q2_7_1 := privateBatchWrapper8_f488 a h
-  have q2_7_2 := privateBatchWrapper8_f489 a h
-  have q2_7_3 := privateBatchWrapper8_f490 a h
-  have q2_7a := privateBatchWrapper8_f491 a h
-  have q2_7b := privateBatchWrapper8_f492 a h
-  have q2_7m := privateBatchWrapper8_f493 a h
-  have uc2_7 := privateBatchWrapper8_f494 a h
-  have uz2_7 := privateBatchWrapper8_f495 a h
+  have q2_7_0 := privateBatchWrapper8_f479 a h
+  have q2_7_1 := privateBatchWrapper8_f480 a h
+  have q2_7_2 := privateBatchWrapper8_f481 a h
+  have q2_7_3 := privateBatchWrapper8_f482 a h
+  have q2_7a := privateBatchWrapper8_f483 a h
+  have q2_7b := privateBatchWrapper8_f484 a h
+  have q2_7m := privateBatchWrapper8_f485 a h
+  have uz2_7 := privateBatchWrapper8_f486 a h
   rw [kzero] at uz2_7
-  have un3_4 := privateBatchWrapper8_f496 a h
-  have um3_4 := privateBatchWrapper8_f497 a h
-  have ub3_4 := privateBatchWrapper8_f498 a h
-  have q3_4_0 := privateBatchWrapper8_f499 a h
-  have q3_4_1 := privateBatchWrapper8_f500 a h
-  have q3_4_2 := privateBatchWrapper8_f501 a h
-  have q3_4_3 := privateBatchWrapper8_f502 a h
-  have q3_4a := privateBatchWrapper8_f503 a h
-  have q3_4b := privateBatchWrapper8_f504 a h
-  have q3_4m := privateBatchWrapper8_f505 a h
-  have uc3_4 := privateBatchWrapper8_f506 a h
-  have uz3_4 := privateBatchWrapper8_f507 a h
+  have q3_4_0 := privateBatchWrapper8_f487 a h
+  have q3_4_1 := privateBatchWrapper8_f488 a h
+  have q3_4_2 := privateBatchWrapper8_f489 a h
+  have q3_4_3 := privateBatchWrapper8_f490 a h
+  have q3_4a := privateBatchWrapper8_f491 a h
+  have q3_4b := privateBatchWrapper8_f492 a h
+  have q3_4m := privateBatchWrapper8_f493 a h
+  have uz3_4 := privateBatchWrapper8_f494 a h
   rw [kzero] at uz3_4
-  have un3_5 := privateBatchWrapper8_f496 a h
-  have um3_5 := privateBatchWrapper8_f508 a h
-  have ub3_5 := privateBatchWrapper8_f509 a h
-  have q3_5_0 := privateBatchWrapper8_f510 a h
-  have q3_5_1 := privateBatchWrapper8_f511 a h
-  have q3_5_2 := privateBatchWrapper8_f512 a h
-  have q3_5_3 := privateBatchWrapper8_f513 a h
-  have q3_5a := privateBatchWrapper8_f514 a h
-  have q3_5b := privateBatchWrapper8_f515 a h
-  have q3_5m := privateBatchWrapper8_f516 a h
-  have uc3_5 := privateBatchWrapper8_f517 a h
-  have uz3_5 := privateBatchWrapper8_f518 a h
+  have q3_5_0 := privateBatchWrapper8_f495 a h
+  have q3_5_1 := privateBatchWrapper8_f496 a h
+  have q3_5_2 := privateBatchWrapper8_f497 a h
+  have q3_5_3 := privateBatchWrapper8_f498 a h
+  have q3_5a := privateBatchWrapper8_f499 a h
+  have q3_5b := privateBatchWrapper8_f500 a h
+  have q3_5m := privateBatchWrapper8_f501 a h
+  have uz3_5 := privateBatchWrapper8_f502 a h
   rw [kzero] at uz3_5
-  have un3_6 := privateBatchWrapper8_f496 a h
-  have um3_6 := privateBatchWrapper8_f519 a h
-  have ub3_6 := privateBatchWrapper8_f520 a h
-  have q3_6_0 := privateBatchWrapper8_f521 a h
-  have q3_6_1 := privateBatchWrapper8_f522 a h
-  have q3_6_2 := privateBatchWrapper8_f523 a h
-  have q3_6_3 := privateBatchWrapper8_f524 a h
-  have q3_6a := privateBatchWrapper8_f525 a h
-  have q3_6b := privateBatchWrapper8_f526 a h
-  have q3_6m := privateBatchWrapper8_f527 a h
-  have uc3_6 := privateBatchWrapper8_f528 a h
-  have uz3_6 := privateBatchWrapper8_f529 a h
+  have q3_6_0 := privateBatchWrapper8_f503 a h
+  have q3_6_1 := privateBatchWrapper8_f504 a h
+  have q3_6_2 := privateBatchWrapper8_f505 a h
+  have q3_6_3 := privateBatchWrapper8_f506 a h
+  have q3_6a := privateBatchWrapper8_f507 a h
+  have q3_6b := privateBatchWrapper8_f508 a h
+  have q3_6m := privateBatchWrapper8_f509 a h
+  have uz3_6 := privateBatchWrapper8_f510 a h
   rw [kzero] at uz3_6
-  have un3_7 := privateBatchWrapper8_f496 a h
-  have um3_7 := privateBatchWrapper8_f530 a h
-  have ub3_7 := privateBatchWrapper8_f531 a h
-  have q3_7_0 := privateBatchWrapper8_f532 a h
-  have q3_7_1 := privateBatchWrapper8_f533 a h
-  have q3_7_2 := privateBatchWrapper8_f534 a h
-  have q3_7_3 := privateBatchWrapper8_f535 a h
-  have q3_7a := privateBatchWrapper8_f536 a h
-  have q3_7b := privateBatchWrapper8_f537 a h
-  have q3_7m := privateBatchWrapper8_f538 a h
-  have uc3_7 := privateBatchWrapper8_f539 a h
-  have uz3_7 := privateBatchWrapper8_f540 a h
+  have q3_7_0 := privateBatchWrapper8_f511 a h
+  have q3_7_1 := privateBatchWrapper8_f512 a h
+  have q3_7_2 := privateBatchWrapper8_f513 a h
+  have q3_7_3 := privateBatchWrapper8_f514 a h
+  have q3_7a := privateBatchWrapper8_f515 a h
+  have q3_7b := privateBatchWrapper8_f516 a h
+  have q3_7m := privateBatchWrapper8_f517 a h
+  have uz3_7 := privateBatchWrapper8_f518 a h
   rw [kzero] at uz3_7
-  have un4_5 := privateBatchWrapper8_f541 a h
-  have um4_5 := privateBatchWrapper8_f542 a h
-  have ub4_5 := privateBatchWrapper8_f543 a h
-  have q4_5_0 := privateBatchWrapper8_f544 a h
-  have q4_5_1 := privateBatchWrapper8_f545 a h
-  have q4_5_2 := privateBatchWrapper8_f546 a h
-  have q4_5_3 := privateBatchWrapper8_f547 a h
-  have q4_5a := privateBatchWrapper8_f548 a h
-  have q4_5b := privateBatchWrapper8_f549 a h
-  have q4_5m := privateBatchWrapper8_f550 a h
-  have uc4_5 := privateBatchWrapper8_f551 a h
-  have uz4_5 := privateBatchWrapper8_f552 a h
+  have q4_5_0 := privateBatchWrapper8_f519 a h
+  have q4_5_1 := privateBatchWrapper8_f520 a h
+  have q4_5_2 := privateBatchWrapper8_f521 a h
+  have q4_5_3 := privateBatchWrapper8_f522 a h
+  have q4_5a := privateBatchWrapper8_f523 a h
+  have q4_5b := privateBatchWrapper8_f524 a h
+  have q4_5m := privateBatchWrapper8_f525 a h
+  have uz4_5 := privateBatchWrapper8_f526 a h
   rw [kzero] at uz4_5
-  have un4_6 := privateBatchWrapper8_f541 a h
-  have um4_6 := privateBatchWrapper8_f553 a h
-  have ub4_6 := privateBatchWrapper8_f554 a h
-  have q4_6_0 := privateBatchWrapper8_f555 a h
-  have q4_6_1 := privateBatchWrapper8_f556 a h
-  have q4_6_2 := privateBatchWrapper8_f557 a h
-  have q4_6_3 := privateBatchWrapper8_f558 a h
-  have q4_6a := privateBatchWrapper8_f559 a h
-  have q4_6b := privateBatchWrapper8_f560 a h
-  have q4_6m := privateBatchWrapper8_f561 a h
-  have uc4_6 := privateBatchWrapper8_f562 a h
-  have uz4_6 := privateBatchWrapper8_f563 a h
+  have q4_6_0 := privateBatchWrapper8_f527 a h
+  have q4_6_1 := privateBatchWrapper8_f528 a h
+  have q4_6_2 := privateBatchWrapper8_f529 a h
+  have q4_6_3 := privateBatchWrapper8_f530 a h
+  have q4_6a := privateBatchWrapper8_f531 a h
+  have q4_6b := privateBatchWrapper8_f532 a h
+  have q4_6m := privateBatchWrapper8_f533 a h
+  have uz4_6 := privateBatchWrapper8_f534 a h
   rw [kzero] at uz4_6
-  have un4_7 := privateBatchWrapper8_f541 a h
-  have um4_7 := privateBatchWrapper8_f564 a h
-  have ub4_7 := privateBatchWrapper8_f565 a h
-  have q4_7_0 := privateBatchWrapper8_f566 a h
-  have q4_7_1 := privateBatchWrapper8_f567 a h
-  have q4_7_2 := privateBatchWrapper8_f568 a h
-  have q4_7_3 := privateBatchWrapper8_f569 a h
-  have q4_7a := privateBatchWrapper8_f570 a h
-  have q4_7b := privateBatchWrapper8_f571 a h
-  have q4_7m := privateBatchWrapper8_f572 a h
-  have uc4_7 := privateBatchWrapper8_f573 a h
-  have uz4_7 := privateBatchWrapper8_f574 a h
+  have q4_7_0 := privateBatchWrapper8_f535 a h
+  have q4_7_1 := privateBatchWrapper8_f536 a h
+  have q4_7_2 := privateBatchWrapper8_f537 a h
+  have q4_7_3 := privateBatchWrapper8_f538 a h
+  have q4_7a := privateBatchWrapper8_f539 a h
+  have q4_7b := privateBatchWrapper8_f540 a h
+  have q4_7m := privateBatchWrapper8_f541 a h
+  have uz4_7 := privateBatchWrapper8_f542 a h
   rw [kzero] at uz4_7
-  have un5_6 := privateBatchWrapper8_f575 a h
-  have um5_6 := privateBatchWrapper8_f576 a h
-  have ub5_6 := privateBatchWrapper8_f577 a h
-  have q5_6_0 := privateBatchWrapper8_f578 a h
-  have q5_6_1 := privateBatchWrapper8_f579 a h
-  have q5_6_2 := privateBatchWrapper8_f580 a h
-  have q5_6_3 := privateBatchWrapper8_f581 a h
-  have q5_6a := privateBatchWrapper8_f582 a h
-  have q5_6b := privateBatchWrapper8_f583 a h
-  have q5_6m := privateBatchWrapper8_f584 a h
-  have uc5_6 := privateBatchWrapper8_f585 a h
-  have uz5_6 := privateBatchWrapper8_f586 a h
+  have q5_6_0 := privateBatchWrapper8_f543 a h
+  have q5_6_1 := privateBatchWrapper8_f544 a h
+  have q5_6_2 := privateBatchWrapper8_f545 a h
+  have q5_6_3 := privateBatchWrapper8_f546 a h
+  have q5_6a := privateBatchWrapper8_f547 a h
+  have q5_6b := privateBatchWrapper8_f548 a h
+  have q5_6m := privateBatchWrapper8_f549 a h
+  have uz5_6 := privateBatchWrapper8_f550 a h
   rw [kzero] at uz5_6
-  have un5_7 := privateBatchWrapper8_f575 a h
-  have um5_7 := privateBatchWrapper8_f587 a h
-  have ub5_7 := privateBatchWrapper8_f588 a h
-  have q5_7_0 := privateBatchWrapper8_f589 a h
-  have q5_7_1 := privateBatchWrapper8_f590 a h
-  have q5_7_2 := privateBatchWrapper8_f591 a h
-  have q5_7_3 := privateBatchWrapper8_f592 a h
-  have q5_7a := privateBatchWrapper8_f593 a h
-  have q5_7b := privateBatchWrapper8_f594 a h
-  have q5_7m := privateBatchWrapper8_f595 a h
-  have uc5_7 := privateBatchWrapper8_f596 a h
-  have uz5_7 := privateBatchWrapper8_f597 a h
+  have q5_7_0 := privateBatchWrapper8_f551 a h
+  have q5_7_1 := privateBatchWrapper8_f552 a h
+  have q5_7_2 := privateBatchWrapper8_f553 a h
+  have q5_7_3 := privateBatchWrapper8_f554 a h
+  have q5_7a := privateBatchWrapper8_f555 a h
+  have q5_7b := privateBatchWrapper8_f556 a h
+  have q5_7m := privateBatchWrapper8_f557 a h
+  have uz5_7 := privateBatchWrapper8_f558 a h
   rw [kzero] at uz5_7
-  have un6_7 := privateBatchWrapper8_f598 a h
-  have um6_7 := privateBatchWrapper8_f599 a h
-  have ub6_7 := privateBatchWrapper8_f600 a h
-  have q6_7_0 := privateBatchWrapper8_f601 a h
-  have q6_7_1 := privateBatchWrapper8_f602 a h
-  have q6_7_2 := privateBatchWrapper8_f603 a h
-  have q6_7_3 := privateBatchWrapper8_f604 a h
-  have q6_7a := privateBatchWrapper8_f605 a h
-  have q6_7b := privateBatchWrapper8_f606 a h
-  have q6_7m := privateBatchWrapper8_f607 a h
-  have uc6_7 := privateBatchWrapper8_f608 a h
-  have uz6_7 := privateBatchWrapper8_f609 a h
+  have q6_7_0 := privateBatchWrapper8_f559 a h
+  have q6_7_1 := privateBatchWrapper8_f560 a h
+  have q6_7_2 := privateBatchWrapper8_f561 a h
+  have q6_7_3 := privateBatchWrapper8_f562 a h
+  have q6_7a := privateBatchWrapper8_f563 a h
+  have q6_7b := privateBatchWrapper8_f564 a h
+  have q6_7m := privateBatchWrapper8_f565 a h
+  have uz6_7 := privateBatchWrapper8_f566 a h
   rw [kzero] at uz6_7
-  have s0_0 := privateBatchWrapper8_f613 a h
-  have s0_1 := privateBatchWrapper8_f614 a h
-  have s0_2 := privateBatchWrapper8_f615 a h
-  have s0_3 := privateBatchWrapper8_f616 a h
-  have s1_0 := privateBatchWrapper8_f619 a h
-  have s1_1 := privateBatchWrapper8_f620 a h
-  have s1_2 := privateBatchWrapper8_f621 a h
-  have s1_3 := privateBatchWrapper8_f622 a h
-  have s2_0 := privateBatchWrapper8_f625 a h
-  have s2_1 := privateBatchWrapper8_f626 a h
-  have s2_2 := privateBatchWrapper8_f627 a h
-  have s2_3 := privateBatchWrapper8_f628 a h
-  have s3_0 := privateBatchWrapper8_f631 a h
-  have s3_1 := privateBatchWrapper8_f632 a h
-  have s3_2 := privateBatchWrapper8_f633 a h
-  have s3_3 := privateBatchWrapper8_f634 a h
-  have s4_0 := privateBatchWrapper8_f637 a h
-  have s4_1 := privateBatchWrapper8_f638 a h
-  have s4_2 := privateBatchWrapper8_f639 a h
-  have s4_3 := privateBatchWrapper8_f640 a h
-  have s5_0 := privateBatchWrapper8_f643 a h
-  have s5_1 := privateBatchWrapper8_f644 a h
-  have s5_2 := privateBatchWrapper8_f645 a h
-  have s5_3 := privateBatchWrapper8_f646 a h
-  have s6_0 := privateBatchWrapper8_f649 a h
-  have s6_1 := privateBatchWrapper8_f650 a h
-  have s6_2 := privateBatchWrapper8_f651 a h
-  have s6_3 := privateBatchWrapper8_f652 a h
-  have s7_0 := privateBatchWrapper8_f655 a h
-  have s7_1 := privateBatchWrapper8_f656 a h
-  have s7_2 := privateBatchWrapper8_f657 a h
-  have s7_3 := privateBatchWrapper8_f658 a h
-  obtain ⟨hi0_0, hi0_1, hi0_2, hi0_3⟩ := privateBatchWrapper8_f611 perm a h hp
-  obtain ⟨ho0_0, ho0_1, ho0_2, ho0_3⟩ := privateBatchWrapper8_f612 perm a h hp
-  obtain ⟨hi1_0, hi1_1, hi1_2, hi1_3⟩ := privateBatchWrapper8_f617 perm a h hp
-  obtain ⟨ho1_0, ho1_1, ho1_2, ho1_3⟩ := privateBatchWrapper8_f618 perm a h hp
-  obtain ⟨hi2_0, hi2_1, hi2_2, hi2_3⟩ := privateBatchWrapper8_f623 perm a h hp
-  obtain ⟨ho2_0, ho2_1, ho2_2, ho2_3⟩ := privateBatchWrapper8_f624 perm a h hp
-  obtain ⟨hi3_0, hi3_1, hi3_2, hi3_3⟩ := privateBatchWrapper8_f629 perm a h hp
-  obtain ⟨ho3_0, ho3_1, ho3_2, ho3_3⟩ := privateBatchWrapper8_f630 perm a h hp
-  obtain ⟨hi4_0, hi4_1, hi4_2, hi4_3⟩ := privateBatchWrapper8_f635 perm a h hp
-  obtain ⟨ho4_0, ho4_1, ho4_2, ho4_3⟩ := privateBatchWrapper8_f636 perm a h hp
-  obtain ⟨hi5_0, hi5_1, hi5_2, hi5_3⟩ := privateBatchWrapper8_f641 perm a h hp
-  obtain ⟨ho5_0, ho5_1, ho5_2, ho5_3⟩ := privateBatchWrapper8_f642 perm a h hp
-  obtain ⟨hi6_0, hi6_1, hi6_2, hi6_3⟩ := privateBatchWrapper8_f647 perm a h hp
-  obtain ⟨ho6_0, ho6_1, ho6_2, ho6_3⟩ := privateBatchWrapper8_f648 perm a h hp
-  obtain ⟨hi7_0, hi7_1, hi7_2, hi7_3⟩ := privateBatchWrapper8_f653 perm a h hp
-  obtain ⟨ho7_0, ho7_1, ho7_2, ho7_3⟩ := privateBatchWrapper8_f654 perm a h hp
+  obtain ⟨hi0_0, hi0_1, hi0_2, hi0_3⟩ := privateBatchWrapper8_f295 perm a h hp
+  obtain ⟨ho0_0, ho0_1, ho0_2, ho0_3⟩ := privateBatchWrapper8_f296 perm a h hp
+  obtain ⟨hi1_0, hi1_1, hi1_2, hi1_3⟩ := privateBatchWrapper8_f301 perm a h hp
+  obtain ⟨ho1_0, ho1_1, ho1_2, ho1_3⟩ := privateBatchWrapper8_f302 perm a h hp
+  obtain ⟨hi2_0, hi2_1, hi2_2, hi2_3⟩ := privateBatchWrapper8_f307 perm a h hp
+  obtain ⟨ho2_0, ho2_1, ho2_2, ho2_3⟩ := privateBatchWrapper8_f308 perm a h hp
+  obtain ⟨hi3_0, hi3_1, hi3_2, hi3_3⟩ := privateBatchWrapper8_f313 perm a h hp
+  obtain ⟨ho3_0, ho3_1, ho3_2, ho3_3⟩ := privateBatchWrapper8_f314 perm a h hp
+  obtain ⟨hi4_0, hi4_1, hi4_2, hi4_3⟩ := privateBatchWrapper8_f319 perm a h hp
+  obtain ⟨ho4_0, ho4_1, ho4_2, ho4_3⟩ := privateBatchWrapper8_f320 perm a h hp
+  obtain ⟨hi5_0, hi5_1, hi5_2, hi5_3⟩ := privateBatchWrapper8_f325 perm a h hp
+  obtain ⟨ho5_0, ho5_1, ho5_2, ho5_3⟩ := privateBatchWrapper8_f326 perm a h hp
+  obtain ⟨hi6_0, hi6_1, hi6_2, hi6_3⟩ := privateBatchWrapper8_f331 perm a h hp
+  obtain ⟨ho6_0, ho6_1, ho6_2, ho6_3⟩ := privateBatchWrapper8_f332 perm a h hp
+  obtain ⟨hi7_0, hi7_1, hi7_2, hi7_3⟩ := privateBatchWrapper8_f337 perm a h hp
+  obtain ⟨ho7_0, ho7_1, ho7_2, ho7_3⟩ := privateBatchWrapper8_f338 perm a h hp
 
   have hd0 : a (.wire 1 55) = (row a 0).isDummy := by rw [e0m, e0a, e0b]; rfl
   have hd1 : a (.wire 3 39) = (row a 1).isDummy := by rw [e1m, e1a, e1b]; rfl
@@ -1078,102 +966,218 @@ theorem sound (perm : St p → St p) (hpg : WormholeSpec.goldilocks ≤ p)
       unfold feeDen; rw [Nat.cast_ofNat, ← kten, ← fc]; exact fcr
     · show rangeCheck (a (.wire 34 11) * (feeDen - a (.virt 90)) - a (.wire 65 15) * feeDen) 52
       unfold feeDen; rw [Nat.cast_ofNat, ← kten, ← fc, ← fl, ← fr, ← fd]; exact fdr
+  have hs0_0 : a (.wire 33 59) = (row a 0).slot.sel 0 := by rw [s0_0, hd0]; rfl
+  have hs0_1 : a (.wire 74 7) = (row a 0).slot.sel 1 := by rw [s0_1, hd0]; rfl
+  have hs0_2 : a (.wire 74 15) = (row a 0).slot.sel 2 := by rw [s0_2, hd0]; rfl
+  have hs0_3 : a (.wire 74 23) = (row a 0).slot.sel 3 := by rw [s0_3, hd0]; rfl
+  have hs1_0 : a (.wire 74 31) = (row a 1).slot.sel 0 := by rw [s1_0, hd1]; rfl
+  have hs1_1 : a (.wire 74 39) = (row a 1).slot.sel 1 := by rw [s1_1, hd1]; rfl
+  have hs1_2 : a (.wire 74 47) = (row a 1).slot.sel 2 := by rw [s1_2, hd1]; rfl
+  have hs1_3 : a (.wire 74 55) = (row a 1).slot.sel 3 := by rw [s1_3, hd1]; rfl
+  have hs2_0 : a (.wire 79 3) = (row a 2).slot.sel 0 := by rw [s2_0, hd2]; rfl
+  have hs2_1 : a (.wire 79 11) = (row a 2).slot.sel 1 := by rw [s2_1, hd2]; rfl
+  have hs2_2 : a (.wire 79 19) = (row a 2).slot.sel 2 := by rw [s2_2, hd2]; rfl
+  have hs2_3 : a (.wire 79 27) = (row a 2).slot.sel 3 := by rw [s2_3, hd2]; rfl
+  have hs3_0 : a (.wire 79 35) = (row a 3).slot.sel 0 := by rw [s3_0, hd3]; rfl
+  have hs3_1 : a (.wire 79 43) = (row a 3).slot.sel 1 := by rw [s3_1, hd3]; rfl
+  have hs3_2 : a (.wire 79 51) = (row a 3).slot.sel 2 := by rw [s3_2, hd3]; rfl
+  have hs3_3 : a (.wire 79 59) = (row a 3).slot.sel 3 := by rw [s3_3, hd3]; rfl
+  have hs4_0 : a (.wire 84 7) = (row a 4).slot.sel 0 := by rw [s4_0, hd4]; rfl
+  have hs4_1 : a (.wire 84 15) = (row a 4).slot.sel 1 := by rw [s4_1, hd4]; rfl
+  have hs4_2 : a (.wire 84 23) = (row a 4).slot.sel 2 := by rw [s4_2, hd4]; rfl
+  have hs4_3 : a (.wire 84 31) = (row a 4).slot.sel 3 := by rw [s4_3, hd4]; rfl
+  have hs5_0 : a (.wire 84 39) = (row a 5).slot.sel 0 := by rw [s5_0, hd5]; rfl
+  have hs5_1 : a (.wire 84 47) = (row a 5).slot.sel 1 := by rw [s5_1, hd5]; rfl
+  have hs5_2 : a (.wire 84 55) = (row a 5).slot.sel 2 := by rw [s5_2, hd5]; rfl
+  have hs5_3 : a (.wire 87 3) = (row a 5).slot.sel 3 := by rw [s5_3, hd5]; rfl
+  have hs6_0 : a (.wire 87 11) = (row a 6).slot.sel 0 := by rw [s6_0, hd6]; rfl
+  have hs6_1 : a (.wire 87 19) = (row a 6).slot.sel 1 := by rw [s6_1, hd6]; rfl
+  have hs6_2 : a (.wire 87 27) = (row a 6).slot.sel 2 := by rw [s6_2, hd6]; rfl
+  have hs6_3 : a (.wire 87 35) = (row a 6).slot.sel 3 := by rw [s6_3, hd6]; rfl
+  have hs7_0 : a (.wire 87 43) = (row a 7).slot.sel 0 := by rw [s7_0, hd7]; rfl
+  have hs7_1 : a (.wire 87 51) = (row a 7).slot.sel 1 := by rw [s7_1, hd7]; rfl
+  have hs7_2 : a (.wire 87 59) = (row a 7).slot.sel 2 := by rw [s7_2, hd7]; rfl
+  have hs7_3 : a (.wire 92 7) = (row a 7).slot.sel 3 := by rw [s7_3, hd7]; rfl
   have hnulls : (out a).nullifiers = ((rows a).map fun r => r.slot.sel).map valDigest := by
-    show ([⟨(a (.wire 118 23)).val, (a (.wire 118 31)).val, (a (.wire 118 39)).val, (a (.wire 118 47)).val⟩,
-      ⟨(a (.wire 118 55)).val, (a (.wire 123 3)).val, (a (.wire 123 11)).val, (a (.wire 123 19)).val⟩,
-      ⟨(a (.wire 123 27)).val, (a (.wire 123 35)).val, (a (.wire 123 43)).val, (a (.wire 123 51)).val⟩,
-      ⟨(a (.wire 123 59)).val, (a (.wire 128 7)).val, (a (.wire 128 15)).val, (a (.wire 128 23)).val⟩,
-      ⟨(a (.wire 128 31)).val, (a (.wire 128 39)).val, (a (.wire 128 47)).val, (a (.wire 128 55)).val⟩,
-      ⟨(a (.wire 133 3)).val, (a (.wire 133 11)).val, (a (.wire 133 19)).val, (a (.wire 133 27)).val⟩,
-      ⟨(a (.wire 133 35)).val, (a (.wire 133 43)).val, (a (.wire 133 51)).val, (a (.wire 133 59)).val⟩,
-      ⟨(a (.wire 138 7)).val, (a (.wire 138 15)).val, (a (.wire 138 23)).val, (a (.wire 138 31)).val⟩] : List Digest) = _
-    rw [s0_0, s0_1, s0_2, s0_3, s1_0, s1_1, s1_2, s1_3, s2_0, s2_1, s2_2, s2_3, s3_0, s3_1, s3_2, s3_3, s4_0, s4_1, s4_2, s4_3, s5_0, s5_1, s5_2, s5_3, s6_0, s6_1, s6_2, s6_3, s7_0, s7_1, s7_2, s7_3, hd0, hd1, hd2, hd3, hd4, hd5, hd6, hd7]
+    show ([⟨(a (.wire 33 59)).val, (a (.wire 74 7)).val, (a (.wire 74 15)).val, (a (.wire 74 23)).val⟩,
+      ⟨(a (.wire 74 31)).val, (a (.wire 74 39)).val, (a (.wire 74 47)).val, (a (.wire 74 55)).val⟩,
+      ⟨(a (.wire 79 3)).val, (a (.wire 79 11)).val, (a (.wire 79 19)).val, (a (.wire 79 27)).val⟩,
+      ⟨(a (.wire 79 35)).val, (a (.wire 79 43)).val, (a (.wire 79 51)).val, (a (.wire 79 59)).val⟩,
+      ⟨(a (.wire 84 7)).val, (a (.wire 84 15)).val, (a (.wire 84 23)).val, (a (.wire 84 31)).val⟩,
+      ⟨(a (.wire 84 39)).val, (a (.wire 84 47)).val, (a (.wire 84 55)).val, (a (.wire 87 3)).val⟩,
+      ⟨(a (.wire 87 11)).val, (a (.wire 87 19)).val, (a (.wire 87 27)).val, (a (.wire 87 35)).val⟩,
+      ⟨(a (.wire 87 43)).val, (a (.wire 87 51)).val, (a (.wire 87 59)).val, (a (.wire 92 7)).val⟩] : List Digest) = _
+    rw [hs0_0, hs0_1, hs0_2, hs0_3, hs1_0, hs1_1, hs1_2, hs1_3, hs2_0, hs2_1, hs2_2, hs2_3, hs3_0, hs3_1, hs3_2, hs3_3, hs4_0, hs4_1, hs4_2, hs4_3, hs5_0, hs5_1, hs5_2, hs5_3, hs6_0, hs6_1, hs6_2, hs6_3, hs7_0, hs7_1, hs7_2, hs7_3]
     rfl
-  have u0_1 : UniqCheck (row a 0).nullifier (row a 1).nullifier (row a 0).isDummy (row a 1).isDummy :=
-    ⟨a (.wire 73 19), ⟨![a (.virt 413), a (.virt 415), a (.virt 417), a (.virt 419)], ![a (.virt 414), a (.virt 416), a (.virt 418), a (.virt 420)], fun j => by fin_cases j <;> assumption, by rw [q0_1m, q0_1a, q0_1b]; rfl⟩, by
-      rw [← hd0, ← hd1, ← un0_1, ← um0_1, ← ub0_1, ← uc0_1]; exact uz0_1⟩
-  have u0_2 : UniqCheck (row a 0).nullifier (row a 2).nullifier (row a 0).isDummy (row a 2).isDummy :=
-    ⟨a (.wire 75 11), ⟨![a (.virt 421), a (.virt 423), a (.virt 425), a (.virt 427)], ![a (.virt 422), a (.virt 424), a (.virt 426), a (.virt 428)], fun j => by fin_cases j <;> assumption, by rw [q0_2m, q0_2a, q0_2b]; rfl⟩, by
-      rw [← hd0, ← hd2, ← un0_2, ← um0_2, ← ub0_2, ← uc0_2]; exact uz0_2⟩
-  have u0_3 : UniqCheck (row a 0).nullifier (row a 3).nullifier (row a 0).isDummy (row a 3).isDummy :=
-    ⟨a (.wire 77 3), ⟨![a (.virt 429), a (.virt 431), a (.virt 433), a (.virt 435)], ![a (.virt 430), a (.virt 432), a (.virt 434), a (.virt 436)], fun j => by fin_cases j <;> assumption, by rw [q0_3m, q0_3a, q0_3b]; rfl⟩, by
-      rw [← hd0, ← hd3, ← un0_3, ← um0_3, ← ub0_3, ← uc0_3]; exact uz0_3⟩
-  have u0_4 : UniqCheck (row a 0).nullifier (row a 4).nullifier (row a 0).isDummy (row a 4).isDummy :=
-    ⟨a (.wire 77 55), ⟨![a (.virt 437), a (.virt 439), a (.virt 441), a (.virt 443)], ![a (.virt 438), a (.virt 440), a (.virt 442), a (.virt 444)], fun j => by fin_cases j <;> assumption, by rw [q0_4m, q0_4a, q0_4b]; rfl⟩, by
-      rw [← hd0, ← hd4, ← un0_4, ← um0_4, ← ub0_4, ← uc0_4]; exact uz0_4⟩
-  have u0_5 : UniqCheck (row a 0).nullifier (row a 5).nullifier (row a 0).isDummy (row a 5).isDummy :=
-    ⟨a (.wire 79 47), ⟨![a (.virt 445), a (.virt 447), a (.virt 449), a (.virt 451)], ![a (.virt 446), a (.virt 448), a (.virt 450), a (.virt 452)], fun j => by fin_cases j <;> assumption, by rw [q0_5m, q0_5a, q0_5b]; rfl⟩, by
-      rw [← hd0, ← hd5, ← un0_5, ← um0_5, ← ub0_5, ← uc0_5]; exact uz0_5⟩
-  have u0_6 : UniqCheck (row a 0).nullifier (row a 6).nullifier (row a 0).isDummy (row a 6).isDummy :=
-    ⟨a (.wire 80 39), ⟨![a (.virt 453), a (.virt 455), a (.virt 457), a (.virt 459)], ![a (.virt 454), a (.virt 456), a (.virt 458), a (.virt 460)], fun j => by fin_cases j <;> assumption, by rw [q0_6m, q0_6a, q0_6b]; rfl⟩, by
-      rw [← hd0, ← hd6, ← un0_6, ← um0_6, ← ub0_6, ← uc0_6]; exact uz0_6⟩
-  have u0_7 : UniqCheck (row a 0).nullifier (row a 7).nullifier (row a 0).isDummy (row a 7).isDummy :=
-    ⟨a (.wire 82 31), ⟨![a (.virt 461), a (.virt 463), a (.virt 465), a (.virt 467)], ![a (.virt 462), a (.virt 464), a (.virt 466), a (.virt 468)], fun j => by fin_cases j <;> assumption, by rw [q0_7m, q0_7a, q0_7b]; rfl⟩, by
-      rw [← hd0, ← hd7, ← un0_7, ← um0_7, ← ub0_7, ← uc0_7]; exact uz0_7⟩
-  have u1_2 : UniqCheck (row a 1).nullifier (row a 2).nullifier (row a 1).isDummy (row a 2).isDummy :=
-    ⟨a (.wire 84 23), ⟨![a (.virt 469), a (.virt 471), a (.virt 473), a (.virt 475)], ![a (.virt 470), a (.virt 472), a (.virt 474), a (.virt 476)], fun j => by fin_cases j <;> assumption, by rw [q1_2m, q1_2a, q1_2b]; rfl⟩, by
-      rw [← hd1, ← hd2, ← un1_2, ← um1_2, ← ub1_2, ← uc1_2]; exact uz1_2⟩
-  have u1_3 : UniqCheck (row a 1).nullifier (row a 3).nullifier (row a 1).isDummy (row a 3).isDummy :=
-    ⟨a (.wire 86 15), ⟨![a (.virt 477), a (.virt 479), a (.virt 481), a (.virt 483)], ![a (.virt 478), a (.virt 480), a (.virt 482), a (.virt 484)], fun j => by fin_cases j <;> assumption, by rw [q1_3m, q1_3a, q1_3b]; rfl⟩, by
-      rw [← hd1, ← hd3, ← un1_3, ← um1_3, ← ub1_3, ← uc1_3]; exact uz1_3⟩
-  have u1_4 : UniqCheck (row a 1).nullifier (row a 4).nullifier (row a 1).isDummy (row a 4).isDummy :=
-    ⟨a (.wire 88 7), ⟨![a (.virt 485), a (.virt 487), a (.virt 489), a (.virt 491)], ![a (.virt 486), a (.virt 488), a (.virt 490), a (.virt 492)], fun j => by fin_cases j <;> assumption, by rw [q1_4m, q1_4a, q1_4b]; rfl⟩, by
-      rw [← hd1, ← hd4, ← un1_4, ← um1_4, ← ub1_4, ← uc1_4]; exact uz1_4⟩
-  have u1_5 : UniqCheck (row a 1).nullifier (row a 5).nullifier (row a 1).isDummy (row a 5).isDummy :=
-    ⟨a (.wire 88 59), ⟨![a (.virt 493), a (.virt 495), a (.virt 497), a (.virt 499)], ![a (.virt 494), a (.virt 496), a (.virt 498), a (.virt 500)], fun j => by fin_cases j <;> assumption, by rw [q1_5m, q1_5a, q1_5b]; rfl⟩, by
-      rw [← hd1, ← hd5, ← un1_5, ← um1_5, ← ub1_5, ← uc1_5]; exact uz1_5⟩
-  have u1_6 : UniqCheck (row a 1).nullifier (row a 6).nullifier (row a 1).isDummy (row a 6).isDummy :=
-    ⟨a (.wire 90 51), ⟨![a (.virt 501), a (.virt 503), a (.virt 505), a (.virt 507)], ![a (.virt 502), a (.virt 504), a (.virt 506), a (.virt 508)], fun j => by fin_cases j <;> assumption, by rw [q1_6m, q1_6a, q1_6b]; rfl⟩, by
-      rw [← hd1, ← hd6, ← un1_6, ← um1_6, ← ub1_6, ← uc1_6]; exact uz1_6⟩
-  have u1_7 : UniqCheck (row a 1).nullifier (row a 7).nullifier (row a 1).isDummy (row a 7).isDummy :=
-    ⟨a (.wire 92 43), ⟨![a (.virt 509), a (.virt 511), a (.virt 513), a (.virt 515)], ![a (.virt 510), a (.virt 512), a (.virt 514), a (.virt 516)], fun j => by fin_cases j <;> assumption, by rw [q1_7m, q1_7a, q1_7b]; rfl⟩, by
-      rw [← hd1, ← hd7, ← un1_7, ← um1_7, ← ub1_7, ← uc1_7]; exact uz1_7⟩
-  have u2_3 : UniqCheck (row a 2).nullifier (row a 3).nullifier (row a 2).isDummy (row a 3).isDummy :=
-    ⟨a (.wire 94 35), ⟨![a (.virt 517), a (.virt 519), a (.virt 521), a (.virt 523)], ![a (.virt 518), a (.virt 520), a (.virt 522), a (.virt 524)], fun j => by fin_cases j <;> assumption, by rw [q2_3m, q2_3a, q2_3b]; rfl⟩, by
-      rw [← hd2, ← hd3, ← un2_3, ← um2_3, ← ub2_3, ← uc2_3]; exact uz2_3⟩
-  have u2_4 : UniqCheck (row a 2).nullifier (row a 4).nullifier (row a 2).isDummy (row a 4).isDummy :=
-    ⟨a (.wire 96 27), ⟨![a (.virt 525), a (.virt 527), a (.virt 529), a (.virt 531)], ![a (.virt 526), a (.virt 528), a (.virt 530), a (.virt 532)], fun j => by fin_cases j <;> assumption, by rw [q2_4m, q2_4a, q2_4b]; rfl⟩, by
-      rw [← hd2, ← hd4, ← un2_4, ← um2_4, ← ub2_4, ← uc2_4]; exact uz2_4⟩
-  have u2_5 : UniqCheck (row a 2).nullifier (row a 5).nullifier (row a 2).isDummy (row a 5).isDummy :=
-    ⟨a (.wire 98 19), ⟨![a (.virt 533), a (.virt 535), a (.virt 537), a (.virt 539)], ![a (.virt 534), a (.virt 536), a (.virt 538), a (.virt 540)], fun j => by fin_cases j <;> assumption, by rw [q2_5m, q2_5a, q2_5b]; rfl⟩, by
-      rw [← hd2, ← hd5, ← un2_5, ← um2_5, ← ub2_5, ← uc2_5]; exact uz2_5⟩
-  have u2_6 : UniqCheck (row a 2).nullifier (row a 6).nullifier (row a 2).isDummy (row a 6).isDummy :=
-    ⟨a (.wire 100 11), ⟨![a (.virt 541), a (.virt 543), a (.virt 545), a (.virt 547)], ![a (.virt 542), a (.virt 544), a (.virt 546), a (.virt 548)], fun j => by fin_cases j <;> assumption, by rw [q2_6m, q2_6a, q2_6b]; rfl⟩, by
-      rw [← hd2, ← hd6, ← un2_6, ← um2_6, ← ub2_6, ← uc2_6]; exact uz2_6⟩
-  have u2_7 : UniqCheck (row a 2).nullifier (row a 7).nullifier (row a 2).isDummy (row a 7).isDummy :=
-    ⟨a (.wire 102 3), ⟨![a (.virt 549), a (.virt 551), a (.virt 553), a (.virt 555)], ![a (.virt 550), a (.virt 552), a (.virt 554), a (.virt 556)], fun j => by fin_cases j <;> assumption, by rw [q2_7m, q2_7a, q2_7b]; rfl⟩, by
-      rw [← hd2, ← hd7, ← un2_7, ← um2_7, ← ub2_7, ← uc2_7]; exact uz2_7⟩
-  have u3_4 : UniqCheck (row a 3).nullifier (row a 4).nullifier (row a 3).isDummy (row a 4).isDummy :=
-    ⟨a (.wire 102 55), ⟨![a (.virt 557), a (.virt 559), a (.virt 561), a (.virt 563)], ![a (.virt 558), a (.virt 560), a (.virt 562), a (.virt 564)], fun j => by fin_cases j <;> assumption, by rw [q3_4m, q3_4a, q3_4b]; rfl⟩, by
-      rw [← hd3, ← hd4, ← un3_4, ← um3_4, ← ub3_4, ← uc3_4]; exact uz3_4⟩
-  have u3_5 : UniqCheck (row a 3).nullifier (row a 5).nullifier (row a 3).isDummy (row a 5).isDummy :=
-    ⟨a (.wire 104 47), ⟨![a (.virt 565), a (.virt 567), a (.virt 569), a (.virt 571)], ![a (.virt 566), a (.virt 568), a (.virt 570), a (.virt 572)], fun j => by fin_cases j <;> assumption, by rw [q3_5m, q3_5a, q3_5b]; rfl⟩, by
-      rw [← hd3, ← hd5, ← un3_5, ← um3_5, ← ub3_5, ← uc3_5]; exact uz3_5⟩
-  have u3_6 : UniqCheck (row a 3).nullifier (row a 6).nullifier (row a 3).isDummy (row a 6).isDummy :=
-    ⟨a (.wire 105 39), ⟨![a (.virt 573), a (.virt 575), a (.virt 577), a (.virt 579)], ![a (.virt 574), a (.virt 576), a (.virt 578), a (.virt 580)], fun j => by fin_cases j <;> assumption, by rw [q3_6m, q3_6a, q3_6b]; rfl⟩, by
-      rw [← hd3, ← hd6, ← un3_6, ← um3_6, ← ub3_6, ← uc3_6]; exact uz3_6⟩
-  have u3_7 : UniqCheck (row a 3).nullifier (row a 7).nullifier (row a 3).isDummy (row a 7).isDummy :=
-    ⟨a (.wire 107 31), ⟨![a (.virt 581), a (.virt 583), a (.virt 585), a (.virt 587)], ![a (.virt 582), a (.virt 584), a (.virt 586), a (.virt 588)], fun j => by fin_cases j <;> assumption, by rw [q3_7m, q3_7a, q3_7b]; rfl⟩, by
-      rw [← hd3, ← hd7, ← un3_7, ← um3_7, ← ub3_7, ← uc3_7]; exact uz3_7⟩
-  have u4_5 : UniqCheck (row a 4).nullifier (row a 5).nullifier (row a 4).isDummy (row a 5).isDummy :=
-    ⟨a (.wire 109 23), ⟨![a (.virt 589), a (.virt 591), a (.virt 593), a (.virt 595)], ![a (.virt 590), a (.virt 592), a (.virt 594), a (.virt 596)], fun j => by fin_cases j <;> assumption, by rw [q4_5m, q4_5a, q4_5b]; rfl⟩, by
-      rw [← hd4, ← hd5, ← un4_5, ← um4_5, ← ub4_5, ← uc4_5]; exact uz4_5⟩
-  have u4_6 : UniqCheck (row a 4).nullifier (row a 6).nullifier (row a 4).isDummy (row a 6).isDummy :=
-    ⟨a (.wire 111 15), ⟨![a (.virt 597), a (.virt 599), a (.virt 601), a (.virt 603)], ![a (.virt 598), a (.virt 600), a (.virt 602), a (.virt 604)], fun j => by fin_cases j <;> assumption, by rw [q4_6m, q4_6a, q4_6b]; rfl⟩, by
-      rw [← hd4, ← hd6, ← un4_6, ← um4_6, ← ub4_6, ← uc4_6]; exact uz4_6⟩
-  have u4_7 : UniqCheck (row a 4).nullifier (row a 7).nullifier (row a 4).isDummy (row a 7).isDummy :=
-    ⟨a (.wire 113 7), ⟨![a (.virt 605), a (.virt 607), a (.virt 609), a (.virt 611)], ![a (.virt 606), a (.virt 608), a (.virt 610), a (.virt 612)], fun j => by fin_cases j <;> assumption, by rw [q4_7m, q4_7a, q4_7b]; rfl⟩, by
-      rw [← hd4, ← hd7, ← un4_7, ← um4_7, ← ub4_7, ← uc4_7]; exact uz4_7⟩
-  have u5_6 : UniqCheck (row a 5).nullifier (row a 6).nullifier (row a 5).isDummy (row a 6).isDummy :=
-    ⟨a (.wire 113 59), ⟨![a (.virt 613), a (.virt 615), a (.virt 617), a (.virt 619)], ![a (.virt 614), a (.virt 616), a (.virt 618), a (.virt 620)], fun j => by fin_cases j <;> assumption, by rw [q5_6m, q5_6a, q5_6b]; rfl⟩, by
-      rw [← hd5, ← hd6, ← un5_6, ← um5_6, ← ub5_6, ← uc5_6]; exact uz5_6⟩
-  have u5_7 : UniqCheck (row a 5).nullifier (row a 7).nullifier (row a 5).isDummy (row a 7).isDummy :=
-    ⟨a (.wire 115 51), ⟨![a (.virt 621), a (.virt 623), a (.virt 625), a (.virt 627)], ![a (.virt 622), a (.virt 624), a (.virt 626), a (.virt 628)], fun j => by fin_cases j <;> assumption, by rw [q5_7m, q5_7a, q5_7b]; rfl⟩, by
-      rw [← hd5, ← hd7, ← un5_7, ← um5_7, ← ub5_7, ← uc5_7]; exact uz5_7⟩
-  have u6_7 : UniqCheck (row a 6).nullifier (row a 7).nullifier (row a 6).isDummy (row a 7).isDummy :=
-    ⟨a (.wire 117 43), ⟨![a (.virt 629), a (.virt 631), a (.virt 633), a (.virt 635)], ![a (.virt 630), a (.virt 632), a (.virt 634), a (.virt 636)], fun j => by fin_cases j <;> assumption, by rw [q6_7m, q6_7a, q6_7b]; rfl⟩, by
-      rw [← hd6, ← hd7, ← un6_7, ← um6_7, ← ub6_7, ← uc6_7]; exact uz6_7⟩
-  have hcol : (rows a).Pairwise fun r s => UniqCheck r.nullifier s.nullifier r.isDummy s.isDummy := by
+  have u0_1 : UniqCheck (row a 0).slot.sel (row a 1).slot.sel := by
+    rw [hs0_0, hs1_0] at q0_1_0
+    rw [hs0_1, hs1_1] at q0_1_1
+    rw [hs0_2, hs1_2] at q0_1_2
+    rw [hs0_3, hs1_3] at q0_1_3
+    exact ⟨a (.wire 93 15), ⟨![a (.virt 413), a (.virt 415), a (.virt 417), a (.virt 419)], ![a (.virt 414), a (.virt 416), a (.virt 418), a (.virt 420)], fun j => by fin_cases j <;> assumption, by rw [q0_1m, q0_1a, q0_1b]; rfl⟩, uz0_1⟩
+  have u0_2 : UniqCheck (row a 0).slot.sel (row a 2).slot.sel := by
+    rw [hs0_0, hs2_0] at q0_2_0
+    rw [hs0_1, hs2_1] at q0_2_1
+    rw [hs0_2, hs2_2] at q0_2_2
+    rw [hs0_3, hs2_3] at q0_2_3
+    exact ⟨a (.wire 93 59), ⟨![a (.virt 421), a (.virt 423), a (.virt 425), a (.virt 427)], ![a (.virt 422), a (.virt 424), a (.virt 426), a (.virt 428)], fun j => by fin_cases j <;> assumption, by rw [q0_2m, q0_2a, q0_2b]; rfl⟩, uz0_2⟩
+  have u0_3 : UniqCheck (row a 0).slot.sel (row a 3).slot.sel := by
+    rw [hs0_0, hs3_0] at q0_3_0
+    rw [hs0_1, hs3_1] at q0_3_1
+    rw [hs0_2, hs3_2] at q0_3_2
+    rw [hs0_3, hs3_3] at q0_3_3
+    exact ⟨a (.wire 95 43), ⟨![a (.virt 429), a (.virt 431), a (.virt 433), a (.virt 435)], ![a (.virt 430), a (.virt 432), a (.virt 434), a (.virt 436)], fun j => by fin_cases j <;> assumption, by rw [q0_3m, q0_3a, q0_3b]; rfl⟩, uz0_3⟩
+  have u0_4 : UniqCheck (row a 0).slot.sel (row a 4).slot.sel := by
+    rw [hs0_0, hs4_0] at q0_4_0
+    rw [hs0_1, hs4_1] at q0_4_1
+    rw [hs0_2, hs4_2] at q0_4_2
+    rw [hs0_3, hs4_3] at q0_4_3
+    exact ⟨a (.wire 98 27), ⟨![a (.virt 437), a (.virt 439), a (.virt 441), a (.virt 443)], ![a (.virt 438), a (.virt 440), a (.virt 442), a (.virt 444)], fun j => by fin_cases j <;> assumption, by rw [q0_4m, q0_4a, q0_4b]; rfl⟩, uz0_4⟩
+  have u0_5 : UniqCheck (row a 0).slot.sel (row a 5).slot.sel := by
+    rw [hs0_0, hs5_0] at q0_5_0
+    rw [hs0_1, hs5_1] at q0_5_1
+    rw [hs0_2, hs5_2] at q0_5_2
+    rw [hs0_3, hs5_3] at q0_5_3
+    exact ⟨a (.wire 100 11), ⟨![a (.virt 445), a (.virt 447), a (.virt 449), a (.virt 451)], ![a (.virt 446), a (.virt 448), a (.virt 450), a (.virt 452)], fun j => by fin_cases j <;> assumption, by rw [q0_5m, q0_5a, q0_5b]; rfl⟩, uz0_5⟩
+  have u0_6 : UniqCheck (row a 0).slot.sel (row a 6).slot.sel := by
+    rw [hs0_0, hs6_0] at q0_6_0
+    rw [hs0_1, hs6_1] at q0_6_1
+    rw [hs0_2, hs6_2] at q0_6_2
+    rw [hs0_3, hs6_3] at q0_6_3
+    exact ⟨a (.wire 100 55), ⟨![a (.virt 453), a (.virt 455), a (.virt 457), a (.virt 459)], ![a (.virt 454), a (.virt 456), a (.virt 458), a (.virt 460)], fun j => by fin_cases j <;> assumption, by rw [q0_6m, q0_6a, q0_6b]; rfl⟩, uz0_6⟩
+  have u0_7 : UniqCheck (row a 0).slot.sel (row a 7).slot.sel := by
+    rw [hs0_0, hs7_0] at q0_7_0
+    rw [hs0_1, hs7_1] at q0_7_1
+    rw [hs0_2, hs7_2] at q0_7_2
+    rw [hs0_3, hs7_3] at q0_7_3
+    exact ⟨a (.wire 102 39), ⟨![a (.virt 461), a (.virt 463), a (.virt 465), a (.virt 467)], ![a (.virt 462), a (.virt 464), a (.virt 466), a (.virt 468)], fun j => by fin_cases j <;> assumption, by rw [q0_7m, q0_7a, q0_7b]; rfl⟩, uz0_7⟩
+  have u1_2 : UniqCheck (row a 1).slot.sel (row a 2).slot.sel := by
+    rw [hs1_0, hs2_0] at q1_2_0
+    rw [hs1_1, hs2_1] at q1_2_1
+    rw [hs1_2, hs2_2] at q1_2_2
+    rw [hs1_3, hs2_3] at q1_2_3
+    exact ⟨a (.wire 104 23), ⟨![a (.virt 469), a (.virt 471), a (.virt 473), a (.virt 475)], ![a (.virt 470), a (.virt 472), a (.virt 474), a (.virt 476)], fun j => by fin_cases j <;> assumption, by rw [q1_2m, q1_2a, q1_2b]; rfl⟩, uz1_2⟩
+  have u1_3 : UniqCheck (row a 1).slot.sel (row a 3).slot.sel := by
+    rw [hs1_0, hs3_0] at q1_3_0
+    rw [hs1_1, hs3_1] at q1_3_1
+    rw [hs1_2, hs3_2] at q1_3_2
+    rw [hs1_3, hs3_3] at q1_3_3
+    exact ⟨a (.wire 106 7), ⟨![a (.virt 477), a (.virt 479), a (.virt 481), a (.virt 483)], ![a (.virt 478), a (.virt 480), a (.virt 482), a (.virt 484)], fun j => by fin_cases j <;> assumption, by rw [q1_3m, q1_3a, q1_3b]; rfl⟩, uz1_3⟩
+  have u1_4 : UniqCheck (row a 1).slot.sel (row a 4).slot.sel := by
+    rw [hs1_0, hs4_0] at q1_4_0
+    rw [hs1_1, hs4_1] at q1_4_1
+    rw [hs1_2, hs4_2] at q1_4_2
+    rw [hs1_3, hs4_3] at q1_4_3
+    exact ⟨a (.wire 106 51), ⟨![a (.virt 485), a (.virt 487), a (.virt 489), a (.virt 491)], ![a (.virt 486), a (.virt 488), a (.virt 490), a (.virt 492)], fun j => by fin_cases j <;> assumption, by rw [q1_4m, q1_4a, q1_4b]; rfl⟩, uz1_4⟩
+  have u1_5 : UniqCheck (row a 1).slot.sel (row a 5).slot.sel := by
+    rw [hs1_0, hs5_0] at q1_5_0
+    rw [hs1_1, hs5_1] at q1_5_1
+    rw [hs1_2, hs5_2] at q1_5_2
+    rw [hs1_3, hs5_3] at q1_5_3
+    exact ⟨a (.wire 108 35), ⟨![a (.virt 493), a (.virt 495), a (.virt 497), a (.virt 499)], ![a (.virt 494), a (.virt 496), a (.virt 498), a (.virt 500)], fun j => by fin_cases j <;> assumption, by rw [q1_5m, q1_5a, q1_5b]; rfl⟩, uz1_5⟩
+  have u1_6 : UniqCheck (row a 1).slot.sel (row a 6).slot.sel := by
+    rw [hs1_0, hs6_0] at q1_6_0
+    rw [hs1_1, hs6_1] at q1_6_1
+    rw [hs1_2, hs6_2] at q1_6_2
+    rw [hs1_3, hs6_3] at q1_6_3
+    exact ⟨a (.wire 110 19), ⟨![a (.virt 501), a (.virt 503), a (.virt 505), a (.virt 507)], ![a (.virt 502), a (.virt 504), a (.virt 506), a (.virt 508)], fun j => by fin_cases j <;> assumption, by rw [q1_6m, q1_6a, q1_6b]; rfl⟩, uz1_6⟩
+  have u1_7 : UniqCheck (row a 1).slot.sel (row a 7).slot.sel := by
+    rw [hs1_0, hs7_0] at q1_7_0
+    rw [hs1_1, hs7_1] at q1_7_1
+    rw [hs1_2, hs7_2] at q1_7_2
+    rw [hs1_3, hs7_3] at q1_7_3
+    exact ⟨a (.wire 112 3), ⟨![a (.virt 509), a (.virt 511), a (.virt 513), a (.virt 515)], ![a (.virt 510), a (.virt 512), a (.virt 514), a (.virt 516)], fun j => by fin_cases j <;> assumption, by rw [q1_7m, q1_7a, q1_7b]; rfl⟩, uz1_7⟩
+  have u2_3 : UniqCheck (row a 2).slot.sel (row a 3).slot.sel := by
+    rw [hs2_0, hs3_0] at q2_3_0
+    rw [hs2_1, hs3_1] at q2_3_1
+    rw [hs2_2, hs3_2] at q2_3_2
+    rw [hs2_3, hs3_3] at q2_3_3
+    exact ⟨a (.wire 112 47), ⟨![a (.virt 517), a (.virt 519), a (.virt 521), a (.virt 523)], ![a (.virt 518), a (.virt 520), a (.virt 522), a (.virt 524)], fun j => by fin_cases j <;> assumption, by rw [q2_3m, q2_3a, q2_3b]; rfl⟩, uz2_3⟩
+  have u2_4 : UniqCheck (row a 2).slot.sel (row a 4).slot.sel := by
+    rw [hs2_0, hs4_0] at q2_4_0
+    rw [hs2_1, hs4_1] at q2_4_1
+    rw [hs2_2, hs4_2] at q2_4_2
+    rw [hs2_3, hs4_3] at q2_4_3
+    exact ⟨a (.wire 114 31), ⟨![a (.virt 525), a (.virt 527), a (.virt 529), a (.virt 531)], ![a (.virt 526), a (.virt 528), a (.virt 530), a (.virt 532)], fun j => by fin_cases j <;> assumption, by rw [q2_4m, q2_4a, q2_4b]; rfl⟩, uz2_4⟩
+  have u2_5 : UniqCheck (row a 2).slot.sel (row a 5).slot.sel := by
+    rw [hs2_0, hs5_0] at q2_5_0
+    rw [hs2_1, hs5_1] at q2_5_1
+    rw [hs2_2, hs5_2] at q2_5_2
+    rw [hs2_3, hs5_3] at q2_5_3
+    exact ⟨a (.wire 116 15), ⟨![a (.virt 533), a (.virt 535), a (.virt 537), a (.virt 539)], ![a (.virt 534), a (.virt 536), a (.virt 538), a (.virt 540)], fun j => by fin_cases j <;> assumption, by rw [q2_5m, q2_5a, q2_5b]; rfl⟩, uz2_5⟩
+  have u2_6 : UniqCheck (row a 2).slot.sel (row a 6).slot.sel := by
+    rw [hs2_0, hs6_0] at q2_6_0
+    rw [hs2_1, hs6_1] at q2_6_1
+    rw [hs2_2, hs6_2] at q2_6_2
+    rw [hs2_3, hs6_3] at q2_6_3
+    exact ⟨a (.wire 116 59), ⟨![a (.virt 541), a (.virt 543), a (.virt 545), a (.virt 547)], ![a (.virt 542), a (.virt 544), a (.virt 546), a (.virt 548)], fun j => by fin_cases j <;> assumption, by rw [q2_6m, q2_6a, q2_6b]; rfl⟩, uz2_6⟩
+  have u2_7 : UniqCheck (row a 2).slot.sel (row a 7).slot.sel := by
+    rw [hs2_0, hs7_0] at q2_7_0
+    rw [hs2_1, hs7_1] at q2_7_1
+    rw [hs2_2, hs7_2] at q2_7_2
+    rw [hs2_3, hs7_3] at q2_7_3
+    exact ⟨a (.wire 118 43), ⟨![a (.virt 549), a (.virt 551), a (.virt 553), a (.virt 555)], ![a (.virt 550), a (.virt 552), a (.virt 554), a (.virt 556)], fun j => by fin_cases j <;> assumption, by rw [q2_7m, q2_7a, q2_7b]; rfl⟩, uz2_7⟩
+  have u3_4 : UniqCheck (row a 3).slot.sel (row a 4).slot.sel := by
+    rw [hs3_0, hs4_0] at q3_4_0
+    rw [hs3_1, hs4_1] at q3_4_1
+    rw [hs3_2, hs4_2] at q3_4_2
+    rw [hs3_3, hs4_3] at q3_4_3
+    exact ⟨a (.wire 121 27), ⟨![a (.virt 557), a (.virt 559), a (.virt 561), a (.virt 563)], ![a (.virt 558), a (.virt 560), a (.virt 562), a (.virt 564)], fun j => by fin_cases j <;> assumption, by rw [q3_4m, q3_4a, q3_4b]; rfl⟩, uz3_4⟩
+  have u3_5 : UniqCheck (row a 3).slot.sel (row a 5).slot.sel := by
+    rw [hs3_0, hs5_0] at q3_5_0
+    rw [hs3_1, hs5_1] at q3_5_1
+    rw [hs3_2, hs5_2] at q3_5_2
+    rw [hs3_3, hs5_3] at q3_5_3
+    exact ⟨a (.wire 123 11), ⟨![a (.virt 565), a (.virt 567), a (.virt 569), a (.virt 571)], ![a (.virt 566), a (.virt 568), a (.virt 570), a (.virt 572)], fun j => by fin_cases j <;> assumption, by rw [q3_5m, q3_5a, q3_5b]; rfl⟩, uz3_5⟩
+  have u3_6 : UniqCheck (row a 3).slot.sel (row a 6).slot.sel := by
+    rw [hs3_0, hs6_0] at q3_6_0
+    rw [hs3_1, hs6_1] at q3_6_1
+    rw [hs3_2, hs6_2] at q3_6_2
+    rw [hs3_3, hs6_3] at q3_6_3
+    exact ⟨a (.wire 123 55), ⟨![a (.virt 573), a (.virt 575), a (.virt 577), a (.virt 579)], ![a (.virt 574), a (.virt 576), a (.virt 578), a (.virt 580)], fun j => by fin_cases j <;> assumption, by rw [q3_6m, q3_6a, q3_6b]; rfl⟩, uz3_6⟩
+  have u3_7 : UniqCheck (row a 3).slot.sel (row a 7).slot.sel := by
+    rw [hs3_0, hs7_0] at q3_7_0
+    rw [hs3_1, hs7_1] at q3_7_1
+    rw [hs3_2, hs7_2] at q3_7_2
+    rw [hs3_3, hs7_3] at q3_7_3
+    exact ⟨a (.wire 125 39), ⟨![a (.virt 581), a (.virt 583), a (.virt 585), a (.virt 587)], ![a (.virt 582), a (.virt 584), a (.virt 586), a (.virt 588)], fun j => by fin_cases j <;> assumption, by rw [q3_7m, q3_7a, q3_7b]; rfl⟩, uz3_7⟩
+  have u4_5 : UniqCheck (row a 4).slot.sel (row a 5).slot.sel := by
+    rw [hs4_0, hs5_0] at q4_5_0
+    rw [hs4_1, hs5_1] at q4_5_1
+    rw [hs4_2, hs5_2] at q4_5_2
+    rw [hs4_3, hs5_3] at q4_5_3
+    exact ⟨a (.wire 127 23), ⟨![a (.virt 589), a (.virt 591), a (.virt 593), a (.virt 595)], ![a (.virt 590), a (.virt 592), a (.virt 594), a (.virt 596)], fun j => by fin_cases j <;> assumption, by rw [q4_5m, q4_5a, q4_5b]; rfl⟩, uz4_5⟩
+  have u4_6 : UniqCheck (row a 4).slot.sel (row a 6).slot.sel := by
+    rw [hs4_0, hs6_0] at q4_6_0
+    rw [hs4_1, hs6_1] at q4_6_1
+    rw [hs4_2, hs6_2] at q4_6_2
+    rw [hs4_3, hs6_3] at q4_6_3
+    exact ⟨a (.wire 129 7), ⟨![a (.virt 597), a (.virt 599), a (.virt 601), a (.virt 603)], ![a (.virt 598), a (.virt 600), a (.virt 602), a (.virt 604)], fun j => by fin_cases j <;> assumption, by rw [q4_6m, q4_6a, q4_6b]; rfl⟩, uz4_6⟩
+  have u4_7 : UniqCheck (row a 4).slot.sel (row a 7).slot.sel := by
+    rw [hs4_0, hs7_0] at q4_7_0
+    rw [hs4_1, hs7_1] at q4_7_1
+    rw [hs4_2, hs7_2] at q4_7_2
+    rw [hs4_3, hs7_3] at q4_7_3
+    exact ⟨a (.wire 129 51), ⟨![a (.virt 605), a (.virt 607), a (.virt 609), a (.virt 611)], ![a (.virt 606), a (.virt 608), a (.virt 610), a (.virt 612)], fun j => by fin_cases j <;> assumption, by rw [q4_7m, q4_7a, q4_7b]; rfl⟩, uz4_7⟩
+  have u5_6 : UniqCheck (row a 5).slot.sel (row a 6).slot.sel := by
+    rw [hs5_0, hs6_0] at q5_6_0
+    rw [hs5_1, hs6_1] at q5_6_1
+    rw [hs5_2, hs6_2] at q5_6_2
+    rw [hs5_3, hs6_3] at q5_6_3
+    exact ⟨a (.wire 131 35), ⟨![a (.virt 613), a (.virt 615), a (.virt 617), a (.virt 619)], ![a (.virt 614), a (.virt 616), a (.virt 618), a (.virt 620)], fun j => by fin_cases j <;> assumption, by rw [q5_6m, q5_6a, q5_6b]; rfl⟩, uz5_6⟩
+  have u5_7 : UniqCheck (row a 5).slot.sel (row a 7).slot.sel := by
+    rw [hs5_0, hs7_0] at q5_7_0
+    rw [hs5_1, hs7_1] at q5_7_1
+    rw [hs5_2, hs7_2] at q5_7_2
+    rw [hs5_3, hs7_3] at q5_7_3
+    exact ⟨a (.wire 133 19), ⟨![a (.virt 621), a (.virt 623), a (.virt 625), a (.virt 627)], ![a (.virt 622), a (.virt 624), a (.virt 626), a (.virt 628)], fun j => by fin_cases j <;> assumption, by rw [q5_7m, q5_7a, q5_7b]; rfl⟩, uz5_7⟩
+  have u6_7 : UniqCheck (row a 6).slot.sel (row a 7).slot.sel := by
+    rw [hs6_0, hs7_0] at q6_7_0
+    rw [hs6_1, hs7_1] at q6_7_1
+    rw [hs6_2, hs7_2] at q6_7_2
+    rw [hs6_3, hs7_3] at q6_7_3
+    exact ⟨a (.wire 135 3), ⟨![a (.virt 629), a (.virt 631), a (.virt 633), a (.virt 635)], ![a (.virt 630), a (.virt 632), a (.virt 634), a (.virt 636)], fun j => by fin_cases j <;> assumption, by rw [q6_7m, q6_7a, q6_7b]; rfl⟩, uz6_7⟩
+  have hcol : (rows a).Pairwise fun r s => UniqCheck r.slot.sel s.slot.sel := by
     unfold rows
     refine List.Pairwise.cons ?_ (List.Pairwise.cons ?_ (List.Pairwise.cons ?_ (List.Pairwise.cons ?_ (List.Pairwise.cons ?_ (List.Pairwise.cons ?_ (List.Pairwise.cons ?_ (List.Pairwise.cons ?_ (List.Pairwise.nil))))))))
     · intro s hs
@@ -1247,21 +1251,21 @@ theorem sound (perm : St p → St p) (hpg : WormholeSpec.goldilocks ≤ p)
     · -- dummy nullifiers
       intro r hr
       rcases hmem r hr with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
-      · exact ⟨fun j => a (.wire 119 (12 + j)), fun j => by fin_cases j <;> assumption,
+      · exact ⟨fun j => a (.wire 72 (12 + j)), fun j => by fin_cases j <;> assumption,
           fun j => by fin_cases j <;> assumption⟩
-      · exact ⟨fun j => a (.wire 121 (12 + j)), fun j => by fin_cases j <;> assumption,
+      · exact ⟨fun j => a (.wire 75 (12 + j)), fun j => by fin_cases j <;> assumption,
           fun j => by fin_cases j <;> assumption⟩
-      · exact ⟨fun j => a (.wire 124 (12 + j)), fun j => by fin_cases j <;> assumption,
+      · exact ⟨fun j => a (.wire 77 (12 + j)), fun j => by fin_cases j <;> assumption,
           fun j => by fin_cases j <;> assumption⟩
-      · exact ⟨fun j => a (.wire 126 (12 + j)), fun j => by fin_cases j <;> assumption,
+      · exact ⟨fun j => a (.wire 80 (12 + j)), fun j => by fin_cases j <;> assumption,
           fun j => by fin_cases j <;> assumption⟩
-      · exact ⟨fun j => a (.wire 129 (12 + j)), fun j => by fin_cases j <;> assumption,
+      · exact ⟨fun j => a (.wire 82 (12 + j)), fun j => by fin_cases j <;> assumption,
           fun j => by fin_cases j <;> assumption⟩
-      · exact ⟨fun j => a (.wire 131 (12 + j)), fun j => by fin_cases j <;> assumption,
+      · exact ⟨fun j => a (.wire 85 (12 + j)), fun j => by fin_cases j <;> assumption,
           fun j => by fin_cases j <;> assumption⟩
-      · exact ⟨fun j => a (.wire 134 (12 + j)), fun j => by fin_cases j <;> assumption,
+      · exact ⟨fun j => a (.wire 88 (12 + j)), fun j => by fin_cases j <;> assumption,
           fun j => by fin_cases j <;> assumption⟩
-      · exact ⟨fun j => a (.wire 136 (12 + j)), fun j => by fin_cases j <;> assumption,
+      · exact ⟨fun j => a (.wire 90 (12 + j)), fun j => by fin_cases j <;> assumption,
           fun j => by fin_cases j <;> assumption⟩
     · -- asset consistency
       intro r hr
@@ -1351,7 +1355,7 @@ theorem end_to_end_wired (perm : St p → St p) (hpg : WormholeSpec.goldilocks �
 
 /-- The 200 public inputs in registration order. -/
 noncomputable def pi : Fin 200 → Target :=
-  ![.virt 283, .virt 0, .virt 90, .wire 19 43, .wire 19 51, .wire 19 59, .wire 20 7, .wire 20 15, .virt 95, .virt 91, .virt 92, .virt 93, .virt 94, .virt 100, .virt 96, .virt 97, .virt 98, .virt 99, .virt 105, .virt 101, .virt 102, .virt 103, .virt 104, .virt 110, .virt 106, .virt 107, .virt 108, .virt 109, .virt 115, .virt 111, .virt 112, .virt 113, .virt 114, .virt 120, .virt 116, .virt 117, .virt 118, .virt 119, .virt 125, .virt 121, .virt 122, .virt 123, .virt 124, .virt 130, .virt 126, .virt 127, .virt 128, .virt 129, .virt 135, .virt 131, .virt 132, .virt 133, .virt 134, .virt 140, .virt 136, .virt 137, .virt 138, .virt 139, .virt 145, .virt 141, .virt 142, .virt 143, .virt 144, .virt 150, .virt 146, .virt 147, .virt 148, .virt 149, .virt 155, .virt 151, .virt 152, .virt 153, .virt 154, .virt 160, .virt 156, .virt 157, .virt 158, .virt 159, .virt 165, .virt 161, .virt 162, .virt 163, .virt 164, .virt 170, .virt 166, .virt 167, .virt 168, .virt 169, .virt 175, .virt 171, .virt 172, .virt 173, .virt 174, .virt 180, .virt 176, .virt 177, .virt 178, .virt 179, .virt 185, .virt 181, .virt 182, .virt 183, .virt 184, .virt 190, .virt 186, .virt 187, .virt 188, .virt 189, .virt 195, .virt 191, .virt 192, .virt 193, .virt 194, .virt 200, .virt 196, .virt 197, .virt 198, .virt 199, .virt 205, .virt 201, .virt 202, .virt 203, .virt 204, .virt 210, .virt 206, .virt 207, .virt 208, .virt 209, .virt 215, .virt 211, .virt 212, .virt 213, .virt 214, .virt 220, .virt 216, .virt 217, .virt 218, .virt 219, .virt 225, .virt 221, .virt 222, .virt 223, .virt 224, .virt 230, .virt 226, .virt 227, .virt 228, .virt 229, .virt 235, .virt 231, .virt 232, .virt 233, .virt 234, .virt 240, .virt 236, .virt 237, .virt 238, .virt 239, .virt 245, .virt 241, .virt 242, .virt 243, .virt 244, .virt 250, .virt 246, .virt 247, .virt 248, .virt 249, .wire 118 23, .wire 118 31, .wire 118 39, .wire 118 47, .wire 118 55, .wire 123 3, .wire 123 11, .wire 123 19, .wire 123 27, .wire 123 35, .wire 123 43, .wire 123 51, .wire 123 59, .wire 128 7, .wire 128 15, .wire 128 23, .wire 128 31, .wire 128 39, .wire 128 47, .wire 128 55, .wire 133 3, .wire 133 11, .wire 133 19, .wire 133 27, .wire 133 35, .wire 133 43, .wire 133 51, .wire 133 59, .wire 138 7, .wire 138 15, .wire 138 23, .wire 138 31]
+  ![.virt 283, .virt 0, .virt 90, .wire 19 43, .wire 19 51, .wire 19 59, .wire 20 7, .wire 20 15, .virt 95, .virt 91, .virt 92, .virt 93, .virt 94, .virt 100, .virt 96, .virt 97, .virt 98, .virt 99, .virt 105, .virt 101, .virt 102, .virt 103, .virt 104, .virt 110, .virt 106, .virt 107, .virt 108, .virt 109, .virt 115, .virt 111, .virt 112, .virt 113, .virt 114, .virt 120, .virt 116, .virt 117, .virt 118, .virt 119, .virt 125, .virt 121, .virt 122, .virt 123, .virt 124, .virt 130, .virt 126, .virt 127, .virt 128, .virt 129, .virt 135, .virt 131, .virt 132, .virt 133, .virt 134, .virt 140, .virt 136, .virt 137, .virt 138, .virt 139, .virt 145, .virt 141, .virt 142, .virt 143, .virt 144, .virt 150, .virt 146, .virt 147, .virt 148, .virt 149, .virt 155, .virt 151, .virt 152, .virt 153, .virt 154, .virt 160, .virt 156, .virt 157, .virt 158, .virt 159, .virt 165, .virt 161, .virt 162, .virt 163, .virt 164, .virt 170, .virt 166, .virt 167, .virt 168, .virt 169, .virt 175, .virt 171, .virt 172, .virt 173, .virt 174, .virt 180, .virt 176, .virt 177, .virt 178, .virt 179, .virt 185, .virt 181, .virt 182, .virt 183, .virt 184, .virt 190, .virt 186, .virt 187, .virt 188, .virt 189, .virt 195, .virt 191, .virt 192, .virt 193, .virt 194, .virt 200, .virt 196, .virt 197, .virt 198, .virt 199, .virt 205, .virt 201, .virt 202, .virt 203, .virt 204, .virt 210, .virt 206, .virt 207, .virt 208, .virt 209, .virt 215, .virt 211, .virt 212, .virt 213, .virt 214, .virt 220, .virt 216, .virt 217, .virt 218, .virt 219, .virt 225, .virt 221, .virt 222, .virt 223, .virt 224, .virt 230, .virt 226, .virt 227, .virt 228, .virt 229, .virt 235, .virt 231, .virt 232, .virt 233, .virt 234, .virt 240, .virt 236, .virt 237, .virt 238, .virt 239, .virt 245, .virt 241, .virt 242, .virt 243, .virt 244, .virt 250, .virt 246, .virt 247, .virt 248, .virt 249, .wire 33 59, .wire 74 7, .wire 74 15, .wire 74 23, .wire 74 31, .wire 74 39, .wire 74 47, .wire 74 55, .wire 79 3, .wire 79 11, .wire 79 19, .wire 79 27, .wire 79 35, .wire 79 43, .wire 79 51, .wire 79 59, .wire 84 7, .wire 84 15, .wire 84 23, .wire 84 31, .wire 84 39, .wire 84 47, .wire 84 55, .wire 87 3, .wire 87 11, .wire 87 19, .wire 87 27, .wire 87 35, .wire 87 43, .wire 87 51, .wire 87 59, .wire 92 7]
 
 omit [Fact p.Prime] in
 set_option maxRecDepth 8192 in

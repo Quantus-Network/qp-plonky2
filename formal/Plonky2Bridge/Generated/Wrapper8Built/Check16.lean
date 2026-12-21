@@ -759,24 +759,6 @@ theorem checks_copies_16242 : buildCert.copiesOk privateBatchWrapper8.copies1624
 theorem checks_copies_16243 : buildCert.copiesOk privateBatchWrapper8.copies16243 copyWits16243 = true := by
   decide +kernel
 
-theorem checks_copies_16244 : buildCert.copiesOk privateBatchWrapper8.copies16244 copyWits16244 = true := by
-  decide +kernel
-
-theorem checks_copies_16245 : buildCert.copiesOk privateBatchWrapper8.copies16245 copyWits16245 = true := by
-  decide +kernel
-
-theorem checks_copies_16246 : buildCert.copiesOk privateBatchWrapper8.copies16246 copyWits16246 = true := by
-  decide +kernel
-
-theorem checks_copies_16247 : buildCert.copiesOk privateBatchWrapper8.copies16247 copyWits16247 = true := by
-  decide +kernel
-
-theorem checks_copies_16248 : buildCert.copiesOk privateBatchWrapper8.copies16248 copyWits16248 = true := by
-  decide +kernel
-
-theorem checks_copies_16249 : buildCert.copiesOk privateBatchWrapper8.copies16249 copyWits16249 = true := by
-  decide +kernel
-
 /-- Every constant target of the export is pinned in the certificate. -/
 theorem checks_constants : buildCert.constsOk 0 constTargets constWits = true := by
   decide +kernel
