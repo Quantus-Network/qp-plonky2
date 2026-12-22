@@ -24,8 +24,3 @@ import Plonky2Spec.Generated.PublicBatchWrapper86.Fact17
 import Plonky2Spec.Generated.PublicBatchWrapper86.Fact18
 import Plonky2Spec.Generated.PublicBatchWrapper86.Fact19
 import Plonky2Spec.Generated.PublicBatchWrapper86.Fact20
-import Plonky2Spec.Generated.PublicBatchWrapper86.Fact21
-import Plonky2Spec.Generated.PublicBatchWrapper86.Fact22
-import Plonky2Spec.Generated.PublicBatchWrapper86.Fact23
-import Plonky2Spec.Generated.PublicBatchWrapper86.Fact24
-import Plonky2Spec.Generated.PublicBatchWrapper86.Fact25

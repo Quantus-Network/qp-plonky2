@@ -7,7 +7,7 @@
     * a first-real prefix scan (`scanStep`) selecting the header (block hash limbs,
       block number, asset id, fee) from the first non-dummy inner, initial value zero;
     * `or(is_dummy_i, is_equal(field_i, ref)) == 1` for asset id, fee and block hash;
-    * `select(is_dummy_i, 0, ·)` on every exit-slot limb and nullifier limb, forwarded in
+    * `mul(not(is_dummy_i), ·)` on every exit-slot limb and nullifier limb, forwarded in
       order;
     * the constant `n_inner · slots_per_inner` as the slot-count header.
 
@@ -241,7 +241,7 @@ def forwardedSlotsF (rows : List (InnerPair p)) : List (SlotF p) :=
 
 /-- The masked nullifier region the wrapper emits, in order. -/
 def forwardedNullsF (rows : List (InnerPair p)) : List (Digest4 p) :=
-  (rows.map fun t => t.1.nulls.map fun x => fun j => bselect t.1.isDummy 0 (x j)).flatten
+  (rows.map fun t => t.1.nulls.map fun x => fun j => bnot t.1.isDummy * x j).flatten
 
 theorem forwardedSlotsF_val (rows : List (InnerPair p))
     (hb : ∀ t ∈ rows, IsBool t.1.isDummy)
