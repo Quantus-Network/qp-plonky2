@@ -4,7 +4,7 @@
   regenerate with `cargo run -p qp-plonky2-constraint-exporter --bin export-constraints`.
 
   Step 8e — `Generated/PublicBatchWrapper2.lean` proves, from `Satisfies` on the wiring the
-  real `CircuitBuilder` emitted, the meaning of each of the 111 gadget calls
+  real `CircuitBuilder` emitted, the meaning of each of the 107 gadget calls
   `build_public_batch_constraints` made over 2 `2`-leaf private batches. This module
   reads the inner outputs and the aggregated output off the named targets and public inputs
   and discharges every hypothesis of `public_batch_val` (`Plonky2Bridge/PublicBatch.lean`),
@@ -23,7 +23,7 @@ open Plonky2Spec.Wiring
 open Plonky2Spec.Generated
 open Plonky2Spec.Poseidon2 (St)
 open WormholeSpec (Digest Felt PrivateBatchOutput PublicBatchOutput ExitSlot RandomOracle RPublicBatch
-  RPrivateBatch RPublicBatch_totalExitSlots)
+  RPrivateBatch RPublicBatch_totalExitSlots isDummyInner)
 
 variable {p : ℕ} [Fact p.Prime]
 
@@ -92,18 +92,18 @@ noncomputable def pv (a : Assignment p) (k : ℕ) : Felt :=
 
 /-- Inner `i`'s forwarded exit slots, read off the wiring. -/
 noncomputable def exitChunk (a : Assignment p) : Fin 2 → List ExitSlot
-  | 0 => [⟨(a (.wire 4 67)).val, ⟨(a (.wire 4 71)).val, (a (.wire 4 75)).val, (a (.wire 4 79)).val, (a (.wire 5 3)).val⟩⟩,
-      ⟨(a (.wire 5 7)).val, ⟨(a (.wire 5 11)).val, (a (.wire 5 15)).val, (a (.wire 5 19)).val, (a (.wire 5 23)).val⟩⟩]
-  | 1 => [⟨(a (.wire 5 27)).val, ⟨(a (.wire 5 31)).val, (a (.wire 5 35)).val, (a (.wire 5 39)).val, (a (.wire 5 43)).val⟩⟩,
-      ⟨(a (.wire 5 47)).val, ⟨(a (.wire 5 51)).val, (a (.wire 5 55)).val, (a (.wire 5 59)).val, (a (.wire 5 63)).val⟩⟩]
+  | 0 => [⟨(a (.virt 8)).val, ⟨(a (.wire 4 67)).val, (a (.wire 4 71)).val, (a (.wire 4 75)).val, (a (.wire 4 79)).val⟩⟩,
+      ⟨(a (.virt 13)).val, ⟨(a (.wire 5 3)).val, (a (.wire 5 7)).val, (a (.wire 5 11)).val, (a (.wire 5 15)).val⟩⟩]
+  | 1 => [⟨(a (.virt 38)).val, ⟨(a (.wire 5 19)).val, (a (.wire 5 23)).val, (a (.wire 5 27)).val, (a (.wire 5 31)).val⟩⟩,
+      ⟨(a (.virt 43)).val, ⟨(a (.wire 5 35)).val, (a (.wire 5 39)).val, (a (.wire 5 43)).val, (a (.wire 5 47)).val⟩⟩]
   | _ => []
 
 /-- Inner `i`'s forwarded nullifiers, read off the wiring. -/
 noncomputable def nullChunk (a : Assignment p) : Fin 2 → List Digest
-  | 0 => [⟨(a (.wire 5 67)).val, (a (.wire 5 71)).val, (a (.wire 5 75)).val, (a (.wire 5 79)).val⟩,
-      ⟨(a (.wire 6 3)).val, (a (.wire 6 7)).val, (a (.wire 6 11)).val, (a (.wire 6 15)).val⟩]
-  | 1 => [⟨(a (.wire 6 19)).val, (a (.wire 6 23)).val, (a (.wire 6 27)).val, (a (.wire 6 31)).val⟩,
-      ⟨(a (.wire 6 35)).val, (a (.wire 6 39)).val, (a (.wire 6 43)).val, (a (.wire 6 47)).val⟩]
+  | 0 => [⟨(a (.wire 5 51)).val, (a (.wire 5 55)).val, (a (.wire 5 59)).val, (a (.wire 5 63)).val⟩,
+      ⟨(a (.wire 5 67)).val, (a (.wire 5 71)).val, (a (.wire 5 75)).val, (a (.wire 5 79)).val⟩]
+  | 1 => [⟨(a (.wire 6 3)).val, (a (.wire 6 7)).val, (a (.wire 6 11)).val, (a (.wire 6 15)).val⟩,
+      ⟨(a (.wire 6 19)).val, (a (.wire 6 23)).val, (a (.wire 6 27)).val, (a (.wire 6 31)).val⟩]
   | _ => []
 
 /-- The aggregated output at the public-batch layout: `[aggregator_address(4), asset_id,
@@ -128,7 +128,7 @@ theorem exitChunk_eq_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper2 p)
     exitChunk a 0 = ((row a 0).slots.map (maskSlot (row a 0).isDummy)).map valSlot := by
   unfold exitChunk
   have hr : a (.wire 1 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper2_f9 a h), (publicBatchWrapper2_f8 a h), (publicBatchWrapper2_f6 a h), (publicBatchWrapper2_f7 a h)]; rfl
-  simp only [(publicBatchWrapper2_f75 a h), (publicBatchWrapper2_f76 a h), (publicBatchWrapper2_f77 a h), (publicBatchWrapper2_f78 a h), (publicBatchWrapper2_f79 a h), (publicBatchWrapper2_f80 a h), (publicBatchWrapper2_f81 a h), (publicBatchWrapper2_f82 a h), (publicBatchWrapper2_f83 a h), (publicBatchWrapper2_f84 a h)]
+  simp only [(publicBatchWrapper2_f75 a h), (publicBatchWrapper2_f76 a h), (publicBatchWrapper2_f77 a h), (publicBatchWrapper2_f78 a h), (publicBatchWrapper2_f79 a h), (publicBatchWrapper2_f80 a h), (publicBatchWrapper2_f81 a h), (publicBatchWrapper2_f82 a h)]
   rw [hr]
   rfl
 
@@ -136,7 +136,7 @@ theorem nullChunk_eq_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper2 p)
     nullChunk a 0 = ((row a 0).nulls.map fun x j => bnot (row a 0).isDummy * x j).map valDigest := by
   unfold nullChunk
   have hr : a (.wire 1 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper2_f9 a h), (publicBatchWrapper2_f8 a h), (publicBatchWrapper2_f6 a h), (publicBatchWrapper2_f7 a h)]; rfl
-  simp only [(publicBatchWrapper2_f95 a h), (publicBatchWrapper2_f96 a h), (publicBatchWrapper2_f97 a h), (publicBatchWrapper2_f98 a h), (publicBatchWrapper2_f99 a h), (publicBatchWrapper2_f100 a h), (publicBatchWrapper2_f101 a h), (publicBatchWrapper2_f102 a h)]
+  simp only [(publicBatchWrapper2_f91 a h), (publicBatchWrapper2_f92 a h), (publicBatchWrapper2_f93 a h), (publicBatchWrapper2_f94 a h), (publicBatchWrapper2_f95 a h), (publicBatchWrapper2_f96 a h), (publicBatchWrapper2_f97 a h), (publicBatchWrapper2_f98 a h)]
   rw [hr]
   rfl
 
@@ -144,7 +144,7 @@ theorem exitChunk_eq_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper2 p)
     exitChunk a 1 = ((row a 1).slots.map (maskSlot (row a 1).isDummy)).map valSlot := by
   unfold exitChunk
   have hr : a (.wire 1 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper2_f17 a h), (publicBatchWrapper2_f16 a h), (publicBatchWrapper2_f14 a h), (publicBatchWrapper2_f15 a h)]; rfl
-  simp only [(publicBatchWrapper2_f85 a h), (publicBatchWrapper2_f86 a h), (publicBatchWrapper2_f87 a h), (publicBatchWrapper2_f88 a h), (publicBatchWrapper2_f89 a h), (publicBatchWrapper2_f90 a h), (publicBatchWrapper2_f91 a h), (publicBatchWrapper2_f92 a h), (publicBatchWrapper2_f93 a h), (publicBatchWrapper2_f94 a h)]
+  simp only [(publicBatchWrapper2_f83 a h), (publicBatchWrapper2_f84 a h), (publicBatchWrapper2_f85 a h), (publicBatchWrapper2_f86 a h), (publicBatchWrapper2_f87 a h), (publicBatchWrapper2_f88 a h), (publicBatchWrapper2_f89 a h), (publicBatchWrapper2_f90 a h)]
   rw [hr]
   rfl
 
@@ -152,7 +152,7 @@ theorem nullChunk_eq_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper2 p)
     nullChunk a 1 = ((row a 1).nulls.map fun x j => bnot (row a 1).isDummy * x j).map valDigest := by
   unfold nullChunk
   have hr : a (.wire 1 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper2_f17 a h), (publicBatchWrapper2_f16 a h), (publicBatchWrapper2_f14 a h), (publicBatchWrapper2_f15 a h)]; rfl
-  simp only [(publicBatchWrapper2_f103 a h), (publicBatchWrapper2_f104 a h), (publicBatchWrapper2_f105 a h), (publicBatchWrapper2_f106 a h), (publicBatchWrapper2_f107 a h), (publicBatchWrapper2_f108 a h), (publicBatchWrapper2_f109 a h), (publicBatchWrapper2_f110 a h)]
+  simp only [(publicBatchWrapper2_f99 a h), (publicBatchWrapper2_f100 a h), (publicBatchWrapper2_f101 a h), (publicBatchWrapper2_f102 a h), (publicBatchWrapper2_f103 a h), (publicBatchWrapper2_f104 a h), (publicBatchWrapper2_f105 a h), (publicBatchWrapper2_f106 a h)]
   rw [hr]
   rfl
 
@@ -426,7 +426,8 @@ theorem nullFwd (a : Assignment p) (h : Satisfies (publicBatchWrapper2 p) a) :
     aggregator address and the aggregated output; the oracle is irrelevant (the wrapper
     hashes nothing). -/
 theorem sound (ro : RandomOracle) (hpg : WormholeSpec.goldilocks ≤ p)
-    (a : Assignment p) (h : Satisfies (publicBatchWrapper2 p) a) :
+    (a : Assignment p) (h : Satisfies (publicBatchWrapper2 p) a)
+    (hdummyAmt : ∀ o ∈ inners a, isDummyInner o → ∀ e ∈ o.exitSlots, e.amount = 0) :
     RPublicBatch ro (inners a) (addr a) (out a) := by
   obtain ⟨kzero, ktot, _, kslots⟩ := consts a h
   refine public_batch_val ro (rows a) (k := 2) (blockRef := blockRef a) rfl
@@ -435,6 +436,7 @@ theorem sound (ro : RandomOracle) (hpg : WormholeSpec.goldilocks ≤ p)
     (assetAll a h) (feeAll a h) (blockAll a h) (numberAll a h)
     (zeroAsset a h) (zeroFee a h) (zeroBlock a h) (zeroNumber a h)
     (exitFwd a h) (nullFwd a h) (shapeAll a) (countAll a h hpg) ?_
+    (fun t ht => hdummyAmt t.2 (List.mem_map_of_mem ht))
   show (a (.virt 27)).val = 2 * 2
   rw [ktot]
   have hc : (4 : ℕ) < p := lt_of_lt_of_le (by decide) hpg
@@ -493,12 +495,17 @@ theorem end_to_end_wired (perm : St p → St p) (hpg : WormholeSpec.goldilocks �
     RPublicBatch (spongeRO perm) (inners a) (addr a) (out a)
       ∧ (out a).totalExitSlots = ((inners a).map fun o => o.exitSlots.length).sum
       ∧ ∀ o ∈ inners a, ∃ leaves us, RPrivateBatch (spongeRO perm) leaves us o := by
-  have hR := sound (spongeRO perm) hpg a h
-  refine ⟨hR, RPublicBatch_totalExitSlots hR, ?_⟩
-  intro o ho
-  rw [show inners a = List.ofFn (inner a) from rfl] at ho
-  obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ho
-  rw [inner_eq]
-  exact Wrapper2.accepted_sound perm hpg hgw hgl (hacc i)
+  have hinner : ∀ o ∈ inners a, ∃ leaves us, RPrivateBatch (spongeRO perm) leaves us o := by
+    intro o ho
+    rw [show inners a = List.ofFn (inner a) from rfl] at ho
+    obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ho
+    rw [inner_eq]
+    exact Wrapper2.accepted_sound perm hpg hgw hgl (hacc i)
+  have hdummyAmt : ∀ o ∈ inners a, isDummyInner o → ∀ e ∈ o.exitSlots, e.amount = 0 := by
+    intro o ho hd
+    obtain ⟨leaves, us, hpriv⟩ := hinner o ho
+    exact dummy_inner_exit_amounts_zero hpriv hd
+  have hR := sound (spongeRO perm) hpg a h hdummyAmt
+  exact ⟨hR, RPublicBatch_totalExitSlots hR, hinner⟩
 
 end Plonky2Bridge.PublicWrapper2

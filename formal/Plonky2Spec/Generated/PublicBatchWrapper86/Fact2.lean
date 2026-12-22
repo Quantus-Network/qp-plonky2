@@ -9267,7 +9267,7 @@ theorem publicBatchWrapper86_f2678 (a : Assignment p) (h : Satisfies (publicBatc
   exact c10430
 
 theorem publicBatchWrapper86_f2679 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 151 67) = a (.wire 1 35) * a (.virt 8) := by
+    a (.wire 151 67) = a (.wire 1 35) * a (.virt 9) := by
   have c10431 := (publicBatchWrapper86_copies325 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c10432 := (publicBatchWrapper86_copies326 a h).1
   have c10433 := (publicBatchWrapper86_copies326 a h).2.1
@@ -9278,7 +9278,7 @@ theorem publicBatchWrapper86_f2679 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2680 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 151 71) = a (.wire 1 35) * a (.virt 9) := by
+    a (.wire 151 71) = a (.wire 1 35) * a (.virt 10) := by
   have c10434 := (publicBatchWrapper86_copies326 a h).2.2.1
   have c10435 := (publicBatchWrapper86_copies326 a h).2.2.2.1
   have c10436 := (publicBatchWrapper86_copies326 a h).2.2.2.2.1
@@ -9289,7 +9289,7 @@ theorem publicBatchWrapper86_f2680 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2681 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 151 75) = a (.wire 1 35) * a (.virt 10) := by
+    a (.wire 151 75) = a (.wire 1 35) * a (.virt 11) := by
   have c10437 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.1
   have c10438 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.1
   have c10439 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.1
@@ -9300,7 +9300,7 @@ theorem publicBatchWrapper86_f2681 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2682 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 151 79) = a (.wire 1 35) * a (.virt 11) := by
+    a (.wire 151 79) = a (.wire 1 35) * a (.virt 12) := by
   have c10440 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.1
   have c10441 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.1
   have c10442 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.1
@@ -9311,7 +9311,7 @@ theorem publicBatchWrapper86_f2682 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2683 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 3) = a (.wire 1 35) * a (.virt 12) := by
+    a (.wire 152 3) = a (.wire 1 35) * a (.virt 14) := by
   have c10443 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c10444 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10445 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9322,7 +9322,7 @@ theorem publicBatchWrapper86_f2683 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2684 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 7) = a (.wire 1 35) * a (.virt 13) := by
+    a (.wire 152 7) = a (.wire 1 35) * a (.virt 15) := by
   have c10446 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10447 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10448 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9333,7 +9333,7 @@ theorem publicBatchWrapper86_f2684 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2685 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 11) = a (.wire 1 35) * a (.virt 14) := by
+    a (.wire 152 11) = a (.wire 1 35) * a (.virt 16) := by
   have c10449 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10450 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10451 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9344,7 +9344,7 @@ theorem publicBatchWrapper86_f2685 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2686 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 15) = a (.wire 1 35) * a (.virt 15) := by
+    a (.wire 152 15) = a (.wire 1 35) * a (.virt 17) := by
   have c10452 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10453 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10454 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9355,7 +9355,7 @@ theorem publicBatchWrapper86_f2686 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2687 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 19) = a (.wire 1 35) * a (.virt 16) := by
+    a (.wire 152 19) = a (.wire 1 35) * a (.virt 19) := by
   have c10455 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10456 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10457 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9366,7 +9366,7 @@ theorem publicBatchWrapper86_f2687 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2688 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 23) = a (.wire 1 35) * a (.virt 17) := by
+    a (.wire 152 23) = a (.wire 1 35) * a (.virt 20) := by
   have c10458 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10459 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10460 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9377,7 +9377,7 @@ theorem publicBatchWrapper86_f2688 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2689 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 27) = a (.wire 1 35) * a (.virt 18) := by
+    a (.wire 152 27) = a (.wire 1 35) * a (.virt 21) := by
   have c10461 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10462 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10463 := (publicBatchWrapper86_copies326 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
@@ -9388,7 +9388,7 @@ theorem publicBatchWrapper86_f2689 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2690 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 31) = a (.wire 1 35) * a (.virt 19) := by
+    a (.wire 152 31) = a (.wire 1 35) * a (.virt 22) := by
   have c10464 := (publicBatchWrapper86_copies327 a h).1
   have c10465 := (publicBatchWrapper86_copies327 a h).2.1
   have c10466 := (publicBatchWrapper86_copies327 a h).2.2.1
@@ -9399,7 +9399,7 @@ theorem publicBatchWrapper86_f2690 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2691 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 35) = a (.wire 1 35) * a (.virt 20) := by
+    a (.wire 152 35) = a (.wire 1 35) * a (.virt 24) := by
   have c10467 := (publicBatchWrapper86_copies327 a h).2.2.2.1
   have c10468 := (publicBatchWrapper86_copies327 a h).2.2.2.2.1
   have c10469 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.1
@@ -9410,7 +9410,7 @@ theorem publicBatchWrapper86_f2691 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2692 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 39) = a (.wire 1 35) * a (.virt 21) := by
+    a (.wire 152 39) = a (.wire 1 35) * a (.virt 25) := by
   have c10470 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.1
   have c10471 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.1
   have c10472 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.1
@@ -9421,7 +9421,7 @@ theorem publicBatchWrapper86_f2692 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2693 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 43) = a (.wire 1 35) * a (.virt 22) := by
+    a (.wire 152 43) = a (.wire 1 35) * a (.virt 26) := by
   have c10473 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.1
   have c10474 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.1
   have c10475 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.1
@@ -9432,7 +9432,7 @@ theorem publicBatchWrapper86_f2693 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2694 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 47) = a (.wire 1 35) * a (.virt 23) := by
+    a (.wire 152 47) = a (.wire 1 35) * a (.virt 27) := by
   have c10476 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10477 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10478 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9443,7 +9443,7 @@ theorem publicBatchWrapper86_f2694 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2695 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 51) = a (.wire 1 35) * a (.virt 24) := by
+    a (.wire 152 51) = a (.wire 1 35) * a (.virt 29) := by
   have c10479 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10480 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10481 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9454,7 +9454,7 @@ theorem publicBatchWrapper86_f2695 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2696 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 55) = a (.wire 1 35) * a (.virt 25) := by
+    a (.wire 152 55) = a (.wire 1 35) * a (.virt 30) := by
   have c10482 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10483 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10484 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9465,7 +9465,7 @@ theorem publicBatchWrapper86_f2696 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2697 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 59) = a (.wire 1 35) * a (.virt 26) := by
+    a (.wire 152 59) = a (.wire 1 35) * a (.virt 31) := by
   have c10485 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10486 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10487 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9476,7 +9476,7 @@ theorem publicBatchWrapper86_f2697 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2698 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 63) = a (.wire 1 35) * a (.virt 27) := by
+    a (.wire 152 63) = a (.wire 1 35) * a (.virt 32) := by
   have c10488 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10489 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10490 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9487,7 +9487,7 @@ theorem publicBatchWrapper86_f2698 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2699 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 67) = a (.wire 1 35) * a (.virt 28) := by
+    a (.wire 152 67) = a (.wire 1 35) * a (.virt 34) := by
   have c10491 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10492 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10493 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9498,7 +9498,7 @@ theorem publicBatchWrapper86_f2699 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2700 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 71) = a (.wire 1 35) * a (.virt 29) := by
+    a (.wire 152 71) = a (.wire 1 35) * a (.virt 35) := by
   have c10494 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10495 := (publicBatchWrapper86_copies327 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c10496 := (publicBatchWrapper86_copies328 a h).1
@@ -9509,7 +9509,7 @@ theorem publicBatchWrapper86_f2700 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2701 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 75) = a (.wire 1 35) * a (.virt 30) := by
+    a (.wire 152 75) = a (.wire 1 35) * a (.virt 36) := by
   have c10497 := (publicBatchWrapper86_copies328 a h).2.1
   have c10498 := (publicBatchWrapper86_copies328 a h).2.2.1
   have c10499 := (publicBatchWrapper86_copies328 a h).2.2.2.1
@@ -9520,7 +9520,7 @@ theorem publicBatchWrapper86_f2701 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2702 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 152 79) = a (.wire 1 35) * a (.virt 31) := by
+    a (.wire 152 79) = a (.wire 1 35) * a (.virt 37) := by
   have c10500 := (publicBatchWrapper86_copies328 a h).2.2.2.2.1
   have c10501 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.1
   have c10502 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.1
@@ -9531,7 +9531,7 @@ theorem publicBatchWrapper86_f2702 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2703 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 153 3) = a (.wire 1 35) * a (.virt 32) := by
+    a (.wire 153 3) = a (.wire 1 35) * a (.virt 39) := by
   have c10503 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.1
   have c10504 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.1
   have c10505 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.1
@@ -9542,7 +9542,7 @@ theorem publicBatchWrapper86_f2703 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2704 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 153 7) = a (.wire 1 35) * a (.virt 33) := by
+    a (.wire 153 7) = a (.wire 1 35) * a (.virt 40) := by
   have c10506 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.1
   have c10507 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c10508 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9553,7 +9553,7 @@ theorem publicBatchWrapper86_f2704 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2705 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 153 11) = a (.wire 1 35) * a (.virt 34) := by
+    a (.wire 153 11) = a (.wire 1 35) * a (.virt 41) := by
   have c10509 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10510 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10511 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9564,7 +9564,7 @@ theorem publicBatchWrapper86_f2705 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2706 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 153 15) = a (.wire 1 35) * a (.virt 35) := by
+    a (.wire 153 15) = a (.wire 1 35) * a (.virt 42) := by
   have c10512 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10513 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10514 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9575,7 +9575,7 @@ theorem publicBatchWrapper86_f2706 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2707 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 153 19) = a (.wire 1 35) * a (.virt 36) := by
+    a (.wire 153 19) = a (.wire 1 35) * a (.virt 44) := by
   have c10515 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10516 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10517 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9586,7 +9586,7 @@ theorem publicBatchWrapper86_f2707 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2708 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 153 23) = a (.wire 1 35) * a (.virt 37) := by
+    a (.wire 153 23) = a (.wire 1 35) * a (.virt 45) := by
   have c10518 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10519 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10520 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9597,7 +9597,7 @@ theorem publicBatchWrapper86_f2708 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2709 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 153 27) = a (.wire 1 35) * a (.virt 38) := by
+    a (.wire 153 27) = a (.wire 1 35) * a (.virt 46) := by
   have c10521 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10522 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10523 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9608,7 +9608,7 @@ theorem publicBatchWrapper86_f2709 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2710 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 153 31) = a (.wire 1 35) * a (.virt 39) := by
+    a (.wire 153 31) = a (.wire 1 35) * a (.virt 47) := by
   have c10524 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10525 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c10526 := (publicBatchWrapper86_copies328 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1

@@ -8,7 +8,9 @@
       block_number_ref)` with multiplicative consistency `is_real_i * (field_i - ref) == 0`;
     * an `and`-fold `all_dummy = is_dummy_0 ∧ … ∧ is_dummy_{n-1}` with all-dummy zeroing
       `all_dummy * ref == 0` on every header reference;
-    * `mul(is_real_i, ·)` on every exit-slot limb and nullifier limb, forwarded in order;
+    * `mul(is_real_i, ·)` on every exit-slot destination account limb and nullifier limb,
+      with exit-slot amounts forwarded verbatim (valid dummy inners have zero exit amounts
+      via `RPrivateBatch`), forwarded in order;
     * the constant `n_inner · slots_per_inner` as the slot-count header.
 
   This module lifts each of those through `ZMod.val` into the conjuncts of
@@ -248,17 +250,66 @@ def forwardedSlotsF (rows : List (InnerPair p)) : List (SlotF p) :=
 def forwardedNullsF (rows : List (InnerPair p)) : List (Digest4 p) :=
   (rows.map fun t => t.1.nulls.map fun x => fun j => bnot t.1.isDummy * x j).flatten
 
+omit [Fact p.Prime] in
+theorem maskedInputTotal_eq_zero {leaves : List WormholeSpec.LeafPublic}
+    (hd : ∀ q ∈ leaves, WormholeSpec.isDummyPrivateBatch q) :
+    WormholeSpec.maskedInputTotal leaves = 0 := by
+  induction leaves with
+  | nil => rfl
+  | cons q rest ih =>
+      simp only [WormholeSpec.maskedInputTotal, if_pos (hd q List.mem_cons_self)]
+      rw [ih (fun r hr => hd r (List.mem_cons_of_mem _ hr))]
+
+omit [Fact p.Prime] in
+theorem slotsTotal_eq_zero_mem {slots : List ExitSlot}
+    (hz : WormholeSpec.slotsTotal slots = 0) :
+    ∀ s ∈ slots, s.amount = 0 := by
+  induction slots with
+  | nil => intro _ hs; exact absurd hs List.not_mem_nil
+  | cons s rest ih =>
+      obtain ⟨hhead, htail⟩ := Nat.add_eq_zero_iff.mp hz
+      intro e he
+      rcases List.mem_cons.1 he with rfl | hrest
+      · exact hhead
+      · exact ih htail e hrest
+
+omit [Fact p.Prime] in
+/-- Every valid dummy inner private batch has zero exit-slot amounts: `blockHash = 0` forces
+    all its leaves to be dummies (`referenceFromFirstReal`), so its masked input total is `0`,
+    and fee conservation (`RPrivateBatch_settlement_le_input`) forces every exit amount to `0`. -/
+theorem dummy_inner_exit_amounts_zero {ro : RandomOracle}
+    {leaves : List WormholeSpec.LeafPublic} {us : List (List WormholeSpec.Felt)}
+    {o : PrivateBatchOutput} (h : RPrivateBatch ro leaves us o) (hd : isDummyInner o) :
+    ∀ e ∈ o.exitSlots, e.amount = 0 := by
+  have hall : ∀ q ∈ leaves, WormholeSpec.isDummyPrivateBatch q := by
+    have href := h.2.1
+    unfold WormholeSpec.referenceFromFirstReal at href
+    cases hf : leaves.find? WormholeSpec.isRealB with
+    | none =>
+        intro q hq
+        exact WormholeSpec.isRealB_false_iff.mp
+          (Bool.eq_false_iff.mpr (List.find?_eq_none.mp hf q hq))
+    | some q =>
+        rw [hf] at href
+        have hreal : ¬ WormholeSpec.isDummyPrivateBatch q :=
+          WormholeSpec.isRealB_true_iff.mp (List.find?_some hf)
+        exact absurd (href.1.symm.trans hd) hreal
+  have hle := WormholeSpec.RPrivateBatch_settlement_le_input h
+  rw [maskedInputTotal_eq_zero hall] at hle
+  exact slotsTotal_eq_zero_mem (Nat.eq_zero_of_le_zero hle)
+
 theorem forwardedSlotsF_val (rows : List (InnerPair p))
     (hb : ∀ t ∈ rows, IsBool t.1.isDummy)
     (hd : ∀ t ∈ rows, t.1.isDummy = 1 ↔ isDummyInner t.2)
-    (hdec : ∀ t ∈ rows, t.1.slots.map valSlot = t.2.exitSlots) :
+    (hdec : ∀ t ∈ rows, t.1.slots.map valSlot = t.2.exitSlots)
+    (hdummyAmt : ∀ t ∈ rows, isDummyInner t.2 → ∀ e ∈ t.2.exitSlots, e.amount = 0) :
     (forwardedSlotsF rows).map valSlot = ((rows.map Prod.snd).map forwardedSlots).flatten := by
   unfold forwardedSlotsF
   rw [List.map_flatten, List.map_map, List.map_map]
   congr 1
   apply List.map_congr_left
   intro t ht
-  exact forwardedSlots_val_bridge _ (hb t ht) (hd t ht) (hdec t ht)
+  exact forwardedSlots_val_bridge _ (hb t ht) (hd t ht) (hdec t ht) (hdummyAmt t ht)
 
 theorem forwardedNullsF_val (rows : List (InnerPair p))
     (hb : ∀ t ∈ rows, IsBool t.1.isDummy)
@@ -331,7 +382,8 @@ theorem public_batch_val (ro : RandomOracle) (rows : List (InnerPair p)) {addr :
     (hshape : ∀ t ∈ rows, t.1.slots.length = k)
     -- each inner's slot-count header is `connect`ed to the configured `slots_per_inner`
     (hcount : ∀ t ∈ rows, t.2.numExitSlots = k)
-    (htot : out.totalExitSlots = rows.length * k) :
+    (htot : out.totalExitSlots = rows.length * k)
+    (hdummyAmt : ∀ t ∈ rows, isDummyInner t.2 → ∀ e ∈ t.2.exitSlots, e.amount = 0) :
     RPublicBatch ro (rows.map Prod.snd) addr out := by
   have hb : ∀ t ∈ rows, IsBool t.1.isDummy := fun t ht => (dummyCheck_spec (hdummy t ht)).1
   have hd : ∀ t ∈ rows, t.1.isDummy = 1 ↔ isDummyInner t.2 :=
@@ -342,7 +394,7 @@ theorem public_batch_val (ro : RandomOracle) (rows : List (InnerPair p)) {addr :
     innerMetadata_val_bridge rows hb hd hdecBlock hdecAsset hdecFee hblock hasset hfee
       hcAsset hcFee hcBlock,
     ?_, ?_, ?_, ?_⟩
-  · rw [hexits]; exact forwardedSlotsF_val rows hb hd hdecSlots
+  · rw [hexits]; exact forwardedSlotsF_val rows hb hd hdecSlots hdummyAmt
   · rw [hnulls]; exact forwardedNullsF_val rows hb hd hdecNulls
   · intro o ho
     obtain ⟨t, ht, rfl⟩ := List.mem_map.1 ho
@@ -389,9 +441,13 @@ theorem public_batch_end_to_end (ro : RandomOracle) (rows : List (InnerPair p)) 
     RPublicBatch ro (rows.map Prod.snd) addr out
       ∧ out.totalExitSlots = ((rows.map Prod.snd).map fun o => o.exitSlots.length).sum
       ∧ ∀ o ∈ rows.map Prod.snd, ∃ leaves us, RPrivateBatch ro leaves us o := by
+  have hdummyAmt : ∀ t ∈ rows, isDummyInner t.2 → ∀ e ∈ t.2.exitSlots, e.amount = 0 := by
+    intro t ht hd
+    obtain ⟨leaves, us, hpriv⟩ := hinner t.2 (List.mem_map_of_mem ht)
+    exact dummy_inner_exit_amounts_zero hpriv hd
   have hR := public_batch_val ro rows haddr hdummy hdecBlock hdecNum hdecAsset hdecFee hdecSlots
     hdecNulls hblock hnum hasset hfee hcAsset hcFee hcBlock hcNum hzAsset hzFee hzBlock hzNum
-    hexits hnulls hshape hcount htot
+    hexits hnulls hshape hcount htot hdummyAmt
   exact ⟨hR, RPublicBatch_totalExitSlots hR, hinner⟩
 
 end Plonky2Bridge

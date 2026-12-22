@@ -7,7 +7,7 @@ open Plonky2Spec.Wiring
 open Plonky2Spec.Generated
 open Plonky2Spec.Poseidon2 (St)
 open WormholeSpec (Digest Felt PrivateBatchOutput PublicBatchOutput ExitSlot RandomOracle RPublicBatch
-  RPrivateBatch RPublicBatch_totalExitSlots)
+  RPrivateBatch RPublicBatch_totalExitSlots isDummyInner)
 
 variable {p : ℕ} [Fact p.Prime]
 

@@ -10,7 +10,7 @@ open Plonky2Spec.Wiring
 open Plonky2Spec.Generated
 open Plonky2Spec.Poseidon2 (St)
 open WormholeSpec (Digest Felt PrivateBatchOutput PublicBatchOutput ExitSlot RandomOracle RPublicBatch
-  RPrivateBatch RPublicBatch_totalExitSlots)
+  RPrivateBatch RPublicBatch_totalExitSlots isDummyInner)
 
 variable {p : ℕ} [Fact p.Prime]
 
@@ -23,7 +23,8 @@ set_option maxHeartbeats 20000000 in
     aggregator address and the aggregated output; the oracle is irrelevant (the wrapper
     hashes nothing). -/
 theorem sound (ro : RandomOracle) (hpg : WormholeSpec.goldilocks ≤ p)
-    (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
+    (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
+    (hdummyAmt : ∀ o ∈ inners a, isDummyInner o → ∀ e ∈ o.exitSlots, e.amount = 0) :
     RPublicBatch ro (inners a) (addr a) (out a) := by
   obtain ⟨kslots, ktot, kzero, _⟩ := consts a h
   refine public_batch_val ro (rows a) (k := 32) (blockRef := blockRef a) rfl
@@ -32,6 +33,7 @@ theorem sound (ro : RandomOracle) (hpg : WormholeSpec.goldilocks ≤ p)
     (assetAll a h) (feeAll a h) (blockAll a h) (numberAll a h)
     (zeroAsset a h) (zeroFee a h) (zeroBlock a h) (zeroNumber a h)
     (exitFwd a h) (nullFwd a h) (shapeAll a) (countAll a h hpg) ?_
+    (fun t ht => hdummyAmt t.2 (List.mem_map_of_mem ht))
   show (a (.virt 17902)).val = 86 * 32
   rw [ktot]
   have hc : (2752 : ℕ) < p := lt_of_lt_of_le (by decide) hpg
@@ -52,11 +54,16 @@ theorem end_to_end_wired (perm : St p → St p) (hpg : WormholeSpec.goldilocks �
     RPublicBatch (spongeRO perm) (inners a) (addr a) (out a)
       ∧ (out a).totalExitSlots = ((inners a).map fun o => o.exitSlots.length).sum
       ∧ ∀ o ∈ inners a, ∃ leaves us, RPrivateBatch (spongeRO perm) leaves us o := by
-  have hR := sound (spongeRO perm) hpg a h
-  refine ⟨hR, RPublicBatch_totalExitSlots hR, ?_⟩
-  intro o ho
-  rw [show inners a = List.ofFn (inner a) from rfl] at ho
-  obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ho
-  rw [inner_eq]
-  exact Wrapper8.accepted_sound perm hpg hgw hgl (hacc i)
+  have hinner : ∀ o ∈ inners a, ∃ leaves us, RPrivateBatch (spongeRO perm) leaves us o := by
+    intro o ho
+    rw [show inners a = List.ofFn (inner a) from rfl] at ho
+    obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ho
+    rw [inner_eq]
+    exact Wrapper8.accepted_sound perm hpg hgw hgl (hacc i)
+  have hdummyAmt : ∀ o ∈ inners a, isDummyInner o → ∀ e ∈ o.exitSlots, e.amount = 0 := by
+    intro o ho hd
+    obtain ⟨leaves, us, hpriv⟩ := hinner o ho
+    exact dummy_inner_exit_amounts_zero hpriv hd
+  have hR := sound (spongeRO perm) hpg a h hdummyAmt
+  exact ⟨hR, RPublicBatch_totalExitSlots hR, hinner⟩
 end Plonky2Bridge.PublicWrapper86

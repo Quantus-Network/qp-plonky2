@@ -4,7 +4,7 @@
   regenerate with `cargo run -p qp-plonky2-constraint-exporter --bin export-constraints`.
 
   Step 8e — `Generated/PublicBatchWrapper4.lean` proves, from `Satisfies` on the wiring the
-  real `CircuitBuilder` emitted, the meaning of each of the 209 gadget calls
+  real `CircuitBuilder` emitted, the meaning of each of the 201 gadget calls
   `build_public_batch_constraints` made over 4 `2`-leaf private batches. This module
   reads the inner outputs and the aggregated output off the named targets and public inputs
   and discharges every hypothesis of `public_batch_val` (`Plonky2Bridge/PublicBatch.lean`),
@@ -23,7 +23,7 @@ open Plonky2Spec.Wiring
 open Plonky2Spec.Generated
 open Plonky2Spec.Poseidon2 (St)
 open WormholeSpec (Digest Felt PrivateBatchOutput PublicBatchOutput ExitSlot RandomOracle RPublicBatch
-  RPrivateBatch RPublicBatch_totalExitSlots)
+  RPrivateBatch RPublicBatch_totalExitSlots isDummyInner)
 
 variable {p : ℕ} [Fact p.Prime]
 
@@ -112,26 +112,26 @@ noncomputable def pv (a : Assignment p) (k : ℕ) : Felt :=
 
 /-- Inner `i`'s forwarded exit slots, read off the wiring. -/
 noncomputable def exitChunk (a : Assignment p) : Fin 4 → List ExitSlot
-  | 0 => [⟨(a (.wire 8 27)).val, ⟨(a (.wire 8 31)).val, (a (.wire 8 35)).val, (a (.wire 8 39)).val, (a (.wire 8 43)).val⟩⟩,
-      ⟨(a (.wire 8 47)).val, ⟨(a (.wire 8 51)).val, (a (.wire 8 55)).val, (a (.wire 8 59)).val, (a (.wire 8 63)).val⟩⟩]
-  | 1 => [⟨(a (.wire 8 67)).val, ⟨(a (.wire 8 71)).val, (a (.wire 8 75)).val, (a (.wire 8 79)).val, (a (.wire 9 3)).val⟩⟩,
-      ⟨(a (.wire 9 7)).val, ⟨(a (.wire 9 11)).val, (a (.wire 9 15)).val, (a (.wire 9 19)).val, (a (.wire 9 23)).val⟩⟩]
-  | 2 => [⟨(a (.wire 9 27)).val, ⟨(a (.wire 9 31)).val, (a (.wire 9 35)).val, (a (.wire 9 39)).val, (a (.wire 9 43)).val⟩⟩,
-      ⟨(a (.wire 9 47)).val, ⟨(a (.wire 9 51)).val, (a (.wire 9 55)).val, (a (.wire 9 59)).val, (a (.wire 9 63)).val⟩⟩]
-  | 3 => [⟨(a (.wire 9 67)).val, ⟨(a (.wire 9 71)).val, (a (.wire 9 75)).val, (a (.wire 9 79)).val, (a (.wire 10 3)).val⟩⟩,
-      ⟨(a (.wire 10 7)).val, ⟨(a (.wire 10 11)).val, (a (.wire 10 15)).val, (a (.wire 10 19)).val, (a (.wire 10 23)).val⟩⟩]
+  | 0 => [⟨(a (.virt 8)).val, ⟨(a (.wire 8 27)).val, (a (.wire 8 31)).val, (a (.wire 8 35)).val, (a (.wire 8 39)).val⟩⟩,
+      ⟨(a (.virt 13)).val, ⟨(a (.wire 8 43)).val, (a (.wire 8 47)).val, (a (.wire 8 51)).val, (a (.wire 8 55)).val⟩⟩]
+  | 1 => [⟨(a (.virt 38)).val, ⟨(a (.wire 8 59)).val, (a (.wire 8 63)).val, (a (.wire 8 67)).val, (a (.wire 8 71)).val⟩⟩,
+      ⟨(a (.virt 43)).val, ⟨(a (.wire 8 75)).val, (a (.wire 8 79)).val, (a (.wire 9 3)).val, (a (.wire 9 7)).val⟩⟩]
+  | 2 => [⟨(a (.virt 64)).val, ⟨(a (.wire 9 11)).val, (a (.wire 9 15)).val, (a (.wire 9 19)).val, (a (.wire 9 23)).val⟩⟩,
+      ⟨(a (.virt 69)).val, ⟨(a (.wire 9 27)).val, (a (.wire 9 31)).val, (a (.wire 9 35)).val, (a (.wire 9 39)).val⟩⟩]
+  | 3 => [⟨(a (.virt 90)).val, ⟨(a (.wire 9 43)).val, (a (.wire 9 47)).val, (a (.wire 9 51)).val, (a (.wire 9 55)).val⟩⟩,
+      ⟨(a (.virt 95)).val, ⟨(a (.wire 9 59)).val, (a (.wire 9 63)).val, (a (.wire 9 67)).val, (a (.wire 9 71)).val⟩⟩]
   | _ => []
 
 /-- Inner `i`'s forwarded nullifiers, read off the wiring. -/
 noncomputable def nullChunk (a : Assignment p) : Fin 4 → List Digest
-  | 0 => [⟨(a (.wire 10 27)).val, (a (.wire 10 31)).val, (a (.wire 10 35)).val, (a (.wire 10 39)).val⟩,
+  | 0 => [⟨(a (.wire 9 75)).val, (a (.wire 9 79)).val, (a (.wire 10 3)).val, (a (.wire 10 7)).val⟩,
+      ⟨(a (.wire 10 11)).val, (a (.wire 10 15)).val, (a (.wire 10 19)).val, (a (.wire 10 23)).val⟩]
+  | 1 => [⟨(a (.wire 10 27)).val, (a (.wire 10 31)).val, (a (.wire 10 35)).val, (a (.wire 10 39)).val⟩,
       ⟨(a (.wire 10 43)).val, (a (.wire 10 47)).val, (a (.wire 10 51)).val, (a (.wire 10 55)).val⟩]
-  | 1 => [⟨(a (.wire 10 59)).val, (a (.wire 10 63)).val, (a (.wire 10 67)).val, (a (.wire 10 71)).val⟩,
+  | 2 => [⟨(a (.wire 10 59)).val, (a (.wire 10 63)).val, (a (.wire 10 67)).val, (a (.wire 10 71)).val⟩,
       ⟨(a (.wire 10 75)).val, (a (.wire 10 79)).val, (a (.wire 11 3)).val, (a (.wire 11 7)).val⟩]
-  | 2 => [⟨(a (.wire 11 11)).val, (a (.wire 11 15)).val, (a (.wire 11 19)).val, (a (.wire 11 23)).val⟩,
+  | 3 => [⟨(a (.wire 11 11)).val, (a (.wire 11 15)).val, (a (.wire 11 19)).val, (a (.wire 11 23)).val⟩,
       ⟨(a (.wire 11 27)).val, (a (.wire 11 31)).val, (a (.wire 11 35)).val, (a (.wire 11 39)).val⟩]
-  | 3 => [⟨(a (.wire 11 43)).val, (a (.wire 11 47)).val, (a (.wire 11 51)).val, (a (.wire 11 55)).val⟩,
-      ⟨(a (.wire 11 59)).val, (a (.wire 11 63)).val, (a (.wire 11 67)).val, (a (.wire 11 71)).val⟩]
   | _ => []
 
 /-- The aggregated output at the public-batch layout: `[aggregator_address(4), asset_id,
@@ -156,7 +156,7 @@ theorem exitChunk_eq_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p)
     exitChunk a 0 = ((row a 0).slots.map (maskSlot (row a 0).isDummy)).map valSlot := by
   unfold exitChunk
   have hr : a (.wire 1 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper4_f11 a h), (publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
-  simp only [(publicBatchWrapper4_f137 a h), (publicBatchWrapper4_f138 a h), (publicBatchWrapper4_f139 a h), (publicBatchWrapper4_f140 a h), (publicBatchWrapper4_f141 a h), (publicBatchWrapper4_f142 a h), (publicBatchWrapper4_f143 a h), (publicBatchWrapper4_f144 a h), (publicBatchWrapper4_f145 a h), (publicBatchWrapper4_f146 a h)]
+  simp only [(publicBatchWrapper4_f137 a h), (publicBatchWrapper4_f138 a h), (publicBatchWrapper4_f139 a h), (publicBatchWrapper4_f140 a h), (publicBatchWrapper4_f141 a h), (publicBatchWrapper4_f142 a h), (publicBatchWrapper4_f143 a h), (publicBatchWrapper4_f144 a h)]
   rw [hr]
   rfl
 
@@ -164,7 +164,7 @@ theorem nullChunk_eq_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p)
     nullChunk a 0 = ((row a 0).nulls.map fun x j => bnot (row a 0).isDummy * x j).map valDigest := by
   unfold nullChunk
   have hr : a (.wire 1 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper4_f11 a h), (publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
-  simp only [(publicBatchWrapper4_f177 a h), (publicBatchWrapper4_f178 a h), (publicBatchWrapper4_f179 a h), (publicBatchWrapper4_f180 a h), (publicBatchWrapper4_f181 a h), (publicBatchWrapper4_f182 a h), (publicBatchWrapper4_f183 a h), (publicBatchWrapper4_f184 a h)]
+  simp only [(publicBatchWrapper4_f169 a h), (publicBatchWrapper4_f170 a h), (publicBatchWrapper4_f171 a h), (publicBatchWrapper4_f172 a h), (publicBatchWrapper4_f173 a h), (publicBatchWrapper4_f174 a h), (publicBatchWrapper4_f175 a h), (publicBatchWrapper4_f176 a h)]
   rw [hr]
   rfl
 
@@ -172,7 +172,7 @@ theorem exitChunk_eq_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p)
     exitChunk a 1 = ((row a 1).slots.map (maskSlot (row a 1).isDummy)).map valSlot := by
   unfold exitChunk
   have hr : a (.wire 1 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper4_f19 a h), (publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
-  simp only [(publicBatchWrapper4_f147 a h), (publicBatchWrapper4_f148 a h), (publicBatchWrapper4_f149 a h), (publicBatchWrapper4_f150 a h), (publicBatchWrapper4_f151 a h), (publicBatchWrapper4_f152 a h), (publicBatchWrapper4_f153 a h), (publicBatchWrapper4_f154 a h), (publicBatchWrapper4_f155 a h), (publicBatchWrapper4_f156 a h)]
+  simp only [(publicBatchWrapper4_f145 a h), (publicBatchWrapper4_f146 a h), (publicBatchWrapper4_f147 a h), (publicBatchWrapper4_f148 a h), (publicBatchWrapper4_f149 a h), (publicBatchWrapper4_f150 a h), (publicBatchWrapper4_f151 a h), (publicBatchWrapper4_f152 a h)]
   rw [hr]
   rfl
 
@@ -180,7 +180,7 @@ theorem nullChunk_eq_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p)
     nullChunk a 1 = ((row a 1).nulls.map fun x j => bnot (row a 1).isDummy * x j).map valDigest := by
   unfold nullChunk
   have hr : a (.wire 1 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper4_f19 a h), (publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
-  simp only [(publicBatchWrapper4_f185 a h), (publicBatchWrapper4_f186 a h), (publicBatchWrapper4_f187 a h), (publicBatchWrapper4_f188 a h), (publicBatchWrapper4_f189 a h), (publicBatchWrapper4_f190 a h), (publicBatchWrapper4_f191 a h), (publicBatchWrapper4_f192 a h)]
+  simp only [(publicBatchWrapper4_f177 a h), (publicBatchWrapper4_f178 a h), (publicBatchWrapper4_f179 a h), (publicBatchWrapper4_f180 a h), (publicBatchWrapper4_f181 a h), (publicBatchWrapper4_f182 a h), (publicBatchWrapper4_f183 a h), (publicBatchWrapper4_f184 a h)]
   rw [hr]
   rfl
 
@@ -188,7 +188,7 @@ theorem exitChunk_eq_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p)
     exitChunk a 2 = ((row a 2).slots.map (maskSlot (row a 2).isDummy)).map valSlot := by
   unfold exitChunk
   have hr : a (.wire 3 27) = bnot (row a 2).isDummy := by rw [(publicBatchWrapper4_f27 a h), (publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
-  simp only [(publicBatchWrapper4_f157 a h), (publicBatchWrapper4_f158 a h), (publicBatchWrapper4_f159 a h), (publicBatchWrapper4_f160 a h), (publicBatchWrapper4_f161 a h), (publicBatchWrapper4_f162 a h), (publicBatchWrapper4_f163 a h), (publicBatchWrapper4_f164 a h), (publicBatchWrapper4_f165 a h), (publicBatchWrapper4_f166 a h)]
+  simp only [(publicBatchWrapper4_f153 a h), (publicBatchWrapper4_f154 a h), (publicBatchWrapper4_f155 a h), (publicBatchWrapper4_f156 a h), (publicBatchWrapper4_f157 a h), (publicBatchWrapper4_f158 a h), (publicBatchWrapper4_f159 a h), (publicBatchWrapper4_f160 a h)]
   rw [hr]
   rfl
 
@@ -196,7 +196,7 @@ theorem nullChunk_eq_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p)
     nullChunk a 2 = ((row a 2).nulls.map fun x j => bnot (row a 2).isDummy * x j).map valDigest := by
   unfold nullChunk
   have hr : a (.wire 3 27) = bnot (row a 2).isDummy := by rw [(publicBatchWrapper4_f27 a h), (publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
-  simp only [(publicBatchWrapper4_f193 a h), (publicBatchWrapper4_f194 a h), (publicBatchWrapper4_f195 a h), (publicBatchWrapper4_f196 a h), (publicBatchWrapper4_f197 a h), (publicBatchWrapper4_f198 a h), (publicBatchWrapper4_f199 a h), (publicBatchWrapper4_f200 a h)]
+  simp only [(publicBatchWrapper4_f185 a h), (publicBatchWrapper4_f186 a h), (publicBatchWrapper4_f187 a h), (publicBatchWrapper4_f188 a h), (publicBatchWrapper4_f189 a h), (publicBatchWrapper4_f190 a h), (publicBatchWrapper4_f191 a h), (publicBatchWrapper4_f192 a h)]
   rw [hr]
   rfl
 
@@ -204,7 +204,7 @@ theorem exitChunk_eq_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p)
     exitChunk a 3 = ((row a 3).slots.map (maskSlot (row a 3).isDummy)).map valSlot := by
   unfold exitChunk
   have hr : a (.wire 3 63) = bnot (row a 3).isDummy := by rw [(publicBatchWrapper4_f35 a h), (publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
-  simp only [(publicBatchWrapper4_f167 a h), (publicBatchWrapper4_f168 a h), (publicBatchWrapper4_f169 a h), (publicBatchWrapper4_f170 a h), (publicBatchWrapper4_f171 a h), (publicBatchWrapper4_f172 a h), (publicBatchWrapper4_f173 a h), (publicBatchWrapper4_f174 a h), (publicBatchWrapper4_f175 a h), (publicBatchWrapper4_f176 a h)]
+  simp only [(publicBatchWrapper4_f161 a h), (publicBatchWrapper4_f162 a h), (publicBatchWrapper4_f163 a h), (publicBatchWrapper4_f164 a h), (publicBatchWrapper4_f165 a h), (publicBatchWrapper4_f166 a h), (publicBatchWrapper4_f167 a h), (publicBatchWrapper4_f168 a h)]
   rw [hr]
   rfl
 
@@ -212,7 +212,7 @@ theorem nullChunk_eq_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p)
     nullChunk a 3 = ((row a 3).nulls.map fun x j => bnot (row a 3).isDummy * x j).map valDigest := by
   unfold nullChunk
   have hr : a (.wire 3 63) = bnot (row a 3).isDummy := by rw [(publicBatchWrapper4_f35 a h), (publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
-  simp only [(publicBatchWrapper4_f201 a h), (publicBatchWrapper4_f202 a h), (publicBatchWrapper4_f203 a h), (publicBatchWrapper4_f204 a h), (publicBatchWrapper4_f205 a h), (publicBatchWrapper4_f206 a h), (publicBatchWrapper4_f207 a h), (publicBatchWrapper4_f208 a h)]
+  simp only [(publicBatchWrapper4_f193 a h), (publicBatchWrapper4_f194 a h), (publicBatchWrapper4_f195 a h), (publicBatchWrapper4_f196 a h), (publicBatchWrapper4_f197 a h), (publicBatchWrapper4_f198 a h), (publicBatchWrapper4_f199 a h), (publicBatchWrapper4_f200 a h)]
   rw [hr]
   rfl
 
@@ -614,7 +614,8 @@ theorem nullFwd (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     aggregator address and the aggregated output; the oracle is irrelevant (the wrapper
     hashes nothing). -/
 theorem sound (ro : RandomOracle) (hpg : WormholeSpec.goldilocks ≤ p)
-    (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a)
+    (hdummyAmt : ∀ o ∈ inners a, isDummyInner o → ∀ e ∈ o.exitSlots, e.amount = 0) :
     RPublicBatch ro (inners a) (addr a) (out a) := by
   obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
   refine public_batch_val ro (rows a) (k := 2) (blockRef := blockRef a) rfl
@@ -623,6 +624,7 @@ theorem sound (ro : RandomOracle) (hpg : WormholeSpec.goldilocks ≤ p)
     (assetAll a h) (feeAll a h) (blockAll a h) (numberAll a h)
     (zeroAsset a h) (zeroFee a h) (zeroBlock a h) (zeroNumber a h)
     (exitFwd a h) (nullFwd a h) (shapeAll a) (countAll a h hpg) ?_
+    (fun t ht => hdummyAmt t.2 (List.mem_map_of_mem ht))
   show (a (.virt 29)).val = 4 * 2
   rw [ktot]
   have hc : (8 : ℕ) < p := lt_of_lt_of_le (by decide) hpg
@@ -697,12 +699,17 @@ theorem end_to_end_wired (perm : St p → St p) (hpg : WormholeSpec.goldilocks �
     RPublicBatch (spongeRO perm) (inners a) (addr a) (out a)
       ∧ (out a).totalExitSlots = ((inners a).map fun o => o.exitSlots.length).sum
       ∧ ∀ o ∈ inners a, ∃ leaves us, RPrivateBatch (spongeRO perm) leaves us o := by
-  have hR := sound (spongeRO perm) hpg a h
-  refine ⟨hR, RPublicBatch_totalExitSlots hR, ?_⟩
-  intro o ho
-  rw [show inners a = List.ofFn (inner a) from rfl] at ho
-  obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ho
-  rw [inner_eq]
-  exact Wrapper2.accepted_sound perm hpg hgw hgl (hacc i)
+  have hinner : ∀ o ∈ inners a, ∃ leaves us, RPrivateBatch (spongeRO perm) leaves us o := by
+    intro o ho
+    rw [show inners a = List.ofFn (inner a) from rfl] at ho
+    obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ho
+    rw [inner_eq]
+    exact Wrapper2.accepted_sound perm hpg hgw hgl (hacc i)
+  have hdummyAmt : ∀ o ∈ inners a, isDummyInner o → ∀ e ∈ o.exitSlots, e.amount = 0 := by
+    intro o ho hd
+    obtain ⟨leaves, us, hpriv⟩ := hinner o ho
+    exact dummy_inner_exit_amounts_zero hpriv hd
+  have hR := sound (spongeRO perm) hpg a h hdummyAmt
+  exact ⟨hR, RPublicBatch_totalExitSlots hR, hinner⟩
 
 end Plonky2Bridge.PublicWrapper4

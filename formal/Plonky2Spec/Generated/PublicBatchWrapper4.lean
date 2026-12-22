@@ -595,249 +595,221 @@ noncomputable def publicBatchWrapper4.copies15 : List (Target × Target) := [
     (.wire 6 75, .wire 8 22),
     (.wire 8 23, .virt 26),
     (.wire 1 35, .wire 8 24),
-    (.virt 8, .wire 8 25),
+    (.virt 9, .wire 8 25),
     (.wire 1 35, .wire 8 26)
   ]
 
 /-- `publicBatchWrapper4.copies`, items `512..544`. -/
 noncomputable def publicBatchWrapper4.copies16 : List (Target × Target) := [
     (.wire 1 35, .wire 8 28),
-    (.virt 9, .wire 8 29),
+    (.virt 10, .wire 8 29),
     (.wire 1 35, .wire 8 30),
     (.wire 1 35, .wire 8 32),
-    (.virt 10, .wire 8 33),
+    (.virt 11, .wire 8 33),
     (.wire 1 35, .wire 8 34),
     (.wire 1 35, .wire 8 36),
-    (.virt 11, .wire 8 37),
+    (.virt 12, .wire 8 37),
     (.wire 1 35, .wire 8 38),
     (.wire 1 35, .wire 8 40),
-    (.virt 12, .wire 8 41),
+    (.virt 14, .wire 8 41),
     (.wire 1 35, .wire 8 42),
     (.wire 1 35, .wire 8 44),
-    (.virt 13, .wire 8 45),
+    (.virt 15, .wire 8 45),
     (.wire 1 35, .wire 8 46),
     (.wire 1 35, .wire 8 48),
-    (.virt 14, .wire 8 49),
+    (.virt 16, .wire 8 49),
     (.wire 1 35, .wire 8 50),
     (.wire 1 35, .wire 8 52),
-    (.virt 15, .wire 8 53),
+    (.virt 17, .wire 8 53),
     (.wire 1 35, .wire 8 54),
-    (.wire 1 35, .wire 8 56),
-    (.virt 16, .wire 8 57),
-    (.wire 1 35, .wire 8 58),
-    (.wire 1 35, .wire 8 60),
-    (.virt 17, .wire 8 61),
-    (.wire 1 35, .wire 8 62),
+    (.wire 1 71, .wire 8 56),
+    (.virt 39, .wire 8 57),
+    (.wire 1 71, .wire 8 58),
+    (.wire 1 71, .wire 8 60),
+    (.virt 40, .wire 8 61),
+    (.wire 1 71, .wire 8 62),
     (.wire 1 71, .wire 8 64),
-    (.virt 38, .wire 8 65),
+    (.virt 41, .wire 8 65),
     (.wire 1 71, .wire 8 66),
     (.wire 1 71, .wire 8 68),
-    (.virt 39, .wire 8 69)
+    (.virt 42, .wire 8 69)
   ]
 
 /-- `publicBatchWrapper4.copies`, items `544..576`. -/
 noncomputable def publicBatchWrapper4.copies17 : List (Target × Target) := [
     (.wire 1 71, .wire 8 70),
     (.wire 1 71, .wire 8 72),
-    (.virt 40, .wire 8 73),
+    (.virt 44, .wire 8 73),
     (.wire 1 71, .wire 8 74),
     (.wire 1 71, .wire 8 76),
-    (.virt 41, .wire 8 77),
+    (.virt 45, .wire 8 77),
     (.wire 1 71, .wire 8 78),
     (.wire 1 71, .wire 9 0),
-    (.virt 42, .wire 9 1),
+    (.virt 46, .wire 9 1),
     (.wire 1 71, .wire 9 2),
     (.wire 1 71, .wire 9 4),
-    (.virt 43, .wire 9 5),
+    (.virt 47, .wire 9 5),
     (.wire 1 71, .wire 9 6),
-    (.wire 1 71, .wire 9 8),
-    (.virt 44, .wire 9 9),
-    (.wire 1 71, .wire 9 10),
-    (.wire 1 71, .wire 9 12),
-    (.virt 45, .wire 9 13),
-    (.wire 1 71, .wire 9 14),
-    (.wire 1 71, .wire 9 16),
-    (.virt 46, .wire 9 17),
-    (.wire 1 71, .wire 9 18),
-    (.wire 1 71, .wire 9 20),
-    (.virt 47, .wire 9 21),
-    (.wire 1 71, .wire 9 22),
+    (.wire 3 27, .wire 9 8),
+    (.virt 65, .wire 9 9),
+    (.wire 3 27, .wire 9 10),
+    (.wire 3 27, .wire 9 12),
+    (.virt 66, .wire 9 13),
+    (.wire 3 27, .wire 9 14),
+    (.wire 3 27, .wire 9 16),
+    (.virt 67, .wire 9 17),
+    (.wire 3 27, .wire 9 18),
+    (.wire 3 27, .wire 9 20),
+    (.virt 68, .wire 9 21),
+    (.wire 3 27, .wire 9 22),
     (.wire 3 27, .wire 9 24),
-    (.virt 64, .wire 9 25),
+    (.virt 70, .wire 9 25),
     (.wire 3 27, .wire 9 26),
     (.wire 3 27, .wire 9 28),
-    (.virt 65, .wire 9 29),
+    (.virt 71, .wire 9 29),
     (.wire 3 27, .wire 9 30),
     (.wire 3 27, .wire 9 32)
   ]
 
 /-- `publicBatchWrapper4.copies`, items `576..608`. -/
 noncomputable def publicBatchWrapper4.copies18 : List (Target × Target) := [
-    (.virt 66, .wire 9 33),
+    (.virt 72, .wire 9 33),
     (.wire 3 27, .wire 9 34),
     (.wire 3 27, .wire 9 36),
-    (.virt 67, .wire 9 37),
+    (.virt 73, .wire 9 37),
     (.wire 3 27, .wire 9 38),
-    (.wire 3 27, .wire 9 40),
-    (.virt 68, .wire 9 41),
-    (.wire 3 27, .wire 9 42),
-    (.wire 3 27, .wire 9 44),
-    (.virt 69, .wire 9 45),
-    (.wire 3 27, .wire 9 46),
-    (.wire 3 27, .wire 9 48),
-    (.virt 70, .wire 9 49),
-    (.wire 3 27, .wire 9 50),
-    (.wire 3 27, .wire 9 52),
-    (.virt 71, .wire 9 53),
-    (.wire 3 27, .wire 9 54),
-    (.wire 3 27, .wire 9 56),
-    (.virt 72, .wire 9 57),
-    (.wire 3 27, .wire 9 58),
-    (.wire 3 27, .wire 9 60),
-    (.virt 73, .wire 9 61),
-    (.wire 3 27, .wire 9 62),
+    (.wire 3 63, .wire 9 40),
+    (.virt 91, .wire 9 41),
+    (.wire 3 63, .wire 9 42),
+    (.wire 3 63, .wire 9 44),
+    (.virt 92, .wire 9 45),
+    (.wire 3 63, .wire 9 46),
+    (.wire 3 63, .wire 9 48),
+    (.virt 93, .wire 9 49),
+    (.wire 3 63, .wire 9 50),
+    (.wire 3 63, .wire 9 52),
+    (.virt 94, .wire 9 53),
+    (.wire 3 63, .wire 9 54),
+    (.wire 3 63, .wire 9 56),
+    (.virt 96, .wire 9 57),
+    (.wire 3 63, .wire 9 58),
+    (.wire 3 63, .wire 9 60),
+    (.virt 97, .wire 9 61),
+    (.wire 3 63, .wire 9 62),
     (.wire 3 63, .wire 9 64),
-    (.virt 90, .wire 9 65),
+    (.virt 98, .wire 9 65),
     (.wire 3 63, .wire 9 66),
     (.wire 3 63, .wire 9 68),
-    (.virt 91, .wire 9 69),
+    (.virt 99, .wire 9 69),
     (.wire 3 63, .wire 9 70),
-    (.wire 3 63, .wire 9 72),
-    (.virt 92, .wire 9 73),
-    (.wire 3 63, .wire 9 74)
+    (.wire 1 35, .wire 9 72),
+    (.virt 18, .wire 9 73),
+    (.wire 1 35, .wire 9 74)
   ]
 
 /-- `publicBatchWrapper4.copies`, items `608..640`. -/
 noncomputable def publicBatchWrapper4.copies19 : List (Target × Target) := [
-    (.wire 3 63, .wire 9 76),
-    (.virt 93, .wire 9 77),
-    (.wire 3 63, .wire 9 78),
-    (.wire 3 63, .wire 10 0),
-    (.virt 94, .wire 10 1),
-    (.wire 3 63, .wire 10 2),
-    (.wire 3 63, .wire 10 4),
-    (.virt 95, .wire 10 5),
-    (.wire 3 63, .wire 10 6),
-    (.wire 3 63, .wire 10 8),
-    (.virt 96, .wire 10 9),
-    (.wire 3 63, .wire 10 10),
-    (.wire 3 63, .wire 10 12),
-    (.virt 97, .wire 10 13),
-    (.wire 3 63, .wire 10 14),
-    (.wire 3 63, .wire 10 16),
-    (.virt 98, .wire 10 17),
-    (.wire 3 63, .wire 10 18),
-    (.wire 3 63, .wire 10 20),
-    (.virt 99, .wire 10 21),
-    (.wire 3 63, .wire 10 22),
-    (.wire 1 35, .wire 10 24),
-    (.virt 18, .wire 10 25),
-    (.wire 1 35, .wire 10 26),
-    (.wire 1 35, .wire 10 28),
-    (.virt 19, .wire 10 29),
-    (.wire 1 35, .wire 10 30),
-    (.wire 1 35, .wire 10 32),
-    (.virt 20, .wire 10 33),
-    (.wire 1 35, .wire 10 34),
-    (.wire 1 35, .wire 10 36),
-    (.virt 21, .wire 10 37)
+    (.wire 1 35, .wire 9 76),
+    (.virt 19, .wire 9 77),
+    (.wire 1 35, .wire 9 78),
+    (.wire 1 35, .wire 10 0),
+    (.virt 20, .wire 10 1),
+    (.wire 1 35, .wire 10 2),
+    (.wire 1 35, .wire 10 4),
+    (.virt 21, .wire 10 5),
+    (.wire 1 35, .wire 10 6),
+    (.wire 1 35, .wire 10 8),
+    (.virt 22, .wire 10 9),
+    (.wire 1 35, .wire 10 10),
+    (.wire 1 35, .wire 10 12),
+    (.virt 23, .wire 10 13),
+    (.wire 1 35, .wire 10 14),
+    (.wire 1 35, .wire 10 16),
+    (.virt 24, .wire 10 17),
+    (.wire 1 35, .wire 10 18),
+    (.wire 1 35, .wire 10 20),
+    (.virt 25, .wire 10 21),
+    (.wire 1 35, .wire 10 22),
+    (.wire 1 71, .wire 10 24),
+    (.virt 48, .wire 10 25),
+    (.wire 1 71, .wire 10 26),
+    (.wire 1 71, .wire 10 28),
+    (.virt 49, .wire 10 29),
+    (.wire 1 71, .wire 10 30),
+    (.wire 1 71, .wire 10 32),
+    (.virt 50, .wire 10 33),
+    (.wire 1 71, .wire 10 34),
+    (.wire 1 71, .wire 10 36),
+    (.virt 51, .wire 10 37)
   ]
 
 /-- `publicBatchWrapper4.copies`, items `640..672`. -/
 noncomputable def publicBatchWrapper4.copies20 : List (Target × Target) := [
-    (.wire 1 35, .wire 10 38),
-    (.wire 1 35, .wire 10 40),
-    (.virt 22, .wire 10 41),
-    (.wire 1 35, .wire 10 42),
-    (.wire 1 35, .wire 10 44),
-    (.virt 23, .wire 10 45),
-    (.wire 1 35, .wire 10 46),
-    (.wire 1 35, .wire 10 48),
-    (.virt 24, .wire 10 49),
-    (.wire 1 35, .wire 10 50),
-    (.wire 1 35, .wire 10 52),
-    (.virt 25, .wire 10 53),
-    (.wire 1 35, .wire 10 54),
-    (.wire 1 71, .wire 10 56),
-    (.virt 48, .wire 10 57),
-    (.wire 1 71, .wire 10 58),
-    (.wire 1 71, .wire 10 60),
-    (.virt 49, .wire 10 61),
-    (.wire 1 71, .wire 10 62),
-    (.wire 1 71, .wire 10 64),
-    (.virt 50, .wire 10 65),
-    (.wire 1 71, .wire 10 66),
-    (.wire 1 71, .wire 10 68),
-    (.virt 51, .wire 10 69),
-    (.wire 1 71, .wire 10 70),
-    (.wire 1 71, .wire 10 72),
-    (.virt 52, .wire 10 73),
-    (.wire 1 71, .wire 10 74),
-    (.wire 1 71, .wire 10 76),
-    (.virt 53, .wire 10 77),
-    (.wire 1 71, .wire 10 78),
-    (.wire 1 71, .wire 11 0)
+    (.wire 1 71, .wire 10 38),
+    (.wire 1 71, .wire 10 40),
+    (.virt 52, .wire 10 41),
+    (.wire 1 71, .wire 10 42),
+    (.wire 1 71, .wire 10 44),
+    (.virt 53, .wire 10 45),
+    (.wire 1 71, .wire 10 46),
+    (.wire 1 71, .wire 10 48),
+    (.virt 54, .wire 10 49),
+    (.wire 1 71, .wire 10 50),
+    (.wire 1 71, .wire 10 52),
+    (.virt 55, .wire 10 53),
+    (.wire 1 71, .wire 10 54),
+    (.wire 3 27, .wire 10 56),
+    (.virt 74, .wire 10 57),
+    (.wire 3 27, .wire 10 58),
+    (.wire 3 27, .wire 10 60),
+    (.virt 75, .wire 10 61),
+    (.wire 3 27, .wire 10 62),
+    (.wire 3 27, .wire 10 64),
+    (.virt 76, .wire 10 65),
+    (.wire 3 27, .wire 10 66),
+    (.wire 3 27, .wire 10 68),
+    (.virt 77, .wire 10 69),
+    (.wire 3 27, .wire 10 70),
+    (.wire 3 27, .wire 10 72),
+    (.virt 78, .wire 10 73),
+    (.wire 3 27, .wire 10 74),
+    (.wire 3 27, .wire 10 76),
+    (.virt 79, .wire 10 77),
+    (.wire 3 27, .wire 10 78),
+    (.wire 3 27, .wire 11 0)
   ]
 
-/-- `publicBatchWrapper4.copies`, items `672..704`. -/
+/-- `publicBatchWrapper4.copies`, items `672..701`. -/
 noncomputable def publicBatchWrapper4.copies21 : List (Target × Target) := [
-    (.virt 54, .wire 11 1),
-    (.wire 1 71, .wire 11 2),
-    (.wire 1 71, .wire 11 4),
-    (.virt 55, .wire 11 5),
-    (.wire 1 71, .wire 11 6),
-    (.wire 3 27, .wire 11 8),
-    (.virt 74, .wire 11 9),
-    (.wire 3 27, .wire 11 10),
-    (.wire 3 27, .wire 11 12),
-    (.virt 75, .wire 11 13),
-    (.wire 3 27, .wire 11 14),
-    (.wire 3 27, .wire 11 16),
-    (.virt 76, .wire 11 17),
-    (.wire 3 27, .wire 11 18),
-    (.wire 3 27, .wire 11 20),
-    (.virt 77, .wire 11 21),
-    (.wire 3 27, .wire 11 22),
-    (.wire 3 27, .wire 11 24),
-    (.virt 78, .wire 11 25),
-    (.wire 3 27, .wire 11 26),
-    (.wire 3 27, .wire 11 28),
-    (.virt 79, .wire 11 29),
-    (.wire 3 27, .wire 11 30),
-    (.wire 3 27, .wire 11 32),
-    (.virt 80, .wire 11 33),
-    (.wire 3 27, .wire 11 34),
-    (.wire 3 27, .wire 11 36),
-    (.virt 81, .wire 11 37),
-    (.wire 3 27, .wire 11 38),
-    (.wire 3 63, .wire 11 40),
-    (.virt 100, .wire 11 41),
-    (.wire 3 63, .wire 11 42)
-  ]
-
-/-- `publicBatchWrapper4.copies`, items `704..725`. -/
-noncomputable def publicBatchWrapper4.copies22 : List (Target × Target) := [
-    (.wire 3 63, .wire 11 44),
-    (.virt 101, .wire 11 45),
-    (.wire 3 63, .wire 11 46),
-    (.wire 3 63, .wire 11 48),
-    (.virt 102, .wire 11 49),
-    (.wire 3 63, .wire 11 50),
-    (.wire 3 63, .wire 11 52),
-    (.virt 103, .wire 11 53),
-    (.wire 3 63, .wire 11 54),
-    (.wire 3 63, .wire 11 56),
-    (.virt 104, .wire 11 57),
-    (.wire 3 63, .wire 11 58),
-    (.wire 3 63, .wire 11 60),
-    (.virt 105, .wire 11 61),
-    (.wire 3 63, .wire 11 62),
-    (.wire 3 63, .wire 11 64),
-    (.virt 106, .wire 11 65),
-    (.wire 3 63, .wire 11 66),
-    (.wire 3 63, .wire 11 68),
-    (.virt 107, .wire 11 69),
-    (.wire 3 63, .wire 11 70)
+    (.virt 80, .wire 11 1),
+    (.wire 3 27, .wire 11 2),
+    (.wire 3 27, .wire 11 4),
+    (.virt 81, .wire 11 5),
+    (.wire 3 27, .wire 11 6),
+    (.wire 3 63, .wire 11 8),
+    (.virt 100, .wire 11 9),
+    (.wire 3 63, .wire 11 10),
+    (.wire 3 63, .wire 11 12),
+    (.virt 101, .wire 11 13),
+    (.wire 3 63, .wire 11 14),
+    (.wire 3 63, .wire 11 16),
+    (.virt 102, .wire 11 17),
+    (.wire 3 63, .wire 11 18),
+    (.wire 3 63, .wire 11 20),
+    (.virt 103, .wire 11 21),
+    (.wire 3 63, .wire 11 22),
+    (.wire 3 63, .wire 11 24),
+    (.virt 104, .wire 11 25),
+    (.wire 3 63, .wire 11 26),
+    (.wire 3 63, .wire 11 28),
+    (.virt 105, .wire 11 29),
+    (.wire 3 63, .wire 11 30),
+    (.wire 3 63, .wire 11 32),
+    (.virt 106, .wire 11 33),
+    (.wire 3 63, .wire 11 34),
+    (.wire 3 63, .wire 11 36),
+    (.virt 107, .wire 11 37),
+    (.wire 3 63, .wire 11 38)
   ]
 
 /-- The public-batch aggregation wrapper at `n_inner = 4` over the inner private-batch shape named by its recursion gadgets, without the inner verifiers (`wormhole/aggregator/src/public_batch/circuit/circuit_logic.rs`): inner public inputs `inner_pis_0..3`, the `aggregator_address` witness, and the aggregated public inputs. -/
@@ -856,7 +828,7 @@ noncomputable def publicBatchWrapper4 (p : ℕ) : Circuit p where
     ⟨.arithmetic 20, [1, 0]⟩,  -- row 10
     ⟨.arithmetic 20, [1, 0]⟩  -- row 11
   ]
-  copies := ((((publicBatchWrapper4.copies0 ++ publicBatchWrapper4.copies1) ++ (publicBatchWrapper4.copies2 ++ (publicBatchWrapper4.copies3 ++ publicBatchWrapper4.copies4))) ++ ((publicBatchWrapper4.copies5 ++ (publicBatchWrapper4.copies6 ++ publicBatchWrapper4.copies7)) ++ (publicBatchWrapper4.copies8 ++ (publicBatchWrapper4.copies9 ++ publicBatchWrapper4.copies10)))) ++ (((publicBatchWrapper4.copies11 ++ (publicBatchWrapper4.copies12 ++ publicBatchWrapper4.copies13)) ++ (publicBatchWrapper4.copies14 ++ (publicBatchWrapper4.copies15 ++ publicBatchWrapper4.copies16))) ++ ((publicBatchWrapper4.copies17 ++ (publicBatchWrapper4.copies18 ++ publicBatchWrapper4.copies19)) ++ (publicBatchWrapper4.copies20 ++ (publicBatchWrapper4.copies21 ++ publicBatchWrapper4.copies22)))))
+  copies := ((((publicBatchWrapper4.copies0 ++ publicBatchWrapper4.copies1) ++ (publicBatchWrapper4.copies2 ++ (publicBatchWrapper4.copies3 ++ publicBatchWrapper4.copies4))) ++ ((publicBatchWrapper4.copies5 ++ (publicBatchWrapper4.copies6 ++ publicBatchWrapper4.copies7)) ++ (publicBatchWrapper4.copies8 ++ (publicBatchWrapper4.copies9 ++ publicBatchWrapper4.copies10)))) ++ (((publicBatchWrapper4.copies11 ++ publicBatchWrapper4.copies12) ++ (publicBatchWrapper4.copies13 ++ (publicBatchWrapper4.copies14 ++ publicBatchWrapper4.copies15))) ++ ((publicBatchWrapper4.copies16 ++ (publicBatchWrapper4.copies17 ++ publicBatchWrapper4.copies18)) ++ (publicBatchWrapper4.copies19 ++ (publicBatchWrapper4.copies20 ++ publicBatchWrapper4.copies21)))))
   constants := [
     (.virt 26, 0),
     (.virt 27, 1),
@@ -876,34 +848,42 @@ noncomputable def publicBatchWrapper4 (p : ℕ) : Circuit p where
     .virt 117,
     .virt 118,
     .virt 29,
+    .virt 8,
     .wire 8 27,
     .wire 8 31,
     .wire 8 35,
     .wire 8 39,
+    .virt 13,
     .wire 8 43,
     .wire 8 47,
     .wire 8 51,
     .wire 8 55,
+    .virt 38,
     .wire 8 59,
     .wire 8 63,
     .wire 8 67,
     .wire 8 71,
+    .virt 43,
     .wire 8 75,
     .wire 8 79,
     .wire 9 3,
     .wire 9 7,
+    .virt 64,
     .wire 9 11,
     .wire 9 15,
     .wire 9 19,
     .wire 9 23,
+    .virt 69,
     .wire 9 27,
     .wire 9 31,
     .wire 9 35,
     .wire 9 39,
+    .virt 90,
     .wire 9 43,
     .wire 9 47,
     .wire 9 51,
     .wire 9 55,
+    .virt 95,
     .wire 9 59,
     .wire 9 63,
     .wire 9 67,
@@ -939,15 +919,7 @@ noncomputable def publicBatchWrapper4 (p : ℕ) : Circuit p where
     .wire 11 27,
     .wire 11 31,
     .wire 11 35,
-    .wire 11 39,
-    .wire 11 43,
-    .wire 11 47,
-    .wire 11 51,
-    .wire 11 55,
-    .wire 11 59,
-    .wire 11 63,
-    .wire 11 67,
-    .wire 11 71
+    .wire 11 39
   ]
 
 /-- Named targets `inner_pis_0`. -/
@@ -1067,68 +1039,62 @@ theorem publicBatchWrapper4_copies11 (a : Assignment p) (h : Satisfies (publicBa
 
 theorem publicBatchWrapper4_copies12 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     a (.wire 3 27) = a (.wire 6 12) ∧ a (.wire 5 47) = a (.wire 6 13) ∧ a (.wire 3 27) = a (.wire 6 14) ∧ a (.wire 6 15) = a (.virt 26) ∧ a (.virt 59) = a (.wire 5 48) ∧ a (.virt 27) = a (.wire 5 49) ∧ a (.virt 114) = a (.wire 5 50) ∧ a (.wire 3 27) = a (.wire 6 16) ∧ a (.wire 5 51) = a (.wire 6 17) ∧ a (.wire 3 27) = a (.wire 6 18) ∧ a (.wire 6 19) = a (.virt 26) ∧ a (.virt 60) = a (.wire 5 52) ∧ a (.virt 27) = a (.wire 5 53) ∧ a (.virt 115) = a (.wire 5 54) ∧ a (.wire 3 27) = a (.wire 6 20) ∧ a (.wire 5 55) = a (.wire 6 21) ∧ a (.wire 3 27) = a (.wire 6 22) ∧ a (.wire 6 23) = a (.virt 26) ∧ a (.virt 61) = a (.wire 5 56) ∧ a (.virt 27) = a (.wire 5 57) ∧ a (.virt 116) = a (.wire 5 58) ∧ a (.wire 3 27) = a (.wire 6 24) ∧ a (.wire 5 59) = a (.wire 6 25) ∧ a (.wire 3 27) = a (.wire 6 26) ∧ a (.wire 6 27) = a (.virt 26) ∧ a (.virt 62) = a (.wire 5 60) ∧ a (.virt 27) = a (.wire 5 61) ∧ a (.virt 117) = a (.wire 5 62) ∧ a (.wire 3 27) = a (.wire 6 28) ∧ a (.wire 5 63) = a (.wire 6 29) ∧ a (.wire 3 27) = a (.wire 6 30) ∧ a (.wire 6 31) = a (.virt 26) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies12, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))
+  have hc : ∀ q ∈ publicBatchWrapper4.copies12, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq))))
   simp only [publicBatchWrapper4.copies12, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
   exact hc
 
 theorem publicBatchWrapper4_copies13 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     a (.virt 63) = a (.wire 5 64) ∧ a (.virt 27) = a (.wire 5 65) ∧ a (.virt 118) = a (.wire 5 66) ∧ a (.wire 3 27) = a (.wire 6 32) ∧ a (.wire 5 67) = a (.wire 6 33) ∧ a (.wire 3 27) = a (.wire 6 34) ∧ a (.wire 6 35) = a (.virt 26) ∧ a (.virt 83) = a (.wire 5 68) ∧ a (.virt 27) = a (.wire 5 69) ∧ a (.virt 112) = a (.wire 5 70) ∧ a (.wire 3 63) = a (.wire 6 36) ∧ a (.wire 5 71) = a (.wire 6 37) ∧ a (.wire 3 63) = a (.wire 6 38) ∧ a (.wire 6 39) = a (.virt 26) ∧ a (.virt 84) = a (.wire 5 72) ∧ a (.virt 27) = a (.wire 5 73) ∧ a (.virt 113) = a (.wire 5 74) ∧ a (.wire 3 63) = a (.wire 6 40) ∧ a (.wire 5 75) = a (.wire 6 41) ∧ a (.wire 3 63) = a (.wire 6 42) ∧ a (.wire 6 43) = a (.virt 26) ∧ a (.virt 85) = a (.wire 5 76) ∧ a (.virt 27) = a (.wire 5 77) ∧ a (.virt 114) = a (.wire 5 78) ∧ a (.wire 3 63) = a (.wire 6 44) ∧ a (.wire 5 79) = a (.wire 6 45) ∧ a (.wire 3 63) = a (.wire 6 46) ∧ a (.wire 6 47) = a (.virt 26) ∧ a (.virt 86) = a (.wire 7 0) ∧ a (.virt 27) = a (.wire 7 1) ∧ a (.virt 115) = a (.wire 7 2) ∧ a (.wire 3 63) = a (.wire 6 48) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies13, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))
+  have hc : ∀ q ∈ publicBatchWrapper4.copies13, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq))))
   simp only [publicBatchWrapper4.copies13, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
   exact hc
 
 theorem publicBatchWrapper4_copies14 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     a (.wire 7 3) = a (.wire 6 49) ∧ a (.wire 3 63) = a (.wire 6 50) ∧ a (.wire 6 51) = a (.virt 26) ∧ a (.virt 87) = a (.wire 7 4) ∧ a (.virt 27) = a (.wire 7 5) ∧ a (.virt 116) = a (.wire 7 6) ∧ a (.wire 3 63) = a (.wire 6 52) ∧ a (.wire 7 7) = a (.wire 6 53) ∧ a (.wire 3 63) = a (.wire 6 54) ∧ a (.wire 6 55) = a (.virt 26) ∧ a (.virt 88) = a (.wire 7 8) ∧ a (.virt 27) = a (.wire 7 9) ∧ a (.virt 117) = a (.wire 7 10) ∧ a (.wire 3 63) = a (.wire 6 56) ∧ a (.wire 7 11) = a (.wire 6 57) ∧ a (.wire 3 63) = a (.wire 6 58) ∧ a (.wire 6 59) = a (.virt 26) ∧ a (.virt 89) = a (.wire 7 12) ∧ a (.virt 27) = a (.wire 7 13) ∧ a (.virt 118) = a (.wire 7 14) ∧ a (.wire 3 63) = a (.wire 6 60) ∧ a (.wire 7 15) = a (.wire 6 61) ∧ a (.wire 3 63) = a (.wire 6 62) ∧ a (.wire 6 63) = a (.virt 26) ∧ a (.wire 0 59) = a (.wire 6 64) ∧ a (.wire 2 23) = a (.wire 6 65) ∧ a (.wire 0 59) = a (.wire 6 66) ∧ a (.wire 6 67) = a (.wire 6 68) ∧ a (.wire 2 67) = a (.wire 6 69) ∧ a (.wire 6 67) = a (.wire 6 70) ∧ a (.wire 6 71) = a (.wire 6 72) ∧ a (.wire 4 31) = a (.wire 6 73) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies14, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq))))
+  have hc : ∀ q ∈ publicBatchWrapper4.copies14, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))
   simp only [publicBatchWrapper4.copies14, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
   exact hc
 
 theorem publicBatchWrapper4_copies15 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 6 71) = a (.wire 6 74) ∧ a (.wire 6 75) = a (.wire 6 76) ∧ a (.virt 112) = a (.wire 6 77) ∧ a (.wire 6 75) = a (.wire 6 78) ∧ a (.wire 6 79) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 0) ∧ a (.virt 113) = a (.wire 8 1) ∧ a (.wire 6 75) = a (.wire 8 2) ∧ a (.wire 8 3) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 4) ∧ a (.virt 114) = a (.wire 8 5) ∧ a (.wire 6 75) = a (.wire 8 6) ∧ a (.wire 8 7) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 8) ∧ a (.virt 115) = a (.wire 8 9) ∧ a (.wire 6 75) = a (.wire 8 10) ∧ a (.wire 8 11) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 12) ∧ a (.virt 116) = a (.wire 8 13) ∧ a (.wire 6 75) = a (.wire 8 14) ∧ a (.wire 8 15) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 16) ∧ a (.virt 117) = a (.wire 8 17) ∧ a (.wire 6 75) = a (.wire 8 18) ∧ a (.wire 8 19) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 20) ∧ a (.virt 118) = a (.wire 8 21) ∧ a (.wire 6 75) = a (.wire 8 22) ∧ a (.wire 8 23) = a (.virt 26) ∧ a (.wire 1 35) = a (.wire 8 24) ∧ a (.virt 8) = a (.wire 8 25) ∧ a (.wire 1 35) = a (.wire 8 26) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies15, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))
+    a (.wire 6 71) = a (.wire 6 74) ∧ a (.wire 6 75) = a (.wire 6 76) ∧ a (.virt 112) = a (.wire 6 77) ∧ a (.wire 6 75) = a (.wire 6 78) ∧ a (.wire 6 79) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 0) ∧ a (.virt 113) = a (.wire 8 1) ∧ a (.wire 6 75) = a (.wire 8 2) ∧ a (.wire 8 3) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 4) ∧ a (.virt 114) = a (.wire 8 5) ∧ a (.wire 6 75) = a (.wire 8 6) ∧ a (.wire 8 7) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 8) ∧ a (.virt 115) = a (.wire 8 9) ∧ a (.wire 6 75) = a (.wire 8 10) ∧ a (.wire 8 11) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 12) ∧ a (.virt 116) = a (.wire 8 13) ∧ a (.wire 6 75) = a (.wire 8 14) ∧ a (.wire 8 15) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 16) ∧ a (.virt 117) = a (.wire 8 17) ∧ a (.wire 6 75) = a (.wire 8 18) ∧ a (.wire 8 19) = a (.virt 26) ∧ a (.wire 6 75) = a (.wire 8 20) ∧ a (.virt 118) = a (.wire 8 21) ∧ a (.wire 6 75) = a (.wire 8 22) ∧ a (.wire 8 23) = a (.virt 26) ∧ a (.wire 1 35) = a (.wire 8 24) ∧ a (.virt 9) = a (.wire 8 25) ∧ a (.wire 1 35) = a (.wire 8 26) := by
+  have hc : ∀ q ∈ publicBatchWrapper4.copies15, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))
   simp only [publicBatchWrapper4.copies15, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
   exact hc
 
 theorem publicBatchWrapper4_copies16 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 1 35) = a (.wire 8 28) ∧ a (.virt 9) = a (.wire 8 29) ∧ a (.wire 1 35) = a (.wire 8 30) ∧ a (.wire 1 35) = a (.wire 8 32) ∧ a (.virt 10) = a (.wire 8 33) ∧ a (.wire 1 35) = a (.wire 8 34) ∧ a (.wire 1 35) = a (.wire 8 36) ∧ a (.virt 11) = a (.wire 8 37) ∧ a (.wire 1 35) = a (.wire 8 38) ∧ a (.wire 1 35) = a (.wire 8 40) ∧ a (.virt 12) = a (.wire 8 41) ∧ a (.wire 1 35) = a (.wire 8 42) ∧ a (.wire 1 35) = a (.wire 8 44) ∧ a (.virt 13) = a (.wire 8 45) ∧ a (.wire 1 35) = a (.wire 8 46) ∧ a (.wire 1 35) = a (.wire 8 48) ∧ a (.virt 14) = a (.wire 8 49) ∧ a (.wire 1 35) = a (.wire 8 50) ∧ a (.wire 1 35) = a (.wire 8 52) ∧ a (.virt 15) = a (.wire 8 53) ∧ a (.wire 1 35) = a (.wire 8 54) ∧ a (.wire 1 35) = a (.wire 8 56) ∧ a (.virt 16) = a (.wire 8 57) ∧ a (.wire 1 35) = a (.wire 8 58) ∧ a (.wire 1 35) = a (.wire 8 60) ∧ a (.virt 17) = a (.wire 8 61) ∧ a (.wire 1 35) = a (.wire 8 62) ∧ a (.wire 1 71) = a (.wire 8 64) ∧ a (.virt 38) = a (.wire 8 65) ∧ a (.wire 1 71) = a (.wire 8 66) ∧ a (.wire 1 71) = a (.wire 8 68) ∧ a (.virt 39) = a (.wire 8 69) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies16, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))
+    a (.wire 1 35) = a (.wire 8 28) ∧ a (.virt 10) = a (.wire 8 29) ∧ a (.wire 1 35) = a (.wire 8 30) ∧ a (.wire 1 35) = a (.wire 8 32) ∧ a (.virt 11) = a (.wire 8 33) ∧ a (.wire 1 35) = a (.wire 8 34) ∧ a (.wire 1 35) = a (.wire 8 36) ∧ a (.virt 12) = a (.wire 8 37) ∧ a (.wire 1 35) = a (.wire 8 38) ∧ a (.wire 1 35) = a (.wire 8 40) ∧ a (.virt 14) = a (.wire 8 41) ∧ a (.wire 1 35) = a (.wire 8 42) ∧ a (.wire 1 35) = a (.wire 8 44) ∧ a (.virt 15) = a (.wire 8 45) ∧ a (.wire 1 35) = a (.wire 8 46) ∧ a (.wire 1 35) = a (.wire 8 48) ∧ a (.virt 16) = a (.wire 8 49) ∧ a (.wire 1 35) = a (.wire 8 50) ∧ a (.wire 1 35) = a (.wire 8 52) ∧ a (.virt 17) = a (.wire 8 53) ∧ a (.wire 1 35) = a (.wire 8 54) ∧ a (.wire 1 71) = a (.wire 8 56) ∧ a (.virt 39) = a (.wire 8 57) ∧ a (.wire 1 71) = a (.wire 8 58) ∧ a (.wire 1 71) = a (.wire 8 60) ∧ a (.virt 40) = a (.wire 8 61) ∧ a (.wire 1 71) = a (.wire 8 62) ∧ a (.wire 1 71) = a (.wire 8 64) ∧ a (.virt 41) = a (.wire 8 65) ∧ a (.wire 1 71) = a (.wire 8 66) ∧ a (.wire 1 71) = a (.wire 8 68) ∧ a (.virt 42) = a (.wire 8 69) := by
+  have hc : ∀ q ∈ publicBatchWrapper4.copies16, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq))))
   simp only [publicBatchWrapper4.copies16, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
   exact hc
 
 theorem publicBatchWrapper4_copies17 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 1 71) = a (.wire 8 70) ∧ a (.wire 1 71) = a (.wire 8 72) ∧ a (.virt 40) = a (.wire 8 73) ∧ a (.wire 1 71) = a (.wire 8 74) ∧ a (.wire 1 71) = a (.wire 8 76) ∧ a (.virt 41) = a (.wire 8 77) ∧ a (.wire 1 71) = a (.wire 8 78) ∧ a (.wire 1 71) = a (.wire 9 0) ∧ a (.virt 42) = a (.wire 9 1) ∧ a (.wire 1 71) = a (.wire 9 2) ∧ a (.wire 1 71) = a (.wire 9 4) ∧ a (.virt 43) = a (.wire 9 5) ∧ a (.wire 1 71) = a (.wire 9 6) ∧ a (.wire 1 71) = a (.wire 9 8) ∧ a (.virt 44) = a (.wire 9 9) ∧ a (.wire 1 71) = a (.wire 9 10) ∧ a (.wire 1 71) = a (.wire 9 12) ∧ a (.virt 45) = a (.wire 9 13) ∧ a (.wire 1 71) = a (.wire 9 14) ∧ a (.wire 1 71) = a (.wire 9 16) ∧ a (.virt 46) = a (.wire 9 17) ∧ a (.wire 1 71) = a (.wire 9 18) ∧ a (.wire 1 71) = a (.wire 9 20) ∧ a (.virt 47) = a (.wire 9 21) ∧ a (.wire 1 71) = a (.wire 9 22) ∧ a (.wire 3 27) = a (.wire 9 24) ∧ a (.virt 64) = a (.wire 9 25) ∧ a (.wire 3 27) = a (.wire 9 26) ∧ a (.wire 3 27) = a (.wire 9 28) ∧ a (.virt 65) = a (.wire 9 29) ∧ a (.wire 3 27) = a (.wire 9 30) ∧ a (.wire 3 27) = a (.wire 9 32) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies17, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq))))
+    a (.wire 1 71) = a (.wire 8 70) ∧ a (.wire 1 71) = a (.wire 8 72) ∧ a (.virt 44) = a (.wire 8 73) ∧ a (.wire 1 71) = a (.wire 8 74) ∧ a (.wire 1 71) = a (.wire 8 76) ∧ a (.virt 45) = a (.wire 8 77) ∧ a (.wire 1 71) = a (.wire 8 78) ∧ a (.wire 1 71) = a (.wire 9 0) ∧ a (.virt 46) = a (.wire 9 1) ∧ a (.wire 1 71) = a (.wire 9 2) ∧ a (.wire 1 71) = a (.wire 9 4) ∧ a (.virt 47) = a (.wire 9 5) ∧ a (.wire 1 71) = a (.wire 9 6) ∧ a (.wire 3 27) = a (.wire 9 8) ∧ a (.virt 65) = a (.wire 9 9) ∧ a (.wire 3 27) = a (.wire 9 10) ∧ a (.wire 3 27) = a (.wire 9 12) ∧ a (.virt 66) = a (.wire 9 13) ∧ a (.wire 3 27) = a (.wire 9 14) ∧ a (.wire 3 27) = a (.wire 9 16) ∧ a (.virt 67) = a (.wire 9 17) ∧ a (.wire 3 27) = a (.wire 9 18) ∧ a (.wire 3 27) = a (.wire 9 20) ∧ a (.virt 68) = a (.wire 9 21) ∧ a (.wire 3 27) = a (.wire 9 22) ∧ a (.wire 3 27) = a (.wire 9 24) ∧ a (.virt 70) = a (.wire 9 25) ∧ a (.wire 3 27) = a (.wire 9 26) ∧ a (.wire 3 27) = a (.wire 9 28) ∧ a (.virt 71) = a (.wire 9 29) ∧ a (.wire 3 27) = a (.wire 9 30) ∧ a (.wire 3 27) = a (.wire 9 32) := by
+  have hc : ∀ q ∈ publicBatchWrapper4.copies17, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))
   simp only [publicBatchWrapper4.copies17, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
   exact hc
 
 theorem publicBatchWrapper4_copies18 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.virt 66) = a (.wire 9 33) ∧ a (.wire 3 27) = a (.wire 9 34) ∧ a (.wire 3 27) = a (.wire 9 36) ∧ a (.virt 67) = a (.wire 9 37) ∧ a (.wire 3 27) = a (.wire 9 38) ∧ a (.wire 3 27) = a (.wire 9 40) ∧ a (.virt 68) = a (.wire 9 41) ∧ a (.wire 3 27) = a (.wire 9 42) ∧ a (.wire 3 27) = a (.wire 9 44) ∧ a (.virt 69) = a (.wire 9 45) ∧ a (.wire 3 27) = a (.wire 9 46) ∧ a (.wire 3 27) = a (.wire 9 48) ∧ a (.virt 70) = a (.wire 9 49) ∧ a (.wire 3 27) = a (.wire 9 50) ∧ a (.wire 3 27) = a (.wire 9 52) ∧ a (.virt 71) = a (.wire 9 53) ∧ a (.wire 3 27) = a (.wire 9 54) ∧ a (.wire 3 27) = a (.wire 9 56) ∧ a (.virt 72) = a (.wire 9 57) ∧ a (.wire 3 27) = a (.wire 9 58) ∧ a (.wire 3 27) = a (.wire 9 60) ∧ a (.virt 73) = a (.wire 9 61) ∧ a (.wire 3 27) = a (.wire 9 62) ∧ a (.wire 3 63) = a (.wire 9 64) ∧ a (.virt 90) = a (.wire 9 65) ∧ a (.wire 3 63) = a (.wire 9 66) ∧ a (.wire 3 63) = a (.wire 9 68) ∧ a (.virt 91) = a (.wire 9 69) ∧ a (.wire 3 63) = a (.wire 9 70) ∧ a (.wire 3 63) = a (.wire 9 72) ∧ a (.virt 92) = a (.wire 9 73) ∧ a (.wire 3 63) = a (.wire 9 74) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies18, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))
+    a (.virt 72) = a (.wire 9 33) ∧ a (.wire 3 27) = a (.wire 9 34) ∧ a (.wire 3 27) = a (.wire 9 36) ∧ a (.virt 73) = a (.wire 9 37) ∧ a (.wire 3 27) = a (.wire 9 38) ∧ a (.wire 3 63) = a (.wire 9 40) ∧ a (.virt 91) = a (.wire 9 41) ∧ a (.wire 3 63) = a (.wire 9 42) ∧ a (.wire 3 63) = a (.wire 9 44) ∧ a (.virt 92) = a (.wire 9 45) ∧ a (.wire 3 63) = a (.wire 9 46) ∧ a (.wire 3 63) = a (.wire 9 48) ∧ a (.virt 93) = a (.wire 9 49) ∧ a (.wire 3 63) = a (.wire 9 50) ∧ a (.wire 3 63) = a (.wire 9 52) ∧ a (.virt 94) = a (.wire 9 53) ∧ a (.wire 3 63) = a (.wire 9 54) ∧ a (.wire 3 63) = a (.wire 9 56) ∧ a (.virt 96) = a (.wire 9 57) ∧ a (.wire 3 63) = a (.wire 9 58) ∧ a (.wire 3 63) = a (.wire 9 60) ∧ a (.virt 97) = a (.wire 9 61) ∧ a (.wire 3 63) = a (.wire 9 62) ∧ a (.wire 3 63) = a (.wire 9 64) ∧ a (.virt 98) = a (.wire 9 65) ∧ a (.wire 3 63) = a (.wire 9 66) ∧ a (.wire 3 63) = a (.wire 9 68) ∧ a (.virt 99) = a (.wire 9 69) ∧ a (.wire 3 63) = a (.wire 9 70) ∧ a (.wire 1 35) = a (.wire 9 72) ∧ a (.virt 18) = a (.wire 9 73) ∧ a (.wire 1 35) = a (.wire 9 74) := by
+  have hc : ∀ q ∈ publicBatchWrapper4.copies18, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))
   simp only [publicBatchWrapper4.copies18, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
   exact hc
 
 theorem publicBatchWrapper4_copies19 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 3 63) = a (.wire 9 76) ∧ a (.virt 93) = a (.wire 9 77) ∧ a (.wire 3 63) = a (.wire 9 78) ∧ a (.wire 3 63) = a (.wire 10 0) ∧ a (.virt 94) = a (.wire 10 1) ∧ a (.wire 3 63) = a (.wire 10 2) ∧ a (.wire 3 63) = a (.wire 10 4) ∧ a (.virt 95) = a (.wire 10 5) ∧ a (.wire 3 63) = a (.wire 10 6) ∧ a (.wire 3 63) = a (.wire 10 8) ∧ a (.virt 96) = a (.wire 10 9) ∧ a (.wire 3 63) = a (.wire 10 10) ∧ a (.wire 3 63) = a (.wire 10 12) ∧ a (.virt 97) = a (.wire 10 13) ∧ a (.wire 3 63) = a (.wire 10 14) ∧ a (.wire 3 63) = a (.wire 10 16) ∧ a (.virt 98) = a (.wire 10 17) ∧ a (.wire 3 63) = a (.wire 10 18) ∧ a (.wire 3 63) = a (.wire 10 20) ∧ a (.virt 99) = a (.wire 10 21) ∧ a (.wire 3 63) = a (.wire 10 22) ∧ a (.wire 1 35) = a (.wire 10 24) ∧ a (.virt 18) = a (.wire 10 25) ∧ a (.wire 1 35) = a (.wire 10 26) ∧ a (.wire 1 35) = a (.wire 10 28) ∧ a (.virt 19) = a (.wire 10 29) ∧ a (.wire 1 35) = a (.wire 10 30) ∧ a (.wire 1 35) = a (.wire 10 32) ∧ a (.virt 20) = a (.wire 10 33) ∧ a (.wire 1 35) = a (.wire 10 34) ∧ a (.wire 1 35) = a (.wire 10 36) ∧ a (.virt 21) = a (.wire 10 37) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies19, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))
+    a (.wire 1 35) = a (.wire 9 76) ∧ a (.virt 19) = a (.wire 9 77) ∧ a (.wire 1 35) = a (.wire 9 78) ∧ a (.wire 1 35) = a (.wire 10 0) ∧ a (.virt 20) = a (.wire 10 1) ∧ a (.wire 1 35) = a (.wire 10 2) ∧ a (.wire 1 35) = a (.wire 10 4) ∧ a (.virt 21) = a (.wire 10 5) ∧ a (.wire 1 35) = a (.wire 10 6) ∧ a (.wire 1 35) = a (.wire 10 8) ∧ a (.virt 22) = a (.wire 10 9) ∧ a (.wire 1 35) = a (.wire 10 10) ∧ a (.wire 1 35) = a (.wire 10 12) ∧ a (.virt 23) = a (.wire 10 13) ∧ a (.wire 1 35) = a (.wire 10 14) ∧ a (.wire 1 35) = a (.wire 10 16) ∧ a (.virt 24) = a (.wire 10 17) ∧ a (.wire 1 35) = a (.wire 10 18) ∧ a (.wire 1 35) = a (.wire 10 20) ∧ a (.virt 25) = a (.wire 10 21) ∧ a (.wire 1 35) = a (.wire 10 22) ∧ a (.wire 1 71) = a (.wire 10 24) ∧ a (.virt 48) = a (.wire 10 25) ∧ a (.wire 1 71) = a (.wire 10 26) ∧ a (.wire 1 71) = a (.wire 10 28) ∧ a (.virt 49) = a (.wire 10 29) ∧ a (.wire 1 71) = a (.wire 10 30) ∧ a (.wire 1 71) = a (.wire 10 32) ∧ a (.virt 50) = a (.wire 10 33) ∧ a (.wire 1 71) = a (.wire 10 34) ∧ a (.wire 1 71) = a (.wire 10 36) ∧ a (.virt 51) = a (.wire 10 37) := by
+  have hc : ∀ q ∈ publicBatchWrapper4.copies19, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))
   simp only [publicBatchWrapper4.copies19, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
   exact hc
 
 theorem publicBatchWrapper4_copies20 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 1 35) = a (.wire 10 38) ∧ a (.wire 1 35) = a (.wire 10 40) ∧ a (.virt 22) = a (.wire 10 41) ∧ a (.wire 1 35) = a (.wire 10 42) ∧ a (.wire 1 35) = a (.wire 10 44) ∧ a (.virt 23) = a (.wire 10 45) ∧ a (.wire 1 35) = a (.wire 10 46) ∧ a (.wire 1 35) = a (.wire 10 48) ∧ a (.virt 24) = a (.wire 10 49) ∧ a (.wire 1 35) = a (.wire 10 50) ∧ a (.wire 1 35) = a (.wire 10 52) ∧ a (.virt 25) = a (.wire 10 53) ∧ a (.wire 1 35) = a (.wire 10 54) ∧ a (.wire 1 71) = a (.wire 10 56) ∧ a (.virt 48) = a (.wire 10 57) ∧ a (.wire 1 71) = a (.wire 10 58) ∧ a (.wire 1 71) = a (.wire 10 60) ∧ a (.virt 49) = a (.wire 10 61) ∧ a (.wire 1 71) = a (.wire 10 62) ∧ a (.wire 1 71) = a (.wire 10 64) ∧ a (.virt 50) = a (.wire 10 65) ∧ a (.wire 1 71) = a (.wire 10 66) ∧ a (.wire 1 71) = a (.wire 10 68) ∧ a (.virt 51) = a (.wire 10 69) ∧ a (.wire 1 71) = a (.wire 10 70) ∧ a (.wire 1 71) = a (.wire 10 72) ∧ a (.virt 52) = a (.wire 10 73) ∧ a (.wire 1 71) = a (.wire 10 74) ∧ a (.wire 1 71) = a (.wire 10 76) ∧ a (.virt 53) = a (.wire 10 77) ∧ a (.wire 1 71) = a (.wire 10 78) ∧ a (.wire 1 71) = a (.wire 11 0) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies20, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))
+    a (.wire 1 71) = a (.wire 10 38) ∧ a (.wire 1 71) = a (.wire 10 40) ∧ a (.virt 52) = a (.wire 10 41) ∧ a (.wire 1 71) = a (.wire 10 42) ∧ a (.wire 1 71) = a (.wire 10 44) ∧ a (.virt 53) = a (.wire 10 45) ∧ a (.wire 1 71) = a (.wire 10 46) ∧ a (.wire 1 71) = a (.wire 10 48) ∧ a (.virt 54) = a (.wire 10 49) ∧ a (.wire 1 71) = a (.wire 10 50) ∧ a (.wire 1 71) = a (.wire 10 52) ∧ a (.virt 55) = a (.wire 10 53) ∧ a (.wire 1 71) = a (.wire 10 54) ∧ a (.wire 3 27) = a (.wire 10 56) ∧ a (.virt 74) = a (.wire 10 57) ∧ a (.wire 3 27) = a (.wire 10 58) ∧ a (.wire 3 27) = a (.wire 10 60) ∧ a (.virt 75) = a (.wire 10 61) ∧ a (.wire 3 27) = a (.wire 10 62) ∧ a (.wire 3 27) = a (.wire 10 64) ∧ a (.virt 76) = a (.wire 10 65) ∧ a (.wire 3 27) = a (.wire 10 66) ∧ a (.wire 3 27) = a (.wire 10 68) ∧ a (.virt 77) = a (.wire 10 69) ∧ a (.wire 3 27) = a (.wire 10 70) ∧ a (.wire 3 27) = a (.wire 10 72) ∧ a (.virt 78) = a (.wire 10 73) ∧ a (.wire 3 27) = a (.wire 10 74) ∧ a (.wire 3 27) = a (.wire 10 76) ∧ a (.virt 79) = a (.wire 10 77) ∧ a (.wire 3 27) = a (.wire 10 78) ∧ a (.wire 3 27) = a (.wire 11 0) := by
+  have hc : ∀ q ∈ publicBatchWrapper4.copies20, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))
   simp only [publicBatchWrapper4.copies20, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
   exact hc
 
 theorem publicBatchWrapper4_copies21 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.virt 54) = a (.wire 11 1) ∧ a (.wire 1 71) = a (.wire 11 2) ∧ a (.wire 1 71) = a (.wire 11 4) ∧ a (.virt 55) = a (.wire 11 5) ∧ a (.wire 1 71) = a (.wire 11 6) ∧ a (.wire 3 27) = a (.wire 11 8) ∧ a (.virt 74) = a (.wire 11 9) ∧ a (.wire 3 27) = a (.wire 11 10) ∧ a (.wire 3 27) = a (.wire 11 12) ∧ a (.virt 75) = a (.wire 11 13) ∧ a (.wire 3 27) = a (.wire 11 14) ∧ a (.wire 3 27) = a (.wire 11 16) ∧ a (.virt 76) = a (.wire 11 17) ∧ a (.wire 3 27) = a (.wire 11 18) ∧ a (.wire 3 27) = a (.wire 11 20) ∧ a (.virt 77) = a (.wire 11 21) ∧ a (.wire 3 27) = a (.wire 11 22) ∧ a (.wire 3 27) = a (.wire 11 24) ∧ a (.virt 78) = a (.wire 11 25) ∧ a (.wire 3 27) = a (.wire 11 26) ∧ a (.wire 3 27) = a (.wire 11 28) ∧ a (.virt 79) = a (.wire 11 29) ∧ a (.wire 3 27) = a (.wire 11 30) ∧ a (.wire 3 27) = a (.wire 11 32) ∧ a (.virt 80) = a (.wire 11 33) ∧ a (.wire 3 27) = a (.wire 11 34) ∧ a (.wire 3 27) = a (.wire 11 36) ∧ a (.virt 81) = a (.wire 11 37) ∧ a (.wire 3 27) = a (.wire 11 38) ∧ a (.wire 3 63) = a (.wire 11 40) ∧ a (.virt 100) = a (.wire 11 41) ∧ a (.wire 3 63) = a (.wire 11 42) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies21, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))
+    a (.virt 80) = a (.wire 11 1) ∧ a (.wire 3 27) = a (.wire 11 2) ∧ a (.wire 3 27) = a (.wire 11 4) ∧ a (.virt 81) = a (.wire 11 5) ∧ a (.wire 3 27) = a (.wire 11 6) ∧ a (.wire 3 63) = a (.wire 11 8) ∧ a (.virt 100) = a (.wire 11 9) ∧ a (.wire 3 63) = a (.wire 11 10) ∧ a (.wire 3 63) = a (.wire 11 12) ∧ a (.virt 101) = a (.wire 11 13) ∧ a (.wire 3 63) = a (.wire 11 14) ∧ a (.wire 3 63) = a (.wire 11 16) ∧ a (.virt 102) = a (.wire 11 17) ∧ a (.wire 3 63) = a (.wire 11 18) ∧ a (.wire 3 63) = a (.wire 11 20) ∧ a (.virt 103) = a (.wire 11 21) ∧ a (.wire 3 63) = a (.wire 11 22) ∧ a (.wire 3 63) = a (.wire 11 24) ∧ a (.virt 104) = a (.wire 11 25) ∧ a (.wire 3 63) = a (.wire 11 26) ∧ a (.wire 3 63) = a (.wire 11 28) ∧ a (.virt 105) = a (.wire 11 29) ∧ a (.wire 3 63) = a (.wire 11 30) ∧ a (.wire 3 63) = a (.wire 11 32) ∧ a (.virt 106) = a (.wire 11 33) ∧ a (.wire 3 63) = a (.wire 11 34) ∧ a (.wire 3 63) = a (.wire 11 36) ∧ a (.virt 107) = a (.wire 11 37) ∧ a (.wire 3 63) = a (.wire 11 38) := by
+  have hc : ∀ q ∈ publicBatchWrapper4.copies21, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))
   simp only [publicBatchWrapper4.copies21, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper4_copies22 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 3 63) = a (.wire 11 44) ∧ a (.virt 101) = a (.wire 11 45) ∧ a (.wire 3 63) = a (.wire 11 46) ∧ a (.wire 3 63) = a (.wire 11 48) ∧ a (.virt 102) = a (.wire 11 49) ∧ a (.wire 3 63) = a (.wire 11 50) ∧ a (.wire 3 63) = a (.wire 11 52) ∧ a (.virt 103) = a (.wire 11 53) ∧ a (.wire 3 63) = a (.wire 11 54) ∧ a (.wire 3 63) = a (.wire 11 56) ∧ a (.virt 104) = a (.wire 11 57) ∧ a (.wire 3 63) = a (.wire 11 58) ∧ a (.wire 3 63) = a (.wire 11 60) ∧ a (.virt 105) = a (.wire 11 61) ∧ a (.wire 3 63) = a (.wire 11 62) ∧ a (.wire 3 63) = a (.wire 11 64) ∧ a (.virt 106) = a (.wire 11 65) ∧ a (.wire 3 63) = a (.wire 11 66) ∧ a (.wire 3 63) = a (.wire 11 68) ∧ a (.virt 107) = a (.wire 11 69) ∧ a (.wire 3 63) = a (.wire 11 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper4.copies22, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))
-  simp only [publicBatchWrapper4.copies22, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
   exact hc
 
 theorem publicBatchWrapper4_row0 : (publicBatchWrapper4 p).rows[0]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
@@ -2903,7 +2869,7 @@ theorem publicBatchWrapper4_f136 (a : Assignment p) (h : Satisfies (publicBatchW
   exact c508
 
 theorem publicBatchWrapper4_f137 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 27) = a (.wire 1 35) * a (.virt 8) := by
+    a (.wire 8 27) = a (.wire 1 35) * a (.virt 9) := by
   have c509 := (publicBatchWrapper4_copies15 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c510 := (publicBatchWrapper4_copies15 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c511 := (publicBatchWrapper4_copies15 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
@@ -2914,7 +2880,7 @@ theorem publicBatchWrapper4_f137 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f138 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 31) = a (.wire 1 35) * a (.virt 9) := by
+    a (.wire 8 31) = a (.wire 1 35) * a (.virt 10) := by
   have c512 := (publicBatchWrapper4_copies16 a h).1
   have c513 := (publicBatchWrapper4_copies16 a h).2.1
   have c514 := (publicBatchWrapper4_copies16 a h).2.2.1
@@ -2925,7 +2891,7 @@ theorem publicBatchWrapper4_f138 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f139 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 35) = a (.wire 1 35) * a (.virt 10) := by
+    a (.wire 8 35) = a (.wire 1 35) * a (.virt 11) := by
   have c515 := (publicBatchWrapper4_copies16 a h).2.2.2.1
   have c516 := (publicBatchWrapper4_copies16 a h).2.2.2.2.1
   have c517 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.1
@@ -2936,7 +2902,7 @@ theorem publicBatchWrapper4_f139 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f140 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 39) = a (.wire 1 35) * a (.virt 11) := by
+    a (.wire 8 39) = a (.wire 1 35) * a (.virt 12) := by
   have c518 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.1
   have c519 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.1
   have c520 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.1
@@ -2947,7 +2913,7 @@ theorem publicBatchWrapper4_f140 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f141 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 43) = a (.wire 1 35) * a (.virt 12) := by
+    a (.wire 8 43) = a (.wire 1 35) * a (.virt 14) := by
   have c521 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.1
   have c522 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.1
   have c523 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.1
@@ -2958,7 +2924,7 @@ theorem publicBatchWrapper4_f141 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f142 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 47) = a (.wire 1 35) * a (.virt 13) := by
+    a (.wire 8 47) = a (.wire 1 35) * a (.virt 15) := by
   have c524 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c525 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c526 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -2969,7 +2935,7 @@ theorem publicBatchWrapper4_f142 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f143 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 51) = a (.wire 1 35) * a (.virt 14) := by
+    a (.wire 8 51) = a (.wire 1 35) * a (.virt 16) := by
   have c527 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c528 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c529 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -2980,7 +2946,7 @@ theorem publicBatchWrapper4_f143 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f144 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 55) = a (.wire 1 35) * a (.virt 15) := by
+    a (.wire 8 55) = a (.wire 1 35) * a (.virt 17) := by
   have c530 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c531 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c532 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -2991,7 +2957,7 @@ theorem publicBatchWrapper4_f144 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f145 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 59) = a (.wire 1 35) * a (.virt 16) := by
+    a (.wire 8 59) = a (.wire 1 71) * a (.virt 39) := by
   have c533 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c534 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c535 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3002,7 +2968,7 @@ theorem publicBatchWrapper4_f145 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f146 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 63) = a (.wire 1 35) * a (.virt 17) := by
+    a (.wire 8 63) = a (.wire 1 71) * a (.virt 40) := by
   have c536 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c537 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c538 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3013,7 +2979,7 @@ theorem publicBatchWrapper4_f146 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f147 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 67) = a (.wire 1 71) * a (.virt 38) := by
+    a (.wire 8 67) = a (.wire 1 71) * a (.virt 41) := by
   have c539 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c540 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c541 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3024,7 +2990,7 @@ theorem publicBatchWrapper4_f147 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f148 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 71) = a (.wire 1 71) * a (.virt 39) := by
+    a (.wire 8 71) = a (.wire 1 71) * a (.virt 42) := by
   have c542 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c543 := (publicBatchWrapper4_copies16 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c544 := (publicBatchWrapper4_copies17 a h).1
@@ -3035,7 +3001,7 @@ theorem publicBatchWrapper4_f148 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f149 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 75) = a (.wire 1 71) * a (.virt 40) := by
+    a (.wire 8 75) = a (.wire 1 71) * a (.virt 44) := by
   have c545 := (publicBatchWrapper4_copies17 a h).2.1
   have c546 := (publicBatchWrapper4_copies17 a h).2.2.1
   have c547 := (publicBatchWrapper4_copies17 a h).2.2.2.1
@@ -3046,7 +3012,7 @@ theorem publicBatchWrapper4_f149 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f150 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 79) = a (.wire 1 71) * a (.virt 41) := by
+    a (.wire 8 79) = a (.wire 1 71) * a (.virt 45) := by
   have c548 := (publicBatchWrapper4_copies17 a h).2.2.2.2.1
   have c549 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.1
   have c550 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.1
@@ -3057,7 +3023,7 @@ theorem publicBatchWrapper4_f150 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f151 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 3) = a (.wire 1 71) * a (.virt 42) := by
+    a (.wire 9 3) = a (.wire 1 71) * a (.virt 46) := by
   have c551 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.1
   have c552 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.1
   have c553 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.1
@@ -3068,7 +3034,7 @@ theorem publicBatchWrapper4_f151 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f152 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 7) = a (.wire 1 71) * a (.virt 43) := by
+    a (.wire 9 7) = a (.wire 1 71) * a (.virt 47) := by
   have c554 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.1
   have c555 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c556 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3079,7 +3045,7 @@ theorem publicBatchWrapper4_f152 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f153 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 11) = a (.wire 1 71) * a (.virt 44) := by
+    a (.wire 9 11) = a (.wire 3 27) * a (.virt 65) := by
   have c557 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c558 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c559 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3090,7 +3056,7 @@ theorem publicBatchWrapper4_f153 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f154 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 15) = a (.wire 1 71) * a (.virt 45) := by
+    a (.wire 9 15) = a (.wire 3 27) * a (.virt 66) := by
   have c560 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c561 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c562 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3101,7 +3067,7 @@ theorem publicBatchWrapper4_f154 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f155 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 19) = a (.wire 1 71) * a (.virt 46) := by
+    a (.wire 9 19) = a (.wire 3 27) * a (.virt 67) := by
   have c563 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c564 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c565 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3112,7 +3078,7 @@ theorem publicBatchWrapper4_f155 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f156 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 23) = a (.wire 1 71) * a (.virt 47) := by
+    a (.wire 9 23) = a (.wire 3 27) * a (.virt 68) := by
   have c566 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c567 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c568 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3123,7 +3089,7 @@ theorem publicBatchWrapper4_f156 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f157 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 27) = a (.wire 3 27) * a (.virt 64) := by
+    a (.wire 9 27) = a (.wire 3 27) * a (.virt 70) := by
   have c569 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c570 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c571 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3134,7 +3100,7 @@ theorem publicBatchWrapper4_f157 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f158 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 31) = a (.wire 3 27) * a (.virt 65) := by
+    a (.wire 9 31) = a (.wire 3 27) * a (.virt 71) := by
   have c572 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c573 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c574 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3145,7 +3111,7 @@ theorem publicBatchWrapper4_f158 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f159 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 35) = a (.wire 3 27) * a (.virt 66) := by
+    a (.wire 9 35) = a (.wire 3 27) * a (.virt 72) := by
   have c575 := (publicBatchWrapper4_copies17 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c576 := (publicBatchWrapper4_copies18 a h).1
   have c577 := (publicBatchWrapper4_copies18 a h).2.1
@@ -3156,7 +3122,7 @@ theorem publicBatchWrapper4_f159 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f160 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 39) = a (.wire 3 27) * a (.virt 67) := by
+    a (.wire 9 39) = a (.wire 3 27) * a (.virt 73) := by
   have c578 := (publicBatchWrapper4_copies18 a h).2.2.1
   have c579 := (publicBatchWrapper4_copies18 a h).2.2.2.1
   have c580 := (publicBatchWrapper4_copies18 a h).2.2.2.2.1
@@ -3167,7 +3133,7 @@ theorem publicBatchWrapper4_f160 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f161 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 43) = a (.wire 3 27) * a (.virt 68) := by
+    a (.wire 9 43) = a (.wire 3 63) * a (.virt 91) := by
   have c581 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.1
   have c582 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.1
   have c583 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.1
@@ -3178,7 +3144,7 @@ theorem publicBatchWrapper4_f161 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f162 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 47) = a (.wire 3 27) * a (.virt 69) := by
+    a (.wire 9 47) = a (.wire 3 63) * a (.virt 92) := by
   have c584 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.1
   have c585 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.1
   have c586 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.1
@@ -3189,7 +3155,7 @@ theorem publicBatchWrapper4_f162 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f163 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 51) = a (.wire 3 27) * a (.virt 70) := by
+    a (.wire 9 51) = a (.wire 3 63) * a (.virt 93) := by
   have c587 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c588 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c589 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3200,7 +3166,7 @@ theorem publicBatchWrapper4_f163 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f164 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 55) = a (.wire 3 27) * a (.virt 71) := by
+    a (.wire 9 55) = a (.wire 3 63) * a (.virt 94) := by
   have c590 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c591 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c592 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3211,7 +3177,7 @@ theorem publicBatchWrapper4_f164 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f165 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 59) = a (.wire 3 27) * a (.virt 72) := by
+    a (.wire 9 59) = a (.wire 3 63) * a (.virt 96) := by
   have c593 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c594 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c595 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3222,7 +3188,7 @@ theorem publicBatchWrapper4_f165 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f166 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 63) = a (.wire 3 27) * a (.virt 73) := by
+    a (.wire 9 63) = a (.wire 3 63) * a (.virt 97) := by
   have c596 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c597 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c598 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3233,7 +3199,7 @@ theorem publicBatchWrapper4_f166 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f167 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 67) = a (.wire 3 63) * a (.virt 90) := by
+    a (.wire 9 67) = a (.wire 3 63) * a (.virt 98) := by
   have c599 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c600 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c601 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3244,7 +3210,7 @@ theorem publicBatchWrapper4_f167 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f168 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 71) = a (.wire 3 63) * a (.virt 91) := by
+    a (.wire 9 71) = a (.wire 3 63) * a (.virt 99) := by
   have c602 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c603 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c604 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3255,7 +3221,7 @@ theorem publicBatchWrapper4_f168 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f169 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 75) = a (.wire 3 63) * a (.virt 92) := by
+    a (.wire 9 75) = a (.wire 1 35) * a (.virt 18) := by
   have c605 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c606 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c607 := (publicBatchWrapper4_copies18 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
@@ -3266,7 +3232,7 @@ theorem publicBatchWrapper4_f169 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f170 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 79) = a (.wire 3 63) * a (.virt 93) := by
+    a (.wire 9 79) = a (.wire 1 35) * a (.virt 19) := by
   have c608 := (publicBatchWrapper4_copies19 a h).1
   have c609 := (publicBatchWrapper4_copies19 a h).2.1
   have c610 := (publicBatchWrapper4_copies19 a h).2.2.1
@@ -3277,7 +3243,7 @@ theorem publicBatchWrapper4_f170 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f171 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 3) = a (.wire 3 63) * a (.virt 94) := by
+    a (.wire 10 3) = a (.wire 1 35) * a (.virt 20) := by
   have c611 := (publicBatchWrapper4_copies19 a h).2.2.2.1
   have c612 := (publicBatchWrapper4_copies19 a h).2.2.2.2.1
   have c613 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.1
@@ -3288,7 +3254,7 @@ theorem publicBatchWrapper4_f171 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f172 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 7) = a (.wire 3 63) * a (.virt 95) := by
+    a (.wire 10 7) = a (.wire 1 35) * a (.virt 21) := by
   have c614 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.1
   have c615 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.1
   have c616 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.1
@@ -3299,7 +3265,7 @@ theorem publicBatchWrapper4_f172 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f173 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 11) = a (.wire 3 63) * a (.virt 96) := by
+    a (.wire 10 11) = a (.wire 1 35) * a (.virt 22) := by
   have c617 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.1
   have c618 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.1
   have c619 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.1
@@ -3310,7 +3276,7 @@ theorem publicBatchWrapper4_f173 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f174 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 15) = a (.wire 3 63) * a (.virt 97) := by
+    a (.wire 10 15) = a (.wire 1 35) * a (.virt 23) := by
   have c620 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c621 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c622 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3321,7 +3287,7 @@ theorem publicBatchWrapper4_f174 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f175 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 19) = a (.wire 3 63) * a (.virt 98) := by
+    a (.wire 10 19) = a (.wire 1 35) * a (.virt 24) := by
   have c623 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c624 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c625 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3332,7 +3298,7 @@ theorem publicBatchWrapper4_f175 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f176 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 23) = a (.wire 3 63) * a (.virt 99) := by
+    a (.wire 10 23) = a (.wire 1 35) * a (.virt 25) := by
   have c626 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c627 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c628 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3343,7 +3309,7 @@ theorem publicBatchWrapper4_f176 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f177 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 27) = a (.wire 1 35) * a (.virt 18) := by
+    a (.wire 10 27) = a (.wire 1 71) * a (.virt 48) := by
   have c629 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c630 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c631 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3354,7 +3320,7 @@ theorem publicBatchWrapper4_f177 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f178 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 31) = a (.wire 1 35) * a (.virt 19) := by
+    a (.wire 10 31) = a (.wire 1 71) * a (.virt 49) := by
   have c632 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c633 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c634 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3365,7 +3331,7 @@ theorem publicBatchWrapper4_f178 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f179 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 35) = a (.wire 1 35) * a (.virt 20) := by
+    a (.wire 10 35) = a (.wire 1 71) * a (.virt 50) := by
   have c635 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c636 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c637 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3376,7 +3342,7 @@ theorem publicBatchWrapper4_f179 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f180 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 39) = a (.wire 1 35) * a (.virt 21) := by
+    a (.wire 10 39) = a (.wire 1 71) * a (.virt 51) := by
   have c638 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c639 := (publicBatchWrapper4_copies19 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c640 := (publicBatchWrapper4_copies20 a h).1
@@ -3387,7 +3353,7 @@ theorem publicBatchWrapper4_f180 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f181 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 43) = a (.wire 1 35) * a (.virt 22) := by
+    a (.wire 10 43) = a (.wire 1 71) * a (.virt 52) := by
   have c641 := (publicBatchWrapper4_copies20 a h).2.1
   have c642 := (publicBatchWrapper4_copies20 a h).2.2.1
   have c643 := (publicBatchWrapper4_copies20 a h).2.2.2.1
@@ -3398,7 +3364,7 @@ theorem publicBatchWrapper4_f181 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f182 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 47) = a (.wire 1 35) * a (.virt 23) := by
+    a (.wire 10 47) = a (.wire 1 71) * a (.virt 53) := by
   have c644 := (publicBatchWrapper4_copies20 a h).2.2.2.2.1
   have c645 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.1
   have c646 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.1
@@ -3409,7 +3375,7 @@ theorem publicBatchWrapper4_f182 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f183 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 51) = a (.wire 1 35) * a (.virt 24) := by
+    a (.wire 10 51) = a (.wire 1 71) * a (.virt 54) := by
   have c647 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.1
   have c648 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.1
   have c649 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.1
@@ -3420,7 +3386,7 @@ theorem publicBatchWrapper4_f183 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f184 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 55) = a (.wire 1 35) * a (.virt 25) := by
+    a (.wire 10 55) = a (.wire 1 71) * a (.virt 55) := by
   have c650 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.1
   have c651 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c652 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3431,7 +3397,7 @@ theorem publicBatchWrapper4_f184 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f185 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 59) = a (.wire 1 71) * a (.virt 48) := by
+    a (.wire 10 59) = a (.wire 3 27) * a (.virt 74) := by
   have c653 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c654 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c655 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3442,7 +3408,7 @@ theorem publicBatchWrapper4_f185 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f186 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 63) = a (.wire 1 71) * a (.virt 49) := by
+    a (.wire 10 63) = a (.wire 3 27) * a (.virt 75) := by
   have c656 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c657 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c658 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3453,7 +3419,7 @@ theorem publicBatchWrapper4_f186 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f187 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 67) = a (.wire 1 71) * a (.virt 50) := by
+    a (.wire 10 67) = a (.wire 3 27) * a (.virt 76) := by
   have c659 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c660 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c661 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3464,7 +3430,7 @@ theorem publicBatchWrapper4_f187 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f188 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 71) = a (.wire 1 71) * a (.virt 51) := by
+    a (.wire 10 71) = a (.wire 3 27) * a (.virt 77) := by
   have c662 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c663 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c664 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3475,7 +3441,7 @@ theorem publicBatchWrapper4_f188 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f189 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 75) = a (.wire 1 71) * a (.virt 52) := by
+    a (.wire 10 75) = a (.wire 3 27) * a (.virt 78) := by
   have c665 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c666 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c667 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3486,7 +3452,7 @@ theorem publicBatchWrapper4_f189 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f190 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 10 79) = a (.wire 1 71) * a (.virt 53) := by
+    a (.wire 10 79) = a (.wire 3 27) * a (.virt 79) := by
   have c668 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c669 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c670 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3497,7 +3463,7 @@ theorem publicBatchWrapper4_f190 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f191 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 3) = a (.wire 1 71) * a (.virt 54) := by
+    a (.wire 11 3) = a (.wire 3 27) * a (.virt 80) := by
   have c671 := (publicBatchWrapper4_copies20 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c672 := (publicBatchWrapper4_copies21 a h).1
   have c673 := (publicBatchWrapper4_copies21 a h).2.1
@@ -3508,7 +3474,7 @@ theorem publicBatchWrapper4_f191 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f192 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 7) = a (.wire 1 71) * a (.virt 55) := by
+    a (.wire 11 7) = a (.wire 3 27) * a (.virt 81) := by
   have c674 := (publicBatchWrapper4_copies21 a h).2.2.1
   have c675 := (publicBatchWrapper4_copies21 a h).2.2.2.1
   have c676 := (publicBatchWrapper4_copies21 a h).2.2.2.2.1
@@ -3519,7 +3485,7 @@ theorem publicBatchWrapper4_f192 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f193 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 11) = a (.wire 3 27) * a (.virt 74) := by
+    a (.wire 11 11) = a (.wire 3 63) * a (.virt 100) := by
   have c677 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.1
   have c678 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.1
   have c679 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.1
@@ -3530,7 +3496,7 @@ theorem publicBatchWrapper4_f193 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f194 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 15) = a (.wire 3 27) * a (.virt 75) := by
+    a (.wire 11 15) = a (.wire 3 63) * a (.virt 101) := by
   have c680 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.1
   have c681 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.1
   have c682 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.1
@@ -3541,7 +3507,7 @@ theorem publicBatchWrapper4_f194 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f195 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 19) = a (.wire 3 27) * a (.virt 76) := by
+    a (.wire 11 19) = a (.wire 3 63) * a (.virt 102) := by
   have c683 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c684 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
   have c685 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3552,7 +3518,7 @@ theorem publicBatchWrapper4_f195 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f196 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 23) = a (.wire 3 27) * a (.virt 77) := by
+    a (.wire 11 23) = a (.wire 3 63) * a (.virt 103) := by
   have c686 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c687 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c688 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3563,7 +3529,7 @@ theorem publicBatchWrapper4_f196 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f197 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 27) = a (.wire 3 27) * a (.virt 78) := by
+    a (.wire 11 27) = a (.wire 3 63) * a (.virt 104) := by
   have c689 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c690 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c691 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3574,7 +3540,7 @@ theorem publicBatchWrapper4_f197 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f198 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 31) = a (.wire 3 27) * a (.virt 79) := by
+    a (.wire 11 31) = a (.wire 3 63) * a (.virt 105) := by
   have c692 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c693 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c694 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3585,7 +3551,7 @@ theorem publicBatchWrapper4_f198 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f199 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 35) = a (.wire 3 27) * a (.virt 80) := by
+    a (.wire 11 35) = a (.wire 3 63) * a (.virt 106) := by
   have c695 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c696 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c697 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3596,102 +3562,14 @@ theorem publicBatchWrapper4_f199 (a : Assignment p) (h : Satisfies (publicBatchW
   linear_combination hr
 
 theorem publicBatchWrapper4_f200 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 39) = a (.wire 3 27) * a (.virt 81) := by
+    a (.wire 11 39) = a (.wire 3 63) * a (.virt 107) := by
   have c698 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c699 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c700 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have c700 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have e_11_9 := arithEq_of_rows h (i := 9) publicBatchWrapper4_row11 (by decide)
   simp only [Nat.reduceMul, Nat.reduceAdd] at e_11_9
   simp only [← c698, ← c699, ← c700] at e_11_9
   have hr := e_11_9
-  linear_combination hr
-
-theorem publicBatchWrapper4_f201 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 43) = a (.wire 3 63) * a (.virt 100) := by
-  have c701 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c702 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c703 := (publicBatchWrapper4_copies21 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
-  have e_11_10 := arithEq_of_rows h (i := 10) publicBatchWrapper4_row11 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_11_10
-  simp only [← c701, ← c702, ← c703] at e_11_10
-  have hr := e_11_10
-  linear_combination hr
-
-theorem publicBatchWrapper4_f202 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 47) = a (.wire 3 63) * a (.virt 101) := by
-  have c704 := (publicBatchWrapper4_copies22 a h).1
-  have c705 := (publicBatchWrapper4_copies22 a h).2.1
-  have c706 := (publicBatchWrapper4_copies22 a h).2.2.1
-  have e_11_11 := arithEq_of_rows h (i := 11) publicBatchWrapper4_row11 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_11_11
-  simp only [← c704, ← c705, ← c706] at e_11_11
-  have hr := e_11_11
-  linear_combination hr
-
-theorem publicBatchWrapper4_f203 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 51) = a (.wire 3 63) * a (.virt 102) := by
-  have c707 := (publicBatchWrapper4_copies22 a h).2.2.2.1
-  have c708 := (publicBatchWrapper4_copies22 a h).2.2.2.2.1
-  have c709 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.1
-  have e_11_12 := arithEq_of_rows h (i := 12) publicBatchWrapper4_row11 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_11_12
-  simp only [← c707, ← c708, ← c709] at e_11_12
-  have hr := e_11_12
-  linear_combination hr
-
-theorem publicBatchWrapper4_f204 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 55) = a (.wire 3 63) * a (.virt 103) := by
-  have c710 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.1
-  have c711 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.1
-  have c712 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.1
-  have e_11_13 := arithEq_of_rows h (i := 13) publicBatchWrapper4_row11 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_11_13
-  simp only [← c710, ← c711, ← c712] at e_11_13
-  have hr := e_11_13
-  linear_combination hr
-
-theorem publicBatchWrapper4_f205 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 59) = a (.wire 3 63) * a (.virt 104) := by
-  have c713 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.1
-  have c714 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.1
-  have c715 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.2.1
-  have e_11_14 := arithEq_of_rows h (i := 14) publicBatchWrapper4_row11 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_11_14
-  simp only [← c713, ← c714, ← c715] at e_11_14
-  have hr := e_11_14
-  linear_combination hr
-
-theorem publicBatchWrapper4_f206 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 63) = a (.wire 3 63) * a (.virt 105) := by
-  have c716 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c717 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c718 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_11_15 := arithEq_of_rows h (i := 15) publicBatchWrapper4_row11 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_11_15
-  simp only [← c716, ← c717, ← c718] at e_11_15
-  have hr := e_11_15
-  linear_combination hr
-
-theorem publicBatchWrapper4_f207 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 67) = a (.wire 3 63) * a (.virt 106) := by
-  have c719 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c720 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c721 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have e_11_16 := arithEq_of_rows h (i := 16) publicBatchWrapper4_row11 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_11_16
-  simp only [← c719, ← c720, ← c721] at e_11_16
-  have hr := e_11_16
-  linear_combination hr
-
-theorem publicBatchWrapper4_f208 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 11 71) = a (.wire 3 63) * a (.virt 107) := by
-  have c722 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c723 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
-  have c724 := (publicBatchWrapper4_copies22 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
-  have e_11_17 := arithEq_of_rows h (i := 17) publicBatchWrapper4_row11 (by decide)
-  simp only [Nat.reduceMul, Nat.reduceAdd] at e_11_17
-  simp only [← c722, ← c723, ← c724] at e_11_17
-  have hr := e_11_17
   linear_combination hr
 
 set_option maxHeartbeats 4000000 in
@@ -3834,78 +3712,70 @@ theorem publicBatchWrapper4_decode (a : Assignment p) (h : Satisfies (publicBatc
     a (.wire 8 19) = a (.virt 26) ∧
     a (.wire 8 23) = a (.wire 6 75) * a (.virt 118) ∧
     a (.wire 8 23) = a (.virt 26) ∧
-    a (.wire 8 27) = a (.wire 1 35) * a (.virt 8) ∧
-    a (.wire 8 31) = a (.wire 1 35) * a (.virt 9) ∧
-    a (.wire 8 35) = a (.wire 1 35) * a (.virt 10) ∧
-    a (.wire 8 39) = a (.wire 1 35) * a (.virt 11) ∧
-    a (.wire 8 43) = a (.wire 1 35) * a (.virt 12) ∧
-    a (.wire 8 47) = a (.wire 1 35) * a (.virt 13) ∧
-    a (.wire 8 51) = a (.wire 1 35) * a (.virt 14) ∧
-    a (.wire 8 55) = a (.wire 1 35) * a (.virt 15) ∧
-    a (.wire 8 59) = a (.wire 1 35) * a (.virt 16) ∧
-    a (.wire 8 63) = a (.wire 1 35) * a (.virt 17) ∧
-    a (.wire 8 67) = a (.wire 1 71) * a (.virt 38) ∧
-    a (.wire 8 71) = a (.wire 1 71) * a (.virt 39) ∧
-    a (.wire 8 75) = a (.wire 1 71) * a (.virt 40) ∧
-    a (.wire 8 79) = a (.wire 1 71) * a (.virt 41) ∧
-    a (.wire 9 3) = a (.wire 1 71) * a (.virt 42) ∧
-    a (.wire 9 7) = a (.wire 1 71) * a (.virt 43) ∧
-    a (.wire 9 11) = a (.wire 1 71) * a (.virt 44) ∧
-    a (.wire 9 15) = a (.wire 1 71) * a (.virt 45) ∧
-    a (.wire 9 19) = a (.wire 1 71) * a (.virt 46) ∧
-    a (.wire 9 23) = a (.wire 1 71) * a (.virt 47) ∧
-    a (.wire 9 27) = a (.wire 3 27) * a (.virt 64) ∧
-    a (.wire 9 31) = a (.wire 3 27) * a (.virt 65) ∧
-    a (.wire 9 35) = a (.wire 3 27) * a (.virt 66)) ∧
-    (a (.wire 9 39) = a (.wire 3 27) * a (.virt 67) ∧
-    a (.wire 9 43) = a (.wire 3 27) * a (.virt 68) ∧
-    a (.wire 9 47) = a (.wire 3 27) * a (.virt 69) ∧
-    a (.wire 9 51) = a (.wire 3 27) * a (.virt 70) ∧
-    a (.wire 9 55) = a (.wire 3 27) * a (.virt 71) ∧
-    a (.wire 9 59) = a (.wire 3 27) * a (.virt 72) ∧
-    a (.wire 9 63) = a (.wire 3 27) * a (.virt 73) ∧
-    a (.wire 9 67) = a (.wire 3 63) * a (.virt 90) ∧
-    a (.wire 9 71) = a (.wire 3 63) * a (.virt 91) ∧
-    a (.wire 9 75) = a (.wire 3 63) * a (.virt 92) ∧
-    a (.wire 9 79) = a (.wire 3 63) * a (.virt 93) ∧
-    a (.wire 10 3) = a (.wire 3 63) * a (.virt 94) ∧
-    a (.wire 10 7) = a (.wire 3 63) * a (.virt 95) ∧
-    a (.wire 10 11) = a (.wire 3 63) * a (.virt 96) ∧
-    a (.wire 10 15) = a (.wire 3 63) * a (.virt 97) ∧
-    a (.wire 10 19) = a (.wire 3 63) * a (.virt 98) ∧
-    a (.wire 10 23) = a (.wire 3 63) * a (.virt 99) ∧
-    a (.wire 10 27) = a (.wire 1 35) * a (.virt 18) ∧
-    a (.wire 10 31) = a (.wire 1 35) * a (.virt 19) ∧
-    a (.wire 10 35) = a (.wire 1 35) * a (.virt 20) ∧
-    a (.wire 10 39) = a (.wire 1 35) * a (.virt 21) ∧
-    a (.wire 10 43) = a (.wire 1 35) * a (.virt 22) ∧
-    a (.wire 10 47) = a (.wire 1 35) * a (.virt 23) ∧
-    a (.wire 10 51) = a (.wire 1 35) * a (.virt 24) ∧
-    a (.wire 10 55) = a (.wire 1 35) * a (.virt 25) ∧
-    a (.wire 10 59) = a (.wire 1 71) * a (.virt 48) ∧
-    a (.wire 10 63) = a (.wire 1 71) * a (.virt 49) ∧
-    a (.wire 10 67) = a (.wire 1 71) * a (.virt 50) ∧
-    a (.wire 10 71) = a (.wire 1 71) * a (.virt 51) ∧
-    a (.wire 10 75) = a (.wire 1 71) * a (.virt 52) ∧
-    a (.wire 10 79) = a (.wire 1 71) * a (.virt 53) ∧
-    a (.wire 11 3) = a (.wire 1 71) * a (.virt 54)) ∧
-    (a (.wire 11 7) = a (.wire 1 71) * a (.virt 55) ∧
-    a (.wire 11 11) = a (.wire 3 27) * a (.virt 74) ∧
-    a (.wire 11 15) = a (.wire 3 27) * a (.virt 75) ∧
-    a (.wire 11 19) = a (.wire 3 27) * a (.virt 76) ∧
-    a (.wire 11 23) = a (.wire 3 27) * a (.virt 77) ∧
-    a (.wire 11 27) = a (.wire 3 27) * a (.virt 78) ∧
-    a (.wire 11 31) = a (.wire 3 27) * a (.virt 79) ∧
-    a (.wire 11 35) = a (.wire 3 27) * a (.virt 80) ∧
-    a (.wire 11 39) = a (.wire 3 27) * a (.virt 81) ∧
-    a (.wire 11 43) = a (.wire 3 63) * a (.virt 100) ∧
-    a (.wire 11 47) = a (.wire 3 63) * a (.virt 101) ∧
-    a (.wire 11 51) = a (.wire 3 63) * a (.virt 102) ∧
-    a (.wire 11 55) = a (.wire 3 63) * a (.virt 103) ∧
-    a (.wire 11 59) = a (.wire 3 63) * a (.virt 104) ∧
-    a (.wire 11 63) = a (.wire 3 63) * a (.virt 105) ∧
-    a (.wire 11 67) = a (.wire 3 63) * a (.virt 106) ∧
-    a (.wire 11 71) = a (.wire 3 63) * a (.virt 107)) :=
-  ⟨⟨publicBatchWrapper4_f0 a h, publicBatchWrapper4_f1 a h, publicBatchWrapper4_f2 a h, publicBatchWrapper4_f3 a h, publicBatchWrapper4_f4 a h, publicBatchWrapper4_f5 a h, publicBatchWrapper4_f6 a h, publicBatchWrapper4_f7 a h, publicBatchWrapper4_f8 a h, publicBatchWrapper4_f9 a h, publicBatchWrapper4_f10 a h, publicBatchWrapper4_f11 a h, publicBatchWrapper4_f12 a h, publicBatchWrapper4_f13 a h, publicBatchWrapper4_f14 a h, publicBatchWrapper4_f15 a h, publicBatchWrapper4_f16 a h, publicBatchWrapper4_f17 a h, publicBatchWrapper4_f18 a h, publicBatchWrapper4_f19 a h, publicBatchWrapper4_f20 a h, publicBatchWrapper4_f21 a h, publicBatchWrapper4_f22 a h, publicBatchWrapper4_f23 a h, publicBatchWrapper4_f24 a h, publicBatchWrapper4_f25 a h, publicBatchWrapper4_f26 a h, publicBatchWrapper4_f27 a h, publicBatchWrapper4_f28 a h, publicBatchWrapper4_f29 a h, publicBatchWrapper4_f30 a h, publicBatchWrapper4_f31 a h⟩, ⟨publicBatchWrapper4_f32 a h, publicBatchWrapper4_f33 a h, publicBatchWrapper4_f34 a h, publicBatchWrapper4_f35 a h, publicBatchWrapper4_f36 a h, publicBatchWrapper4_f37 a h, publicBatchWrapper4_f38 a h, publicBatchWrapper4_f39 a h, publicBatchWrapper4_f40 a h, publicBatchWrapper4_f41 a h, publicBatchWrapper4_f42 a h, publicBatchWrapper4_f43 a h, publicBatchWrapper4_f44 a h, publicBatchWrapper4_f45 a h, publicBatchWrapper4_f46 a h, publicBatchWrapper4_f47 a h, publicBatchWrapper4_f48 a h, publicBatchWrapper4_f49 a h, publicBatchWrapper4_f50 a h, publicBatchWrapper4_f51 a h, publicBatchWrapper4_f52 a h, publicBatchWrapper4_f53 a h, publicBatchWrapper4_f54 a h, publicBatchWrapper4_f55 a h, publicBatchWrapper4_f56 a h, publicBatchWrapper4_f57 a h, publicBatchWrapper4_f58 a h, publicBatchWrapper4_f59 a h, publicBatchWrapper4_f60 a h, publicBatchWrapper4_f61 a h, publicBatchWrapper4_f62 a h, publicBatchWrapper4_f63 a h⟩, ⟨publicBatchWrapper4_f64 a h, publicBatchWrapper4_f65 a h, publicBatchWrapper4_f66 a h, publicBatchWrapper4_f67 a h, publicBatchWrapper4_f68 a h, publicBatchWrapper4_f69 a h, publicBatchWrapper4_f70 a h, publicBatchWrapper4_f71 a h, publicBatchWrapper4_f72 a h, publicBatchWrapper4_f73 a h, publicBatchWrapper4_f74 a h, publicBatchWrapper4_f75 a h, publicBatchWrapper4_f76 a h, publicBatchWrapper4_f77 a h, publicBatchWrapper4_f78 a h, publicBatchWrapper4_f79 a h, publicBatchWrapper4_f80 a h, publicBatchWrapper4_f81 a h, publicBatchWrapper4_f82 a h, publicBatchWrapper4_f83 a h, publicBatchWrapper4_f84 a h, publicBatchWrapper4_f85 a h, publicBatchWrapper4_f86 a h, publicBatchWrapper4_f87 a h, publicBatchWrapper4_f88 a h, publicBatchWrapper4_f89 a h, publicBatchWrapper4_f90 a h, publicBatchWrapper4_f91 a h, publicBatchWrapper4_f92 a h, publicBatchWrapper4_f93 a h, publicBatchWrapper4_f94 a h, publicBatchWrapper4_f95 a h⟩, ⟨publicBatchWrapper4_f96 a h, publicBatchWrapper4_f97 a h, publicBatchWrapper4_f98 a h, publicBatchWrapper4_f99 a h, publicBatchWrapper4_f100 a h, publicBatchWrapper4_f101 a h, publicBatchWrapper4_f102 a h, publicBatchWrapper4_f103 a h, publicBatchWrapper4_f104 a h, publicBatchWrapper4_f105 a h, publicBatchWrapper4_f106 a h, publicBatchWrapper4_f107 a h, publicBatchWrapper4_f108 a h, publicBatchWrapper4_f109 a h, publicBatchWrapper4_f110 a h, publicBatchWrapper4_f111 a h, publicBatchWrapper4_f112 a h, publicBatchWrapper4_f113 a h, publicBatchWrapper4_f114 a h, publicBatchWrapper4_f115 a h, publicBatchWrapper4_f116 a h, publicBatchWrapper4_f117 a h, publicBatchWrapper4_f118 a h, publicBatchWrapper4_f119 a h, publicBatchWrapper4_f120 a h, publicBatchWrapper4_f121 a h, publicBatchWrapper4_f122 a h, publicBatchWrapper4_f123 a h, publicBatchWrapper4_f124 a h, publicBatchWrapper4_f125 a h, publicBatchWrapper4_f126 a h, publicBatchWrapper4_f127 a h⟩, ⟨publicBatchWrapper4_f128 a h, publicBatchWrapper4_f129 a h, publicBatchWrapper4_f130 a h, publicBatchWrapper4_f131 a h, publicBatchWrapper4_f132 a h, publicBatchWrapper4_f133 a h, publicBatchWrapper4_f134 a h, publicBatchWrapper4_f135 a h, publicBatchWrapper4_f136 a h, publicBatchWrapper4_f137 a h, publicBatchWrapper4_f138 a h, publicBatchWrapper4_f139 a h, publicBatchWrapper4_f140 a h, publicBatchWrapper4_f141 a h, publicBatchWrapper4_f142 a h, publicBatchWrapper4_f143 a h, publicBatchWrapper4_f144 a h, publicBatchWrapper4_f145 a h, publicBatchWrapper4_f146 a h, publicBatchWrapper4_f147 a h, publicBatchWrapper4_f148 a h, publicBatchWrapper4_f149 a h, publicBatchWrapper4_f150 a h, publicBatchWrapper4_f151 a h, publicBatchWrapper4_f152 a h, publicBatchWrapper4_f153 a h, publicBatchWrapper4_f154 a h, publicBatchWrapper4_f155 a h, publicBatchWrapper4_f156 a h, publicBatchWrapper4_f157 a h, publicBatchWrapper4_f158 a h, publicBatchWrapper4_f159 a h⟩, ⟨publicBatchWrapper4_f160 a h, publicBatchWrapper4_f161 a h, publicBatchWrapper4_f162 a h, publicBatchWrapper4_f163 a h, publicBatchWrapper4_f164 a h, publicBatchWrapper4_f165 a h, publicBatchWrapper4_f166 a h, publicBatchWrapper4_f167 a h, publicBatchWrapper4_f168 a h, publicBatchWrapper4_f169 a h, publicBatchWrapper4_f170 a h, publicBatchWrapper4_f171 a h, publicBatchWrapper4_f172 a h, publicBatchWrapper4_f173 a h, publicBatchWrapper4_f174 a h, publicBatchWrapper4_f175 a h, publicBatchWrapper4_f176 a h, publicBatchWrapper4_f177 a h, publicBatchWrapper4_f178 a h, publicBatchWrapper4_f179 a h, publicBatchWrapper4_f180 a h, publicBatchWrapper4_f181 a h, publicBatchWrapper4_f182 a h, publicBatchWrapper4_f183 a h, publicBatchWrapper4_f184 a h, publicBatchWrapper4_f185 a h, publicBatchWrapper4_f186 a h, publicBatchWrapper4_f187 a h, publicBatchWrapper4_f188 a h, publicBatchWrapper4_f189 a h, publicBatchWrapper4_f190 a h, publicBatchWrapper4_f191 a h⟩, ⟨publicBatchWrapper4_f192 a h, publicBatchWrapper4_f193 a h, publicBatchWrapper4_f194 a h, publicBatchWrapper4_f195 a h, publicBatchWrapper4_f196 a h, publicBatchWrapper4_f197 a h, publicBatchWrapper4_f198 a h, publicBatchWrapper4_f199 a h, publicBatchWrapper4_f200 a h, publicBatchWrapper4_f201 a h, publicBatchWrapper4_f202 a h, publicBatchWrapper4_f203 a h, publicBatchWrapper4_f204 a h, publicBatchWrapper4_f205 a h, publicBatchWrapper4_f206 a h, publicBatchWrapper4_f207 a h, publicBatchWrapper4_f208 a h⟩⟩
+    a (.wire 8 27) = a (.wire 1 35) * a (.virt 9) ∧
+    a (.wire 8 31) = a (.wire 1 35) * a (.virt 10) ∧
+    a (.wire 8 35) = a (.wire 1 35) * a (.virt 11) ∧
+    a (.wire 8 39) = a (.wire 1 35) * a (.virt 12) ∧
+    a (.wire 8 43) = a (.wire 1 35) * a (.virt 14) ∧
+    a (.wire 8 47) = a (.wire 1 35) * a (.virt 15) ∧
+    a (.wire 8 51) = a (.wire 1 35) * a (.virt 16) ∧
+    a (.wire 8 55) = a (.wire 1 35) * a (.virt 17) ∧
+    a (.wire 8 59) = a (.wire 1 71) * a (.virt 39) ∧
+    a (.wire 8 63) = a (.wire 1 71) * a (.virt 40) ∧
+    a (.wire 8 67) = a (.wire 1 71) * a (.virt 41) ∧
+    a (.wire 8 71) = a (.wire 1 71) * a (.virt 42) ∧
+    a (.wire 8 75) = a (.wire 1 71) * a (.virt 44) ∧
+    a (.wire 8 79) = a (.wire 1 71) * a (.virt 45) ∧
+    a (.wire 9 3) = a (.wire 1 71) * a (.virt 46) ∧
+    a (.wire 9 7) = a (.wire 1 71) * a (.virt 47) ∧
+    a (.wire 9 11) = a (.wire 3 27) * a (.virt 65) ∧
+    a (.wire 9 15) = a (.wire 3 27) * a (.virt 66) ∧
+    a (.wire 9 19) = a (.wire 3 27) * a (.virt 67) ∧
+    a (.wire 9 23) = a (.wire 3 27) * a (.virt 68) ∧
+    a (.wire 9 27) = a (.wire 3 27) * a (.virt 70) ∧
+    a (.wire 9 31) = a (.wire 3 27) * a (.virt 71) ∧
+    a (.wire 9 35) = a (.wire 3 27) * a (.virt 72)) ∧
+    (a (.wire 9 39) = a (.wire 3 27) * a (.virt 73) ∧
+    a (.wire 9 43) = a (.wire 3 63) * a (.virt 91) ∧
+    a (.wire 9 47) = a (.wire 3 63) * a (.virt 92) ∧
+    a (.wire 9 51) = a (.wire 3 63) * a (.virt 93) ∧
+    a (.wire 9 55) = a (.wire 3 63) * a (.virt 94) ∧
+    a (.wire 9 59) = a (.wire 3 63) * a (.virt 96) ∧
+    a (.wire 9 63) = a (.wire 3 63) * a (.virt 97) ∧
+    a (.wire 9 67) = a (.wire 3 63) * a (.virt 98) ∧
+    a (.wire 9 71) = a (.wire 3 63) * a (.virt 99) ∧
+    a (.wire 9 75) = a (.wire 1 35) * a (.virt 18) ∧
+    a (.wire 9 79) = a (.wire 1 35) * a (.virt 19) ∧
+    a (.wire 10 3) = a (.wire 1 35) * a (.virt 20) ∧
+    a (.wire 10 7) = a (.wire 1 35) * a (.virt 21) ∧
+    a (.wire 10 11) = a (.wire 1 35) * a (.virt 22) ∧
+    a (.wire 10 15) = a (.wire 1 35) * a (.virt 23) ∧
+    a (.wire 10 19) = a (.wire 1 35) * a (.virt 24) ∧
+    a (.wire 10 23) = a (.wire 1 35) * a (.virt 25) ∧
+    a (.wire 10 27) = a (.wire 1 71) * a (.virt 48) ∧
+    a (.wire 10 31) = a (.wire 1 71) * a (.virt 49) ∧
+    a (.wire 10 35) = a (.wire 1 71) * a (.virt 50) ∧
+    a (.wire 10 39) = a (.wire 1 71) * a (.virt 51) ∧
+    a (.wire 10 43) = a (.wire 1 71) * a (.virt 52) ∧
+    a (.wire 10 47) = a (.wire 1 71) * a (.virt 53) ∧
+    a (.wire 10 51) = a (.wire 1 71) * a (.virt 54) ∧
+    a (.wire 10 55) = a (.wire 1 71) * a (.virt 55) ∧
+    a (.wire 10 59) = a (.wire 3 27) * a (.virt 74) ∧
+    a (.wire 10 63) = a (.wire 3 27) * a (.virt 75) ∧
+    a (.wire 10 67) = a (.wire 3 27) * a (.virt 76) ∧
+    a (.wire 10 71) = a (.wire 3 27) * a (.virt 77) ∧
+    a (.wire 10 75) = a (.wire 3 27) * a (.virt 78) ∧
+    a (.wire 10 79) = a (.wire 3 27) * a (.virt 79) ∧
+    a (.wire 11 3) = a (.wire 3 27) * a (.virt 80)) ∧
+    (a (.wire 11 7) = a (.wire 3 27) * a (.virt 81) ∧
+    a (.wire 11 11) = a (.wire 3 63) * a (.virt 100) ∧
+    a (.wire 11 15) = a (.wire 3 63) * a (.virt 101) ∧
+    a (.wire 11 19) = a (.wire 3 63) * a (.virt 102) ∧
+    a (.wire 11 23) = a (.wire 3 63) * a (.virt 103) ∧
+    a (.wire 11 27) = a (.wire 3 63) * a (.virt 104) ∧
+    a (.wire 11 31) = a (.wire 3 63) * a (.virt 105) ∧
+    a (.wire 11 35) = a (.wire 3 63) * a (.virt 106) ∧
+    a (.wire 11 39) = a (.wire 3 63) * a (.virt 107)) :=
+  ⟨⟨publicBatchWrapper4_f0 a h, publicBatchWrapper4_f1 a h, publicBatchWrapper4_f2 a h, publicBatchWrapper4_f3 a h, publicBatchWrapper4_f4 a h, publicBatchWrapper4_f5 a h, publicBatchWrapper4_f6 a h, publicBatchWrapper4_f7 a h, publicBatchWrapper4_f8 a h, publicBatchWrapper4_f9 a h, publicBatchWrapper4_f10 a h, publicBatchWrapper4_f11 a h, publicBatchWrapper4_f12 a h, publicBatchWrapper4_f13 a h, publicBatchWrapper4_f14 a h, publicBatchWrapper4_f15 a h, publicBatchWrapper4_f16 a h, publicBatchWrapper4_f17 a h, publicBatchWrapper4_f18 a h, publicBatchWrapper4_f19 a h, publicBatchWrapper4_f20 a h, publicBatchWrapper4_f21 a h, publicBatchWrapper4_f22 a h, publicBatchWrapper4_f23 a h, publicBatchWrapper4_f24 a h, publicBatchWrapper4_f25 a h, publicBatchWrapper4_f26 a h, publicBatchWrapper4_f27 a h, publicBatchWrapper4_f28 a h, publicBatchWrapper4_f29 a h, publicBatchWrapper4_f30 a h, publicBatchWrapper4_f31 a h⟩, ⟨publicBatchWrapper4_f32 a h, publicBatchWrapper4_f33 a h, publicBatchWrapper4_f34 a h, publicBatchWrapper4_f35 a h, publicBatchWrapper4_f36 a h, publicBatchWrapper4_f37 a h, publicBatchWrapper4_f38 a h, publicBatchWrapper4_f39 a h, publicBatchWrapper4_f40 a h, publicBatchWrapper4_f41 a h, publicBatchWrapper4_f42 a h, publicBatchWrapper4_f43 a h, publicBatchWrapper4_f44 a h, publicBatchWrapper4_f45 a h, publicBatchWrapper4_f46 a h, publicBatchWrapper4_f47 a h, publicBatchWrapper4_f48 a h, publicBatchWrapper4_f49 a h, publicBatchWrapper4_f50 a h, publicBatchWrapper4_f51 a h, publicBatchWrapper4_f52 a h, publicBatchWrapper4_f53 a h, publicBatchWrapper4_f54 a h, publicBatchWrapper4_f55 a h, publicBatchWrapper4_f56 a h, publicBatchWrapper4_f57 a h, publicBatchWrapper4_f58 a h, publicBatchWrapper4_f59 a h, publicBatchWrapper4_f60 a h, publicBatchWrapper4_f61 a h, publicBatchWrapper4_f62 a h, publicBatchWrapper4_f63 a h⟩, ⟨publicBatchWrapper4_f64 a h, publicBatchWrapper4_f65 a h, publicBatchWrapper4_f66 a h, publicBatchWrapper4_f67 a h, publicBatchWrapper4_f68 a h, publicBatchWrapper4_f69 a h, publicBatchWrapper4_f70 a h, publicBatchWrapper4_f71 a h, publicBatchWrapper4_f72 a h, publicBatchWrapper4_f73 a h, publicBatchWrapper4_f74 a h, publicBatchWrapper4_f75 a h, publicBatchWrapper4_f76 a h, publicBatchWrapper4_f77 a h, publicBatchWrapper4_f78 a h, publicBatchWrapper4_f79 a h, publicBatchWrapper4_f80 a h, publicBatchWrapper4_f81 a h, publicBatchWrapper4_f82 a h, publicBatchWrapper4_f83 a h, publicBatchWrapper4_f84 a h, publicBatchWrapper4_f85 a h, publicBatchWrapper4_f86 a h, publicBatchWrapper4_f87 a h, publicBatchWrapper4_f88 a h, publicBatchWrapper4_f89 a h, publicBatchWrapper4_f90 a h, publicBatchWrapper4_f91 a h, publicBatchWrapper4_f92 a h, publicBatchWrapper4_f93 a h, publicBatchWrapper4_f94 a h, publicBatchWrapper4_f95 a h⟩, ⟨publicBatchWrapper4_f96 a h, publicBatchWrapper4_f97 a h, publicBatchWrapper4_f98 a h, publicBatchWrapper4_f99 a h, publicBatchWrapper4_f100 a h, publicBatchWrapper4_f101 a h, publicBatchWrapper4_f102 a h, publicBatchWrapper4_f103 a h, publicBatchWrapper4_f104 a h, publicBatchWrapper4_f105 a h, publicBatchWrapper4_f106 a h, publicBatchWrapper4_f107 a h, publicBatchWrapper4_f108 a h, publicBatchWrapper4_f109 a h, publicBatchWrapper4_f110 a h, publicBatchWrapper4_f111 a h, publicBatchWrapper4_f112 a h, publicBatchWrapper4_f113 a h, publicBatchWrapper4_f114 a h, publicBatchWrapper4_f115 a h, publicBatchWrapper4_f116 a h, publicBatchWrapper4_f117 a h, publicBatchWrapper4_f118 a h, publicBatchWrapper4_f119 a h, publicBatchWrapper4_f120 a h, publicBatchWrapper4_f121 a h, publicBatchWrapper4_f122 a h, publicBatchWrapper4_f123 a h, publicBatchWrapper4_f124 a h, publicBatchWrapper4_f125 a h, publicBatchWrapper4_f126 a h, publicBatchWrapper4_f127 a h⟩, ⟨publicBatchWrapper4_f128 a h, publicBatchWrapper4_f129 a h, publicBatchWrapper4_f130 a h, publicBatchWrapper4_f131 a h, publicBatchWrapper4_f132 a h, publicBatchWrapper4_f133 a h, publicBatchWrapper4_f134 a h, publicBatchWrapper4_f135 a h, publicBatchWrapper4_f136 a h, publicBatchWrapper4_f137 a h, publicBatchWrapper4_f138 a h, publicBatchWrapper4_f139 a h, publicBatchWrapper4_f140 a h, publicBatchWrapper4_f141 a h, publicBatchWrapper4_f142 a h, publicBatchWrapper4_f143 a h, publicBatchWrapper4_f144 a h, publicBatchWrapper4_f145 a h, publicBatchWrapper4_f146 a h, publicBatchWrapper4_f147 a h, publicBatchWrapper4_f148 a h, publicBatchWrapper4_f149 a h, publicBatchWrapper4_f150 a h, publicBatchWrapper4_f151 a h, publicBatchWrapper4_f152 a h, publicBatchWrapper4_f153 a h, publicBatchWrapper4_f154 a h, publicBatchWrapper4_f155 a h, publicBatchWrapper4_f156 a h, publicBatchWrapper4_f157 a h, publicBatchWrapper4_f158 a h, publicBatchWrapper4_f159 a h⟩, ⟨publicBatchWrapper4_f160 a h, publicBatchWrapper4_f161 a h, publicBatchWrapper4_f162 a h, publicBatchWrapper4_f163 a h, publicBatchWrapper4_f164 a h, publicBatchWrapper4_f165 a h, publicBatchWrapper4_f166 a h, publicBatchWrapper4_f167 a h, publicBatchWrapper4_f168 a h, publicBatchWrapper4_f169 a h, publicBatchWrapper4_f170 a h, publicBatchWrapper4_f171 a h, publicBatchWrapper4_f172 a h, publicBatchWrapper4_f173 a h, publicBatchWrapper4_f174 a h, publicBatchWrapper4_f175 a h, publicBatchWrapper4_f176 a h, publicBatchWrapper4_f177 a h, publicBatchWrapper4_f178 a h, publicBatchWrapper4_f179 a h, publicBatchWrapper4_f180 a h, publicBatchWrapper4_f181 a h, publicBatchWrapper4_f182 a h, publicBatchWrapper4_f183 a h, publicBatchWrapper4_f184 a h, publicBatchWrapper4_f185 a h, publicBatchWrapper4_f186 a h, publicBatchWrapper4_f187 a h, publicBatchWrapper4_f188 a h, publicBatchWrapper4_f189 a h, publicBatchWrapper4_f190 a h, publicBatchWrapper4_f191 a h⟩, ⟨publicBatchWrapper4_f192 a h, publicBatchWrapper4_f193 a h, publicBatchWrapper4_f194 a h, publicBatchWrapper4_f195 a h, publicBatchWrapper4_f196 a h, publicBatchWrapper4_f197 a h, publicBatchWrapper4_f198 a h, publicBatchWrapper4_f199 a h, publicBatchWrapper4_f200 a h⟩⟩
 
 end Plonky2Spec.Generated
