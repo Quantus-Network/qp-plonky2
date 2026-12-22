@@ -70,7 +70,7 @@ struct Inner {
     block_and: [usize; 3],
     block_or: usize,
     block_pin: usize,
-    /// Masked forwards, one `select` per limb.
+    /// Masked forwards, one `mul` per limb.
     slot_fwd: Vec<usize>,
     null_fwd: Vec<usize>,
 }
@@ -99,7 +99,8 @@ fn out_of(f: &Fact) -> Option<Target> {
         Fact::Select { out, .. }
         | Fact::Not { out, .. }
         | Fact::And { out, .. }
-        | Fact::Or { out, .. } => Some(out),
+        | Fact::Or { out, .. }
+        | Fact::Mul { out, .. } => Some(out),
         _ => None,
     }
 }
@@ -223,9 +224,9 @@ impl Shape {
         }
 
         let mut inners = Vec::with_capacity(n);
-        // Dummy checks.
+        // Dummy checks and `is_real = not(is_dummy)`.
         for (i, pis_i) in pis.iter().enumerate() {
-            let base = n + 7 * i;
+            let base = n + 8 * i;
             let mut eqs = [Target::VirtualTarget { index: 0 }; 4];
             for j in 0..4 {
                 match *fact(base + j) {
@@ -260,12 +261,21 @@ impl Shape {
                     ))
                 }
             };
-            match *fact(base + 6) {
-                Fact::And { b1, b2, .. } if b1 == and_a && b2 == and_b => {}
+            let is_dummy = match *fact(base + 6) {
+                Fact::And { b1, b2, out } if b1 == and_a && b2 == and_b => out,
                 ref f => {
                     return Err(format!(
                         "call {}: expected the dummy and-root of inner {i}, got {f:?}",
                         base + 6
+                    ))
+                }
+            };
+            match *fact(base + 7) {
+                Fact::Not { b, .. } if b == is_dummy => {}
+                ref f => {
+                    return Err(format!(
+                        "call {}: expected not(is_dummy_{i}), got {f:?}",
+                        base + 7
                     ))
                 }
             }
@@ -274,7 +284,7 @@ impl Shape {
                 count_pin: i,
                 dummy_eq: [base, base + 1, base + 2, base + 3],
                 dummy_and: [base + 4, base + 5, base + 6],
-                is_real: 0,
+                is_real: base + 7,
                 not_found: None,
                 take: None,
                 found: None,
@@ -301,35 +311,32 @@ impl Shape {
             .map(|inner| out_of(fact(inner.dummy_and[2])).unwrap())
             .collect();
         let dummy = |i: usize| dummies[i];
+        let reals: Vec<Target> = inners
+            .iter()
+            .map(|inner| out_of(fact(inner.is_real)).unwrap())
+            .collect();
+        let real = |i: usize| reals[i];
 
         // First-real scan.
         let mut found_prev = zero;
         let mut ref_prev: Vec<Target> = vec![zero; 7];
         for i in 0..n {
-            let base = 8 * n + 11 * i;
-            let is_real = match *fact(base) {
-                Fact::Not { b, out } if b == dummy(i) => out,
-                ref f => {
-                    return Err(format!(
-                        "call {base}: expected not(is_dummy_{i}), got {f:?}"
-                    ))
-                }
-            };
-            let not_found = match *fact(base + 1) {
+            let base = 9 * n + 10 * i;
+            let is_real = real(i);
+            let not_found = match *fact(base) {
                 Fact::Not { b, out } if b == found_prev => out,
                 ref f => {
                     return Err(format!(
-                        "call {}: expected not(found_real) before inner {i}, got {f:?}",
-                        base + 1
+                        "call {base}: expected not(found_real) before inner {i}, got {f:?}"
                     ))
                 }
             };
-            let take = match *fact(base + 2) {
+            let take = match *fact(base + 1) {
                 Fact::And { b1, b2, out } if b1 == is_real && b2 == not_found => out,
                 ref f => {
                     return Err(format!(
                         "call {}: expected and(is_real_{i}, not_found), got {f:?}",
-                        base + 2
+                        base + 1
                     ))
                 }
             };
@@ -355,24 +362,24 @@ impl Shape {
             ];
             let mut ref_now = Vec::with_capacity(7);
             for (k, s) in src.iter().enumerate() {
-                match *fact(base + 3 + k) {
+                match *fact(base + 2 + k) {
                     Fact::Select { b, x, y, out } if b == take && x == *s && y == ref_prev[k] => {
                         ref_now.push(out)
                     }
                     ref f => {
                         return Err(format!(
                             "call {}: expected reference select {k} of inner {i}, got {f:?}",
-                            base + 3 + k
+                            base + 2 + k
                         ))
                     }
                 }
             }
-            let found = match *fact(base + 10) {
+            let found = match *fact(base + 9) {
                 Fact::Or { b1, b2, out } if b1 == found_prev && b2 == is_real => out,
                 ref f => {
                     return Err(format!(
                         "call {}: expected or(found_real, is_real_{i}), got {f:?}",
-                        base + 10
+                        base + 9
                     ))
                 }
             };
@@ -383,18 +390,17 @@ impl Shape {
                 )?;
             }
             let inner = &mut inners[i];
-            inner.is_real = base;
             if !folded {
-                inner.not_found = Some(base + 1);
-                inner.take = Some(base + 2);
+                inner.not_found = Some(base);
+                inner.take = Some(base + 1);
             }
             if !folded && i + 1 < n {
-                inner.found = Some(base + 10);
+                inner.found = Some(base + 9);
             }
-            inner.sel_block = [base + 3, base + 4, base + 5, base + 6];
-            inner.sel_number = base + 7;
-            inner.sel_asset = base + 8;
-            inner.sel_fee = base + 9;
+            inner.sel_block = [base + 2, base + 3, base + 4, base + 5];
+            inner.sel_number = base + 6;
+            inner.sel_asset = base + 7;
+            inner.sel_fee = base + 8;
             found_prev = found;
             ref_prev = ref_now;
         }
@@ -517,11 +523,11 @@ impl Shape {
         let slot_limbs = slots_per_inner * layout::EXIT_SLOT_LEN;
         for i in 0..n {
             let base = 34 * n + slot_limbs * i;
-            let d = dummy(i);
+            let r = real(i);
             for k in 0..slot_limbs {
                 match *fact(base + k) {
-                    Fact::Select { b, x, y, out }
-                        if b == d && x == zero && y == inners[i].pis[layout::HEADER_LEN + k] =>
+                    Fact::Mul { x, y, out }
+                        if x == r && y == inners[i].pis[layout::HEADER_LEN + k] =>
                     {
                         public_inputs.push(out);
                         inners[i].slot_fwd.push(base + k);
@@ -539,12 +545,10 @@ impl Shape {
         let nulls_start = layout::HEADER_LEN + slot_limbs;
         for i in 0..n {
             let base = 34 * n + slot_limbs * n + null_limbs * i;
-            let d = dummy(i);
+            let r = real(i);
             for k in 0..null_limbs {
                 match *fact(base + k) {
-                    Fact::Select { b, x, y, out }
-                        if b == d && x == zero && y == inners[i].pis[nulls_start + k] =>
-                    {
+                    Fact::Mul { x, y, out } if x == r && y == inners[i].pis[nulls_start + k] => {
                         public_inputs.push(out);
                         inners[i].null_fwd.push(base + k);
                     }
@@ -939,10 +943,11 @@ pub fn render(shape: &Shape) -> String {
     }
     let obtain = format!("obtain ⟨{}⟩ := consts a h", const_names.join(", "));
     for (i, inner) in inners.iter().enumerate() {
-        let d = shape.out(inner.dummy_and[2]);
-        let hd = format!(
-            "have hd : {} = (row a {i}).isDummy := by rw [{}, {}, {}]; rfl",
-            a(d),
+        let r = shape.out(inner.is_real);
+        let hr = format!(
+            "have hr : {} = bnot (row a {i}).isDummy := by rw [{}, {}, {}, {}]; rfl",
+            a(r),
+            fact_term(&bound, &format!("r{i}")),
             fact_term(&bound, &format!("d{i}")),
             fact_term(&bound, &format!("da{i}")),
             fact_term(&bound, &format!("db{i}"))
@@ -953,26 +958,24 @@ pub fn render(shape: &Shape) -> String {
         w!("theorem exitChunk_eq_{i} (a : Assignment p) (h : Satisfies ({circuit} p) a) :");
         w!("    exitChunk a {i} = ((row a {i}).slots.map (maskSlot (row a {i}).isDummy)).map valSlot := by");
         w!("  unfold exitChunk");
-        w!("  {obtain}");
-        w!("  {hd}");
+        w!("  {hr}");
         if !slot_rules.is_empty() {
             w!("  simp only [{}]", slot_rules.join(", "));
         }
-        w!("  rw [kzero, hd]");
+        w!("  rw [hr]");
         w!("  rfl");
         w!("");
         let null_rules: Vec<String> = (0..inner.null_fwd.len())
             .map(|k| fact_term(&bound, &format!("fn{i}_{k}")))
             .collect();
         w!("theorem nullChunk_eq_{i} (a : Assignment p) (h : Satisfies ({circuit} p) a) :");
-        w!("    nullChunk a {i} = ((row a {i}).nulls.map fun x j => bselect (row a {i}).isDummy 0 (x j)).map valDigest := by");
+        w!("    nullChunk a {i} = ((row a {i}).nulls.map fun x j => bnot (row a {i}).isDummy * x j).map valDigest := by");
         w!("  unfold nullChunk");
-        w!("  {obtain}");
-        w!("  {hd}");
+        w!("  {hr}");
         if !null_rules.is_empty() {
             w!("  simp only [{}]", null_rules.join(", "));
         }
-        w!("  rw [kzero, hd]");
+        w!("  rw [hr]");
         w!("  rfl");
         w!("");
     }

@@ -79,17 +79,17 @@ theorem dummyAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) 
     DummyCheck (row a 1) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f93 a h); rw [kzero] at e; exact e
   · have e := (publicBatchWrapper86_f94 a h); rw [kzero] at e; exact e
   · have e := (publicBatchWrapper86_f95 a h); rw [kzero] at e; exact e
   · have e := (publicBatchWrapper86_f96 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f97 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 1).isDummy (row a 1).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 3 71) = (row a 1).isDummy := by rw [(publicBatchWrapper86_f99 a h), (publicBatchWrapper86_f97 a h), (publicBatchWrapper86_f98 a h)]; rfl
+  have hd : a (.wire 3 71) = (row a 1).isDummy := by rw [(publicBatchWrapper86_f100 a h), (publicBatchWrapper86_f98 a h), (publicBatchWrapper86_f99 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1649 a h), by rw [← hd, ← (publicBatchWrapper86_f1650 a h), (publicBatchWrapper86_f1651 a h), kone]⟩
 
 
@@ -97,14 +97,14 @@ theorem feeAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 1).isDummy (row a 1).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 3 71) = (row a 1).isDummy := by rw [(publicBatchWrapper86_f99 a h), (publicBatchWrapper86_f97 a h), (publicBatchWrapper86_f98 a h)]; rfl
+  have hd : a (.wire 3 71) = (row a 1).isDummy := by rw [(publicBatchWrapper86_f100 a h), (publicBatchWrapper86_f98 a h), (publicBatchWrapper86_f99 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1652 a h), by rw [← hd, ← (publicBatchWrapper86_f1653 a h), (publicBatchWrapper86_f1654 a h), kone]⟩
 
 
 theorem blockAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 1).isDummy (row a 1).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 3 71) = (row a 1).isDummy := by rw [(publicBatchWrapper86_f99 a h), (publicBatchWrapper86_f97 a h), (publicBatchWrapper86_f98 a h)]; rfl
+  have hd : a (.wire 3 71) = (row a 1).isDummy := by rw [(publicBatchWrapper86_f100 a h), (publicBatchWrapper86_f98 a h), (publicBatchWrapper86_f99 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -136,17 +136,17 @@ theorem dummyAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) 
     DummyCheck (row a 2) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f100 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f101 a h); rw [kzero] at e; exact e
   · have e := (publicBatchWrapper86_f102 a h); rw [kzero] at e; exact e
   · have e := (publicBatchWrapper86_f103 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f104 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f105 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 2).isDummy (row a 2).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 4 35) = (row a 2).isDummy := by rw [(publicBatchWrapper86_f106 a h), (publicBatchWrapper86_f104 a h), (publicBatchWrapper86_f105 a h)]; rfl
+  have hd : a (.wire 5 35) = (row a 2).isDummy := by rw [(publicBatchWrapper86_f108 a h), (publicBatchWrapper86_f106 a h), (publicBatchWrapper86_f107 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1664 a h), by rw [← hd, ← (publicBatchWrapper86_f1665 a h), (publicBatchWrapper86_f1666 a h), kone]⟩
 
 
@@ -154,14 +154,14 @@ theorem feeAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 2).isDummy (row a 2).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 4 35) = (row a 2).isDummy := by rw [(publicBatchWrapper86_f106 a h), (publicBatchWrapper86_f104 a h), (publicBatchWrapper86_f105 a h)]; rfl
+  have hd : a (.wire 5 35) = (row a 2).isDummy := by rw [(publicBatchWrapper86_f108 a h), (publicBatchWrapper86_f106 a h), (publicBatchWrapper86_f107 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1667 a h), by rw [← hd, ← (publicBatchWrapper86_f1668 a h), (publicBatchWrapper86_f1669 a h), kone]⟩
 
 
 theorem blockAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 2).isDummy (row a 2).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 4 35) = (row a 2).isDummy := by rw [(publicBatchWrapper86_f106 a h), (publicBatchWrapper86_f104 a h), (publicBatchWrapper86_f105 a h)]; rfl
+  have hd : a (.wire 5 35) = (row a 2).isDummy := by rw [(publicBatchWrapper86_f108 a h), (publicBatchWrapper86_f106 a h), (publicBatchWrapper86_f107 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -193,17 +193,17 @@ theorem dummyAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) 
     DummyCheck (row a 3) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f107 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f108 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f109 a h); rw [kzero] at e; exact e
   · have e := (publicBatchWrapper86_f110 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f111 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f112 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f113 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 3).isDummy (row a 3).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 4 79) = (row a 3).isDummy := by rw [(publicBatchWrapper86_f113 a h), (publicBatchWrapper86_f111 a h), (publicBatchWrapper86_f112 a h)]; rfl
+  have hd : a (.wire 5 79) = (row a 3).isDummy := by rw [(publicBatchWrapper86_f116 a h), (publicBatchWrapper86_f114 a h), (publicBatchWrapper86_f115 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1679 a h), by rw [← hd, ← (publicBatchWrapper86_f1680 a h), (publicBatchWrapper86_f1681 a h), kone]⟩
 
 
@@ -211,14 +211,14 @@ theorem feeAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 3).isDummy (row a 3).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 4 79) = (row a 3).isDummy := by rw [(publicBatchWrapper86_f113 a h), (publicBatchWrapper86_f111 a h), (publicBatchWrapper86_f112 a h)]; rfl
+  have hd : a (.wire 5 79) = (row a 3).isDummy := by rw [(publicBatchWrapper86_f116 a h), (publicBatchWrapper86_f114 a h), (publicBatchWrapper86_f115 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1682 a h), by rw [← hd, ← (publicBatchWrapper86_f1683 a h), (publicBatchWrapper86_f1684 a h), kone]⟩
 
 
 theorem blockAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 3).isDummy (row a 3).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 4 79) = (row a 3).isDummy := by rw [(publicBatchWrapper86_f113 a h), (publicBatchWrapper86_f111 a h), (publicBatchWrapper86_f112 a h)]; rfl
+  have hd : a (.wire 5 79) = (row a 3).isDummy := by rw [(publicBatchWrapper86_f116 a h), (publicBatchWrapper86_f114 a h), (publicBatchWrapper86_f115 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -250,17 +250,17 @@ theorem dummyAt_4 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) 
     DummyCheck (row a 4) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f114 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f115 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f116 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f117 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f118 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f119 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f120 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f121 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_4 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 4).isDummy (row a 4).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 6 43) = (row a 4).isDummy := by rw [(publicBatchWrapper86_f120 a h), (publicBatchWrapper86_f118 a h), (publicBatchWrapper86_f119 a h)]; rfl
+  have hd : a (.wire 6 43) = (row a 4).isDummy := by rw [(publicBatchWrapper86_f124 a h), (publicBatchWrapper86_f122 a h), (publicBatchWrapper86_f123 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1694 a h), by rw [← hd, ← (publicBatchWrapper86_f1695 a h), (publicBatchWrapper86_f1696 a h), kone]⟩
 
 
@@ -268,14 +268,14 @@ theorem feeAt_4 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 4).isDummy (row a 4).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 6 43) = (row a 4).isDummy := by rw [(publicBatchWrapper86_f120 a h), (publicBatchWrapper86_f118 a h), (publicBatchWrapper86_f119 a h)]; rfl
+  have hd : a (.wire 6 43) = (row a 4).isDummy := by rw [(publicBatchWrapper86_f124 a h), (publicBatchWrapper86_f122 a h), (publicBatchWrapper86_f123 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1697 a h), by rw [← hd, ← (publicBatchWrapper86_f1698 a h), (publicBatchWrapper86_f1699 a h), kone]⟩
 
 
 theorem blockAt_4 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 4).isDummy (row a 4).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 6 43) = (row a 4).isDummy := by rw [(publicBatchWrapper86_f120 a h), (publicBatchWrapper86_f118 a h), (publicBatchWrapper86_f119 a h)]; rfl
+  have hd : a (.wire 6 43) = (row a 4).isDummy := by rw [(publicBatchWrapper86_f124 a h), (publicBatchWrapper86_f122 a h), (publicBatchWrapper86_f123 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -307,17 +307,17 @@ theorem dummyAt_5 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) 
     DummyCheck (row a 5) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f121 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f122 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f123 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f124 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f126 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f127 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f128 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f129 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_5 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 5).isDummy (row a 5).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 8 7) = (row a 5).isDummy := by rw [(publicBatchWrapper86_f127 a h), (publicBatchWrapper86_f125 a h), (publicBatchWrapper86_f126 a h)]; rfl
+  have hd : a (.wire 8 7) = (row a 5).isDummy := by rw [(publicBatchWrapper86_f132 a h), (publicBatchWrapper86_f130 a h), (publicBatchWrapper86_f131 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1709 a h), by rw [← hd, ← (publicBatchWrapper86_f1710 a h), (publicBatchWrapper86_f1711 a h), kone]⟩
 
 
@@ -325,14 +325,14 @@ theorem feeAt_5 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 5).isDummy (row a 5).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 8 7) = (row a 5).isDummy := by rw [(publicBatchWrapper86_f127 a h), (publicBatchWrapper86_f125 a h), (publicBatchWrapper86_f126 a h)]; rfl
+  have hd : a (.wire 8 7) = (row a 5).isDummy := by rw [(publicBatchWrapper86_f132 a h), (publicBatchWrapper86_f130 a h), (publicBatchWrapper86_f131 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1712 a h), by rw [← hd, ← (publicBatchWrapper86_f1713 a h), (publicBatchWrapper86_f1714 a h), kone]⟩
 
 
 theorem blockAt_5 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 5).isDummy (row a 5).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 8 7) = (row a 5).isDummy := by rw [(publicBatchWrapper86_f127 a h), (publicBatchWrapper86_f125 a h), (publicBatchWrapper86_f126 a h)]; rfl
+  have hd : a (.wire 8 7) = (row a 5).isDummy := by rw [(publicBatchWrapper86_f132 a h), (publicBatchWrapper86_f130 a h), (publicBatchWrapper86_f131 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -364,17 +364,17 @@ theorem dummyAt_6 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) 
     DummyCheck (row a 6) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f128 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f129 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f130 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f131 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f134 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f135 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f136 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f137 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_6 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 6).isDummy (row a 6).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 8 51) = (row a 6).isDummy := by rw [(publicBatchWrapper86_f134 a h), (publicBatchWrapper86_f132 a h), (publicBatchWrapper86_f133 a h)]; rfl
+  have hd : a (.wire 8 51) = (row a 6).isDummy := by rw [(publicBatchWrapper86_f140 a h), (publicBatchWrapper86_f138 a h), (publicBatchWrapper86_f139 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1724 a h), by rw [← hd, ← (publicBatchWrapper86_f1725 a h), (publicBatchWrapper86_f1726 a h), kone]⟩
 
 
@@ -382,14 +382,14 @@ theorem feeAt_6 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 6).isDummy (row a 6).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 8 51) = (row a 6).isDummy := by rw [(publicBatchWrapper86_f134 a h), (publicBatchWrapper86_f132 a h), (publicBatchWrapper86_f133 a h)]; rfl
+  have hd : a (.wire 8 51) = (row a 6).isDummy := by rw [(publicBatchWrapper86_f140 a h), (publicBatchWrapper86_f138 a h), (publicBatchWrapper86_f139 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1727 a h), by rw [← hd, ← (publicBatchWrapper86_f1728 a h), (publicBatchWrapper86_f1729 a h), kone]⟩
 
 
 theorem blockAt_6 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 6).isDummy (row a 6).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 8 51) = (row a 6).isDummy := by rw [(publicBatchWrapper86_f134 a h), (publicBatchWrapper86_f132 a h), (publicBatchWrapper86_f133 a h)]; rfl
+  have hd : a (.wire 8 51) = (row a 6).isDummy := by rw [(publicBatchWrapper86_f140 a h), (publicBatchWrapper86_f138 a h), (publicBatchWrapper86_f139 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -421,17 +421,17 @@ theorem dummyAt_7 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) 
     DummyCheck (row a 7) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f135 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f136 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f137 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f138 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f142 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f143 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f144 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f145 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_7 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 7).isDummy (row a 7).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 10 15) = (row a 7).isDummy := by rw [(publicBatchWrapper86_f141 a h), (publicBatchWrapper86_f139 a h), (publicBatchWrapper86_f140 a h)]; rfl
+  have hd : a (.wire 10 15) = (row a 7).isDummy := by rw [(publicBatchWrapper86_f148 a h), (publicBatchWrapper86_f146 a h), (publicBatchWrapper86_f147 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1739 a h), by rw [← hd, ← (publicBatchWrapper86_f1740 a h), (publicBatchWrapper86_f1741 a h), kone]⟩
 
 
@@ -439,14 +439,14 @@ theorem feeAt_7 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 7).isDummy (row a 7).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 10 15) = (row a 7).isDummy := by rw [(publicBatchWrapper86_f141 a h), (publicBatchWrapper86_f139 a h), (publicBatchWrapper86_f140 a h)]; rfl
+  have hd : a (.wire 10 15) = (row a 7).isDummy := by rw [(publicBatchWrapper86_f148 a h), (publicBatchWrapper86_f146 a h), (publicBatchWrapper86_f147 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1742 a h), by rw [← hd, ← (publicBatchWrapper86_f1743 a h), (publicBatchWrapper86_f1744 a h), kone]⟩
 
 
 theorem blockAt_7 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 7).isDummy (row a 7).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 10 15) = (row a 7).isDummy := by rw [(publicBatchWrapper86_f141 a h), (publicBatchWrapper86_f139 a h), (publicBatchWrapper86_f140 a h)]; rfl
+  have hd : a (.wire 10 15) = (row a 7).isDummy := by rw [(publicBatchWrapper86_f148 a h), (publicBatchWrapper86_f146 a h), (publicBatchWrapper86_f147 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -478,17 +478,17 @@ theorem dummyAt_8 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) 
     DummyCheck (row a 8) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f142 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f143 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f144 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f145 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f150 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f151 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f152 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f153 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_8 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 8).isDummy (row a 8).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 10 59) = (row a 8).isDummy := by rw [(publicBatchWrapper86_f148 a h), (publicBatchWrapper86_f146 a h), (publicBatchWrapper86_f147 a h)]; rfl
+  have hd : a (.wire 10 59) = (row a 8).isDummy := by rw [(publicBatchWrapper86_f156 a h), (publicBatchWrapper86_f154 a h), (publicBatchWrapper86_f155 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1754 a h), by rw [← hd, ← (publicBatchWrapper86_f1755 a h), (publicBatchWrapper86_f1756 a h), kone]⟩
 
 
@@ -496,14 +496,14 @@ theorem feeAt_8 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 8).isDummy (row a 8).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 10 59) = (row a 8).isDummy := by rw [(publicBatchWrapper86_f148 a h), (publicBatchWrapper86_f146 a h), (publicBatchWrapper86_f147 a h)]; rfl
+  have hd : a (.wire 10 59) = (row a 8).isDummy := by rw [(publicBatchWrapper86_f156 a h), (publicBatchWrapper86_f154 a h), (publicBatchWrapper86_f155 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1757 a h), by rw [← hd, ← (publicBatchWrapper86_f1758 a h), (publicBatchWrapper86_f1759 a h), kone]⟩
 
 
 theorem blockAt_8 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 8).isDummy (row a 8).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 10 59) = (row a 8).isDummy := by rw [(publicBatchWrapper86_f148 a h), (publicBatchWrapper86_f146 a h), (publicBatchWrapper86_f147 a h)]; rfl
+  have hd : a (.wire 10 59) = (row a 8).isDummy := by rw [(publicBatchWrapper86_f156 a h), (publicBatchWrapper86_f154 a h), (publicBatchWrapper86_f155 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -535,17 +535,17 @@ theorem dummyAt_9 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) 
     DummyCheck (row a 9) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f149 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f150 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f151 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f152 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f158 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f159 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f160 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f161 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_9 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 9).isDummy (row a 9).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 11 23) = (row a 9).isDummy := by rw [(publicBatchWrapper86_f155 a h), (publicBatchWrapper86_f153 a h), (publicBatchWrapper86_f154 a h)]; rfl
+  have hd : a (.wire 12 23) = (row a 9).isDummy := by rw [(publicBatchWrapper86_f164 a h), (publicBatchWrapper86_f162 a h), (publicBatchWrapper86_f163 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1769 a h), by rw [← hd, ← (publicBatchWrapper86_f1770 a h), (publicBatchWrapper86_f1771 a h), kone]⟩
 
 
@@ -553,14 +553,14 @@ theorem feeAt_9 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 9).isDummy (row a 9).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 11 23) = (row a 9).isDummy := by rw [(publicBatchWrapper86_f155 a h), (publicBatchWrapper86_f153 a h), (publicBatchWrapper86_f154 a h)]; rfl
+  have hd : a (.wire 12 23) = (row a 9).isDummy := by rw [(publicBatchWrapper86_f164 a h), (publicBatchWrapper86_f162 a h), (publicBatchWrapper86_f163 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1772 a h), by rw [← hd, ← (publicBatchWrapper86_f1773 a h), (publicBatchWrapper86_f1774 a h), kone]⟩
 
 
 theorem blockAt_9 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 9).isDummy (row a 9).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 11 23) = (row a 9).isDummy := by rw [(publicBatchWrapper86_f155 a h), (publicBatchWrapper86_f153 a h), (publicBatchWrapper86_f154 a h)]; rfl
+  have hd : a (.wire 12 23) = (row a 9).isDummy := by rw [(publicBatchWrapper86_f164 a h), (publicBatchWrapper86_f162 a h), (publicBatchWrapper86_f163 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -592,17 +592,17 @@ theorem dummyAt_10 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 10) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f156 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f157 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f158 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f159 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f166 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f167 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f168 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f169 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_10 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 10).isDummy (row a 10).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 11 67) = (row a 10).isDummy := by rw [(publicBatchWrapper86_f162 a h), (publicBatchWrapper86_f160 a h), (publicBatchWrapper86_f161 a h)]; rfl
+  have hd : a (.wire 12 67) = (row a 10).isDummy := by rw [(publicBatchWrapper86_f172 a h), (publicBatchWrapper86_f170 a h), (publicBatchWrapper86_f171 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1784 a h), by rw [← hd, ← (publicBatchWrapper86_f1785 a h), (publicBatchWrapper86_f1786 a h), kone]⟩
 
 
@@ -610,14 +610,14 @@ theorem feeAt_10 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 10).isDummy (row a 10).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 11 67) = (row a 10).isDummy := by rw [(publicBatchWrapper86_f162 a h), (publicBatchWrapper86_f160 a h), (publicBatchWrapper86_f161 a h)]; rfl
+  have hd : a (.wire 12 67) = (row a 10).isDummy := by rw [(publicBatchWrapper86_f172 a h), (publicBatchWrapper86_f170 a h), (publicBatchWrapper86_f171 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1787 a h), by rw [← hd, ← (publicBatchWrapper86_f1788 a h), (publicBatchWrapper86_f1789 a h), kone]⟩
 
 
 theorem blockAt_10 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 10).isDummy (row a 10).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 11 67) = (row a 10).isDummy := by rw [(publicBatchWrapper86_f162 a h), (publicBatchWrapper86_f160 a h), (publicBatchWrapper86_f161 a h)]; rfl
+  have hd : a (.wire 12 67) = (row a 10).isDummy := by rw [(publicBatchWrapper86_f172 a h), (publicBatchWrapper86_f170 a h), (publicBatchWrapper86_f171 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -649,17 +649,17 @@ theorem dummyAt_11 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 11) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f163 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f164 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f165 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f166 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f174 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f175 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f176 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f177 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_11 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 11).isDummy (row a 11).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 13 31) = (row a 11).isDummy := by rw [(publicBatchWrapper86_f169 a h), (publicBatchWrapper86_f167 a h), (publicBatchWrapper86_f168 a h)]; rfl
+  have hd : a (.wire 14 31) = (row a 11).isDummy := by rw [(publicBatchWrapper86_f180 a h), (publicBatchWrapper86_f178 a h), (publicBatchWrapper86_f179 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1799 a h), by rw [← hd, ← (publicBatchWrapper86_f1800 a h), (publicBatchWrapper86_f1801 a h), kone]⟩
 
 
@@ -667,14 +667,14 @@ theorem feeAt_11 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 11).isDummy (row a 11).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 13 31) = (row a 11).isDummy := by rw [(publicBatchWrapper86_f169 a h), (publicBatchWrapper86_f167 a h), (publicBatchWrapper86_f168 a h)]; rfl
+  have hd : a (.wire 14 31) = (row a 11).isDummy := by rw [(publicBatchWrapper86_f180 a h), (publicBatchWrapper86_f178 a h), (publicBatchWrapper86_f179 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1802 a h), by rw [← hd, ← (publicBatchWrapper86_f1803 a h), (publicBatchWrapper86_f1804 a h), kone]⟩
 
 
 theorem blockAt_11 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 11).isDummy (row a 11).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 13 31) = (row a 11).isDummy := by rw [(publicBatchWrapper86_f169 a h), (publicBatchWrapper86_f167 a h), (publicBatchWrapper86_f168 a h)]; rfl
+  have hd : a (.wire 14 31) = (row a 11).isDummy := by rw [(publicBatchWrapper86_f180 a h), (publicBatchWrapper86_f178 a h), (publicBatchWrapper86_f179 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -706,17 +706,17 @@ theorem dummyAt_12 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 12) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f170 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f171 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f172 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f173 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f182 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f183 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f184 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f185 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_12 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 12).isDummy (row a 12).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 13 75) = (row a 12).isDummy := by rw [(publicBatchWrapper86_f176 a h), (publicBatchWrapper86_f174 a h), (publicBatchWrapper86_f175 a h)]; rfl
+  have hd : a (.wire 14 75) = (row a 12).isDummy := by rw [(publicBatchWrapper86_f188 a h), (publicBatchWrapper86_f186 a h), (publicBatchWrapper86_f187 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1814 a h), by rw [← hd, ← (publicBatchWrapper86_f1815 a h), (publicBatchWrapper86_f1816 a h), kone]⟩
 
 
@@ -724,14 +724,14 @@ theorem feeAt_12 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 12).isDummy (row a 12).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 13 75) = (row a 12).isDummy := by rw [(publicBatchWrapper86_f176 a h), (publicBatchWrapper86_f174 a h), (publicBatchWrapper86_f175 a h)]; rfl
+  have hd : a (.wire 14 75) = (row a 12).isDummy := by rw [(publicBatchWrapper86_f188 a h), (publicBatchWrapper86_f186 a h), (publicBatchWrapper86_f187 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1817 a h), by rw [← hd, ← (publicBatchWrapper86_f1818 a h), (publicBatchWrapper86_f1819 a h), kone]⟩
 
 
 theorem blockAt_12 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 12).isDummy (row a 12).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 13 75) = (row a 12).isDummy := by rw [(publicBatchWrapper86_f176 a h), (publicBatchWrapper86_f174 a h), (publicBatchWrapper86_f175 a h)]; rfl
+  have hd : a (.wire 14 75) = (row a 12).isDummy := by rw [(publicBatchWrapper86_f188 a h), (publicBatchWrapper86_f186 a h), (publicBatchWrapper86_f187 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -763,17 +763,17 @@ theorem dummyAt_13 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 13) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f177 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f178 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f179 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f180 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f190 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f191 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f192 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f193 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_13 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 13).isDummy (row a 13).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 15 39) = (row a 13).isDummy := by rw [(publicBatchWrapper86_f183 a h), (publicBatchWrapper86_f181 a h), (publicBatchWrapper86_f182 a h)]; rfl
+  have hd : a (.wire 15 39) = (row a 13).isDummy := by rw [(publicBatchWrapper86_f196 a h), (publicBatchWrapper86_f194 a h), (publicBatchWrapper86_f195 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1829 a h), by rw [← hd, ← (publicBatchWrapper86_f1830 a h), (publicBatchWrapper86_f1831 a h), kone]⟩
 
 
@@ -781,14 +781,14 @@ theorem feeAt_13 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 13).isDummy (row a 13).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 15 39) = (row a 13).isDummy := by rw [(publicBatchWrapper86_f183 a h), (publicBatchWrapper86_f181 a h), (publicBatchWrapper86_f182 a h)]; rfl
+  have hd : a (.wire 15 39) = (row a 13).isDummy := by rw [(publicBatchWrapper86_f196 a h), (publicBatchWrapper86_f194 a h), (publicBatchWrapper86_f195 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1832 a h), by rw [← hd, ← (publicBatchWrapper86_f1833 a h), (publicBatchWrapper86_f1834 a h), kone]⟩
 
 
 theorem blockAt_13 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 13).isDummy (row a 13).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 15 39) = (row a 13).isDummy := by rw [(publicBatchWrapper86_f183 a h), (publicBatchWrapper86_f181 a h), (publicBatchWrapper86_f182 a h)]; rfl
+  have hd : a (.wire 15 39) = (row a 13).isDummy := by rw [(publicBatchWrapper86_f196 a h), (publicBatchWrapper86_f194 a h), (publicBatchWrapper86_f195 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -820,17 +820,17 @@ theorem dummyAt_14 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 14) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f184 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f185 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f186 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f187 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f198 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f199 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f200 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f201 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_14 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 14).isDummy (row a 14).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 16 3) = (row a 14).isDummy := by rw [(publicBatchWrapper86_f190 a h), (publicBatchWrapper86_f188 a h), (publicBatchWrapper86_f189 a h)]; rfl
+  have hd : a (.wire 17 3) = (row a 14).isDummy := by rw [(publicBatchWrapper86_f204 a h), (publicBatchWrapper86_f202 a h), (publicBatchWrapper86_f203 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1844 a h), by rw [← hd, ← (publicBatchWrapper86_f1845 a h), (publicBatchWrapper86_f1846 a h), kone]⟩
 
 
@@ -838,14 +838,14 @@ theorem feeAt_14 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 14).isDummy (row a 14).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 16 3) = (row a 14).isDummy := by rw [(publicBatchWrapper86_f190 a h), (publicBatchWrapper86_f188 a h), (publicBatchWrapper86_f189 a h)]; rfl
+  have hd : a (.wire 17 3) = (row a 14).isDummy := by rw [(publicBatchWrapper86_f204 a h), (publicBatchWrapper86_f202 a h), (publicBatchWrapper86_f203 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1847 a h), by rw [← hd, ← (publicBatchWrapper86_f1848 a h), (publicBatchWrapper86_f1849 a h), kone]⟩
 
 
 theorem blockAt_14 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 14).isDummy (row a 14).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 16 3) = (row a 14).isDummy := by rw [(publicBatchWrapper86_f190 a h), (publicBatchWrapper86_f188 a h), (publicBatchWrapper86_f189 a h)]; rfl
+  have hd : a (.wire 17 3) = (row a 14).isDummy := by rw [(publicBatchWrapper86_f204 a h), (publicBatchWrapper86_f202 a h), (publicBatchWrapper86_f203 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -877,17 +877,17 @@ theorem dummyAt_15 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 15) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f191 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f192 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f193 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f194 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f206 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f207 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f208 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f209 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_15 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 15).isDummy (row a 15).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 16 47) = (row a 15).isDummy := by rw [(publicBatchWrapper86_f197 a h), (publicBatchWrapper86_f195 a h), (publicBatchWrapper86_f196 a h)]; rfl
+  have hd : a (.wire 17 47) = (row a 15).isDummy := by rw [(publicBatchWrapper86_f212 a h), (publicBatchWrapper86_f210 a h), (publicBatchWrapper86_f211 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1859 a h), by rw [← hd, ← (publicBatchWrapper86_f1860 a h), (publicBatchWrapper86_f1861 a h), kone]⟩
 
 
@@ -895,14 +895,14 @@ theorem feeAt_15 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 15).isDummy (row a 15).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 16 47) = (row a 15).isDummy := by rw [(publicBatchWrapper86_f197 a h), (publicBatchWrapper86_f195 a h), (publicBatchWrapper86_f196 a h)]; rfl
+  have hd : a (.wire 17 47) = (row a 15).isDummy := by rw [(publicBatchWrapper86_f212 a h), (publicBatchWrapper86_f210 a h), (publicBatchWrapper86_f211 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1862 a h), by rw [← hd, ← (publicBatchWrapper86_f1863 a h), (publicBatchWrapper86_f1864 a h), kone]⟩
 
 
 theorem blockAt_15 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 15).isDummy (row a 15).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 16 47) = (row a 15).isDummy := by rw [(publicBatchWrapper86_f197 a h), (publicBatchWrapper86_f195 a h), (publicBatchWrapper86_f196 a h)]; rfl
+  have hd : a (.wire 17 47) = (row a 15).isDummy := by rw [(publicBatchWrapper86_f212 a h), (publicBatchWrapper86_f210 a h), (publicBatchWrapper86_f211 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -934,17 +934,17 @@ theorem dummyAt_16 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 16) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f198 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f199 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f200 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f201 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f214 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f215 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f216 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f217 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_16 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 16).isDummy (row a 16).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 18 11) = (row a 16).isDummy := by rw [(publicBatchWrapper86_f204 a h), (publicBatchWrapper86_f202 a h), (publicBatchWrapper86_f203 a h)]; rfl
+  have hd : a (.wire 19 11) = (row a 16).isDummy := by rw [(publicBatchWrapper86_f220 a h), (publicBatchWrapper86_f218 a h), (publicBatchWrapper86_f219 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1874 a h), by rw [← hd, ← (publicBatchWrapper86_f1875 a h), (publicBatchWrapper86_f1876 a h), kone]⟩
 
 
@@ -952,14 +952,14 @@ theorem feeAt_16 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 16).isDummy (row a 16).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 18 11) = (row a 16).isDummy := by rw [(publicBatchWrapper86_f204 a h), (publicBatchWrapper86_f202 a h), (publicBatchWrapper86_f203 a h)]; rfl
+  have hd : a (.wire 19 11) = (row a 16).isDummy := by rw [(publicBatchWrapper86_f220 a h), (publicBatchWrapper86_f218 a h), (publicBatchWrapper86_f219 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1877 a h), by rw [← hd, ← (publicBatchWrapper86_f1878 a h), (publicBatchWrapper86_f1879 a h), kone]⟩
 
 
 theorem blockAt_16 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 16).isDummy (row a 16).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 18 11) = (row a 16).isDummy := by rw [(publicBatchWrapper86_f204 a h), (publicBatchWrapper86_f202 a h), (publicBatchWrapper86_f203 a h)]; rfl
+  have hd : a (.wire 19 11) = (row a 16).isDummy := by rw [(publicBatchWrapper86_f220 a h), (publicBatchWrapper86_f218 a h), (publicBatchWrapper86_f219 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -991,17 +991,17 @@ theorem dummyAt_17 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 17) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f205 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f206 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f207 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f208 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f222 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f223 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f224 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f225 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_17 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 17).isDummy (row a 17).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 18 55) = (row a 17).isDummy := by rw [(publicBatchWrapper86_f211 a h), (publicBatchWrapper86_f209 a h), (publicBatchWrapper86_f210 a h)]; rfl
+  have hd : a (.wire 19 55) = (row a 17).isDummy := by rw [(publicBatchWrapper86_f228 a h), (publicBatchWrapper86_f226 a h), (publicBatchWrapper86_f227 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1889 a h), by rw [← hd, ← (publicBatchWrapper86_f1890 a h), (publicBatchWrapper86_f1891 a h), kone]⟩
 
 
@@ -1009,14 +1009,14 @@ theorem feeAt_17 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 17).isDummy (row a 17).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 18 55) = (row a 17).isDummy := by rw [(publicBatchWrapper86_f211 a h), (publicBatchWrapper86_f209 a h), (publicBatchWrapper86_f210 a h)]; rfl
+  have hd : a (.wire 19 55) = (row a 17).isDummy := by rw [(publicBatchWrapper86_f228 a h), (publicBatchWrapper86_f226 a h), (publicBatchWrapper86_f227 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1892 a h), by rw [← hd, ← (publicBatchWrapper86_f1893 a h), (publicBatchWrapper86_f1894 a h), kone]⟩
 
 
 theorem blockAt_17 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 17).isDummy (row a 17).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 18 55) = (row a 17).isDummy := by rw [(publicBatchWrapper86_f211 a h), (publicBatchWrapper86_f209 a h), (publicBatchWrapper86_f210 a h)]; rfl
+  have hd : a (.wire 19 55) = (row a 17).isDummy := by rw [(publicBatchWrapper86_f228 a h), (publicBatchWrapper86_f226 a h), (publicBatchWrapper86_f227 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1048,17 +1048,17 @@ theorem dummyAt_18 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 18) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f212 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f213 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f214 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f215 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f230 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f231 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f232 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f233 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_18 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 18).isDummy (row a 18).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 20 19) = (row a 18).isDummy := by rw [(publicBatchWrapper86_f218 a h), (publicBatchWrapper86_f216 a h), (publicBatchWrapper86_f217 a h)]; rfl
+  have hd : a (.wire 21 19) = (row a 18).isDummy := by rw [(publicBatchWrapper86_f236 a h), (publicBatchWrapper86_f234 a h), (publicBatchWrapper86_f235 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1904 a h), by rw [← hd, ← (publicBatchWrapper86_f1905 a h), (publicBatchWrapper86_f1906 a h), kone]⟩
 
 
@@ -1066,14 +1066,14 @@ theorem feeAt_18 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 18).isDummy (row a 18).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 20 19) = (row a 18).isDummy := by rw [(publicBatchWrapper86_f218 a h), (publicBatchWrapper86_f216 a h), (publicBatchWrapper86_f217 a h)]; rfl
+  have hd : a (.wire 21 19) = (row a 18).isDummy := by rw [(publicBatchWrapper86_f236 a h), (publicBatchWrapper86_f234 a h), (publicBatchWrapper86_f235 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1907 a h), by rw [← hd, ← (publicBatchWrapper86_f1908 a h), (publicBatchWrapper86_f1909 a h), kone]⟩
 
 
 theorem blockAt_18 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 18).isDummy (row a 18).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 20 19) = (row a 18).isDummy := by rw [(publicBatchWrapper86_f218 a h), (publicBatchWrapper86_f216 a h), (publicBatchWrapper86_f217 a h)]; rfl
+  have hd : a (.wire 21 19) = (row a 18).isDummy := by rw [(publicBatchWrapper86_f236 a h), (publicBatchWrapper86_f234 a h), (publicBatchWrapper86_f235 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1105,17 +1105,17 @@ theorem dummyAt_19 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 19) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f219 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f220 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f221 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f222 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f238 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f239 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f240 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f241 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_19 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 19).isDummy (row a 19).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 20 63) = (row a 19).isDummy := by rw [(publicBatchWrapper86_f225 a h), (publicBatchWrapper86_f223 a h), (publicBatchWrapper86_f224 a h)]; rfl
+  have hd : a (.wire 21 63) = (row a 19).isDummy := by rw [(publicBatchWrapper86_f244 a h), (publicBatchWrapper86_f242 a h), (publicBatchWrapper86_f243 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1919 a h), by rw [← hd, ← (publicBatchWrapper86_f1920 a h), (publicBatchWrapper86_f1921 a h), kone]⟩
 
 
@@ -1123,14 +1123,14 @@ theorem feeAt_19 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 19).isDummy (row a 19).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 20 63) = (row a 19).isDummy := by rw [(publicBatchWrapper86_f225 a h), (publicBatchWrapper86_f223 a h), (publicBatchWrapper86_f224 a h)]; rfl
+  have hd : a (.wire 21 63) = (row a 19).isDummy := by rw [(publicBatchWrapper86_f244 a h), (publicBatchWrapper86_f242 a h), (publicBatchWrapper86_f243 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1922 a h), by rw [← hd, ← (publicBatchWrapper86_f1923 a h), (publicBatchWrapper86_f1924 a h), kone]⟩
 
 
 theorem blockAt_19 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 19).isDummy (row a 19).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 20 63) = (row a 19).isDummy := by rw [(publicBatchWrapper86_f225 a h), (publicBatchWrapper86_f223 a h), (publicBatchWrapper86_f224 a h)]; rfl
+  have hd : a (.wire 21 63) = (row a 19).isDummy := by rw [(publicBatchWrapper86_f244 a h), (publicBatchWrapper86_f242 a h), (publicBatchWrapper86_f243 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1162,17 +1162,17 @@ theorem dummyAt_20 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 20) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f226 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f227 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f228 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f229 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f246 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f247 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f248 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f249 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_20 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 20).isDummy (row a 20).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 22 27) = (row a 20).isDummy := by rw [(publicBatchWrapper86_f232 a h), (publicBatchWrapper86_f230 a h), (publicBatchWrapper86_f231 a h)]; rfl
+  have hd : a (.wire 23 27) = (row a 20).isDummy := by rw [(publicBatchWrapper86_f252 a h), (publicBatchWrapper86_f250 a h), (publicBatchWrapper86_f251 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1934 a h), by rw [← hd, ← (publicBatchWrapper86_f1935 a h), (publicBatchWrapper86_f1936 a h), kone]⟩
 
 
@@ -1180,14 +1180,14 @@ theorem feeAt_20 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 20).isDummy (row a 20).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 22 27) = (row a 20).isDummy := by rw [(publicBatchWrapper86_f232 a h), (publicBatchWrapper86_f230 a h), (publicBatchWrapper86_f231 a h)]; rfl
+  have hd : a (.wire 23 27) = (row a 20).isDummy := by rw [(publicBatchWrapper86_f252 a h), (publicBatchWrapper86_f250 a h), (publicBatchWrapper86_f251 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1937 a h), by rw [← hd, ← (publicBatchWrapper86_f1938 a h), (publicBatchWrapper86_f1939 a h), kone]⟩
 
 
 theorem blockAt_20 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 20).isDummy (row a 20).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 22 27) = (row a 20).isDummy := by rw [(publicBatchWrapper86_f232 a h), (publicBatchWrapper86_f230 a h), (publicBatchWrapper86_f231 a h)]; rfl
+  have hd : a (.wire 23 27) = (row a 20).isDummy := by rw [(publicBatchWrapper86_f252 a h), (publicBatchWrapper86_f250 a h), (publicBatchWrapper86_f251 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1219,17 +1219,17 @@ theorem dummyAt_21 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 21) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f233 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f234 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f235 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f236 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f254 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f255 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f256 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f257 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_21 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 21).isDummy (row a 21).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 22 71) = (row a 21).isDummy := by rw [(publicBatchWrapper86_f239 a h), (publicBatchWrapper86_f237 a h), (publicBatchWrapper86_f238 a h)]; rfl
+  have hd : a (.wire 23 71) = (row a 21).isDummy := by rw [(publicBatchWrapper86_f260 a h), (publicBatchWrapper86_f258 a h), (publicBatchWrapper86_f259 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1949 a h), by rw [← hd, ← (publicBatchWrapper86_f1950 a h), (publicBatchWrapper86_f1951 a h), kone]⟩
 
 
@@ -1237,14 +1237,14 @@ theorem feeAt_21 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 21).isDummy (row a 21).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 22 71) = (row a 21).isDummy := by rw [(publicBatchWrapper86_f239 a h), (publicBatchWrapper86_f237 a h), (publicBatchWrapper86_f238 a h)]; rfl
+  have hd : a (.wire 23 71) = (row a 21).isDummy := by rw [(publicBatchWrapper86_f260 a h), (publicBatchWrapper86_f258 a h), (publicBatchWrapper86_f259 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1952 a h), by rw [← hd, ← (publicBatchWrapper86_f1953 a h), (publicBatchWrapper86_f1954 a h), kone]⟩
 
 
 theorem blockAt_21 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 21).isDummy (row a 21).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 22 71) = (row a 21).isDummy := by rw [(publicBatchWrapper86_f239 a h), (publicBatchWrapper86_f237 a h), (publicBatchWrapper86_f238 a h)]; rfl
+  have hd : a (.wire 23 71) = (row a 21).isDummy := by rw [(publicBatchWrapper86_f260 a h), (publicBatchWrapper86_f258 a h), (publicBatchWrapper86_f259 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1276,17 +1276,17 @@ theorem dummyAt_22 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 22) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f240 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f241 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f242 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f243 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f262 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f263 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f264 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f265 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_22 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 22).isDummy (row a 22).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 23 35) = (row a 22).isDummy := by rw [(publicBatchWrapper86_f246 a h), (publicBatchWrapper86_f244 a h), (publicBatchWrapper86_f245 a h)]; rfl
+  have hd : a (.wire 25 35) = (row a 22).isDummy := by rw [(publicBatchWrapper86_f268 a h), (publicBatchWrapper86_f266 a h), (publicBatchWrapper86_f267 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1964 a h), by rw [← hd, ← (publicBatchWrapper86_f1965 a h), (publicBatchWrapper86_f1966 a h), kone]⟩
 
 
@@ -1294,14 +1294,14 @@ theorem feeAt_22 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 22).isDummy (row a 22).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 23 35) = (row a 22).isDummy := by rw [(publicBatchWrapper86_f246 a h), (publicBatchWrapper86_f244 a h), (publicBatchWrapper86_f245 a h)]; rfl
+  have hd : a (.wire 25 35) = (row a 22).isDummy := by rw [(publicBatchWrapper86_f268 a h), (publicBatchWrapper86_f266 a h), (publicBatchWrapper86_f267 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1967 a h), by rw [← hd, ← (publicBatchWrapper86_f1968 a h), (publicBatchWrapper86_f1969 a h), kone]⟩
 
 
 theorem blockAt_22 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 22).isDummy (row a 22).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 23 35) = (row a 22).isDummy := by rw [(publicBatchWrapper86_f246 a h), (publicBatchWrapper86_f244 a h), (publicBatchWrapper86_f245 a h)]; rfl
+  have hd : a (.wire 25 35) = (row a 22).isDummy := by rw [(publicBatchWrapper86_f268 a h), (publicBatchWrapper86_f266 a h), (publicBatchWrapper86_f267 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1333,17 +1333,17 @@ theorem dummyAt_23 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 23) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f247 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f248 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f249 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f250 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f270 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f271 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f272 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f273 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_23 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 23).isDummy (row a 23).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 23 79) = (row a 23).isDummy := by rw [(publicBatchWrapper86_f253 a h), (publicBatchWrapper86_f251 a h), (publicBatchWrapper86_f252 a h)]; rfl
+  have hd : a (.wire 25 79) = (row a 23).isDummy := by rw [(publicBatchWrapper86_f276 a h), (publicBatchWrapper86_f274 a h), (publicBatchWrapper86_f275 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1979 a h), by rw [← hd, ← (publicBatchWrapper86_f1980 a h), (publicBatchWrapper86_f1981 a h), kone]⟩
 
 
@@ -1351,14 +1351,14 @@ theorem feeAt_23 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 23).isDummy (row a 23).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 23 79) = (row a 23).isDummy := by rw [(publicBatchWrapper86_f253 a h), (publicBatchWrapper86_f251 a h), (publicBatchWrapper86_f252 a h)]; rfl
+  have hd : a (.wire 25 79) = (row a 23).isDummy := by rw [(publicBatchWrapper86_f276 a h), (publicBatchWrapper86_f274 a h), (publicBatchWrapper86_f275 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1982 a h), by rw [← hd, ← (publicBatchWrapper86_f1983 a h), (publicBatchWrapper86_f1984 a h), kone]⟩
 
 
 theorem blockAt_23 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 23).isDummy (row a 23).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 23 79) = (row a 23).isDummy := by rw [(publicBatchWrapper86_f253 a h), (publicBatchWrapper86_f251 a h), (publicBatchWrapper86_f252 a h)]; rfl
+  have hd : a (.wire 25 79) = (row a 23).isDummy := by rw [(publicBatchWrapper86_f276 a h), (publicBatchWrapper86_f274 a h), (publicBatchWrapper86_f275 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1390,17 +1390,17 @@ theorem dummyAt_24 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 24) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f254 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f255 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f256 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f257 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f278 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f279 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f280 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f281 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_24 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 24).isDummy (row a 24).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 25 43) = (row a 24).isDummy := by rw [(publicBatchWrapper86_f260 a h), (publicBatchWrapper86_f258 a h), (publicBatchWrapper86_f259 a h)]; rfl
+  have hd : a (.wire 26 43) = (row a 24).isDummy := by rw [(publicBatchWrapper86_f284 a h), (publicBatchWrapper86_f282 a h), (publicBatchWrapper86_f283 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f1994 a h), by rw [← hd, ← (publicBatchWrapper86_f1995 a h), (publicBatchWrapper86_f1996 a h), kone]⟩
 
 
@@ -1408,14 +1408,14 @@ theorem feeAt_24 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 24).isDummy (row a 24).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 25 43) = (row a 24).isDummy := by rw [(publicBatchWrapper86_f260 a h), (publicBatchWrapper86_f258 a h), (publicBatchWrapper86_f259 a h)]; rfl
+  have hd : a (.wire 26 43) = (row a 24).isDummy := by rw [(publicBatchWrapper86_f284 a h), (publicBatchWrapper86_f282 a h), (publicBatchWrapper86_f283 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f1997 a h), by rw [← hd, ← (publicBatchWrapper86_f1998 a h), (publicBatchWrapper86_f1999 a h), kone]⟩
 
 
 theorem blockAt_24 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 24).isDummy (row a 24).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 25 43) = (row a 24).isDummy := by rw [(publicBatchWrapper86_f260 a h), (publicBatchWrapper86_f258 a h), (publicBatchWrapper86_f259 a h)]; rfl
+  have hd : a (.wire 26 43) = (row a 24).isDummy := by rw [(publicBatchWrapper86_f284 a h), (publicBatchWrapper86_f282 a h), (publicBatchWrapper86_f283 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1447,17 +1447,17 @@ theorem dummyAt_25 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 25) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f261 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f262 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f263 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f264 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f286 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f287 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f288 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f289 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_25 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 25).isDummy (row a 25).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 27 7) = (row a 25).isDummy := by rw [(publicBatchWrapper86_f267 a h), (publicBatchWrapper86_f265 a h), (publicBatchWrapper86_f266 a h)]; rfl
+  have hd : a (.wire 28 7) = (row a 25).isDummy := by rw [(publicBatchWrapper86_f292 a h), (publicBatchWrapper86_f290 a h), (publicBatchWrapper86_f291 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2009 a h), by rw [← hd, ← (publicBatchWrapper86_f2010 a h), (publicBatchWrapper86_f2011 a h), kone]⟩
 
 
@@ -1465,14 +1465,14 @@ theorem feeAt_25 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 25).isDummy (row a 25).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 27 7) = (row a 25).isDummy := by rw [(publicBatchWrapper86_f267 a h), (publicBatchWrapper86_f265 a h), (publicBatchWrapper86_f266 a h)]; rfl
+  have hd : a (.wire 28 7) = (row a 25).isDummy := by rw [(publicBatchWrapper86_f292 a h), (publicBatchWrapper86_f290 a h), (publicBatchWrapper86_f291 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2012 a h), by rw [← hd, ← (publicBatchWrapper86_f2013 a h), (publicBatchWrapper86_f2014 a h), kone]⟩
 
 
 theorem blockAt_25 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 25).isDummy (row a 25).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 27 7) = (row a 25).isDummy := by rw [(publicBatchWrapper86_f267 a h), (publicBatchWrapper86_f265 a h), (publicBatchWrapper86_f266 a h)]; rfl
+  have hd : a (.wire 28 7) = (row a 25).isDummy := by rw [(publicBatchWrapper86_f292 a h), (publicBatchWrapper86_f290 a h), (publicBatchWrapper86_f291 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1504,17 +1504,17 @@ theorem dummyAt_26 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 26) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f268 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f269 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f270 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f271 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f294 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f295 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f296 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f297 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_26 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 26).isDummy (row a 26).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 27 51) = (row a 26).isDummy := by rw [(publicBatchWrapper86_f274 a h), (publicBatchWrapper86_f272 a h), (publicBatchWrapper86_f273 a h)]; rfl
+  have hd : a (.wire 28 51) = (row a 26).isDummy := by rw [(publicBatchWrapper86_f300 a h), (publicBatchWrapper86_f298 a h), (publicBatchWrapper86_f299 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2024 a h), by rw [← hd, ← (publicBatchWrapper86_f2025 a h), (publicBatchWrapper86_f2026 a h), kone]⟩
 
 
@@ -1522,14 +1522,14 @@ theorem feeAt_26 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 26).isDummy (row a 26).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 27 51) = (row a 26).isDummy := by rw [(publicBatchWrapper86_f274 a h), (publicBatchWrapper86_f272 a h), (publicBatchWrapper86_f273 a h)]; rfl
+  have hd : a (.wire 28 51) = (row a 26).isDummy := by rw [(publicBatchWrapper86_f300 a h), (publicBatchWrapper86_f298 a h), (publicBatchWrapper86_f299 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2027 a h), by rw [← hd, ← (publicBatchWrapper86_f2028 a h), (publicBatchWrapper86_f2029 a h), kone]⟩
 
 
 theorem blockAt_26 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 26).isDummy (row a 26).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 27 51) = (row a 26).isDummy := by rw [(publicBatchWrapper86_f274 a h), (publicBatchWrapper86_f272 a h), (publicBatchWrapper86_f273 a h)]; rfl
+  have hd : a (.wire 28 51) = (row a 26).isDummy := by rw [(publicBatchWrapper86_f300 a h), (publicBatchWrapper86_f298 a h), (publicBatchWrapper86_f299 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1561,17 +1561,17 @@ theorem dummyAt_27 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 27) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f275 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f276 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f277 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f278 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f302 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f303 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f304 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f305 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_27 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 27).isDummy (row a 27).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 29 15) = (row a 27).isDummy := by rw [(publicBatchWrapper86_f281 a h), (publicBatchWrapper86_f279 a h), (publicBatchWrapper86_f280 a h)]; rfl
+  have hd : a (.wire 30 15) = (row a 27).isDummy := by rw [(publicBatchWrapper86_f308 a h), (publicBatchWrapper86_f306 a h), (publicBatchWrapper86_f307 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2039 a h), by rw [← hd, ← (publicBatchWrapper86_f2040 a h), (publicBatchWrapper86_f2041 a h), kone]⟩
 
 
@@ -1579,14 +1579,14 @@ theorem feeAt_27 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 27).isDummy (row a 27).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 29 15) = (row a 27).isDummy := by rw [(publicBatchWrapper86_f281 a h), (publicBatchWrapper86_f279 a h), (publicBatchWrapper86_f280 a h)]; rfl
+  have hd : a (.wire 30 15) = (row a 27).isDummy := by rw [(publicBatchWrapper86_f308 a h), (publicBatchWrapper86_f306 a h), (publicBatchWrapper86_f307 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2042 a h), by rw [← hd, ← (publicBatchWrapper86_f2043 a h), (publicBatchWrapper86_f2044 a h), kone]⟩
 
 
 theorem blockAt_27 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 27).isDummy (row a 27).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 29 15) = (row a 27).isDummy := by rw [(publicBatchWrapper86_f281 a h), (publicBatchWrapper86_f279 a h), (publicBatchWrapper86_f280 a h)]; rfl
+  have hd : a (.wire 30 15) = (row a 27).isDummy := by rw [(publicBatchWrapper86_f308 a h), (publicBatchWrapper86_f306 a h), (publicBatchWrapper86_f307 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1618,17 +1618,17 @@ theorem dummyAt_28 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 28) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f282 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f283 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f284 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f285 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f310 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f311 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f312 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f313 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_28 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 28).isDummy (row a 28).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 29 59) = (row a 28).isDummy := by rw [(publicBatchWrapper86_f288 a h), (publicBatchWrapper86_f286 a h), (publicBatchWrapper86_f287 a h)]; rfl
+  have hd : a (.wire 30 59) = (row a 28).isDummy := by rw [(publicBatchWrapper86_f316 a h), (publicBatchWrapper86_f314 a h), (publicBatchWrapper86_f315 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2054 a h), by rw [← hd, ← (publicBatchWrapper86_f2055 a h), (publicBatchWrapper86_f2056 a h), kone]⟩
 
 
@@ -1636,14 +1636,14 @@ theorem feeAt_28 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 28).isDummy (row a 28).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 29 59) = (row a 28).isDummy := by rw [(publicBatchWrapper86_f288 a h), (publicBatchWrapper86_f286 a h), (publicBatchWrapper86_f287 a h)]; rfl
+  have hd : a (.wire 30 59) = (row a 28).isDummy := by rw [(publicBatchWrapper86_f316 a h), (publicBatchWrapper86_f314 a h), (publicBatchWrapper86_f315 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2057 a h), by rw [← hd, ← (publicBatchWrapper86_f2058 a h), (publicBatchWrapper86_f2059 a h), kone]⟩
 
 
 theorem blockAt_28 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 28).isDummy (row a 28).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 29 59) = (row a 28).isDummy := by rw [(publicBatchWrapper86_f288 a h), (publicBatchWrapper86_f286 a h), (publicBatchWrapper86_f287 a h)]; rfl
+  have hd : a (.wire 30 59) = (row a 28).isDummy := by rw [(publicBatchWrapper86_f316 a h), (publicBatchWrapper86_f314 a h), (publicBatchWrapper86_f315 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1675,17 +1675,17 @@ theorem dummyAt_29 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 29) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f289 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f290 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f291 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f292 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f318 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f319 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f320 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f321 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_29 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 29).isDummy (row a 29).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 30 23) = (row a 29).isDummy := by rw [(publicBatchWrapper86_f295 a h), (publicBatchWrapper86_f293 a h), (publicBatchWrapper86_f294 a h)]; rfl
+  have hd : a (.wire 32 23) = (row a 29).isDummy := by rw [(publicBatchWrapper86_f324 a h), (publicBatchWrapper86_f322 a h), (publicBatchWrapper86_f323 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2069 a h), by rw [← hd, ← (publicBatchWrapper86_f2070 a h), (publicBatchWrapper86_f2071 a h), kone]⟩
 
 
@@ -1693,14 +1693,14 @@ theorem feeAt_29 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 29).isDummy (row a 29).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 30 23) = (row a 29).isDummy := by rw [(publicBatchWrapper86_f295 a h), (publicBatchWrapper86_f293 a h), (publicBatchWrapper86_f294 a h)]; rfl
+  have hd : a (.wire 32 23) = (row a 29).isDummy := by rw [(publicBatchWrapper86_f324 a h), (publicBatchWrapper86_f322 a h), (publicBatchWrapper86_f323 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2072 a h), by rw [← hd, ← (publicBatchWrapper86_f2073 a h), (publicBatchWrapper86_f2074 a h), kone]⟩
 
 
 theorem blockAt_29 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 29).isDummy (row a 29).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 30 23) = (row a 29).isDummy := by rw [(publicBatchWrapper86_f295 a h), (publicBatchWrapper86_f293 a h), (publicBatchWrapper86_f294 a h)]; rfl
+  have hd : a (.wire 32 23) = (row a 29).isDummy := by rw [(publicBatchWrapper86_f324 a h), (publicBatchWrapper86_f322 a h), (publicBatchWrapper86_f323 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1732,17 +1732,17 @@ theorem dummyAt_30 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 30) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f296 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f297 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f298 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f299 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f326 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f327 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f328 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f329 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_30 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 30).isDummy (row a 30).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 30 67) = (row a 30).isDummy := by rw [(publicBatchWrapper86_f302 a h), (publicBatchWrapper86_f300 a h), (publicBatchWrapper86_f301 a h)]; rfl
+  have hd : a (.wire 32 67) = (row a 30).isDummy := by rw [(publicBatchWrapper86_f332 a h), (publicBatchWrapper86_f330 a h), (publicBatchWrapper86_f331 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2084 a h), by rw [← hd, ← (publicBatchWrapper86_f2085 a h), (publicBatchWrapper86_f2086 a h), kone]⟩
 
 
@@ -1750,14 +1750,14 @@ theorem feeAt_30 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 30).isDummy (row a 30).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 30 67) = (row a 30).isDummy := by rw [(publicBatchWrapper86_f302 a h), (publicBatchWrapper86_f300 a h), (publicBatchWrapper86_f301 a h)]; rfl
+  have hd : a (.wire 32 67) = (row a 30).isDummy := by rw [(publicBatchWrapper86_f332 a h), (publicBatchWrapper86_f330 a h), (publicBatchWrapper86_f331 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2087 a h), by rw [← hd, ← (publicBatchWrapper86_f2088 a h), (publicBatchWrapper86_f2089 a h), kone]⟩
 
 
 theorem blockAt_30 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 30).isDummy (row a 30).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 30 67) = (row a 30).isDummy := by rw [(publicBatchWrapper86_f302 a h), (publicBatchWrapper86_f300 a h), (publicBatchWrapper86_f301 a h)]; rfl
+  have hd : a (.wire 32 67) = (row a 30).isDummy := by rw [(publicBatchWrapper86_f332 a h), (publicBatchWrapper86_f330 a h), (publicBatchWrapper86_f331 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1789,17 +1789,17 @@ theorem dummyAt_31 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 31) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f303 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f304 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f305 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f306 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f334 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f335 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f336 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f337 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_31 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 31).isDummy (row a 31).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 32 31) = (row a 31).isDummy := by rw [(publicBatchWrapper86_f309 a h), (publicBatchWrapper86_f307 a h), (publicBatchWrapper86_f308 a h)]; rfl
+  have hd : a (.wire 34 31) = (row a 31).isDummy := by rw [(publicBatchWrapper86_f340 a h), (publicBatchWrapper86_f338 a h), (publicBatchWrapper86_f339 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2099 a h), by rw [← hd, ← (publicBatchWrapper86_f2100 a h), (publicBatchWrapper86_f2101 a h), kone]⟩
 
 
@@ -1807,14 +1807,14 @@ theorem feeAt_31 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 31).isDummy (row a 31).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 32 31) = (row a 31).isDummy := by rw [(publicBatchWrapper86_f309 a h), (publicBatchWrapper86_f307 a h), (publicBatchWrapper86_f308 a h)]; rfl
+  have hd : a (.wire 34 31) = (row a 31).isDummy := by rw [(publicBatchWrapper86_f340 a h), (publicBatchWrapper86_f338 a h), (publicBatchWrapper86_f339 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2102 a h), by rw [← hd, ← (publicBatchWrapper86_f2103 a h), (publicBatchWrapper86_f2104 a h), kone]⟩
 
 
 theorem blockAt_31 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 31).isDummy (row a 31).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 32 31) = (row a 31).isDummy := by rw [(publicBatchWrapper86_f309 a h), (publicBatchWrapper86_f307 a h), (publicBatchWrapper86_f308 a h)]; rfl
+  have hd : a (.wire 34 31) = (row a 31).isDummy := by rw [(publicBatchWrapper86_f340 a h), (publicBatchWrapper86_f338 a h), (publicBatchWrapper86_f339 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1846,17 +1846,17 @@ theorem dummyAt_32 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 32) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f310 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f311 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f312 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f313 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f342 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f343 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f344 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f345 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_32 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 32).isDummy (row a 32).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 32 75) = (row a 32).isDummy := by rw [(publicBatchWrapper86_f316 a h), (publicBatchWrapper86_f314 a h), (publicBatchWrapper86_f315 a h)]; rfl
+  have hd : a (.wire 34 75) = (row a 32).isDummy := by rw [(publicBatchWrapper86_f348 a h), (publicBatchWrapper86_f346 a h), (publicBatchWrapper86_f347 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2114 a h), by rw [← hd, ← (publicBatchWrapper86_f2115 a h), (publicBatchWrapper86_f2116 a h), kone]⟩
 
 
@@ -1864,14 +1864,14 @@ theorem feeAt_32 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 32).isDummy (row a 32).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 32 75) = (row a 32).isDummy := by rw [(publicBatchWrapper86_f316 a h), (publicBatchWrapper86_f314 a h), (publicBatchWrapper86_f315 a h)]; rfl
+  have hd : a (.wire 34 75) = (row a 32).isDummy := by rw [(publicBatchWrapper86_f348 a h), (publicBatchWrapper86_f346 a h), (publicBatchWrapper86_f347 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2117 a h), by rw [← hd, ← (publicBatchWrapper86_f2118 a h), (publicBatchWrapper86_f2119 a h), kone]⟩
 
 
 theorem blockAt_32 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 32).isDummy (row a 32).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 32 75) = (row a 32).isDummy := by rw [(publicBatchWrapper86_f316 a h), (publicBatchWrapper86_f314 a h), (publicBatchWrapper86_f315 a h)]; rfl
+  have hd : a (.wire 34 75) = (row a 32).isDummy := by rw [(publicBatchWrapper86_f348 a h), (publicBatchWrapper86_f346 a h), (publicBatchWrapper86_f347 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1903,17 +1903,17 @@ theorem dummyAt_33 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 33) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f317 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f318 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f319 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f320 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f350 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f351 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f352 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f353 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_33 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 33).isDummy (row a 33).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 34 39) = (row a 33).isDummy := by rw [(publicBatchWrapper86_f323 a h), (publicBatchWrapper86_f321 a h), (publicBatchWrapper86_f322 a h)]; rfl
+  have hd : a (.wire 35 39) = (row a 33).isDummy := by rw [(publicBatchWrapper86_f356 a h), (publicBatchWrapper86_f354 a h), (publicBatchWrapper86_f355 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2129 a h), by rw [← hd, ← (publicBatchWrapper86_f2130 a h), (publicBatchWrapper86_f2131 a h), kone]⟩
 
 
@@ -1921,14 +1921,14 @@ theorem feeAt_33 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 33).isDummy (row a 33).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 34 39) = (row a 33).isDummy := by rw [(publicBatchWrapper86_f323 a h), (publicBatchWrapper86_f321 a h), (publicBatchWrapper86_f322 a h)]; rfl
+  have hd : a (.wire 35 39) = (row a 33).isDummy := by rw [(publicBatchWrapper86_f356 a h), (publicBatchWrapper86_f354 a h), (publicBatchWrapper86_f355 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2132 a h), by rw [← hd, ← (publicBatchWrapper86_f2133 a h), (publicBatchWrapper86_f2134 a h), kone]⟩
 
 
 theorem blockAt_33 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 33).isDummy (row a 33).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 34 39) = (row a 33).isDummy := by rw [(publicBatchWrapper86_f323 a h), (publicBatchWrapper86_f321 a h), (publicBatchWrapper86_f322 a h)]; rfl
+  have hd : a (.wire 35 39) = (row a 33).isDummy := by rw [(publicBatchWrapper86_f356 a h), (publicBatchWrapper86_f354 a h), (publicBatchWrapper86_f355 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -1960,17 +1960,17 @@ theorem dummyAt_34 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 34) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f324 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f325 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f326 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f327 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f358 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f359 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f360 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f361 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_34 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 34).isDummy (row a 34).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 35 3) = (row a 34).isDummy := by rw [(publicBatchWrapper86_f330 a h), (publicBatchWrapper86_f328 a h), (publicBatchWrapper86_f329 a h)]; rfl
+  have hd : a (.wire 37 3) = (row a 34).isDummy := by rw [(publicBatchWrapper86_f364 a h), (publicBatchWrapper86_f362 a h), (publicBatchWrapper86_f363 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2144 a h), by rw [← hd, ← (publicBatchWrapper86_f2145 a h), (publicBatchWrapper86_f2146 a h), kone]⟩
 
 
@@ -1978,14 +1978,14 @@ theorem feeAt_34 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 34).isDummy (row a 34).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 35 3) = (row a 34).isDummy := by rw [(publicBatchWrapper86_f330 a h), (publicBatchWrapper86_f328 a h), (publicBatchWrapper86_f329 a h)]; rfl
+  have hd : a (.wire 37 3) = (row a 34).isDummy := by rw [(publicBatchWrapper86_f364 a h), (publicBatchWrapper86_f362 a h), (publicBatchWrapper86_f363 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2147 a h), by rw [← hd, ← (publicBatchWrapper86_f2148 a h), (publicBatchWrapper86_f2149 a h), kone]⟩
 
 
 theorem blockAt_34 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 34).isDummy (row a 34).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 35 3) = (row a 34).isDummy := by rw [(publicBatchWrapper86_f330 a h), (publicBatchWrapper86_f328 a h), (publicBatchWrapper86_f329 a h)]; rfl
+  have hd : a (.wire 37 3) = (row a 34).isDummy := by rw [(publicBatchWrapper86_f364 a h), (publicBatchWrapper86_f362 a h), (publicBatchWrapper86_f363 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2017,17 +2017,17 @@ theorem dummyAt_35 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 35) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f331 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f332 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f333 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f334 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f366 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f367 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f368 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f369 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_35 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 35).isDummy (row a 35).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 35 47) = (row a 35).isDummy := by rw [(publicBatchWrapper86_f337 a h), (publicBatchWrapper86_f335 a h), (publicBatchWrapper86_f336 a h)]; rfl
+  have hd : a (.wire 37 47) = (row a 35).isDummy := by rw [(publicBatchWrapper86_f372 a h), (publicBatchWrapper86_f370 a h), (publicBatchWrapper86_f371 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2159 a h), by rw [← hd, ← (publicBatchWrapper86_f2160 a h), (publicBatchWrapper86_f2161 a h), kone]⟩
 
 
@@ -2035,14 +2035,14 @@ theorem feeAt_35 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 35).isDummy (row a 35).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 35 47) = (row a 35).isDummy := by rw [(publicBatchWrapper86_f337 a h), (publicBatchWrapper86_f335 a h), (publicBatchWrapper86_f336 a h)]; rfl
+  have hd : a (.wire 37 47) = (row a 35).isDummy := by rw [(publicBatchWrapper86_f372 a h), (publicBatchWrapper86_f370 a h), (publicBatchWrapper86_f371 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2162 a h), by rw [← hd, ← (publicBatchWrapper86_f2163 a h), (publicBatchWrapper86_f2164 a h), kone]⟩
 
 
 theorem blockAt_35 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 35).isDummy (row a 35).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 35 47) = (row a 35).isDummy := by rw [(publicBatchWrapper86_f337 a h), (publicBatchWrapper86_f335 a h), (publicBatchWrapper86_f336 a h)]; rfl
+  have hd : a (.wire 37 47) = (row a 35).isDummy := by rw [(publicBatchWrapper86_f372 a h), (publicBatchWrapper86_f370 a h), (publicBatchWrapper86_f371 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2074,17 +2074,17 @@ theorem dummyAt_36 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 36) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f338 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f339 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f340 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f341 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f374 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f375 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f376 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f377 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_36 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 36).isDummy (row a 36).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 37 11) = (row a 36).isDummy := by rw [(publicBatchWrapper86_f344 a h), (publicBatchWrapper86_f342 a h), (publicBatchWrapper86_f343 a h)]; rfl
+  have hd : a (.wire 39 11) = (row a 36).isDummy := by rw [(publicBatchWrapper86_f380 a h), (publicBatchWrapper86_f378 a h), (publicBatchWrapper86_f379 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2174 a h), by rw [← hd, ← (publicBatchWrapper86_f2175 a h), (publicBatchWrapper86_f2176 a h), kone]⟩
 
 
@@ -2092,14 +2092,14 @@ theorem feeAt_36 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 36).isDummy (row a 36).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 37 11) = (row a 36).isDummy := by rw [(publicBatchWrapper86_f344 a h), (publicBatchWrapper86_f342 a h), (publicBatchWrapper86_f343 a h)]; rfl
+  have hd : a (.wire 39 11) = (row a 36).isDummy := by rw [(publicBatchWrapper86_f380 a h), (publicBatchWrapper86_f378 a h), (publicBatchWrapper86_f379 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2177 a h), by rw [← hd, ← (publicBatchWrapper86_f2178 a h), (publicBatchWrapper86_f2179 a h), kone]⟩
 
 
 theorem blockAt_36 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 36).isDummy (row a 36).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 37 11) = (row a 36).isDummy := by rw [(publicBatchWrapper86_f344 a h), (publicBatchWrapper86_f342 a h), (publicBatchWrapper86_f343 a h)]; rfl
+  have hd : a (.wire 39 11) = (row a 36).isDummy := by rw [(publicBatchWrapper86_f380 a h), (publicBatchWrapper86_f378 a h), (publicBatchWrapper86_f379 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2131,17 +2131,17 @@ theorem dummyAt_37 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 37) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f345 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f346 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f347 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f348 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f382 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f383 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f384 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f385 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_37 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 37).isDummy (row a 37).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 37 55) = (row a 37).isDummy := by rw [(publicBatchWrapper86_f351 a h), (publicBatchWrapper86_f349 a h), (publicBatchWrapper86_f350 a h)]; rfl
+  have hd : a (.wire 39 55) = (row a 37).isDummy := by rw [(publicBatchWrapper86_f388 a h), (publicBatchWrapper86_f386 a h), (publicBatchWrapper86_f387 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2189 a h), by rw [← hd, ← (publicBatchWrapper86_f2190 a h), (publicBatchWrapper86_f2191 a h), kone]⟩
 
 
@@ -2149,14 +2149,14 @@ theorem feeAt_37 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 37).isDummy (row a 37).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 37 55) = (row a 37).isDummy := by rw [(publicBatchWrapper86_f351 a h), (publicBatchWrapper86_f349 a h), (publicBatchWrapper86_f350 a h)]; rfl
+  have hd : a (.wire 39 55) = (row a 37).isDummy := by rw [(publicBatchWrapper86_f388 a h), (publicBatchWrapper86_f386 a h), (publicBatchWrapper86_f387 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2192 a h), by rw [← hd, ← (publicBatchWrapper86_f2193 a h), (publicBatchWrapper86_f2194 a h), kone]⟩
 
 
 theorem blockAt_37 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 37).isDummy (row a 37).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 37 55) = (row a 37).isDummy := by rw [(publicBatchWrapper86_f351 a h), (publicBatchWrapper86_f349 a h), (publicBatchWrapper86_f350 a h)]; rfl
+  have hd : a (.wire 39 55) = (row a 37).isDummy := by rw [(publicBatchWrapper86_f388 a h), (publicBatchWrapper86_f386 a h), (publicBatchWrapper86_f387 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2188,17 +2188,17 @@ theorem dummyAt_38 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 38) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f352 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f353 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f354 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f355 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f390 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f391 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f392 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f393 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_38 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 38).isDummy (row a 38).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 39 19) = (row a 38).isDummy := by rw [(publicBatchWrapper86_f358 a h), (publicBatchWrapper86_f356 a h), (publicBatchWrapper86_f357 a h)]; rfl
+  have hd : a (.wire 41 19) = (row a 38).isDummy := by rw [(publicBatchWrapper86_f396 a h), (publicBatchWrapper86_f394 a h), (publicBatchWrapper86_f395 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2204 a h), by rw [← hd, ← (publicBatchWrapper86_f2205 a h), (publicBatchWrapper86_f2206 a h), kone]⟩
 
 
@@ -2206,14 +2206,14 @@ theorem feeAt_38 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 38).isDummy (row a 38).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 39 19) = (row a 38).isDummy := by rw [(publicBatchWrapper86_f358 a h), (publicBatchWrapper86_f356 a h), (publicBatchWrapper86_f357 a h)]; rfl
+  have hd : a (.wire 41 19) = (row a 38).isDummy := by rw [(publicBatchWrapper86_f396 a h), (publicBatchWrapper86_f394 a h), (publicBatchWrapper86_f395 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2207 a h), by rw [← hd, ← (publicBatchWrapper86_f2208 a h), (publicBatchWrapper86_f2209 a h), kone]⟩
 
 
 theorem blockAt_38 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 38).isDummy (row a 38).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 39 19) = (row a 38).isDummy := by rw [(publicBatchWrapper86_f358 a h), (publicBatchWrapper86_f356 a h), (publicBatchWrapper86_f357 a h)]; rfl
+  have hd : a (.wire 41 19) = (row a 38).isDummy := by rw [(publicBatchWrapper86_f396 a h), (publicBatchWrapper86_f394 a h), (publicBatchWrapper86_f395 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2245,17 +2245,17 @@ theorem dummyAt_39 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 39) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f359 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f360 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f361 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f362 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f398 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f399 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f400 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f401 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_39 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 39).isDummy (row a 39).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 39 63) = (row a 39).isDummy := by rw [(publicBatchWrapper86_f365 a h), (publicBatchWrapper86_f363 a h), (publicBatchWrapper86_f364 a h)]; rfl
+  have hd : a (.wire 41 63) = (row a 39).isDummy := by rw [(publicBatchWrapper86_f404 a h), (publicBatchWrapper86_f402 a h), (publicBatchWrapper86_f403 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2219 a h), by rw [← hd, ← (publicBatchWrapper86_f2220 a h), (publicBatchWrapper86_f2221 a h), kone]⟩
 
 
@@ -2263,14 +2263,14 @@ theorem feeAt_39 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 39).isDummy (row a 39).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 39 63) = (row a 39).isDummy := by rw [(publicBatchWrapper86_f365 a h), (publicBatchWrapper86_f363 a h), (publicBatchWrapper86_f364 a h)]; rfl
+  have hd : a (.wire 41 63) = (row a 39).isDummy := by rw [(publicBatchWrapper86_f404 a h), (publicBatchWrapper86_f402 a h), (publicBatchWrapper86_f403 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2222 a h), by rw [← hd, ← (publicBatchWrapper86_f2223 a h), (publicBatchWrapper86_f2224 a h), kone]⟩
 
 
 theorem blockAt_39 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 39).isDummy (row a 39).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 39 63) = (row a 39).isDummy := by rw [(publicBatchWrapper86_f365 a h), (publicBatchWrapper86_f363 a h), (publicBatchWrapper86_f364 a h)]; rfl
+  have hd : a (.wire 41 63) = (row a 39).isDummy := by rw [(publicBatchWrapper86_f404 a h), (publicBatchWrapper86_f402 a h), (publicBatchWrapper86_f403 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2302,17 +2302,17 @@ theorem dummyAt_40 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 40) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f366 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f367 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f368 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f369 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f406 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f407 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f408 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f409 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_40 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 40).isDummy (row a 40).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 41 27) = (row a 40).isDummy := by rw [(publicBatchWrapper86_f372 a h), (publicBatchWrapper86_f370 a h), (publicBatchWrapper86_f371 a h)]; rfl
+  have hd : a (.wire 43 27) = (row a 40).isDummy := by rw [(publicBatchWrapper86_f412 a h), (publicBatchWrapper86_f410 a h), (publicBatchWrapper86_f411 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2234 a h), by rw [← hd, ← (publicBatchWrapper86_f2235 a h), (publicBatchWrapper86_f2236 a h), kone]⟩
 
 
@@ -2320,14 +2320,14 @@ theorem feeAt_40 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 40).isDummy (row a 40).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 41 27) = (row a 40).isDummy := by rw [(publicBatchWrapper86_f372 a h), (publicBatchWrapper86_f370 a h), (publicBatchWrapper86_f371 a h)]; rfl
+  have hd : a (.wire 43 27) = (row a 40).isDummy := by rw [(publicBatchWrapper86_f412 a h), (publicBatchWrapper86_f410 a h), (publicBatchWrapper86_f411 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2237 a h), by rw [← hd, ← (publicBatchWrapper86_f2238 a h), (publicBatchWrapper86_f2239 a h), kone]⟩
 
 
 theorem blockAt_40 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 40).isDummy (row a 40).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 41 27) = (row a 40).isDummy := by rw [(publicBatchWrapper86_f372 a h), (publicBatchWrapper86_f370 a h), (publicBatchWrapper86_f371 a h)]; rfl
+  have hd : a (.wire 43 27) = (row a 40).isDummy := by rw [(publicBatchWrapper86_f412 a h), (publicBatchWrapper86_f410 a h), (publicBatchWrapper86_f411 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2359,17 +2359,17 @@ theorem dummyAt_41 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 41) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f373 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f374 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f375 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f376 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f414 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f415 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f416 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f417 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_41 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 41).isDummy (row a 41).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 41 71) = (row a 41).isDummy := by rw [(publicBatchWrapper86_f379 a h), (publicBatchWrapper86_f377 a h), (publicBatchWrapper86_f378 a h)]; rfl
+  have hd : a (.wire 43 71) = (row a 41).isDummy := by rw [(publicBatchWrapper86_f420 a h), (publicBatchWrapper86_f418 a h), (publicBatchWrapper86_f419 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2249 a h), by rw [← hd, ← (publicBatchWrapper86_f2250 a h), (publicBatchWrapper86_f2251 a h), kone]⟩
 
 
@@ -2377,14 +2377,14 @@ theorem feeAt_41 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 41).isDummy (row a 41).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 41 71) = (row a 41).isDummy := by rw [(publicBatchWrapper86_f379 a h), (publicBatchWrapper86_f377 a h), (publicBatchWrapper86_f378 a h)]; rfl
+  have hd : a (.wire 43 71) = (row a 41).isDummy := by rw [(publicBatchWrapper86_f420 a h), (publicBatchWrapper86_f418 a h), (publicBatchWrapper86_f419 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2252 a h), by rw [← hd, ← (publicBatchWrapper86_f2253 a h), (publicBatchWrapper86_f2254 a h), kone]⟩
 
 
 theorem blockAt_41 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 41).isDummy (row a 41).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 41 71) = (row a 41).isDummy := by rw [(publicBatchWrapper86_f379 a h), (publicBatchWrapper86_f377 a h), (publicBatchWrapper86_f378 a h)]; rfl
+  have hd : a (.wire 43 71) = (row a 41).isDummy := by rw [(publicBatchWrapper86_f420 a h), (publicBatchWrapper86_f418 a h), (publicBatchWrapper86_f419 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2416,17 +2416,17 @@ theorem dummyAt_42 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 42) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f380 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f381 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f382 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f383 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f422 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f423 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f424 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f425 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_42 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 42).isDummy (row a 42).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 42 35) = (row a 42).isDummy := by rw [(publicBatchWrapper86_f386 a h), (publicBatchWrapper86_f384 a h), (publicBatchWrapper86_f385 a h)]; rfl
+  have hd : a (.wire 45 35) = (row a 42).isDummy := by rw [(publicBatchWrapper86_f428 a h), (publicBatchWrapper86_f426 a h), (publicBatchWrapper86_f427 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2264 a h), by rw [← hd, ← (publicBatchWrapper86_f2265 a h), (publicBatchWrapper86_f2266 a h), kone]⟩
 
 
@@ -2434,14 +2434,14 @@ theorem feeAt_42 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 42).isDummy (row a 42).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 42 35) = (row a 42).isDummy := by rw [(publicBatchWrapper86_f386 a h), (publicBatchWrapper86_f384 a h), (publicBatchWrapper86_f385 a h)]; rfl
+  have hd : a (.wire 45 35) = (row a 42).isDummy := by rw [(publicBatchWrapper86_f428 a h), (publicBatchWrapper86_f426 a h), (publicBatchWrapper86_f427 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2267 a h), by rw [← hd, ← (publicBatchWrapper86_f2268 a h), (publicBatchWrapper86_f2269 a h), kone]⟩
 
 
 theorem blockAt_42 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 42).isDummy (row a 42).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 42 35) = (row a 42).isDummy := by rw [(publicBatchWrapper86_f386 a h), (publicBatchWrapper86_f384 a h), (publicBatchWrapper86_f385 a h)]; rfl
+  have hd : a (.wire 45 35) = (row a 42).isDummy := by rw [(publicBatchWrapper86_f428 a h), (publicBatchWrapper86_f426 a h), (publicBatchWrapper86_f427 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2473,17 +2473,17 @@ theorem dummyAt_43 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 43) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f387 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f388 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f389 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f390 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f430 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f431 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f432 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f433 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_43 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 43).isDummy (row a 43).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 42 79) = (row a 43).isDummy := by rw [(publicBatchWrapper86_f393 a h), (publicBatchWrapper86_f391 a h), (publicBatchWrapper86_f392 a h)]; rfl
+  have hd : a (.wire 45 79) = (row a 43).isDummy := by rw [(publicBatchWrapper86_f436 a h), (publicBatchWrapper86_f434 a h), (publicBatchWrapper86_f435 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2279 a h), by rw [← hd, ← (publicBatchWrapper86_f2280 a h), (publicBatchWrapper86_f2281 a h), kone]⟩
 
 
@@ -2491,14 +2491,14 @@ theorem feeAt_43 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 43).isDummy (row a 43).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 42 79) = (row a 43).isDummy := by rw [(publicBatchWrapper86_f393 a h), (publicBatchWrapper86_f391 a h), (publicBatchWrapper86_f392 a h)]; rfl
+  have hd : a (.wire 45 79) = (row a 43).isDummy := by rw [(publicBatchWrapper86_f436 a h), (publicBatchWrapper86_f434 a h), (publicBatchWrapper86_f435 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2282 a h), by rw [← hd, ← (publicBatchWrapper86_f2283 a h), (publicBatchWrapper86_f2284 a h), kone]⟩
 
 
 theorem blockAt_43 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 43).isDummy (row a 43).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 42 79) = (row a 43).isDummy := by rw [(publicBatchWrapper86_f393 a h), (publicBatchWrapper86_f391 a h), (publicBatchWrapper86_f392 a h)]; rfl
+  have hd : a (.wire 45 79) = (row a 43).isDummy := by rw [(publicBatchWrapper86_f436 a h), (publicBatchWrapper86_f434 a h), (publicBatchWrapper86_f435 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2530,17 +2530,17 @@ theorem dummyAt_44 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 44) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f394 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f395 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f396 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f397 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f438 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f439 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f440 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f441 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_44 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 44).isDummy (row a 44).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 44 43) = (row a 44).isDummy := by rw [(publicBatchWrapper86_f400 a h), (publicBatchWrapper86_f398 a h), (publicBatchWrapper86_f399 a h)]; rfl
+  have hd : a (.wire 46 43) = (row a 44).isDummy := by rw [(publicBatchWrapper86_f444 a h), (publicBatchWrapper86_f442 a h), (publicBatchWrapper86_f443 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2294 a h), by rw [← hd, ← (publicBatchWrapper86_f2295 a h), (publicBatchWrapper86_f2296 a h), kone]⟩
 
 
@@ -2548,14 +2548,14 @@ theorem feeAt_44 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 44).isDummy (row a 44).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 44 43) = (row a 44).isDummy := by rw [(publicBatchWrapper86_f400 a h), (publicBatchWrapper86_f398 a h), (publicBatchWrapper86_f399 a h)]; rfl
+  have hd : a (.wire 46 43) = (row a 44).isDummy := by rw [(publicBatchWrapper86_f444 a h), (publicBatchWrapper86_f442 a h), (publicBatchWrapper86_f443 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2297 a h), by rw [← hd, ← (publicBatchWrapper86_f2298 a h), (publicBatchWrapper86_f2299 a h), kone]⟩
 
 
 theorem blockAt_44 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 44).isDummy (row a 44).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 44 43) = (row a 44).isDummy := by rw [(publicBatchWrapper86_f400 a h), (publicBatchWrapper86_f398 a h), (publicBatchWrapper86_f399 a h)]; rfl
+  have hd : a (.wire 46 43) = (row a 44).isDummy := by rw [(publicBatchWrapper86_f444 a h), (publicBatchWrapper86_f442 a h), (publicBatchWrapper86_f443 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2587,17 +2587,17 @@ theorem dummyAt_45 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 45) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f401 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f402 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f403 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f404 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f446 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f447 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f448 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f449 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_45 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 45).isDummy (row a 45).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 46 7) = (row a 45).isDummy := by rw [(publicBatchWrapper86_f407 a h), (publicBatchWrapper86_f405 a h), (publicBatchWrapper86_f406 a h)]; rfl
+  have hd : a (.wire 48 7) = (row a 45).isDummy := by rw [(publicBatchWrapper86_f452 a h), (publicBatchWrapper86_f450 a h), (publicBatchWrapper86_f451 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2309 a h), by rw [← hd, ← (publicBatchWrapper86_f2310 a h), (publicBatchWrapper86_f2311 a h), kone]⟩
 
 
@@ -2605,14 +2605,14 @@ theorem feeAt_45 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 45).isDummy (row a 45).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 46 7) = (row a 45).isDummy := by rw [(publicBatchWrapper86_f407 a h), (publicBatchWrapper86_f405 a h), (publicBatchWrapper86_f406 a h)]; rfl
+  have hd : a (.wire 48 7) = (row a 45).isDummy := by rw [(publicBatchWrapper86_f452 a h), (publicBatchWrapper86_f450 a h), (publicBatchWrapper86_f451 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2312 a h), by rw [← hd, ← (publicBatchWrapper86_f2313 a h), (publicBatchWrapper86_f2314 a h), kone]⟩
 
 
 theorem blockAt_45 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 45).isDummy (row a 45).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 46 7) = (row a 45).isDummy := by rw [(publicBatchWrapper86_f407 a h), (publicBatchWrapper86_f405 a h), (publicBatchWrapper86_f406 a h)]; rfl
+  have hd : a (.wire 48 7) = (row a 45).isDummy := by rw [(publicBatchWrapper86_f452 a h), (publicBatchWrapper86_f450 a h), (publicBatchWrapper86_f451 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2644,17 +2644,17 @@ theorem dummyAt_46 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 46) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f408 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f409 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f410 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f411 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f454 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f455 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f456 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f457 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_46 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 46).isDummy (row a 46).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 46 51) = (row a 46).isDummy := by rw [(publicBatchWrapper86_f414 a h), (publicBatchWrapper86_f412 a h), (publicBatchWrapper86_f413 a h)]; rfl
+  have hd : a (.wire 48 51) = (row a 46).isDummy := by rw [(publicBatchWrapper86_f460 a h), (publicBatchWrapper86_f458 a h), (publicBatchWrapper86_f459 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2324 a h), by rw [← hd, ← (publicBatchWrapper86_f2325 a h), (publicBatchWrapper86_f2326 a h), kone]⟩
 
 
@@ -2662,14 +2662,14 @@ theorem feeAt_46 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 46).isDummy (row a 46).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 46 51) = (row a 46).isDummy := by rw [(publicBatchWrapper86_f414 a h), (publicBatchWrapper86_f412 a h), (publicBatchWrapper86_f413 a h)]; rfl
+  have hd : a (.wire 48 51) = (row a 46).isDummy := by rw [(publicBatchWrapper86_f460 a h), (publicBatchWrapper86_f458 a h), (publicBatchWrapper86_f459 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2327 a h), by rw [← hd, ← (publicBatchWrapper86_f2328 a h), (publicBatchWrapper86_f2329 a h), kone]⟩
 
 
 theorem blockAt_46 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 46).isDummy (row a 46).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 46 51) = (row a 46).isDummy := by rw [(publicBatchWrapper86_f414 a h), (publicBatchWrapper86_f412 a h), (publicBatchWrapper86_f413 a h)]; rfl
+  have hd : a (.wire 48 51) = (row a 46).isDummy := by rw [(publicBatchWrapper86_f460 a h), (publicBatchWrapper86_f458 a h), (publicBatchWrapper86_f459 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2701,17 +2701,17 @@ theorem dummyAt_47 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 47) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f415 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f416 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f417 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f418 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f462 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f463 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f464 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f465 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_47 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 47).isDummy (row a 47).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 48 15) = (row a 47).isDummy := by rw [(publicBatchWrapper86_f421 a h), (publicBatchWrapper86_f419 a h), (publicBatchWrapper86_f420 a h)]; rfl
+  have hd : a (.wire 50 15) = (row a 47).isDummy := by rw [(publicBatchWrapper86_f468 a h), (publicBatchWrapper86_f466 a h), (publicBatchWrapper86_f467 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2339 a h), by rw [← hd, ← (publicBatchWrapper86_f2340 a h), (publicBatchWrapper86_f2341 a h), kone]⟩
 
 
@@ -2719,14 +2719,14 @@ theorem feeAt_47 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 47).isDummy (row a 47).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 48 15) = (row a 47).isDummy := by rw [(publicBatchWrapper86_f421 a h), (publicBatchWrapper86_f419 a h), (publicBatchWrapper86_f420 a h)]; rfl
+  have hd : a (.wire 50 15) = (row a 47).isDummy := by rw [(publicBatchWrapper86_f468 a h), (publicBatchWrapper86_f466 a h), (publicBatchWrapper86_f467 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2342 a h), by rw [← hd, ← (publicBatchWrapper86_f2343 a h), (publicBatchWrapper86_f2344 a h), kone]⟩
 
 
 theorem blockAt_47 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 47).isDummy (row a 47).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 48 15) = (row a 47).isDummy := by rw [(publicBatchWrapper86_f421 a h), (publicBatchWrapper86_f419 a h), (publicBatchWrapper86_f420 a h)]; rfl
+  have hd : a (.wire 50 15) = (row a 47).isDummy := by rw [(publicBatchWrapper86_f468 a h), (publicBatchWrapper86_f466 a h), (publicBatchWrapper86_f467 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2758,17 +2758,17 @@ theorem dummyAt_48 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 48) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f422 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f423 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f424 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f425 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f470 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f471 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f472 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f473 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_48 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 48).isDummy (row a 48).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 48 59) = (row a 48).isDummy := by rw [(publicBatchWrapper86_f428 a h), (publicBatchWrapper86_f426 a h), (publicBatchWrapper86_f427 a h)]; rfl
+  have hd : a (.wire 50 59) = (row a 48).isDummy := by rw [(publicBatchWrapper86_f476 a h), (publicBatchWrapper86_f474 a h), (publicBatchWrapper86_f475 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2354 a h), by rw [← hd, ← (publicBatchWrapper86_f2355 a h), (publicBatchWrapper86_f2356 a h), kone]⟩
 
 
@@ -2776,14 +2776,14 @@ theorem feeAt_48 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 48).isDummy (row a 48).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 48 59) = (row a 48).isDummy := by rw [(publicBatchWrapper86_f428 a h), (publicBatchWrapper86_f426 a h), (publicBatchWrapper86_f427 a h)]; rfl
+  have hd : a (.wire 50 59) = (row a 48).isDummy := by rw [(publicBatchWrapper86_f476 a h), (publicBatchWrapper86_f474 a h), (publicBatchWrapper86_f475 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2357 a h), by rw [← hd, ← (publicBatchWrapper86_f2358 a h), (publicBatchWrapper86_f2359 a h), kone]⟩
 
 
 theorem blockAt_48 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 48).isDummy (row a 48).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 48 59) = (row a 48).isDummy := by rw [(publicBatchWrapper86_f428 a h), (publicBatchWrapper86_f426 a h), (publicBatchWrapper86_f427 a h)]; rfl
+  have hd : a (.wire 50 59) = (row a 48).isDummy := by rw [(publicBatchWrapper86_f476 a h), (publicBatchWrapper86_f474 a h), (publicBatchWrapper86_f475 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2815,17 +2815,17 @@ theorem dummyAt_49 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 49) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f429 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f430 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f431 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f432 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f478 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f479 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f480 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f481 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_49 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 49).isDummy (row a 49).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 49 23) = (row a 49).isDummy := by rw [(publicBatchWrapper86_f435 a h), (publicBatchWrapper86_f433 a h), (publicBatchWrapper86_f434 a h)]; rfl
+  have hd : a (.wire 52 23) = (row a 49).isDummy := by rw [(publicBatchWrapper86_f484 a h), (publicBatchWrapper86_f482 a h), (publicBatchWrapper86_f483 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2369 a h), by rw [← hd, ← (publicBatchWrapper86_f2370 a h), (publicBatchWrapper86_f2371 a h), kone]⟩
 
 
@@ -2833,14 +2833,14 @@ theorem feeAt_49 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 49).isDummy (row a 49).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 49 23) = (row a 49).isDummy := by rw [(publicBatchWrapper86_f435 a h), (publicBatchWrapper86_f433 a h), (publicBatchWrapper86_f434 a h)]; rfl
+  have hd : a (.wire 52 23) = (row a 49).isDummy := by rw [(publicBatchWrapper86_f484 a h), (publicBatchWrapper86_f482 a h), (publicBatchWrapper86_f483 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2372 a h), by rw [← hd, ← (publicBatchWrapper86_f2373 a h), (publicBatchWrapper86_f2374 a h), kone]⟩
 
 
 theorem blockAt_49 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 49).isDummy (row a 49).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 49 23) = (row a 49).isDummy := by rw [(publicBatchWrapper86_f435 a h), (publicBatchWrapper86_f433 a h), (publicBatchWrapper86_f434 a h)]; rfl
+  have hd : a (.wire 52 23) = (row a 49).isDummy := by rw [(publicBatchWrapper86_f484 a h), (publicBatchWrapper86_f482 a h), (publicBatchWrapper86_f483 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2872,17 +2872,17 @@ theorem dummyAt_50 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 50) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f436 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f437 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f438 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f439 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f486 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f487 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f488 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f489 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_50 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 50).isDummy (row a 50).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 49 67) = (row a 50).isDummy := by rw [(publicBatchWrapper86_f442 a h), (publicBatchWrapper86_f440 a h), (publicBatchWrapper86_f441 a h)]; rfl
+  have hd : a (.wire 52 67) = (row a 50).isDummy := by rw [(publicBatchWrapper86_f492 a h), (publicBatchWrapper86_f490 a h), (publicBatchWrapper86_f491 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2384 a h), by rw [← hd, ← (publicBatchWrapper86_f2385 a h), (publicBatchWrapper86_f2386 a h), kone]⟩
 
 
@@ -2890,14 +2890,14 @@ theorem feeAt_50 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 50).isDummy (row a 50).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 49 67) = (row a 50).isDummy := by rw [(publicBatchWrapper86_f442 a h), (publicBatchWrapper86_f440 a h), (publicBatchWrapper86_f441 a h)]; rfl
+  have hd : a (.wire 52 67) = (row a 50).isDummy := by rw [(publicBatchWrapper86_f492 a h), (publicBatchWrapper86_f490 a h), (publicBatchWrapper86_f491 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2387 a h), by rw [← hd, ← (publicBatchWrapper86_f2388 a h), (publicBatchWrapper86_f2389 a h), kone]⟩
 
 
 theorem blockAt_50 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 50).isDummy (row a 50).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 49 67) = (row a 50).isDummy := by rw [(publicBatchWrapper86_f442 a h), (publicBatchWrapper86_f440 a h), (publicBatchWrapper86_f441 a h)]; rfl
+  have hd : a (.wire 52 67) = (row a 50).isDummy := by rw [(publicBatchWrapper86_f492 a h), (publicBatchWrapper86_f490 a h), (publicBatchWrapper86_f491 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2929,17 +2929,17 @@ theorem dummyAt_51 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 51) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f443 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f444 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f445 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f446 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f494 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f495 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f496 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f497 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_51 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 51).isDummy (row a 51).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 51 31) = (row a 51).isDummy := by rw [(publicBatchWrapper86_f449 a h), (publicBatchWrapper86_f447 a h), (publicBatchWrapper86_f448 a h)]; rfl
+  have hd : a (.wire 54 31) = (row a 51).isDummy := by rw [(publicBatchWrapper86_f500 a h), (publicBatchWrapper86_f498 a h), (publicBatchWrapper86_f499 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2399 a h), by rw [← hd, ← (publicBatchWrapper86_f2400 a h), (publicBatchWrapper86_f2401 a h), kone]⟩
 
 
@@ -2947,14 +2947,14 @@ theorem feeAt_51 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 51).isDummy (row a 51).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 51 31) = (row a 51).isDummy := by rw [(publicBatchWrapper86_f449 a h), (publicBatchWrapper86_f447 a h), (publicBatchWrapper86_f448 a h)]; rfl
+  have hd : a (.wire 54 31) = (row a 51).isDummy := by rw [(publicBatchWrapper86_f500 a h), (publicBatchWrapper86_f498 a h), (publicBatchWrapper86_f499 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2402 a h), by rw [← hd, ← (publicBatchWrapper86_f2403 a h), (publicBatchWrapper86_f2404 a h), kone]⟩
 
 
 theorem blockAt_51 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 51).isDummy (row a 51).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 51 31) = (row a 51).isDummy := by rw [(publicBatchWrapper86_f449 a h), (publicBatchWrapper86_f447 a h), (publicBatchWrapper86_f448 a h)]; rfl
+  have hd : a (.wire 54 31) = (row a 51).isDummy := by rw [(publicBatchWrapper86_f500 a h), (publicBatchWrapper86_f498 a h), (publicBatchWrapper86_f499 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -2986,17 +2986,17 @@ theorem dummyAt_52 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 52) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f450 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f451 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f452 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f453 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f502 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f503 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f504 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f505 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_52 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 52).isDummy (row a 52).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 51 75) = (row a 52).isDummy := by rw [(publicBatchWrapper86_f456 a h), (publicBatchWrapper86_f454 a h), (publicBatchWrapper86_f455 a h)]; rfl
+  have hd : a (.wire 54 75) = (row a 52).isDummy := by rw [(publicBatchWrapper86_f508 a h), (publicBatchWrapper86_f506 a h), (publicBatchWrapper86_f507 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2414 a h), by rw [← hd, ← (publicBatchWrapper86_f2415 a h), (publicBatchWrapper86_f2416 a h), kone]⟩
 
 
@@ -3004,14 +3004,14 @@ theorem feeAt_52 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 52).isDummy (row a 52).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 51 75) = (row a 52).isDummy := by rw [(publicBatchWrapper86_f456 a h), (publicBatchWrapper86_f454 a h), (publicBatchWrapper86_f455 a h)]; rfl
+  have hd : a (.wire 54 75) = (row a 52).isDummy := by rw [(publicBatchWrapper86_f508 a h), (publicBatchWrapper86_f506 a h), (publicBatchWrapper86_f507 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2417 a h), by rw [← hd, ← (publicBatchWrapper86_f2418 a h), (publicBatchWrapper86_f2419 a h), kone]⟩
 
 
 theorem blockAt_52 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 52).isDummy (row a 52).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 51 75) = (row a 52).isDummy := by rw [(publicBatchWrapper86_f456 a h), (publicBatchWrapper86_f454 a h), (publicBatchWrapper86_f455 a h)]; rfl
+  have hd : a (.wire 54 75) = (row a 52).isDummy := by rw [(publicBatchWrapper86_f508 a h), (publicBatchWrapper86_f506 a h), (publicBatchWrapper86_f507 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3043,17 +3043,17 @@ theorem dummyAt_53 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 53) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f457 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f458 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f459 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f460 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f510 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f511 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f512 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f513 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_53 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 53).isDummy (row a 53).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 53 39) = (row a 53).isDummy := by rw [(publicBatchWrapper86_f463 a h), (publicBatchWrapper86_f461 a h), (publicBatchWrapper86_f462 a h)]; rfl
+  have hd : a (.wire 55 39) = (row a 53).isDummy := by rw [(publicBatchWrapper86_f516 a h), (publicBatchWrapper86_f514 a h), (publicBatchWrapper86_f515 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2429 a h), by rw [← hd, ← (publicBatchWrapper86_f2430 a h), (publicBatchWrapper86_f2431 a h), kone]⟩
 
 
@@ -3061,14 +3061,14 @@ theorem feeAt_53 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 53).isDummy (row a 53).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 53 39) = (row a 53).isDummy := by rw [(publicBatchWrapper86_f463 a h), (publicBatchWrapper86_f461 a h), (publicBatchWrapper86_f462 a h)]; rfl
+  have hd : a (.wire 55 39) = (row a 53).isDummy := by rw [(publicBatchWrapper86_f516 a h), (publicBatchWrapper86_f514 a h), (publicBatchWrapper86_f515 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2432 a h), by rw [← hd, ← (publicBatchWrapper86_f2433 a h), (publicBatchWrapper86_f2434 a h), kone]⟩
 
 
 theorem blockAt_53 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 53).isDummy (row a 53).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 53 39) = (row a 53).isDummy := by rw [(publicBatchWrapper86_f463 a h), (publicBatchWrapper86_f461 a h), (publicBatchWrapper86_f462 a h)]; rfl
+  have hd : a (.wire 55 39) = (row a 53).isDummy := by rw [(publicBatchWrapper86_f516 a h), (publicBatchWrapper86_f514 a h), (publicBatchWrapper86_f515 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3100,17 +3100,17 @@ theorem dummyAt_54 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 54) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f464 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f465 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f466 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f467 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f518 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f519 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f520 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f521 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_54 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 54).isDummy (row a 54).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 54 3) = (row a 54).isDummy := by rw [(publicBatchWrapper86_f470 a h), (publicBatchWrapper86_f468 a h), (publicBatchWrapper86_f469 a h)]; rfl
+  have hd : a (.wire 57 3) = (row a 54).isDummy := by rw [(publicBatchWrapper86_f524 a h), (publicBatchWrapper86_f522 a h), (publicBatchWrapper86_f523 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2444 a h), by rw [← hd, ← (publicBatchWrapper86_f2445 a h), (publicBatchWrapper86_f2446 a h), kone]⟩
 
 
@@ -3118,14 +3118,14 @@ theorem feeAt_54 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 54).isDummy (row a 54).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 54 3) = (row a 54).isDummy := by rw [(publicBatchWrapper86_f470 a h), (publicBatchWrapper86_f468 a h), (publicBatchWrapper86_f469 a h)]; rfl
+  have hd : a (.wire 57 3) = (row a 54).isDummy := by rw [(publicBatchWrapper86_f524 a h), (publicBatchWrapper86_f522 a h), (publicBatchWrapper86_f523 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2447 a h), by rw [← hd, ← (publicBatchWrapper86_f2448 a h), (publicBatchWrapper86_f2449 a h), kone]⟩
 
 
 theorem blockAt_54 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 54).isDummy (row a 54).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 54 3) = (row a 54).isDummy := by rw [(publicBatchWrapper86_f470 a h), (publicBatchWrapper86_f468 a h), (publicBatchWrapper86_f469 a h)]; rfl
+  have hd : a (.wire 57 3) = (row a 54).isDummy := by rw [(publicBatchWrapper86_f524 a h), (publicBatchWrapper86_f522 a h), (publicBatchWrapper86_f523 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3157,17 +3157,17 @@ theorem dummyAt_55 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 55) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f471 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f472 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f473 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f474 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f526 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f527 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f528 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f529 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_55 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 55).isDummy (row a 55).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 54 47) = (row a 55).isDummy := by rw [(publicBatchWrapper86_f477 a h), (publicBatchWrapper86_f475 a h), (publicBatchWrapper86_f476 a h)]; rfl
+  have hd : a (.wire 57 47) = (row a 55).isDummy := by rw [(publicBatchWrapper86_f532 a h), (publicBatchWrapper86_f530 a h), (publicBatchWrapper86_f531 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2459 a h), by rw [← hd, ← (publicBatchWrapper86_f2460 a h), (publicBatchWrapper86_f2461 a h), kone]⟩
 
 
@@ -3175,14 +3175,14 @@ theorem feeAt_55 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 55).isDummy (row a 55).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 54 47) = (row a 55).isDummy := by rw [(publicBatchWrapper86_f477 a h), (publicBatchWrapper86_f475 a h), (publicBatchWrapper86_f476 a h)]; rfl
+  have hd : a (.wire 57 47) = (row a 55).isDummy := by rw [(publicBatchWrapper86_f532 a h), (publicBatchWrapper86_f530 a h), (publicBatchWrapper86_f531 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2462 a h), by rw [← hd, ← (publicBatchWrapper86_f2463 a h), (publicBatchWrapper86_f2464 a h), kone]⟩
 
 
 theorem blockAt_55 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 55).isDummy (row a 55).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 54 47) = (row a 55).isDummy := by rw [(publicBatchWrapper86_f477 a h), (publicBatchWrapper86_f475 a h), (publicBatchWrapper86_f476 a h)]; rfl
+  have hd : a (.wire 57 47) = (row a 55).isDummy := by rw [(publicBatchWrapper86_f532 a h), (publicBatchWrapper86_f530 a h), (publicBatchWrapper86_f531 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3214,17 +3214,17 @@ theorem dummyAt_56 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 56) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f478 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f479 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f480 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f481 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f534 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f535 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f536 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f537 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_56 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 56).isDummy (row a 56).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 56 11) = (row a 56).isDummy := by rw [(publicBatchWrapper86_f484 a h), (publicBatchWrapper86_f482 a h), (publicBatchWrapper86_f483 a h)]; rfl
+  have hd : a (.wire 59 11) = (row a 56).isDummy := by rw [(publicBatchWrapper86_f540 a h), (publicBatchWrapper86_f538 a h), (publicBatchWrapper86_f539 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2474 a h), by rw [← hd, ← (publicBatchWrapper86_f2475 a h), (publicBatchWrapper86_f2476 a h), kone]⟩
 
 
@@ -3232,14 +3232,14 @@ theorem feeAt_56 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 56).isDummy (row a 56).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 56 11) = (row a 56).isDummy := by rw [(publicBatchWrapper86_f484 a h), (publicBatchWrapper86_f482 a h), (publicBatchWrapper86_f483 a h)]; rfl
+  have hd : a (.wire 59 11) = (row a 56).isDummy := by rw [(publicBatchWrapper86_f540 a h), (publicBatchWrapper86_f538 a h), (publicBatchWrapper86_f539 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2477 a h), by rw [← hd, ← (publicBatchWrapper86_f2478 a h), (publicBatchWrapper86_f2479 a h), kone]⟩
 
 
 theorem blockAt_56 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 56).isDummy (row a 56).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 56 11) = (row a 56).isDummy := by rw [(publicBatchWrapper86_f484 a h), (publicBatchWrapper86_f482 a h), (publicBatchWrapper86_f483 a h)]; rfl
+  have hd : a (.wire 59 11) = (row a 56).isDummy := by rw [(publicBatchWrapper86_f540 a h), (publicBatchWrapper86_f538 a h), (publicBatchWrapper86_f539 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3271,17 +3271,17 @@ theorem dummyAt_57 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 57) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f485 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f486 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f487 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f488 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f542 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f543 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f544 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f545 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_57 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 57).isDummy (row a 57).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 56 55) = (row a 57).isDummy := by rw [(publicBatchWrapper86_f491 a h), (publicBatchWrapper86_f489 a h), (publicBatchWrapper86_f490 a h)]; rfl
+  have hd : a (.wire 59 55) = (row a 57).isDummy := by rw [(publicBatchWrapper86_f548 a h), (publicBatchWrapper86_f546 a h), (publicBatchWrapper86_f547 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2489 a h), by rw [← hd, ← (publicBatchWrapper86_f2490 a h), (publicBatchWrapper86_f2491 a h), kone]⟩
 
 
@@ -3289,14 +3289,14 @@ theorem feeAt_57 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 57).isDummy (row a 57).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 56 55) = (row a 57).isDummy := by rw [(publicBatchWrapper86_f491 a h), (publicBatchWrapper86_f489 a h), (publicBatchWrapper86_f490 a h)]; rfl
+  have hd : a (.wire 59 55) = (row a 57).isDummy := by rw [(publicBatchWrapper86_f548 a h), (publicBatchWrapper86_f546 a h), (publicBatchWrapper86_f547 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2492 a h), by rw [← hd, ← (publicBatchWrapper86_f2493 a h), (publicBatchWrapper86_f2494 a h), kone]⟩
 
 
 theorem blockAt_57 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 57).isDummy (row a 57).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 56 55) = (row a 57).isDummy := by rw [(publicBatchWrapper86_f491 a h), (publicBatchWrapper86_f489 a h), (publicBatchWrapper86_f490 a h)]; rfl
+  have hd : a (.wire 59 55) = (row a 57).isDummy := by rw [(publicBatchWrapper86_f548 a h), (publicBatchWrapper86_f546 a h), (publicBatchWrapper86_f547 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3328,17 +3328,17 @@ theorem dummyAt_58 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 58) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f492 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f493 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f494 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f495 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f550 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f551 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f552 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f553 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_58 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 58).isDummy (row a 58).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 58 19) = (row a 58).isDummy := by rw [(publicBatchWrapper86_f498 a h), (publicBatchWrapper86_f496 a h), (publicBatchWrapper86_f497 a h)]; rfl
+  have hd : a (.wire 61 19) = (row a 58).isDummy := by rw [(publicBatchWrapper86_f556 a h), (publicBatchWrapper86_f554 a h), (publicBatchWrapper86_f555 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2504 a h), by rw [← hd, ← (publicBatchWrapper86_f2505 a h), (publicBatchWrapper86_f2506 a h), kone]⟩
 
 
@@ -3346,14 +3346,14 @@ theorem feeAt_58 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 58).isDummy (row a 58).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 58 19) = (row a 58).isDummy := by rw [(publicBatchWrapper86_f498 a h), (publicBatchWrapper86_f496 a h), (publicBatchWrapper86_f497 a h)]; rfl
+  have hd : a (.wire 61 19) = (row a 58).isDummy := by rw [(publicBatchWrapper86_f556 a h), (publicBatchWrapper86_f554 a h), (publicBatchWrapper86_f555 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2507 a h), by rw [← hd, ← (publicBatchWrapper86_f2508 a h), (publicBatchWrapper86_f2509 a h), kone]⟩
 
 
 theorem blockAt_58 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 58).isDummy (row a 58).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 58 19) = (row a 58).isDummy := by rw [(publicBatchWrapper86_f498 a h), (publicBatchWrapper86_f496 a h), (publicBatchWrapper86_f497 a h)]; rfl
+  have hd : a (.wire 61 19) = (row a 58).isDummy := by rw [(publicBatchWrapper86_f556 a h), (publicBatchWrapper86_f554 a h), (publicBatchWrapper86_f555 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3385,17 +3385,17 @@ theorem dummyAt_59 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 59) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f499 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f500 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f501 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f502 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f558 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f559 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f560 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f561 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_59 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 59).isDummy (row a 59).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 58 63) = (row a 59).isDummy := by rw [(publicBatchWrapper86_f505 a h), (publicBatchWrapper86_f503 a h), (publicBatchWrapper86_f504 a h)]; rfl
+  have hd : a (.wire 61 63) = (row a 59).isDummy := by rw [(publicBatchWrapper86_f564 a h), (publicBatchWrapper86_f562 a h), (publicBatchWrapper86_f563 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2519 a h), by rw [← hd, ← (publicBatchWrapper86_f2520 a h), (publicBatchWrapper86_f2521 a h), kone]⟩
 
 
@@ -3403,14 +3403,14 @@ theorem feeAt_59 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 59).isDummy (row a 59).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 58 63) = (row a 59).isDummy := by rw [(publicBatchWrapper86_f505 a h), (publicBatchWrapper86_f503 a h), (publicBatchWrapper86_f504 a h)]; rfl
+  have hd : a (.wire 61 63) = (row a 59).isDummy := by rw [(publicBatchWrapper86_f564 a h), (publicBatchWrapper86_f562 a h), (publicBatchWrapper86_f563 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2522 a h), by rw [← hd, ← (publicBatchWrapper86_f2523 a h), (publicBatchWrapper86_f2524 a h), kone]⟩
 
 
 theorem blockAt_59 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 59).isDummy (row a 59).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 58 63) = (row a 59).isDummy := by rw [(publicBatchWrapper86_f505 a h), (publicBatchWrapper86_f503 a h), (publicBatchWrapper86_f504 a h)]; rfl
+  have hd : a (.wire 61 63) = (row a 59).isDummy := by rw [(publicBatchWrapper86_f564 a h), (publicBatchWrapper86_f562 a h), (publicBatchWrapper86_f563 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3442,17 +3442,17 @@ theorem dummyAt_60 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 60) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f506 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f507 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f508 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f509 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f566 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f567 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f568 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f569 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_60 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 60).isDummy (row a 60).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 60 27) = (row a 60).isDummy := by rw [(publicBatchWrapper86_f512 a h), (publicBatchWrapper86_f510 a h), (publicBatchWrapper86_f511 a h)]; rfl
+  have hd : a (.wire 63 27) = (row a 60).isDummy := by rw [(publicBatchWrapper86_f572 a h), (publicBatchWrapper86_f570 a h), (publicBatchWrapper86_f571 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2534 a h), by rw [← hd, ← (publicBatchWrapper86_f2535 a h), (publicBatchWrapper86_f2536 a h), kone]⟩
 
 
@@ -3460,14 +3460,14 @@ theorem feeAt_60 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 60).isDummy (row a 60).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 60 27) = (row a 60).isDummy := by rw [(publicBatchWrapper86_f512 a h), (publicBatchWrapper86_f510 a h), (publicBatchWrapper86_f511 a h)]; rfl
+  have hd : a (.wire 63 27) = (row a 60).isDummy := by rw [(publicBatchWrapper86_f572 a h), (publicBatchWrapper86_f570 a h), (publicBatchWrapper86_f571 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2537 a h), by rw [← hd, ← (publicBatchWrapper86_f2538 a h), (publicBatchWrapper86_f2539 a h), kone]⟩
 
 
 theorem blockAt_60 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 60).isDummy (row a 60).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 60 27) = (row a 60).isDummy := by rw [(publicBatchWrapper86_f512 a h), (publicBatchWrapper86_f510 a h), (publicBatchWrapper86_f511 a h)]; rfl
+  have hd : a (.wire 63 27) = (row a 60).isDummy := by rw [(publicBatchWrapper86_f572 a h), (publicBatchWrapper86_f570 a h), (publicBatchWrapper86_f571 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3499,17 +3499,17 @@ theorem dummyAt_61 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 61) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f513 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f514 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f515 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f516 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f574 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f575 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f576 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f577 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_61 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 61).isDummy (row a 61).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 60 71) = (row a 61).isDummy := by rw [(publicBatchWrapper86_f519 a h), (publicBatchWrapper86_f517 a h), (publicBatchWrapper86_f518 a h)]; rfl
+  have hd : a (.wire 63 71) = (row a 61).isDummy := by rw [(publicBatchWrapper86_f580 a h), (publicBatchWrapper86_f578 a h), (publicBatchWrapper86_f579 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2549 a h), by rw [← hd, ← (publicBatchWrapper86_f2550 a h), (publicBatchWrapper86_f2551 a h), kone]⟩
 
 
@@ -3517,14 +3517,14 @@ theorem feeAt_61 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 61).isDummy (row a 61).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 60 71) = (row a 61).isDummy := by rw [(publicBatchWrapper86_f519 a h), (publicBatchWrapper86_f517 a h), (publicBatchWrapper86_f518 a h)]; rfl
+  have hd : a (.wire 63 71) = (row a 61).isDummy := by rw [(publicBatchWrapper86_f580 a h), (publicBatchWrapper86_f578 a h), (publicBatchWrapper86_f579 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2552 a h), by rw [← hd, ← (publicBatchWrapper86_f2553 a h), (publicBatchWrapper86_f2554 a h), kone]⟩
 
 
 theorem blockAt_61 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 61).isDummy (row a 61).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 60 71) = (row a 61).isDummy := by rw [(publicBatchWrapper86_f519 a h), (publicBatchWrapper86_f517 a h), (publicBatchWrapper86_f518 a h)]; rfl
+  have hd : a (.wire 63 71) = (row a 61).isDummy := by rw [(publicBatchWrapper86_f580 a h), (publicBatchWrapper86_f578 a h), (publicBatchWrapper86_f579 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3556,17 +3556,17 @@ theorem dummyAt_62 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 62) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f520 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f521 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f522 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f523 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f582 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f583 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f584 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f585 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_62 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 62).isDummy (row a 62).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 61 35) = (row a 62).isDummy := by rw [(publicBatchWrapper86_f526 a h), (publicBatchWrapper86_f524 a h), (publicBatchWrapper86_f525 a h)]; rfl
+  have hd : a (.wire 65 35) = (row a 62).isDummy := by rw [(publicBatchWrapper86_f588 a h), (publicBatchWrapper86_f586 a h), (publicBatchWrapper86_f587 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2564 a h), by rw [← hd, ← (publicBatchWrapper86_f2565 a h), (publicBatchWrapper86_f2566 a h), kone]⟩
 
 
@@ -3574,14 +3574,14 @@ theorem feeAt_62 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 62).isDummy (row a 62).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 61 35) = (row a 62).isDummy := by rw [(publicBatchWrapper86_f526 a h), (publicBatchWrapper86_f524 a h), (publicBatchWrapper86_f525 a h)]; rfl
+  have hd : a (.wire 65 35) = (row a 62).isDummy := by rw [(publicBatchWrapper86_f588 a h), (publicBatchWrapper86_f586 a h), (publicBatchWrapper86_f587 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2567 a h), by rw [← hd, ← (publicBatchWrapper86_f2568 a h), (publicBatchWrapper86_f2569 a h), kone]⟩
 
 
 theorem blockAt_62 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 62).isDummy (row a 62).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 61 35) = (row a 62).isDummy := by rw [(publicBatchWrapper86_f526 a h), (publicBatchWrapper86_f524 a h), (publicBatchWrapper86_f525 a h)]; rfl
+  have hd : a (.wire 65 35) = (row a 62).isDummy := by rw [(publicBatchWrapper86_f588 a h), (publicBatchWrapper86_f586 a h), (publicBatchWrapper86_f587 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3613,17 +3613,17 @@ theorem dummyAt_63 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 63) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f527 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f528 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f529 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f530 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f590 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f591 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f592 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f593 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_63 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 63).isDummy (row a 63).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 61 79) = (row a 63).isDummy := by rw [(publicBatchWrapper86_f533 a h), (publicBatchWrapper86_f531 a h), (publicBatchWrapper86_f532 a h)]; rfl
+  have hd : a (.wire 65 79) = (row a 63).isDummy := by rw [(publicBatchWrapper86_f596 a h), (publicBatchWrapper86_f594 a h), (publicBatchWrapper86_f595 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2579 a h), by rw [← hd, ← (publicBatchWrapper86_f2580 a h), (publicBatchWrapper86_f2581 a h), kone]⟩
 
 
@@ -3631,14 +3631,14 @@ theorem feeAt_63 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 63).isDummy (row a 63).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 61 79) = (row a 63).isDummy := by rw [(publicBatchWrapper86_f533 a h), (publicBatchWrapper86_f531 a h), (publicBatchWrapper86_f532 a h)]; rfl
+  have hd : a (.wire 65 79) = (row a 63).isDummy := by rw [(publicBatchWrapper86_f596 a h), (publicBatchWrapper86_f594 a h), (publicBatchWrapper86_f595 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2582 a h), by rw [← hd, ← (publicBatchWrapper86_f2583 a h), (publicBatchWrapper86_f2584 a h), kone]⟩
 
 
 theorem blockAt_63 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 63).isDummy (row a 63).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 61 79) = (row a 63).isDummy := by rw [(publicBatchWrapper86_f533 a h), (publicBatchWrapper86_f531 a h), (publicBatchWrapper86_f532 a h)]; rfl
+  have hd : a (.wire 65 79) = (row a 63).isDummy := by rw [(publicBatchWrapper86_f596 a h), (publicBatchWrapper86_f594 a h), (publicBatchWrapper86_f595 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3670,17 +3670,17 @@ theorem dummyAt_64 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 64) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f534 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f535 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f536 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f537 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f598 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f599 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f600 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f601 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_64 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 64).isDummy (row a 64).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 63 43) = (row a 64).isDummy := by rw [(publicBatchWrapper86_f540 a h), (publicBatchWrapper86_f538 a h), (publicBatchWrapper86_f539 a h)]; rfl
+  have hd : a (.wire 66 43) = (row a 64).isDummy := by rw [(publicBatchWrapper86_f604 a h), (publicBatchWrapper86_f602 a h), (publicBatchWrapper86_f603 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2594 a h), by rw [← hd, ← (publicBatchWrapper86_f2595 a h), (publicBatchWrapper86_f2596 a h), kone]⟩
 
 
@@ -3688,14 +3688,14 @@ theorem feeAt_64 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 64).isDummy (row a 64).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 63 43) = (row a 64).isDummy := by rw [(publicBatchWrapper86_f540 a h), (publicBatchWrapper86_f538 a h), (publicBatchWrapper86_f539 a h)]; rfl
+  have hd : a (.wire 66 43) = (row a 64).isDummy := by rw [(publicBatchWrapper86_f604 a h), (publicBatchWrapper86_f602 a h), (publicBatchWrapper86_f603 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2597 a h), by rw [← hd, ← (publicBatchWrapper86_f2598 a h), (publicBatchWrapper86_f2599 a h), kone]⟩
 
 
 theorem blockAt_64 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 64).isDummy (row a 64).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 63 43) = (row a 64).isDummy := by rw [(publicBatchWrapper86_f540 a h), (publicBatchWrapper86_f538 a h), (publicBatchWrapper86_f539 a h)]; rfl
+  have hd : a (.wire 66 43) = (row a 64).isDummy := by rw [(publicBatchWrapper86_f604 a h), (publicBatchWrapper86_f602 a h), (publicBatchWrapper86_f603 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3727,17 +3727,17 @@ theorem dummyAt_65 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 65) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f541 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f542 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f543 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f544 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f606 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f607 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f608 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f609 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_65 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 65).isDummy (row a 65).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 65 7) = (row a 65).isDummy := by rw [(publicBatchWrapper86_f547 a h), (publicBatchWrapper86_f545 a h), (publicBatchWrapper86_f546 a h)]; rfl
+  have hd : a (.wire 68 7) = (row a 65).isDummy := by rw [(publicBatchWrapper86_f612 a h), (publicBatchWrapper86_f610 a h), (publicBatchWrapper86_f611 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2609 a h), by rw [← hd, ← (publicBatchWrapper86_f2610 a h), (publicBatchWrapper86_f2611 a h), kone]⟩
 
 
@@ -3745,14 +3745,14 @@ theorem feeAt_65 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 65).isDummy (row a 65).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 65 7) = (row a 65).isDummy := by rw [(publicBatchWrapper86_f547 a h), (publicBatchWrapper86_f545 a h), (publicBatchWrapper86_f546 a h)]; rfl
+  have hd : a (.wire 68 7) = (row a 65).isDummy := by rw [(publicBatchWrapper86_f612 a h), (publicBatchWrapper86_f610 a h), (publicBatchWrapper86_f611 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2612 a h), by rw [← hd, ← (publicBatchWrapper86_f2613 a h), (publicBatchWrapper86_f2614 a h), kone]⟩
 
 
 theorem blockAt_65 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 65).isDummy (row a 65).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 65 7) = (row a 65).isDummy := by rw [(publicBatchWrapper86_f547 a h), (publicBatchWrapper86_f545 a h), (publicBatchWrapper86_f546 a h)]; rfl
+  have hd : a (.wire 68 7) = (row a 65).isDummy := by rw [(publicBatchWrapper86_f612 a h), (publicBatchWrapper86_f610 a h), (publicBatchWrapper86_f611 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3784,17 +3784,17 @@ theorem dummyAt_66 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 66) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f548 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f549 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f550 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f551 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f614 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f615 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f616 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f617 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_66 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 66).isDummy (row a 66).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 65 51) = (row a 66).isDummy := by rw [(publicBatchWrapper86_f554 a h), (publicBatchWrapper86_f552 a h), (publicBatchWrapper86_f553 a h)]; rfl
+  have hd : a (.wire 68 51) = (row a 66).isDummy := by rw [(publicBatchWrapper86_f620 a h), (publicBatchWrapper86_f618 a h), (publicBatchWrapper86_f619 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2624 a h), by rw [← hd, ← (publicBatchWrapper86_f2625 a h), (publicBatchWrapper86_f2626 a h), kone]⟩
 
 
@@ -3802,14 +3802,14 @@ theorem feeAt_66 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 66).isDummy (row a 66).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 65 51) = (row a 66).isDummy := by rw [(publicBatchWrapper86_f554 a h), (publicBatchWrapper86_f552 a h), (publicBatchWrapper86_f553 a h)]; rfl
+  have hd : a (.wire 68 51) = (row a 66).isDummy := by rw [(publicBatchWrapper86_f620 a h), (publicBatchWrapper86_f618 a h), (publicBatchWrapper86_f619 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2627 a h), by rw [← hd, ← (publicBatchWrapper86_f2628 a h), (publicBatchWrapper86_f2629 a h), kone]⟩
 
 
 theorem blockAt_66 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 66).isDummy (row a 66).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 65 51) = (row a 66).isDummy := by rw [(publicBatchWrapper86_f554 a h), (publicBatchWrapper86_f552 a h), (publicBatchWrapper86_f553 a h)]; rfl
+  have hd : a (.wire 68 51) = (row a 66).isDummy := by rw [(publicBatchWrapper86_f620 a h), (publicBatchWrapper86_f618 a h), (publicBatchWrapper86_f619 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3841,17 +3841,17 @@ theorem dummyAt_67 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 67) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f555 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f556 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f557 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f558 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f622 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f623 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f624 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f625 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_67 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 67).isDummy (row a 67).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 67 15) = (row a 67).isDummy := by rw [(publicBatchWrapper86_f561 a h), (publicBatchWrapper86_f559 a h), (publicBatchWrapper86_f560 a h)]; rfl
+  have hd : a (.wire 70 15) = (row a 67).isDummy := by rw [(publicBatchWrapper86_f628 a h), (publicBatchWrapper86_f626 a h), (publicBatchWrapper86_f627 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2639 a h), by rw [← hd, ← (publicBatchWrapper86_f2640 a h), (publicBatchWrapper86_f2641 a h), kone]⟩
 
 
@@ -3859,14 +3859,14 @@ theorem feeAt_67 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 67).isDummy (row a 67).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 67 15) = (row a 67).isDummy := by rw [(publicBatchWrapper86_f561 a h), (publicBatchWrapper86_f559 a h), (publicBatchWrapper86_f560 a h)]; rfl
+  have hd : a (.wire 70 15) = (row a 67).isDummy := by rw [(publicBatchWrapper86_f628 a h), (publicBatchWrapper86_f626 a h), (publicBatchWrapper86_f627 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2642 a h), by rw [← hd, ← (publicBatchWrapper86_f2643 a h), (publicBatchWrapper86_f2644 a h), kone]⟩
 
 
 theorem blockAt_67 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 67).isDummy (row a 67).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 67 15) = (row a 67).isDummy := by rw [(publicBatchWrapper86_f561 a h), (publicBatchWrapper86_f559 a h), (publicBatchWrapper86_f560 a h)]; rfl
+  have hd : a (.wire 70 15) = (row a 67).isDummy := by rw [(publicBatchWrapper86_f628 a h), (publicBatchWrapper86_f626 a h), (publicBatchWrapper86_f627 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3898,17 +3898,17 @@ theorem dummyAt_68 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 68) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f562 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f563 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f564 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f565 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f630 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f631 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f632 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f633 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_68 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 68).isDummy (row a 68).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 67 59) = (row a 68).isDummy := by rw [(publicBatchWrapper86_f568 a h), (publicBatchWrapper86_f566 a h), (publicBatchWrapper86_f567 a h)]; rfl
+  have hd : a (.wire 70 59) = (row a 68).isDummy := by rw [(publicBatchWrapper86_f636 a h), (publicBatchWrapper86_f634 a h), (publicBatchWrapper86_f635 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2654 a h), by rw [← hd, ← (publicBatchWrapper86_f2655 a h), (publicBatchWrapper86_f2656 a h), kone]⟩
 
 
@@ -3916,14 +3916,14 @@ theorem feeAt_68 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 68).isDummy (row a 68).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 67 59) = (row a 68).isDummy := by rw [(publicBatchWrapper86_f568 a h), (publicBatchWrapper86_f566 a h), (publicBatchWrapper86_f567 a h)]; rfl
+  have hd : a (.wire 70 59) = (row a 68).isDummy := by rw [(publicBatchWrapper86_f636 a h), (publicBatchWrapper86_f634 a h), (publicBatchWrapper86_f635 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2657 a h), by rw [← hd, ← (publicBatchWrapper86_f2658 a h), (publicBatchWrapper86_f2659 a h), kone]⟩
 
 
 theorem blockAt_68 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 68).isDummy (row a 68).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 67 59) = (row a 68).isDummy := by rw [(publicBatchWrapper86_f568 a h), (publicBatchWrapper86_f566 a h), (publicBatchWrapper86_f567 a h)]; rfl
+  have hd : a (.wire 70 59) = (row a 68).isDummy := by rw [(publicBatchWrapper86_f636 a h), (publicBatchWrapper86_f634 a h), (publicBatchWrapper86_f635 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -3955,17 +3955,17 @@ theorem dummyAt_69 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 69) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f569 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f570 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f571 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f572 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f638 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f639 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f640 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f641 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_69 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 69).isDummy (row a 69).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 68 23) = (row a 69).isDummy := by rw [(publicBatchWrapper86_f575 a h), (publicBatchWrapper86_f573 a h), (publicBatchWrapper86_f574 a h)]; rfl
+  have hd : a (.wire 72 23) = (row a 69).isDummy := by rw [(publicBatchWrapper86_f644 a h), (publicBatchWrapper86_f642 a h), (publicBatchWrapper86_f643 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2669 a h), by rw [← hd, ← (publicBatchWrapper86_f2670 a h), (publicBatchWrapper86_f2671 a h), kone]⟩
 
 
@@ -3973,14 +3973,14 @@ theorem feeAt_69 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 69).isDummy (row a 69).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 68 23) = (row a 69).isDummy := by rw [(publicBatchWrapper86_f575 a h), (publicBatchWrapper86_f573 a h), (publicBatchWrapper86_f574 a h)]; rfl
+  have hd : a (.wire 72 23) = (row a 69).isDummy := by rw [(publicBatchWrapper86_f644 a h), (publicBatchWrapper86_f642 a h), (publicBatchWrapper86_f643 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2672 a h), by rw [← hd, ← (publicBatchWrapper86_f2673 a h), (publicBatchWrapper86_f2674 a h), kone]⟩
 
 
 theorem blockAt_69 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 69).isDummy (row a 69).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 68 23) = (row a 69).isDummy := by rw [(publicBatchWrapper86_f575 a h), (publicBatchWrapper86_f573 a h), (publicBatchWrapper86_f574 a h)]; rfl
+  have hd : a (.wire 72 23) = (row a 69).isDummy := by rw [(publicBatchWrapper86_f644 a h), (publicBatchWrapper86_f642 a h), (publicBatchWrapper86_f643 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4012,17 +4012,17 @@ theorem dummyAt_70 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 70) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f576 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f577 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f578 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f579 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f646 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f647 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f648 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f649 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_70 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 70).isDummy (row a 70).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 68 67) = (row a 70).isDummy := by rw [(publicBatchWrapper86_f582 a h), (publicBatchWrapper86_f580 a h), (publicBatchWrapper86_f581 a h)]; rfl
+  have hd : a (.wire 72 67) = (row a 70).isDummy := by rw [(publicBatchWrapper86_f652 a h), (publicBatchWrapper86_f650 a h), (publicBatchWrapper86_f651 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2684 a h), by rw [← hd, ← (publicBatchWrapper86_f2685 a h), (publicBatchWrapper86_f2686 a h), kone]⟩
 
 
@@ -4030,14 +4030,14 @@ theorem feeAt_70 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 70).isDummy (row a 70).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 68 67) = (row a 70).isDummy := by rw [(publicBatchWrapper86_f582 a h), (publicBatchWrapper86_f580 a h), (publicBatchWrapper86_f581 a h)]; rfl
+  have hd : a (.wire 72 67) = (row a 70).isDummy := by rw [(publicBatchWrapper86_f652 a h), (publicBatchWrapper86_f650 a h), (publicBatchWrapper86_f651 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2687 a h), by rw [← hd, ← (publicBatchWrapper86_f2688 a h), (publicBatchWrapper86_f2689 a h), kone]⟩
 
 
 theorem blockAt_70 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 70).isDummy (row a 70).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 68 67) = (row a 70).isDummy := by rw [(publicBatchWrapper86_f582 a h), (publicBatchWrapper86_f580 a h), (publicBatchWrapper86_f581 a h)]; rfl
+  have hd : a (.wire 72 67) = (row a 70).isDummy := by rw [(publicBatchWrapper86_f652 a h), (publicBatchWrapper86_f650 a h), (publicBatchWrapper86_f651 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4069,17 +4069,17 @@ theorem dummyAt_71 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 71) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f583 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f584 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f585 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f586 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f654 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f655 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f656 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f657 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_71 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 71).isDummy (row a 71).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 70 31) = (row a 71).isDummy := by rw [(publicBatchWrapper86_f589 a h), (publicBatchWrapper86_f587 a h), (publicBatchWrapper86_f588 a h)]; rfl
+  have hd : a (.wire 74 31) = (row a 71).isDummy := by rw [(publicBatchWrapper86_f660 a h), (publicBatchWrapper86_f658 a h), (publicBatchWrapper86_f659 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2699 a h), by rw [← hd, ← (publicBatchWrapper86_f2700 a h), (publicBatchWrapper86_f2701 a h), kone]⟩
 
 
@@ -4087,14 +4087,14 @@ theorem feeAt_71 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 71).isDummy (row a 71).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 70 31) = (row a 71).isDummy := by rw [(publicBatchWrapper86_f589 a h), (publicBatchWrapper86_f587 a h), (publicBatchWrapper86_f588 a h)]; rfl
+  have hd : a (.wire 74 31) = (row a 71).isDummy := by rw [(publicBatchWrapper86_f660 a h), (publicBatchWrapper86_f658 a h), (publicBatchWrapper86_f659 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2702 a h), by rw [← hd, ← (publicBatchWrapper86_f2703 a h), (publicBatchWrapper86_f2704 a h), kone]⟩
 
 
 theorem blockAt_71 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 71).isDummy (row a 71).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 70 31) = (row a 71).isDummy := by rw [(publicBatchWrapper86_f589 a h), (publicBatchWrapper86_f587 a h), (publicBatchWrapper86_f588 a h)]; rfl
+  have hd : a (.wire 74 31) = (row a 71).isDummy := by rw [(publicBatchWrapper86_f660 a h), (publicBatchWrapper86_f658 a h), (publicBatchWrapper86_f659 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4126,17 +4126,17 @@ theorem dummyAt_72 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 72) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f590 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f591 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f592 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f593 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f662 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f663 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f664 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f665 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_72 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 72).isDummy (row a 72).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 70 75) = (row a 72).isDummy := by rw [(publicBatchWrapper86_f596 a h), (publicBatchWrapper86_f594 a h), (publicBatchWrapper86_f595 a h)]; rfl
+  have hd : a (.wire 74 75) = (row a 72).isDummy := by rw [(publicBatchWrapper86_f668 a h), (publicBatchWrapper86_f666 a h), (publicBatchWrapper86_f667 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2714 a h), by rw [← hd, ← (publicBatchWrapper86_f2715 a h), (publicBatchWrapper86_f2716 a h), kone]⟩
 
 
@@ -4144,14 +4144,14 @@ theorem feeAt_72 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 72).isDummy (row a 72).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 70 75) = (row a 72).isDummy := by rw [(publicBatchWrapper86_f596 a h), (publicBatchWrapper86_f594 a h), (publicBatchWrapper86_f595 a h)]; rfl
+  have hd : a (.wire 74 75) = (row a 72).isDummy := by rw [(publicBatchWrapper86_f668 a h), (publicBatchWrapper86_f666 a h), (publicBatchWrapper86_f667 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2717 a h), by rw [← hd, ← (publicBatchWrapper86_f2718 a h), (publicBatchWrapper86_f2719 a h), kone]⟩
 
 
 theorem blockAt_72 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 72).isDummy (row a 72).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 70 75) = (row a 72).isDummy := by rw [(publicBatchWrapper86_f596 a h), (publicBatchWrapper86_f594 a h), (publicBatchWrapper86_f595 a h)]; rfl
+  have hd : a (.wire 74 75) = (row a 72).isDummy := by rw [(publicBatchWrapper86_f668 a h), (publicBatchWrapper86_f666 a h), (publicBatchWrapper86_f667 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4183,17 +4183,17 @@ theorem dummyAt_73 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 73) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f597 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f598 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f599 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f600 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f670 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f671 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f672 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f673 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_73 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 73).isDummy (row a 73).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 72 39) = (row a 73).isDummy := by rw [(publicBatchWrapper86_f603 a h), (publicBatchWrapper86_f601 a h), (publicBatchWrapper86_f602 a h)]; rfl
+  have hd : a (.wire 75 39) = (row a 73).isDummy := by rw [(publicBatchWrapper86_f676 a h), (publicBatchWrapper86_f674 a h), (publicBatchWrapper86_f675 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2729 a h), by rw [← hd, ← (publicBatchWrapper86_f2730 a h), (publicBatchWrapper86_f2731 a h), kone]⟩
 
 
@@ -4201,14 +4201,14 @@ theorem feeAt_73 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 73).isDummy (row a 73).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 72 39) = (row a 73).isDummy := by rw [(publicBatchWrapper86_f603 a h), (publicBatchWrapper86_f601 a h), (publicBatchWrapper86_f602 a h)]; rfl
+  have hd : a (.wire 75 39) = (row a 73).isDummy := by rw [(publicBatchWrapper86_f676 a h), (publicBatchWrapper86_f674 a h), (publicBatchWrapper86_f675 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2732 a h), by rw [← hd, ← (publicBatchWrapper86_f2733 a h), (publicBatchWrapper86_f2734 a h), kone]⟩
 
 
 theorem blockAt_73 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 73).isDummy (row a 73).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 72 39) = (row a 73).isDummy := by rw [(publicBatchWrapper86_f603 a h), (publicBatchWrapper86_f601 a h), (publicBatchWrapper86_f602 a h)]; rfl
+  have hd : a (.wire 75 39) = (row a 73).isDummy := by rw [(publicBatchWrapper86_f676 a h), (publicBatchWrapper86_f674 a h), (publicBatchWrapper86_f675 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4240,17 +4240,17 @@ theorem dummyAt_74 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 74) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f604 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f605 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f606 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f607 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f678 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f679 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f680 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f681 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_74 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 74).isDummy (row a 74).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 73 3) = (row a 74).isDummy := by rw [(publicBatchWrapper86_f610 a h), (publicBatchWrapper86_f608 a h), (publicBatchWrapper86_f609 a h)]; rfl
+  have hd : a (.wire 77 3) = (row a 74).isDummy := by rw [(publicBatchWrapper86_f684 a h), (publicBatchWrapper86_f682 a h), (publicBatchWrapper86_f683 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2744 a h), by rw [← hd, ← (publicBatchWrapper86_f2745 a h), (publicBatchWrapper86_f2746 a h), kone]⟩
 
 
@@ -4258,14 +4258,14 @@ theorem feeAt_74 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 74).isDummy (row a 74).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 73 3) = (row a 74).isDummy := by rw [(publicBatchWrapper86_f610 a h), (publicBatchWrapper86_f608 a h), (publicBatchWrapper86_f609 a h)]; rfl
+  have hd : a (.wire 77 3) = (row a 74).isDummy := by rw [(publicBatchWrapper86_f684 a h), (publicBatchWrapper86_f682 a h), (publicBatchWrapper86_f683 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2747 a h), by rw [← hd, ← (publicBatchWrapper86_f2748 a h), (publicBatchWrapper86_f2749 a h), kone]⟩
 
 
 theorem blockAt_74 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 74).isDummy (row a 74).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 73 3) = (row a 74).isDummy := by rw [(publicBatchWrapper86_f610 a h), (publicBatchWrapper86_f608 a h), (publicBatchWrapper86_f609 a h)]; rfl
+  have hd : a (.wire 77 3) = (row a 74).isDummy := by rw [(publicBatchWrapper86_f684 a h), (publicBatchWrapper86_f682 a h), (publicBatchWrapper86_f683 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4297,17 +4297,17 @@ theorem dummyAt_75 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 75) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f611 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f612 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f613 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f614 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f686 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f687 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f688 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f689 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_75 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 75).isDummy (row a 75).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 73 47) = (row a 75).isDummy := by rw [(publicBatchWrapper86_f617 a h), (publicBatchWrapper86_f615 a h), (publicBatchWrapper86_f616 a h)]; rfl
+  have hd : a (.wire 77 47) = (row a 75).isDummy := by rw [(publicBatchWrapper86_f692 a h), (publicBatchWrapper86_f690 a h), (publicBatchWrapper86_f691 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2759 a h), by rw [← hd, ← (publicBatchWrapper86_f2760 a h), (publicBatchWrapper86_f2761 a h), kone]⟩
 
 
@@ -4315,14 +4315,14 @@ theorem feeAt_75 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 75).isDummy (row a 75).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 73 47) = (row a 75).isDummy := by rw [(publicBatchWrapper86_f617 a h), (publicBatchWrapper86_f615 a h), (publicBatchWrapper86_f616 a h)]; rfl
+  have hd : a (.wire 77 47) = (row a 75).isDummy := by rw [(publicBatchWrapper86_f692 a h), (publicBatchWrapper86_f690 a h), (publicBatchWrapper86_f691 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2762 a h), by rw [← hd, ← (publicBatchWrapper86_f2763 a h), (publicBatchWrapper86_f2764 a h), kone]⟩
 
 
 theorem blockAt_75 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 75).isDummy (row a 75).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 73 47) = (row a 75).isDummy := by rw [(publicBatchWrapper86_f617 a h), (publicBatchWrapper86_f615 a h), (publicBatchWrapper86_f616 a h)]; rfl
+  have hd : a (.wire 77 47) = (row a 75).isDummy := by rw [(publicBatchWrapper86_f692 a h), (publicBatchWrapper86_f690 a h), (publicBatchWrapper86_f691 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4354,17 +4354,17 @@ theorem dummyAt_76 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 76) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f618 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f619 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f620 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f621 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f694 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f695 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f696 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f697 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_76 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 76).isDummy (row a 76).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 75 11) = (row a 76).isDummy := by rw [(publicBatchWrapper86_f624 a h), (publicBatchWrapper86_f622 a h), (publicBatchWrapper86_f623 a h)]; rfl
+  have hd : a (.wire 79 11) = (row a 76).isDummy := by rw [(publicBatchWrapper86_f700 a h), (publicBatchWrapper86_f698 a h), (publicBatchWrapper86_f699 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2774 a h), by rw [← hd, ← (publicBatchWrapper86_f2775 a h), (publicBatchWrapper86_f2776 a h), kone]⟩
 
 
@@ -4372,14 +4372,14 @@ theorem feeAt_76 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 76).isDummy (row a 76).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 75 11) = (row a 76).isDummy := by rw [(publicBatchWrapper86_f624 a h), (publicBatchWrapper86_f622 a h), (publicBatchWrapper86_f623 a h)]; rfl
+  have hd : a (.wire 79 11) = (row a 76).isDummy := by rw [(publicBatchWrapper86_f700 a h), (publicBatchWrapper86_f698 a h), (publicBatchWrapper86_f699 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2777 a h), by rw [← hd, ← (publicBatchWrapper86_f2778 a h), (publicBatchWrapper86_f2779 a h), kone]⟩
 
 
 theorem blockAt_76 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 76).isDummy (row a 76).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 75 11) = (row a 76).isDummy := by rw [(publicBatchWrapper86_f624 a h), (publicBatchWrapper86_f622 a h), (publicBatchWrapper86_f623 a h)]; rfl
+  have hd : a (.wire 79 11) = (row a 76).isDummy := by rw [(publicBatchWrapper86_f700 a h), (publicBatchWrapper86_f698 a h), (publicBatchWrapper86_f699 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4411,17 +4411,17 @@ theorem dummyAt_77 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 77) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f625 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f626 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f627 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f628 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f702 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f703 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f704 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f705 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_77 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 77).isDummy (row a 77).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 75 55) = (row a 77).isDummy := by rw [(publicBatchWrapper86_f631 a h), (publicBatchWrapper86_f629 a h), (publicBatchWrapper86_f630 a h)]; rfl
+  have hd : a (.wire 79 55) = (row a 77).isDummy := by rw [(publicBatchWrapper86_f708 a h), (publicBatchWrapper86_f706 a h), (publicBatchWrapper86_f707 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2789 a h), by rw [← hd, ← (publicBatchWrapper86_f2790 a h), (publicBatchWrapper86_f2791 a h), kone]⟩
 
 
@@ -4429,14 +4429,14 @@ theorem feeAt_77 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 77).isDummy (row a 77).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 75 55) = (row a 77).isDummy := by rw [(publicBatchWrapper86_f631 a h), (publicBatchWrapper86_f629 a h), (publicBatchWrapper86_f630 a h)]; rfl
+  have hd : a (.wire 79 55) = (row a 77).isDummy := by rw [(publicBatchWrapper86_f708 a h), (publicBatchWrapper86_f706 a h), (publicBatchWrapper86_f707 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2792 a h), by rw [← hd, ← (publicBatchWrapper86_f2793 a h), (publicBatchWrapper86_f2794 a h), kone]⟩
 
 
 theorem blockAt_77 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 77).isDummy (row a 77).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 75 55) = (row a 77).isDummy := by rw [(publicBatchWrapper86_f631 a h), (publicBatchWrapper86_f629 a h), (publicBatchWrapper86_f630 a h)]; rfl
+  have hd : a (.wire 79 55) = (row a 77).isDummy := by rw [(publicBatchWrapper86_f708 a h), (publicBatchWrapper86_f706 a h), (publicBatchWrapper86_f707 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4468,17 +4468,17 @@ theorem dummyAt_78 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 78) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f632 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f633 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f634 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f635 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f710 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f711 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f712 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f713 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_78 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 78).isDummy (row a 78).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 77 19) = (row a 78).isDummy := by rw [(publicBatchWrapper86_f638 a h), (publicBatchWrapper86_f636 a h), (publicBatchWrapper86_f637 a h)]; rfl
+  have hd : a (.wire 81 19) = (row a 78).isDummy := by rw [(publicBatchWrapper86_f716 a h), (publicBatchWrapper86_f714 a h), (publicBatchWrapper86_f715 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2804 a h), by rw [← hd, ← (publicBatchWrapper86_f2805 a h), (publicBatchWrapper86_f2806 a h), kone]⟩
 
 
@@ -4486,14 +4486,14 @@ theorem feeAt_78 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 78).isDummy (row a 78).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 77 19) = (row a 78).isDummy := by rw [(publicBatchWrapper86_f638 a h), (publicBatchWrapper86_f636 a h), (publicBatchWrapper86_f637 a h)]; rfl
+  have hd : a (.wire 81 19) = (row a 78).isDummy := by rw [(publicBatchWrapper86_f716 a h), (publicBatchWrapper86_f714 a h), (publicBatchWrapper86_f715 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2807 a h), by rw [← hd, ← (publicBatchWrapper86_f2808 a h), (publicBatchWrapper86_f2809 a h), kone]⟩
 
 
 theorem blockAt_78 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 78).isDummy (row a 78).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 77 19) = (row a 78).isDummy := by rw [(publicBatchWrapper86_f638 a h), (publicBatchWrapper86_f636 a h), (publicBatchWrapper86_f637 a h)]; rfl
+  have hd : a (.wire 81 19) = (row a 78).isDummy := by rw [(publicBatchWrapper86_f716 a h), (publicBatchWrapper86_f714 a h), (publicBatchWrapper86_f715 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4525,17 +4525,17 @@ theorem dummyAt_79 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 79) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f639 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f640 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f641 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f642 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f718 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f719 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f720 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f721 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_79 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 79).isDummy (row a 79).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 77 63) = (row a 79).isDummy := by rw [(publicBatchWrapper86_f645 a h), (publicBatchWrapper86_f643 a h), (publicBatchWrapper86_f644 a h)]; rfl
+  have hd : a (.wire 81 63) = (row a 79).isDummy := by rw [(publicBatchWrapper86_f724 a h), (publicBatchWrapper86_f722 a h), (publicBatchWrapper86_f723 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2819 a h), by rw [← hd, ← (publicBatchWrapper86_f2820 a h), (publicBatchWrapper86_f2821 a h), kone]⟩
 
 
@@ -4543,14 +4543,14 @@ theorem feeAt_79 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 79).isDummy (row a 79).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 77 63) = (row a 79).isDummy := by rw [(publicBatchWrapper86_f645 a h), (publicBatchWrapper86_f643 a h), (publicBatchWrapper86_f644 a h)]; rfl
+  have hd : a (.wire 81 63) = (row a 79).isDummy := by rw [(publicBatchWrapper86_f724 a h), (publicBatchWrapper86_f722 a h), (publicBatchWrapper86_f723 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2822 a h), by rw [← hd, ← (publicBatchWrapper86_f2823 a h), (publicBatchWrapper86_f2824 a h), kone]⟩
 
 
 theorem blockAt_79 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 79).isDummy (row a 79).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 77 63) = (row a 79).isDummy := by rw [(publicBatchWrapper86_f645 a h), (publicBatchWrapper86_f643 a h), (publicBatchWrapper86_f644 a h)]; rfl
+  have hd : a (.wire 81 63) = (row a 79).isDummy := by rw [(publicBatchWrapper86_f724 a h), (publicBatchWrapper86_f722 a h), (publicBatchWrapper86_f723 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4582,17 +4582,17 @@ theorem dummyAt_80 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 80) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f646 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f647 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f648 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f649 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f726 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f727 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f728 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f729 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_80 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 80).isDummy (row a 80).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 79 27) = (row a 80).isDummy := by rw [(publicBatchWrapper86_f652 a h), (publicBatchWrapper86_f650 a h), (publicBatchWrapper86_f651 a h)]; rfl
+  have hd : a (.wire 83 27) = (row a 80).isDummy := by rw [(publicBatchWrapper86_f732 a h), (publicBatchWrapper86_f730 a h), (publicBatchWrapper86_f731 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2834 a h), by rw [← hd, ← (publicBatchWrapper86_f2835 a h), (publicBatchWrapper86_f2836 a h), kone]⟩
 
 
@@ -4600,14 +4600,14 @@ theorem feeAt_80 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 80).isDummy (row a 80).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 79 27) = (row a 80).isDummy := by rw [(publicBatchWrapper86_f652 a h), (publicBatchWrapper86_f650 a h), (publicBatchWrapper86_f651 a h)]; rfl
+  have hd : a (.wire 83 27) = (row a 80).isDummy := by rw [(publicBatchWrapper86_f732 a h), (publicBatchWrapper86_f730 a h), (publicBatchWrapper86_f731 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2837 a h), by rw [← hd, ← (publicBatchWrapper86_f2838 a h), (publicBatchWrapper86_f2839 a h), kone]⟩
 
 
 theorem blockAt_80 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 80).isDummy (row a 80).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 79 27) = (row a 80).isDummy := by rw [(publicBatchWrapper86_f652 a h), (publicBatchWrapper86_f650 a h), (publicBatchWrapper86_f651 a h)]; rfl
+  have hd : a (.wire 83 27) = (row a 80).isDummy := by rw [(publicBatchWrapper86_f732 a h), (publicBatchWrapper86_f730 a h), (publicBatchWrapper86_f731 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4639,17 +4639,17 @@ theorem dummyAt_81 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 81) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f653 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f654 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f655 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f656 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f734 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f735 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f736 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f737 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_81 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 81).isDummy (row a 81).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 79 71) = (row a 81).isDummy := by rw [(publicBatchWrapper86_f659 a h), (publicBatchWrapper86_f657 a h), (publicBatchWrapper86_f658 a h)]; rfl
+  have hd : a (.wire 83 71) = (row a 81).isDummy := by rw [(publicBatchWrapper86_f740 a h), (publicBatchWrapper86_f738 a h), (publicBatchWrapper86_f739 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2849 a h), by rw [← hd, ← (publicBatchWrapper86_f2850 a h), (publicBatchWrapper86_f2851 a h), kone]⟩
 
 
@@ -4657,14 +4657,14 @@ theorem feeAt_81 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 81).isDummy (row a 81).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 79 71) = (row a 81).isDummy := by rw [(publicBatchWrapper86_f659 a h), (publicBatchWrapper86_f657 a h), (publicBatchWrapper86_f658 a h)]; rfl
+  have hd : a (.wire 83 71) = (row a 81).isDummy := by rw [(publicBatchWrapper86_f740 a h), (publicBatchWrapper86_f738 a h), (publicBatchWrapper86_f739 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2852 a h), by rw [← hd, ← (publicBatchWrapper86_f2853 a h), (publicBatchWrapper86_f2854 a h), kone]⟩
 
 
 theorem blockAt_81 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 81).isDummy (row a 81).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 79 71) = (row a 81).isDummy := by rw [(publicBatchWrapper86_f659 a h), (publicBatchWrapper86_f657 a h), (publicBatchWrapper86_f658 a h)]; rfl
+  have hd : a (.wire 83 71) = (row a 81).isDummy := by rw [(publicBatchWrapper86_f740 a h), (publicBatchWrapper86_f738 a h), (publicBatchWrapper86_f739 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4696,17 +4696,17 @@ theorem dummyAt_82 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 82) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f660 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f661 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f662 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f663 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f742 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f743 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f744 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f745 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_82 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 82).isDummy (row a 82).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 80 35) = (row a 82).isDummy := by rw [(publicBatchWrapper86_f666 a h), (publicBatchWrapper86_f664 a h), (publicBatchWrapper86_f665 a h)]; rfl
+  have hd : a (.wire 85 35) = (row a 82).isDummy := by rw [(publicBatchWrapper86_f748 a h), (publicBatchWrapper86_f746 a h), (publicBatchWrapper86_f747 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2864 a h), by rw [← hd, ← (publicBatchWrapper86_f2865 a h), (publicBatchWrapper86_f2866 a h), kone]⟩
 
 
@@ -4714,14 +4714,14 @@ theorem feeAt_82 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 82).isDummy (row a 82).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 80 35) = (row a 82).isDummy := by rw [(publicBatchWrapper86_f666 a h), (publicBatchWrapper86_f664 a h), (publicBatchWrapper86_f665 a h)]; rfl
+  have hd : a (.wire 85 35) = (row a 82).isDummy := by rw [(publicBatchWrapper86_f748 a h), (publicBatchWrapper86_f746 a h), (publicBatchWrapper86_f747 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2867 a h), by rw [← hd, ← (publicBatchWrapper86_f2868 a h), (publicBatchWrapper86_f2869 a h), kone]⟩
 
 
 theorem blockAt_82 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 82).isDummy (row a 82).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 80 35) = (row a 82).isDummy := by rw [(publicBatchWrapper86_f666 a h), (publicBatchWrapper86_f664 a h), (publicBatchWrapper86_f665 a h)]; rfl
+  have hd : a (.wire 85 35) = (row a 82).isDummy := by rw [(publicBatchWrapper86_f748 a h), (publicBatchWrapper86_f746 a h), (publicBatchWrapper86_f747 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4753,17 +4753,17 @@ theorem dummyAt_83 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 83) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f667 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f668 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f669 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f670 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f750 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f751 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f752 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f753 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_83 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 83).isDummy (row a 83).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 80 79) = (row a 83).isDummy := by rw [(publicBatchWrapper86_f673 a h), (publicBatchWrapper86_f671 a h), (publicBatchWrapper86_f672 a h)]; rfl
+  have hd : a (.wire 85 79) = (row a 83).isDummy := by rw [(publicBatchWrapper86_f756 a h), (publicBatchWrapper86_f754 a h), (publicBatchWrapper86_f755 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2879 a h), by rw [← hd, ← (publicBatchWrapper86_f2880 a h), (publicBatchWrapper86_f2881 a h), kone]⟩
 
 
@@ -4771,14 +4771,14 @@ theorem feeAt_83 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 83).isDummy (row a 83).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 80 79) = (row a 83).isDummy := by rw [(publicBatchWrapper86_f673 a h), (publicBatchWrapper86_f671 a h), (publicBatchWrapper86_f672 a h)]; rfl
+  have hd : a (.wire 85 79) = (row a 83).isDummy := by rw [(publicBatchWrapper86_f756 a h), (publicBatchWrapper86_f754 a h), (publicBatchWrapper86_f755 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2882 a h), by rw [← hd, ← (publicBatchWrapper86_f2883 a h), (publicBatchWrapper86_f2884 a h), kone]⟩
 
 
 theorem blockAt_83 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 83).isDummy (row a 83).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 80 79) = (row a 83).isDummy := by rw [(publicBatchWrapper86_f673 a h), (publicBatchWrapper86_f671 a h), (publicBatchWrapper86_f672 a h)]; rfl
+  have hd : a (.wire 85 79) = (row a 83).isDummy := by rw [(publicBatchWrapper86_f756 a h), (publicBatchWrapper86_f754 a h), (publicBatchWrapper86_f755 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4810,17 +4810,17 @@ theorem dummyAt_84 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 84) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f674 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f675 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f676 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f677 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f758 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f759 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f760 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f761 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_84 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 84).isDummy (row a 84).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 82 43) = (row a 84).isDummy := by rw [(publicBatchWrapper86_f680 a h), (publicBatchWrapper86_f678 a h), (publicBatchWrapper86_f679 a h)]; rfl
+  have hd : a (.wire 86 43) = (row a 84).isDummy := by rw [(publicBatchWrapper86_f764 a h), (publicBatchWrapper86_f762 a h), (publicBatchWrapper86_f763 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2894 a h), by rw [← hd, ← (publicBatchWrapper86_f2895 a h), (publicBatchWrapper86_f2896 a h), kone]⟩
 
 
@@ -4828,14 +4828,14 @@ theorem feeAt_84 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 84).isDummy (row a 84).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 82 43) = (row a 84).isDummy := by rw [(publicBatchWrapper86_f680 a h), (publicBatchWrapper86_f678 a h), (publicBatchWrapper86_f679 a h)]; rfl
+  have hd : a (.wire 86 43) = (row a 84).isDummy := by rw [(publicBatchWrapper86_f764 a h), (publicBatchWrapper86_f762 a h), (publicBatchWrapper86_f763 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2897 a h), by rw [← hd, ← (publicBatchWrapper86_f2898 a h), (publicBatchWrapper86_f2899 a h), kone]⟩
 
 
 theorem blockAt_84 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 84).isDummy (row a 84).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 82 43) = (row a 84).isDummy := by rw [(publicBatchWrapper86_f680 a h), (publicBatchWrapper86_f678 a h), (publicBatchWrapper86_f679 a h)]; rfl
+  have hd : a (.wire 86 43) = (row a 84).isDummy := by rw [(publicBatchWrapper86_f764 a h), (publicBatchWrapper86_f762 a h), (publicBatchWrapper86_f763 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h
@@ -4867,17 +4867,17 @@ theorem dummyAt_85 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a)
     DummyCheck (row a 85) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
   intro j; fin_cases j
-  · have e := (publicBatchWrapper86_f681 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f682 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f683 a h); rw [kzero] at e; exact e
-  · have e := (publicBatchWrapper86_f684 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f766 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f767 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f768 a h); rw [kzero] at e; exact e
+  · have e := (publicBatchWrapper86_f769 a h); rw [kzero] at e; exact e
 
 
 theorem assetAt_85 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 85).isDummy (row a 85).assetId
       (scanRef (rows a) fun t => t.1.assetId) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 84 7) = (row a 85).isDummy := by rw [(publicBatchWrapper86_f687 a h), (publicBatchWrapper86_f685 a h), (publicBatchWrapper86_f686 a h)]; rfl
+  have hd : a (.wire 88 7) = (row a 85).isDummy := by rw [(publicBatchWrapper86_f772 a h), (publicBatchWrapper86_f770 a h), (publicBatchWrapper86_f771 a h)]; rfl
   exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper86_f2909 a h), by rw [← hd, ← (publicBatchWrapper86_f2910 a h), (publicBatchWrapper86_f2911 a h), kone]⟩
 
 
@@ -4885,14 +4885,14 @@ theorem feeAt_85 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     ConsistencyCheck (row a 85).isDummy (row a 85).fee
       (scanRef (rows a) fun t => t.1.fee) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 84 7) = (row a 85).isDummy := by rw [(publicBatchWrapper86_f687 a h), (publicBatchWrapper86_f685 a h), (publicBatchWrapper86_f686 a h)]; rfl
+  have hd : a (.wire 88 7) = (row a 85).isDummy := by rw [(publicBatchWrapper86_f772 a h), (publicBatchWrapper86_f770 a h), (publicBatchWrapper86_f771 a h)]; rfl
   exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper86_f2912 a h), by rw [← hd, ← (publicBatchWrapper86_f2913 a h), (publicBatchWrapper86_f2914 a h), kone]⟩
 
 
 theorem blockAt_85 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
     DigestConsistencyCheck (row a 85).isDummy (row a 85).blockHash (blockRef (rows a)) := by
   obtain ⟨kslots, ktot, kzero, kone⟩ := consts a h
-  have hd : a (.wire 84 7) = (row a 85).isDummy := by rw [(publicBatchWrapper86_f687 a h), (publicBatchWrapper86_f685 a h), (publicBatchWrapper86_f686 a h)]; rfl
+  have hd : a (.wire 88 7) = (row a 85).isDummy := by rw [(publicBatchWrapper86_f772 a h), (publicBatchWrapper86_f770 a h), (publicBatchWrapper86_f771 a h)]; rfl
   have hblk : ∀ j, a (![.wire 165 15, .wire 165 23, .wire 165 31, .wire 165 39] j) = blockRef (rows a) j := by
     intro j; fin_cases j
     · exact blockLimb_0 a h

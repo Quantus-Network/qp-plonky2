@@ -77,10 +77,12 @@ fn wrapper_trace_shape() {
         let count = |f: fn(&Fact) -> bool| t.calls.iter().filter(|c| f(&c.fact)).count();
         // Per inner: one dummy check + three consistency checks, `bytes_digest_eq`/`is_equal`.
         assert_eq!(count(|f| matches!(f, Fact::IsEqual { .. })), n * 10);
-        // Per inner: 7 first-real selects + slot limbs + nullifier limbs.
+        // Per inner: 7 first-real selects.
+        assert_eq!(count(|f| matches!(f, Fact::Select { .. })), n * 7);
+        // Per inner: `is_real * limb` masking for slot limbs + nullifier limbs.
         assert_eq!(
-            count(|f| matches!(f, Fact::Select { .. })),
-            n * (7 + slots * 5 + nulls * 4)
+            count(|f| matches!(f, Fact::Mul { .. })),
+            n * (slots * 5 + nulls * 4)
         );
         // Per inner: the slot-count header pin and the three `or(is_dummy, eq) = 1`
         // consistency pins.

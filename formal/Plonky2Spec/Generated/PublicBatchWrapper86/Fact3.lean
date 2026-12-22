@@ -63,7 +63,7 @@ theorem publicBatchWrapper86_f2216 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2217 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 39) = bor (a (.wire 39 19)) (a (.wire 240 47)) := by
+    a (.wire 236 39) = bor (a (.wire 41 19)) (a (.wire 240 47)) := by
   have c15686 := (publicBatchWrapper86_copies490 a h).2.2.2.2.2.2.1
   have c15687 := (publicBatchWrapper86_copies490 a h).2.2.2.2.2.2.2.1
   have c15688 := (publicBatchWrapper86_copies490 a h).2.2.2.2.2.2.2.2.1
@@ -131,7 +131,7 @@ theorem publicBatchWrapper86_f2219 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c15709.trans k2 - hc
 
 theorem publicBatchWrapper86_f2220 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 43) = bor (a (.wire 39 63)) (a (.virt 18363)) := by
+    a (.wire 236 43) = bor (a (.wire 41 63)) (a (.virt 18363)) := by
   have c15710 := (publicBatchWrapper86_copies490 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c15711 := (publicBatchWrapper86_copies490 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c15712 := (publicBatchWrapper86_copies491 a h).1
@@ -199,7 +199,7 @@ theorem publicBatchWrapper86_f2222 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c15733.trans k2 - hc
 
 theorem publicBatchWrapper86_f2223 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 47) = bor (a (.wire 39 63)) (a (.virt 18365)) := by
+    a (.wire 236 47) = bor (a (.wire 41 63)) (a (.virt 18365)) := by
   have c15734 := (publicBatchWrapper86_copies491 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c15735 := (publicBatchWrapper86_copies491 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c15736 := (publicBatchWrapper86_copies491 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -432,7 +432,7 @@ theorem publicBatchWrapper86_f2231 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2232 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 51) = bor (a (.wire 39 63)) (a (.wire 243 27)) := by
+    a (.wire 236 51) = bor (a (.wire 41 63)) (a (.wire 243 27)) := by
   have c15818 := (publicBatchWrapper86_copies494 a h).2.2.2.2.2.2.2.2.2.2.1
   have c15819 := (publicBatchWrapper86_copies494 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c15820 := (publicBatchWrapper86_copies494 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -500,7 +500,7 @@ theorem publicBatchWrapper86_f2234 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c15841.trans k2 - hc
 
 theorem publicBatchWrapper86_f2235 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 55) = bor (a (.wire 41 27)) (a (.virt 18375)) := by
+    a (.wire 236 55) = bor (a (.wire 43 27)) (a (.virt 18375)) := by
   have c15842 := (publicBatchWrapper86_copies495 a h).2.2.1
   have c15843 := (publicBatchWrapper86_copies495 a h).2.2.2.1
   have c15844 := (publicBatchWrapper86_copies495 a h).2.2.2.2.1
@@ -568,7 +568,7 @@ theorem publicBatchWrapper86_f2237 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c15865.trans k2 - hc
 
 theorem publicBatchWrapper86_f2238 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 59) = bor (a (.wire 41 27)) (a (.virt 18377)) := by
+    a (.wire 236 59) = bor (a (.wire 43 27)) (a (.virt 18377)) := by
   have c15866 := (publicBatchWrapper86_copies495 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c15867 := (publicBatchWrapper86_copies495 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c15868 := (publicBatchWrapper86_copies495 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -801,7 +801,7 @@ theorem publicBatchWrapper86_f2246 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2247 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 63) = bor (a (.wire 41 27)) (a (.wire 245 7)) := by
+    a (.wire 236 63) = bor (a (.wire 43 27)) (a (.wire 245 7)) := by
   have c15950 := (publicBatchWrapper86_copies498 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c15951 := (publicBatchWrapper86_copies498 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c15952 := (publicBatchWrapper86_copies498 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -869,7 +869,7 @@ theorem publicBatchWrapper86_f2249 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c15973.trans k2 - hc
 
 theorem publicBatchWrapper86_f2250 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 67) = bor (a (.wire 41 71)) (a (.virt 18387)) := by
+    a (.wire 236 67) = bor (a (.wire 43 71)) (a (.virt 18387)) := by
   have c15974 := (publicBatchWrapper86_copies499 a h).2.2.2.2.2.2.1
   have c15975 := (publicBatchWrapper86_copies499 a h).2.2.2.2.2.2.2.1
   have c15976 := (publicBatchWrapper86_copies499 a h).2.2.2.2.2.2.2.2.1
@@ -937,7 +937,7 @@ theorem publicBatchWrapper86_f2252 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c15997.trans k2 - hc
 
 theorem publicBatchWrapper86_f2253 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 71) = bor (a (.wire 41 71)) (a (.virt 18389)) := by
+    a (.wire 236 71) = bor (a (.wire 43 71)) (a (.virt 18389)) := by
   have c15998 := (publicBatchWrapper86_copies499 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c15999 := (publicBatchWrapper86_copies499 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c16000 := (publicBatchWrapper86_copies500 a h).1
@@ -1170,7 +1170,7 @@ theorem publicBatchWrapper86_f2261 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2262 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 75) = bor (a (.wire 41 71)) (a (.wire 245 67)) := by
+    a (.wire 236 75) = bor (a (.wire 43 71)) (a (.wire 245 67)) := by
   have c16082 := (publicBatchWrapper86_copies502 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16083 := (publicBatchWrapper86_copies502 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16084 := (publicBatchWrapper86_copies502 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -1238,7 +1238,7 @@ theorem publicBatchWrapper86_f2264 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16105.trans k2 - hc
 
 theorem publicBatchWrapper86_f2265 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 236 79) = bor (a (.wire 42 35)) (a (.virt 18399)) := by
+    a (.wire 236 79) = bor (a (.wire 45 35)) (a (.virt 18399)) := by
   have c16106 := (publicBatchWrapper86_copies503 a h).2.2.2.2.2.2.2.2.2.2.1
   have c16107 := (publicBatchWrapper86_copies503 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c16108 := (publicBatchWrapper86_copies503 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -1306,7 +1306,7 @@ theorem publicBatchWrapper86_f2267 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16129.trans k2 - hc
 
 theorem publicBatchWrapper86_f2268 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 3) = bor (a (.wire 42 35)) (a (.virt 18401)) := by
+    a (.wire 248 3) = bor (a (.wire 45 35)) (a (.virt 18401)) := by
   have c16130 := (publicBatchWrapper86_copies504 a h).2.2.1
   have c16131 := (publicBatchWrapper86_copies504 a h).2.2.2.1
   have c16132 := (publicBatchWrapper86_copies504 a h).2.2.2.2.1
@@ -1539,7 +1539,7 @@ theorem publicBatchWrapper86_f2276 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2277 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 7) = bor (a (.wire 42 35)) (a (.wire 247 47)) := by
+    a (.wire 248 7) = bor (a (.wire 45 35)) (a (.wire 247 47)) := by
   have c16214 := (publicBatchWrapper86_copies506 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16215 := (publicBatchWrapper86_copies506 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16216 := (publicBatchWrapper86_copies506 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -1607,7 +1607,7 @@ theorem publicBatchWrapper86_f2279 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16237.trans k2 - hc
 
 theorem publicBatchWrapper86_f2280 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 11) = bor (a (.wire 42 79)) (a (.virt 18411)) := by
+    a (.wire 248 11) = bor (a (.wire 45 79)) (a (.virt 18411)) := by
   have c16238 := (publicBatchWrapper86_copies507 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16239 := (publicBatchWrapper86_copies507 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16240 := (publicBatchWrapper86_copies507 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -1675,7 +1675,7 @@ theorem publicBatchWrapper86_f2282 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16261.trans k2 - hc
 
 theorem publicBatchWrapper86_f2283 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 15) = bor (a (.wire 42 79)) (a (.virt 18413)) := by
+    a (.wire 248 15) = bor (a (.wire 45 79)) (a (.virt 18413)) := by
   have c16262 := (publicBatchWrapper86_copies508 a h).2.2.2.2.2.2.1
   have c16263 := (publicBatchWrapper86_copies508 a h).2.2.2.2.2.2.2.1
   have c16264 := (publicBatchWrapper86_copies508 a h).2.2.2.2.2.2.2.2.1
@@ -1908,7 +1908,7 @@ theorem publicBatchWrapper86_f2291 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2292 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 19) = bor (a (.wire 42 79)) (a (.wire 251 27)) := by
+    a (.wire 248 19) = bor (a (.wire 45 79)) (a (.wire 251 27)) := by
   have c16346 := (publicBatchWrapper86_copies510 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16347 := (publicBatchWrapper86_copies510 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16348 := (publicBatchWrapper86_copies510 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -1976,7 +1976,7 @@ theorem publicBatchWrapper86_f2294 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16369.trans k2 - hc
 
 theorem publicBatchWrapper86_f2295 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 23) = bor (a (.wire 44 43)) (a (.virt 18423)) := by
+    a (.wire 248 23) = bor (a (.wire 46 43)) (a (.virt 18423)) := by
   have c16370 := (publicBatchWrapper86_copies511 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16371 := (publicBatchWrapper86_copies511 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16372 := (publicBatchWrapper86_copies511 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -2044,7 +2044,7 @@ theorem publicBatchWrapper86_f2297 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16393.trans k2 - hc
 
 theorem publicBatchWrapper86_f2298 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 27) = bor (a (.wire 44 43)) (a (.virt 18425)) := by
+    a (.wire 248 27) = bor (a (.wire 46 43)) (a (.virt 18425)) := by
   have c16394 := (publicBatchWrapper86_copies512 a h).2.2.2.2.2.2.2.2.2.2.1
   have c16395 := (publicBatchWrapper86_copies512 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c16396 := (publicBatchWrapper86_copies512 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -2277,7 +2277,7 @@ theorem publicBatchWrapper86_f2306 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2307 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 31) = bor (a (.wire 44 43)) (a (.wire 253 7)) := by
+    a (.wire 248 31) = bor (a (.wire 46 43)) (a (.wire 253 7)) := by
   have c16478 := (publicBatchWrapper86_copies514 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16479 := (publicBatchWrapper86_copies514 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c16480 := (publicBatchWrapper86_copies515 a h).1
@@ -2345,7 +2345,7 @@ theorem publicBatchWrapper86_f2309 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16501.trans k2 - hc
 
 theorem publicBatchWrapper86_f2310 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 35) = bor (a (.wire 46 7)) (a (.virt 18435)) := by
+    a (.wire 248 35) = bor (a (.wire 48 7)) (a (.virt 18435)) := by
   have c16502 := (publicBatchWrapper86_copies515 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16503 := (publicBatchWrapper86_copies515 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16504 := (publicBatchWrapper86_copies515 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -2413,7 +2413,7 @@ theorem publicBatchWrapper86_f2312 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16525.trans k2 - hc
 
 theorem publicBatchWrapper86_f2313 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 39) = bor (a (.wire 46 7)) (a (.virt 18437)) := by
+    a (.wire 248 39) = bor (a (.wire 48 7)) (a (.virt 18437)) := by
   have c16526 := (publicBatchWrapper86_copies516 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16527 := (publicBatchWrapper86_copies516 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16528 := (publicBatchWrapper86_copies516 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -2646,7 +2646,7 @@ theorem publicBatchWrapper86_f2321 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2322 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 43) = bor (a (.wire 46 7)) (a (.wire 253 67)) := by
+    a (.wire 248 43) = bor (a (.wire 48 7)) (a (.wire 253 67)) := by
   have c16610 := (publicBatchWrapper86_copies519 a h).2.2.1
   have c16611 := (publicBatchWrapper86_copies519 a h).2.2.2.1
   have c16612 := (publicBatchWrapper86_copies519 a h).2.2.2.2.1
@@ -2714,7 +2714,7 @@ theorem publicBatchWrapper86_f2324 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16633.trans k2 - hc
 
 theorem publicBatchWrapper86_f2325 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 47) = bor (a (.wire 46 51)) (a (.virt 18447)) := by
+    a (.wire 248 47) = bor (a (.wire 48 51)) (a (.virt 18447)) := by
   have c16634 := (publicBatchWrapper86_copies519 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16635 := (publicBatchWrapper86_copies519 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16636 := (publicBatchWrapper86_copies519 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -2782,7 +2782,7 @@ theorem publicBatchWrapper86_f2327 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16657.trans k2 - hc
 
 theorem publicBatchWrapper86_f2328 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 51) = bor (a (.wire 46 51)) (a (.virt 18449)) := by
+    a (.wire 248 51) = bor (a (.wire 48 51)) (a (.virt 18449)) := by
   have c16658 := (publicBatchWrapper86_copies520 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16659 := (publicBatchWrapper86_copies520 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16660 := (publicBatchWrapper86_copies520 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3015,7 +3015,7 @@ theorem publicBatchWrapper86_f2336 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2337 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 55) = bor (a (.wire 46 51)) (a (.wire 256 47)) := by
+    a (.wire 248 55) = bor (a (.wire 48 51)) (a (.wire 256 47)) := by
   have c16742 := (publicBatchWrapper86_copies523 a h).2.2.2.2.2.2.1
   have c16743 := (publicBatchWrapper86_copies523 a h).2.2.2.2.2.2.2.1
   have c16744 := (publicBatchWrapper86_copies523 a h).2.2.2.2.2.2.2.2.1
@@ -3083,7 +3083,7 @@ theorem publicBatchWrapper86_f2339 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16765.trans k2 - hc
 
 theorem publicBatchWrapper86_f2340 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 59) = bor (a (.wire 48 15)) (a (.virt 18459)) := by
+    a (.wire 248 59) = bor (a (.wire 50 15)) (a (.virt 18459)) := by
   have c16766 := (publicBatchWrapper86_copies523 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16767 := (publicBatchWrapper86_copies523 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c16768 := (publicBatchWrapper86_copies524 a h).1
@@ -3151,7 +3151,7 @@ theorem publicBatchWrapper86_f2342 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16789.trans k2 - hc
 
 theorem publicBatchWrapper86_f2343 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 63) = bor (a (.wire 48 15)) (a (.virt 18461)) := by
+    a (.wire 248 63) = bor (a (.wire 50 15)) (a (.virt 18461)) := by
   have c16790 := (publicBatchWrapper86_copies524 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16791 := (publicBatchWrapper86_copies524 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16792 := (publicBatchWrapper86_copies524 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3384,7 +3384,7 @@ theorem publicBatchWrapper86_f2351 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2352 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 67) = bor (a (.wire 48 15)) (a (.wire 258 27)) := by
+    a (.wire 248 67) = bor (a (.wire 50 15)) (a (.wire 258 27)) := by
   have c16874 := (publicBatchWrapper86_copies527 a h).2.2.2.2.2.2.2.2.2.2.1
   have c16875 := (publicBatchWrapper86_copies527 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c16876 := (publicBatchWrapper86_copies527 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3452,7 +3452,7 @@ theorem publicBatchWrapper86_f2354 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16897.trans k2 - hc
 
 theorem publicBatchWrapper86_f2355 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 71) = bor (a (.wire 48 59)) (a (.virt 18471)) := by
+    a (.wire 248 71) = bor (a (.wire 50 59)) (a (.virt 18471)) := by
   have c16898 := (publicBatchWrapper86_copies528 a h).2.2.1
   have c16899 := (publicBatchWrapper86_copies528 a h).2.2.2.1
   have c16900 := (publicBatchWrapper86_copies528 a h).2.2.2.2.1
@@ -3520,7 +3520,7 @@ theorem publicBatchWrapper86_f2357 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c16921.trans k2 - hc
 
 theorem publicBatchWrapper86_f2358 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 75) = bor (a (.wire 48 59)) (a (.virt 18473)) := by
+    a (.wire 248 75) = bor (a (.wire 50 59)) (a (.virt 18473)) := by
   have c16922 := (publicBatchWrapper86_copies528 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16923 := (publicBatchWrapper86_copies528 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c16924 := (publicBatchWrapper86_copies528 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3753,7 +3753,7 @@ theorem publicBatchWrapper86_f2366 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2367 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 248 79) = bor (a (.wire 48 59)) (a (.wire 260 7)) := by
+    a (.wire 248 79) = bor (a (.wire 50 59)) (a (.wire 260 7)) := by
   have c17006 := (publicBatchWrapper86_copies531 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17007 := (publicBatchWrapper86_copies531 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17008 := (publicBatchWrapper86_copies531 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -3821,7 +3821,7 @@ theorem publicBatchWrapper86_f2369 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17029.trans k2 - hc
 
 theorem publicBatchWrapper86_f2370 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 3) = bor (a (.wire 49 23)) (a (.virt 18483)) := by
+    a (.wire 262 3) = bor (a (.wire 52 23)) (a (.virt 18483)) := by
   have c17030 := (publicBatchWrapper86_copies532 a h).2.2.2.2.2.2.1
   have c17031 := (publicBatchWrapper86_copies532 a h).2.2.2.2.2.2.2.1
   have c17032 := (publicBatchWrapper86_copies532 a h).2.2.2.2.2.2.2.2.1
@@ -3889,7 +3889,7 @@ theorem publicBatchWrapper86_f2372 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17053.trans k2 - hc
 
 theorem publicBatchWrapper86_f2373 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 7) = bor (a (.wire 49 23)) (a (.virt 18485)) := by
+    a (.wire 262 7) = bor (a (.wire 52 23)) (a (.virt 18485)) := by
   have c17054 := (publicBatchWrapper86_copies532 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17055 := (publicBatchWrapper86_copies532 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c17056 := (publicBatchWrapper86_copies533 a h).1
@@ -4122,7 +4122,7 @@ theorem publicBatchWrapper86_f2381 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2382 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 11) = bor (a (.wire 49 23)) (a (.wire 260 67)) := by
+    a (.wire 262 11) = bor (a (.wire 52 23)) (a (.wire 260 67)) := by
   have c17138 := (publicBatchWrapper86_copies535 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17139 := (publicBatchWrapper86_copies535 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17140 := (publicBatchWrapper86_copies535 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4190,7 +4190,7 @@ theorem publicBatchWrapper86_f2384 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17161.trans k2 - hc
 
 theorem publicBatchWrapper86_f2385 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 15) = bor (a (.wire 49 67)) (a (.virt 18495)) := by
+    a (.wire 262 15) = bor (a (.wire 52 67)) (a (.virt 18495)) := by
   have c17162 := (publicBatchWrapper86_copies536 a h).2.2.2.2.2.2.2.2.2.2.1
   have c17163 := (publicBatchWrapper86_copies536 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c17164 := (publicBatchWrapper86_copies536 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4258,7 +4258,7 @@ theorem publicBatchWrapper86_f2387 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17185.trans k2 - hc
 
 theorem publicBatchWrapper86_f2388 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 19) = bor (a (.wire 49 67)) (a (.virt 18497)) := by
+    a (.wire 262 19) = bor (a (.wire 52 67)) (a (.virt 18497)) := by
   have c17186 := (publicBatchWrapper86_copies537 a h).2.2.1
   have c17187 := (publicBatchWrapper86_copies537 a h).2.2.2.1
   have c17188 := (publicBatchWrapper86_copies537 a h).2.2.2.2.1
@@ -4491,7 +4491,7 @@ theorem publicBatchWrapper86_f2396 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2397 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 23) = bor (a (.wire 49 67)) (a (.wire 264 47)) := by
+    a (.wire 262 23) = bor (a (.wire 52 67)) (a (.wire 264 47)) := by
   have c17270 := (publicBatchWrapper86_copies539 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17271 := (publicBatchWrapper86_copies539 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17272 := (publicBatchWrapper86_copies539 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4559,7 +4559,7 @@ theorem publicBatchWrapper86_f2399 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17293.trans k2 - hc
 
 theorem publicBatchWrapper86_f2400 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 27) = bor (a (.wire 51 31)) (a (.virt 18507)) := by
+    a (.wire 262 27) = bor (a (.wire 54 31)) (a (.virt 18507)) := by
   have c17294 := (publicBatchWrapper86_copies540 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17295 := (publicBatchWrapper86_copies540 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17296 := (publicBatchWrapper86_copies540 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4627,7 +4627,7 @@ theorem publicBatchWrapper86_f2402 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17317.trans k2 - hc
 
 theorem publicBatchWrapper86_f2403 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 31) = bor (a (.wire 51 31)) (a (.virt 18509)) := by
+    a (.wire 262 31) = bor (a (.wire 54 31)) (a (.virt 18509)) := by
   have c17318 := (publicBatchWrapper86_copies541 a h).2.2.2.2.2.2.1
   have c17319 := (publicBatchWrapper86_copies541 a h).2.2.2.2.2.2.2.1
   have c17320 := (publicBatchWrapper86_copies541 a h).2.2.2.2.2.2.2.2.1
@@ -4860,7 +4860,7 @@ theorem publicBatchWrapper86_f2411 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2412 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 35) = bor (a (.wire 51 31)) (a (.wire 266 27)) := by
+    a (.wire 262 35) = bor (a (.wire 54 31)) (a (.wire 266 27)) := by
   have c17402 := (publicBatchWrapper86_copies543 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17403 := (publicBatchWrapper86_copies543 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17404 := (publicBatchWrapper86_copies543 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4928,7 +4928,7 @@ theorem publicBatchWrapper86_f2414 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17425.trans k2 - hc
 
 theorem publicBatchWrapper86_f2415 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 39) = bor (a (.wire 51 75)) (a (.virt 18519)) := by
+    a (.wire 262 39) = bor (a (.wire 54 75)) (a (.virt 18519)) := by
   have c17426 := (publicBatchWrapper86_copies544 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17427 := (publicBatchWrapper86_copies544 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17428 := (publicBatchWrapper86_copies544 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -4996,7 +4996,7 @@ theorem publicBatchWrapper86_f2417 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17449.trans k2 - hc
 
 theorem publicBatchWrapper86_f2418 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 43) = bor (a (.wire 51 75)) (a (.virt 18521)) := by
+    a (.wire 262 43) = bor (a (.wire 54 75)) (a (.virt 18521)) := by
   have c17450 := (publicBatchWrapper86_copies545 a h).2.2.2.2.2.2.2.2.2.2.1
   have c17451 := (publicBatchWrapper86_copies545 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c17452 := (publicBatchWrapper86_copies545 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -5229,7 +5229,7 @@ theorem publicBatchWrapper86_f2426 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2427 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 47) = bor (a (.wire 51 75)) (a (.wire 269 7)) := by
+    a (.wire 262 47) = bor (a (.wire 54 75)) (a (.wire 269 7)) := by
   have c17534 := (publicBatchWrapper86_copies547 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17535 := (publicBatchWrapper86_copies547 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c17536 := (publicBatchWrapper86_copies548 a h).1
@@ -5297,7 +5297,7 @@ theorem publicBatchWrapper86_f2429 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17557.trans k2 - hc
 
 theorem publicBatchWrapper86_f2430 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 51) = bor (a (.wire 53 39)) (a (.virt 18531)) := by
+    a (.wire 262 51) = bor (a (.wire 55 39)) (a (.virt 18531)) := by
   have c17558 := (publicBatchWrapper86_copies548 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17559 := (publicBatchWrapper86_copies548 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17560 := (publicBatchWrapper86_copies548 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -5365,7 +5365,7 @@ theorem publicBatchWrapper86_f2432 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17581.trans k2 - hc
 
 theorem publicBatchWrapper86_f2433 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 55) = bor (a (.wire 53 39)) (a (.virt 18533)) := by
+    a (.wire 262 55) = bor (a (.wire 55 39)) (a (.virt 18533)) := by
   have c17582 := (publicBatchWrapper86_copies549 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17583 := (publicBatchWrapper86_copies549 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17584 := (publicBatchWrapper86_copies549 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -5598,7 +5598,7 @@ theorem publicBatchWrapper86_f2441 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2442 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 59) = bor (a (.wire 53 39)) (a (.wire 269 67)) := by
+    a (.wire 262 59) = bor (a (.wire 55 39)) (a (.wire 269 67)) := by
   have c17666 := (publicBatchWrapper86_copies552 a h).2.2.1
   have c17667 := (publicBatchWrapper86_copies552 a h).2.2.2.1
   have c17668 := (publicBatchWrapper86_copies552 a h).2.2.2.2.1
@@ -5666,7 +5666,7 @@ theorem publicBatchWrapper86_f2444 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17689.trans k2 - hc
 
 theorem publicBatchWrapper86_f2445 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 63) = bor (a (.wire 54 3)) (a (.virt 18543)) := by
+    a (.wire 262 63) = bor (a (.wire 57 3)) (a (.virt 18543)) := by
   have c17690 := (publicBatchWrapper86_copies552 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17691 := (publicBatchWrapper86_copies552 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17692 := (publicBatchWrapper86_copies552 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -5734,7 +5734,7 @@ theorem publicBatchWrapper86_f2447 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17713.trans k2 - hc
 
 theorem publicBatchWrapper86_f2448 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 67) = bor (a (.wire 54 3)) (a (.virt 18545)) := by
+    a (.wire 262 67) = bor (a (.wire 57 3)) (a (.virt 18545)) := by
   have c17714 := (publicBatchWrapper86_copies553 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17715 := (publicBatchWrapper86_copies553 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17716 := (publicBatchWrapper86_copies553 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -5967,7 +5967,7 @@ theorem publicBatchWrapper86_f2456 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2457 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 71) = bor (a (.wire 54 3)) (a (.wire 271 47)) := by
+    a (.wire 262 71) = bor (a (.wire 57 3)) (a (.wire 271 47)) := by
   have c17798 := (publicBatchWrapper86_copies556 a h).2.2.2.2.2.2.1
   have c17799 := (publicBatchWrapper86_copies556 a h).2.2.2.2.2.2.2.1
   have c17800 := (publicBatchWrapper86_copies556 a h).2.2.2.2.2.2.2.2.1
@@ -6035,7 +6035,7 @@ theorem publicBatchWrapper86_f2459 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17821.trans k2 - hc
 
 theorem publicBatchWrapper86_f2460 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 75) = bor (a (.wire 54 47)) (a (.virt 18555)) := by
+    a (.wire 262 75) = bor (a (.wire 57 47)) (a (.virt 18555)) := by
   have c17822 := (publicBatchWrapper86_copies556 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17823 := (publicBatchWrapper86_copies556 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c17824 := (publicBatchWrapper86_copies557 a h).1
@@ -6103,7 +6103,7 @@ theorem publicBatchWrapper86_f2462 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17845.trans k2 - hc
 
 theorem publicBatchWrapper86_f2463 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 262 79) = bor (a (.wire 54 47)) (a (.virt 18557)) := by
+    a (.wire 262 79) = bor (a (.wire 57 47)) (a (.virt 18557)) := by
   have c17846 := (publicBatchWrapper86_copies557 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17847 := (publicBatchWrapper86_copies557 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17848 := (publicBatchWrapper86_copies557 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -6336,7 +6336,7 @@ theorem publicBatchWrapper86_f2471 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2472 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 3) = bor (a (.wire 54 47)) (a (.wire 273 27)) := by
+    a (.wire 275 3) = bor (a (.wire 57 47)) (a (.wire 273 27)) := by
   have c17930 := (publicBatchWrapper86_copies560 a h).2.2.2.2.2.2.2.2.2.2.1
   have c17931 := (publicBatchWrapper86_copies560 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c17932 := (publicBatchWrapper86_copies560 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -6404,7 +6404,7 @@ theorem publicBatchWrapper86_f2474 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17953.trans k2 - hc
 
 theorem publicBatchWrapper86_f2475 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 7) = bor (a (.wire 56 11)) (a (.virt 18567)) := by
+    a (.wire 275 7) = bor (a (.wire 59 11)) (a (.virt 18567)) := by
   have c17954 := (publicBatchWrapper86_copies561 a h).2.2.1
   have c17955 := (publicBatchWrapper86_copies561 a h).2.2.2.1
   have c17956 := (publicBatchWrapper86_copies561 a h).2.2.2.2.1
@@ -6472,7 +6472,7 @@ theorem publicBatchWrapper86_f2477 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c17977.trans k2 - hc
 
 theorem publicBatchWrapper86_f2478 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 11) = bor (a (.wire 56 11)) (a (.virt 18569)) := by
+    a (.wire 275 11) = bor (a (.wire 59 11)) (a (.virt 18569)) := by
   have c17978 := (publicBatchWrapper86_copies561 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17979 := (publicBatchWrapper86_copies561 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c17980 := (publicBatchWrapper86_copies561 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -6705,7 +6705,7 @@ theorem publicBatchWrapper86_f2486 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2487 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 15) = bor (a (.wire 56 11)) (a (.wire 277 7)) := by
+    a (.wire 275 15) = bor (a (.wire 59 11)) (a (.wire 277 7)) := by
   have c18062 := (publicBatchWrapper86_copies564 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18063 := (publicBatchWrapper86_copies564 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18064 := (publicBatchWrapper86_copies564 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -6773,7 +6773,7 @@ theorem publicBatchWrapper86_f2489 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18085.trans k2 - hc
 
 theorem publicBatchWrapper86_f2490 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 19) = bor (a (.wire 56 55)) (a (.virt 18579)) := by
+    a (.wire 275 19) = bor (a (.wire 59 55)) (a (.virt 18579)) := by
   have c18086 := (publicBatchWrapper86_copies565 a h).2.2.2.2.2.2.1
   have c18087 := (publicBatchWrapper86_copies565 a h).2.2.2.2.2.2.2.1
   have c18088 := (publicBatchWrapper86_copies565 a h).2.2.2.2.2.2.2.2.1
@@ -6841,7 +6841,7 @@ theorem publicBatchWrapper86_f2492 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18109.trans k2 - hc
 
 theorem publicBatchWrapper86_f2493 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 23) = bor (a (.wire 56 55)) (a (.virt 18581)) := by
+    a (.wire 275 23) = bor (a (.wire 59 55)) (a (.virt 18581)) := by
   have c18110 := (publicBatchWrapper86_copies565 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18111 := (publicBatchWrapper86_copies565 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c18112 := (publicBatchWrapper86_copies566 a h).1
@@ -7074,7 +7074,7 @@ theorem publicBatchWrapper86_f2501 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2502 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 27) = bor (a (.wire 56 55)) (a (.wire 277 67)) := by
+    a (.wire 275 27) = bor (a (.wire 59 55)) (a (.wire 277 67)) := by
   have c18194 := (publicBatchWrapper86_copies568 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18195 := (publicBatchWrapper86_copies568 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18196 := (publicBatchWrapper86_copies568 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -7142,7 +7142,7 @@ theorem publicBatchWrapper86_f2504 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18217.trans k2 - hc
 
 theorem publicBatchWrapper86_f2505 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 31) = bor (a (.wire 58 19)) (a (.virt 18591)) := by
+    a (.wire 275 31) = bor (a (.wire 61 19)) (a (.virt 18591)) := by
   have c18218 := (publicBatchWrapper86_copies569 a h).2.2.2.2.2.2.2.2.2.2.1
   have c18219 := (publicBatchWrapper86_copies569 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c18220 := (publicBatchWrapper86_copies569 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -7210,7 +7210,7 @@ theorem publicBatchWrapper86_f2507 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18241.trans k2 - hc
 
 theorem publicBatchWrapper86_f2508 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 35) = bor (a (.wire 58 19)) (a (.virt 18593)) := by
+    a (.wire 275 35) = bor (a (.wire 61 19)) (a (.virt 18593)) := by
   have c18242 := (publicBatchWrapper86_copies570 a h).2.2.1
   have c18243 := (publicBatchWrapper86_copies570 a h).2.2.2.1
   have c18244 := (publicBatchWrapper86_copies570 a h).2.2.2.2.1
@@ -7443,7 +7443,7 @@ theorem publicBatchWrapper86_f2516 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2517 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 39) = bor (a (.wire 58 19)) (a (.wire 279 47)) := by
+    a (.wire 275 39) = bor (a (.wire 61 19)) (a (.wire 279 47)) := by
   have c18326 := (publicBatchWrapper86_copies572 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18327 := (publicBatchWrapper86_copies572 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18328 := (publicBatchWrapper86_copies572 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -7511,7 +7511,7 @@ theorem publicBatchWrapper86_f2519 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18349.trans k2 - hc
 
 theorem publicBatchWrapper86_f2520 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 43) = bor (a (.wire 58 63)) (a (.virt 18603)) := by
+    a (.wire 275 43) = bor (a (.wire 61 63)) (a (.virt 18603)) := by
   have c18350 := (publicBatchWrapper86_copies573 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18351 := (publicBatchWrapper86_copies573 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18352 := (publicBatchWrapper86_copies573 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -7579,7 +7579,7 @@ theorem publicBatchWrapper86_f2522 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18373.trans k2 - hc
 
 theorem publicBatchWrapper86_f2523 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 47) = bor (a (.wire 58 63)) (a (.virt 18605)) := by
+    a (.wire 275 47) = bor (a (.wire 61 63)) (a (.virt 18605)) := by
   have c18374 := (publicBatchWrapper86_copies574 a h).2.2.2.2.2.2.1
   have c18375 := (publicBatchWrapper86_copies574 a h).2.2.2.2.2.2.2.1
   have c18376 := (publicBatchWrapper86_copies574 a h).2.2.2.2.2.2.2.2.1
@@ -7812,7 +7812,7 @@ theorem publicBatchWrapper86_f2531 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2532 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 51) = bor (a (.wire 58 63)) (a (.wire 282 27)) := by
+    a (.wire 275 51) = bor (a (.wire 61 63)) (a (.wire 282 27)) := by
   have c18458 := (publicBatchWrapper86_copies576 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18459 := (publicBatchWrapper86_copies576 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18460 := (publicBatchWrapper86_copies576 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -7880,7 +7880,7 @@ theorem publicBatchWrapper86_f2534 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18481.trans k2 - hc
 
 theorem publicBatchWrapper86_f2535 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 55) = bor (a (.wire 60 27)) (a (.virt 18615)) := by
+    a (.wire 275 55) = bor (a (.wire 63 27)) (a (.virt 18615)) := by
   have c18482 := (publicBatchWrapper86_copies577 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18483 := (publicBatchWrapper86_copies577 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18484 := (publicBatchWrapper86_copies577 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -7948,7 +7948,7 @@ theorem publicBatchWrapper86_f2537 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18505.trans k2 - hc
 
 theorem publicBatchWrapper86_f2538 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 59) = bor (a (.wire 60 27)) (a (.virt 18617)) := by
+    a (.wire 275 59) = bor (a (.wire 63 27)) (a (.virt 18617)) := by
   have c18506 := (publicBatchWrapper86_copies578 a h).2.2.2.2.2.2.2.2.2.2.1
   have c18507 := (publicBatchWrapper86_copies578 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c18508 := (publicBatchWrapper86_copies578 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -8181,7 +8181,7 @@ theorem publicBatchWrapper86_f2546 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2547 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 63) = bor (a (.wire 60 27)) (a (.wire 284 7)) := by
+    a (.wire 275 63) = bor (a (.wire 63 27)) (a (.wire 284 7)) := by
   have c18590 := (publicBatchWrapper86_copies580 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18591 := (publicBatchWrapper86_copies580 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c18592 := (publicBatchWrapper86_copies581 a h).1
@@ -8249,7 +8249,7 @@ theorem publicBatchWrapper86_f2549 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18613.trans k2 - hc
 
 theorem publicBatchWrapper86_f2550 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 67) = bor (a (.wire 60 71)) (a (.virt 18627)) := by
+    a (.wire 275 67) = bor (a (.wire 63 71)) (a (.virt 18627)) := by
   have c18614 := (publicBatchWrapper86_copies581 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18615 := (publicBatchWrapper86_copies581 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18616 := (publicBatchWrapper86_copies581 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -8317,7 +8317,7 @@ theorem publicBatchWrapper86_f2552 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18637.trans k2 - hc
 
 theorem publicBatchWrapper86_f2553 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 71) = bor (a (.wire 60 71)) (a (.virt 18629)) := by
+    a (.wire 275 71) = bor (a (.wire 63 71)) (a (.virt 18629)) := by
   have c18638 := (publicBatchWrapper86_copies582 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18639 := (publicBatchWrapper86_copies582 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18640 := (publicBatchWrapper86_copies582 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -8550,7 +8550,7 @@ theorem publicBatchWrapper86_f2561 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2562 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 75) = bor (a (.wire 60 71)) (a (.wire 284 67)) := by
+    a (.wire 275 75) = bor (a (.wire 63 71)) (a (.wire 284 67)) := by
   have c18722 := (publicBatchWrapper86_copies585 a h).2.2.1
   have c18723 := (publicBatchWrapper86_copies585 a h).2.2.2.1
   have c18724 := (publicBatchWrapper86_copies585 a h).2.2.2.2.1
@@ -8618,7 +8618,7 @@ theorem publicBatchWrapper86_f2564 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18745.trans k2 - hc
 
 theorem publicBatchWrapper86_f2565 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 275 79) = bor (a (.wire 61 35)) (a (.virt 18639)) := by
+    a (.wire 275 79) = bor (a (.wire 65 35)) (a (.virt 18639)) := by
   have c18746 := (publicBatchWrapper86_copies585 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18747 := (publicBatchWrapper86_copies585 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18748 := (publicBatchWrapper86_copies585 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -8686,7 +8686,7 @@ theorem publicBatchWrapper86_f2567 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18769.trans k2 - hc
 
 theorem publicBatchWrapper86_f2568 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 3) = bor (a (.wire 61 35)) (a (.virt 18641)) := by
+    a (.wire 287 3) = bor (a (.wire 65 35)) (a (.virt 18641)) := by
   have c18770 := (publicBatchWrapper86_copies586 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18771 := (publicBatchWrapper86_copies586 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18772 := (publicBatchWrapper86_copies586 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -8919,7 +8919,7 @@ theorem publicBatchWrapper86_f2576 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2577 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 7) = bor (a (.wire 61 35)) (a (.wire 286 47)) := by
+    a (.wire 287 7) = bor (a (.wire 65 35)) (a (.wire 286 47)) := by
   have c18854 := (publicBatchWrapper86_copies589 a h).2.2.2.2.2.2.1
   have c18855 := (publicBatchWrapper86_copies589 a h).2.2.2.2.2.2.2.1
   have c18856 := (publicBatchWrapper86_copies589 a h).2.2.2.2.2.2.2.2.1
@@ -8987,7 +8987,7 @@ theorem publicBatchWrapper86_f2579 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18877.trans k2 - hc
 
 theorem publicBatchWrapper86_f2580 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 11) = bor (a (.wire 61 79)) (a (.virt 18651)) := by
+    a (.wire 287 11) = bor (a (.wire 65 79)) (a (.virt 18651)) := by
   have c18878 := (publicBatchWrapper86_copies589 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18879 := (publicBatchWrapper86_copies589 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c18880 := (publicBatchWrapper86_copies590 a h).1
@@ -9055,7 +9055,7 @@ theorem publicBatchWrapper86_f2582 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c18901.trans k2 - hc
 
 theorem publicBatchWrapper86_f2583 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 15) = bor (a (.wire 61 79)) (a (.virt 18653)) := by
+    a (.wire 287 15) = bor (a (.wire 65 79)) (a (.virt 18653)) := by
   have c18902 := (publicBatchWrapper86_copies590 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18903 := (publicBatchWrapper86_copies590 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c18904 := (publicBatchWrapper86_copies590 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9288,7 +9288,7 @@ theorem publicBatchWrapper86_f2591 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2592 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 19) = bor (a (.wire 61 79)) (a (.wire 290 27)) := by
+    a (.wire 287 19) = bor (a (.wire 65 79)) (a (.wire 290 27)) := by
   have c18986 := (publicBatchWrapper86_copies593 a h).2.2.2.2.2.2.2.2.2.2.1
   have c18987 := (publicBatchWrapper86_copies593 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c18988 := (publicBatchWrapper86_copies593 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9356,7 +9356,7 @@ theorem publicBatchWrapper86_f2594 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19009.trans k2 - hc
 
 theorem publicBatchWrapper86_f2595 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 23) = bor (a (.wire 63 43)) (a (.virt 18663)) := by
+    a (.wire 287 23) = bor (a (.wire 66 43)) (a (.virt 18663)) := by
   have c19010 := (publicBatchWrapper86_copies594 a h).2.2.1
   have c19011 := (publicBatchWrapper86_copies594 a h).2.2.2.1
   have c19012 := (publicBatchWrapper86_copies594 a h).2.2.2.2.1
@@ -9424,7 +9424,7 @@ theorem publicBatchWrapper86_f2597 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19033.trans k2 - hc
 
 theorem publicBatchWrapper86_f2598 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 27) = bor (a (.wire 63 43)) (a (.virt 18665)) := by
+    a (.wire 287 27) = bor (a (.wire 66 43)) (a (.virt 18665)) := by
   have c19034 := (publicBatchWrapper86_copies594 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19035 := (publicBatchWrapper86_copies594 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19036 := (publicBatchWrapper86_copies594 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9657,7 +9657,7 @@ theorem publicBatchWrapper86_f2606 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2607 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 31) = bor (a (.wire 63 43)) (a (.wire 292 7)) := by
+    a (.wire 287 31) = bor (a (.wire 66 43)) (a (.wire 292 7)) := by
   have c19118 := (publicBatchWrapper86_copies597 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19119 := (publicBatchWrapper86_copies597 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19120 := (publicBatchWrapper86_copies597 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -9725,7 +9725,7 @@ theorem publicBatchWrapper86_f2609 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19141.trans k2 - hc
 
 theorem publicBatchWrapper86_f2610 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 35) = bor (a (.wire 65 7)) (a (.virt 18675)) := by
+    a (.wire 287 35) = bor (a (.wire 68 7)) (a (.virt 18675)) := by
   have c19142 := (publicBatchWrapper86_copies598 a h).2.2.2.2.2.2.1
   have c19143 := (publicBatchWrapper86_copies598 a h).2.2.2.2.2.2.2.1
   have c19144 := (publicBatchWrapper86_copies598 a h).2.2.2.2.2.2.2.2.1
@@ -9793,7 +9793,7 @@ theorem publicBatchWrapper86_f2612 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19165.trans k2 - hc
 
 theorem publicBatchWrapper86_f2613 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 39) = bor (a (.wire 65 7)) (a (.virt 18677)) := by
+    a (.wire 287 39) = bor (a (.wire 68 7)) (a (.virt 18677)) := by
   have c19166 := (publicBatchWrapper86_copies598 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19167 := (publicBatchWrapper86_copies598 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c19168 := (publicBatchWrapper86_copies599 a h).1
@@ -10026,7 +10026,7 @@ theorem publicBatchWrapper86_f2621 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2622 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 43) = bor (a (.wire 65 7)) (a (.wire 292 67)) := by
+    a (.wire 287 43) = bor (a (.wire 68 7)) (a (.wire 292 67)) := by
   have c19250 := (publicBatchWrapper86_copies601 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19251 := (publicBatchWrapper86_copies601 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19252 := (publicBatchWrapper86_copies601 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -10094,7 +10094,7 @@ theorem publicBatchWrapper86_f2624 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19273.trans k2 - hc
 
 theorem publicBatchWrapper86_f2625 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 47) = bor (a (.wire 65 51)) (a (.virt 18687)) := by
+    a (.wire 287 47) = bor (a (.wire 68 51)) (a (.virt 18687)) := by
   have c19274 := (publicBatchWrapper86_copies602 a h).2.2.2.2.2.2.2.2.2.2.1
   have c19275 := (publicBatchWrapper86_copies602 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c19276 := (publicBatchWrapper86_copies602 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -10162,7 +10162,7 @@ theorem publicBatchWrapper86_f2627 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19297.trans k2 - hc
 
 theorem publicBatchWrapper86_f2628 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 51) = bor (a (.wire 65 51)) (a (.virt 18689)) := by
+    a (.wire 287 51) = bor (a (.wire 68 51)) (a (.virt 18689)) := by
   have c19298 := (publicBatchWrapper86_copies603 a h).2.2.1
   have c19299 := (publicBatchWrapper86_copies603 a h).2.2.2.1
   have c19300 := (publicBatchWrapper86_copies603 a h).2.2.2.2.1
@@ -10395,7 +10395,7 @@ theorem publicBatchWrapper86_f2636 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2637 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 55) = bor (a (.wire 65 51)) (a (.wire 295 47)) := by
+    a (.wire 287 55) = bor (a (.wire 68 51)) (a (.wire 295 47)) := by
   have c19382 := (publicBatchWrapper86_copies605 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19383 := (publicBatchWrapper86_copies605 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19384 := (publicBatchWrapper86_copies605 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -10463,7 +10463,7 @@ theorem publicBatchWrapper86_f2639 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19405.trans k2 - hc
 
 theorem publicBatchWrapper86_f2640 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 59) = bor (a (.wire 67 15)) (a (.virt 18699)) := by
+    a (.wire 287 59) = bor (a (.wire 70 15)) (a (.virt 18699)) := by
   have c19406 := (publicBatchWrapper86_copies606 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19407 := (publicBatchWrapper86_copies606 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19408 := (publicBatchWrapper86_copies606 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -10531,7 +10531,7 @@ theorem publicBatchWrapper86_f2642 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19429.trans k2 - hc
 
 theorem publicBatchWrapper86_f2643 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 63) = bor (a (.wire 67 15)) (a (.virt 18701)) := by
+    a (.wire 287 63) = bor (a (.wire 70 15)) (a (.virt 18701)) := by
   have c19430 := (publicBatchWrapper86_copies607 a h).2.2.2.2.2.2.1
   have c19431 := (publicBatchWrapper86_copies607 a h).2.2.2.2.2.2.2.1
   have c19432 := (publicBatchWrapper86_copies607 a h).2.2.2.2.2.2.2.2.1
@@ -10764,7 +10764,7 @@ theorem publicBatchWrapper86_f2651 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2652 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 67) = bor (a (.wire 67 15)) (a (.wire 297 27)) := by
+    a (.wire 287 67) = bor (a (.wire 70 15)) (a (.wire 297 27)) := by
   have c19514 := (publicBatchWrapper86_copies609 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19515 := (publicBatchWrapper86_copies609 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19516 := (publicBatchWrapper86_copies609 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -10832,7 +10832,7 @@ theorem publicBatchWrapper86_f2654 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19537.trans k2 - hc
 
 theorem publicBatchWrapper86_f2655 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 71) = bor (a (.wire 67 59)) (a (.virt 18711)) := by
+    a (.wire 287 71) = bor (a (.wire 70 59)) (a (.virt 18711)) := by
   have c19538 := (publicBatchWrapper86_copies610 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19539 := (publicBatchWrapper86_copies610 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19540 := (publicBatchWrapper86_copies610 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -10900,7 +10900,7 @@ theorem publicBatchWrapper86_f2657 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19561.trans k2 - hc
 
 theorem publicBatchWrapper86_f2658 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 75) = bor (a (.wire 67 59)) (a (.virt 18713)) := by
+    a (.wire 287 75) = bor (a (.wire 70 59)) (a (.virt 18713)) := by
   have c19562 := (publicBatchWrapper86_copies611 a h).2.2.2.2.2.2.2.2.2.2.1
   have c19563 := (publicBatchWrapper86_copies611 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c19564 := (publicBatchWrapper86_copies611 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -11133,7 +11133,7 @@ theorem publicBatchWrapper86_f2666 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2667 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 287 79) = bor (a (.wire 67 59)) (a (.wire 299 7)) := by
+    a (.wire 287 79) = bor (a (.wire 70 59)) (a (.wire 299 7)) := by
   have c19646 := (publicBatchWrapper86_copies613 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19647 := (publicBatchWrapper86_copies613 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c19648 := (publicBatchWrapper86_copies614 a h).1
@@ -11201,7 +11201,7 @@ theorem publicBatchWrapper86_f2669 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19669.trans k2 - hc
 
 theorem publicBatchWrapper86_f2670 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 3) = bor (a (.wire 68 23)) (a (.virt 18723)) := by
+    a (.wire 301 3) = bor (a (.wire 72 23)) (a (.virt 18723)) := by
   have c19670 := (publicBatchWrapper86_copies614 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19671 := (publicBatchWrapper86_copies614 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19672 := (publicBatchWrapper86_copies614 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -11269,7 +11269,7 @@ theorem publicBatchWrapper86_f2672 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19693.trans k2 - hc
 
 theorem publicBatchWrapper86_f2673 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 7) = bor (a (.wire 68 23)) (a (.virt 18725)) := by
+    a (.wire 301 7) = bor (a (.wire 72 23)) (a (.virt 18725)) := by
   have c19694 := (publicBatchWrapper86_copies615 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19695 := (publicBatchWrapper86_copies615 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19696 := (publicBatchWrapper86_copies615 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -11502,7 +11502,7 @@ theorem publicBatchWrapper86_f2681 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2682 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 11) = bor (a (.wire 68 23)) (a (.wire 299 67)) := by
+    a (.wire 301 11) = bor (a (.wire 72 23)) (a (.wire 299 67)) := by
   have c19778 := (publicBatchWrapper86_copies618 a h).2.2.1
   have c19779 := (publicBatchWrapper86_copies618 a h).2.2.2.1
   have c19780 := (publicBatchWrapper86_copies618 a h).2.2.2.2.1
@@ -11570,7 +11570,7 @@ theorem publicBatchWrapper86_f2684 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19801.trans k2 - hc
 
 theorem publicBatchWrapper86_f2685 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 15) = bor (a (.wire 68 67)) (a (.virt 18735)) := by
+    a (.wire 301 15) = bor (a (.wire 72 67)) (a (.virt 18735)) := by
   have c19802 := (publicBatchWrapper86_copies618 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19803 := (publicBatchWrapper86_copies618 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19804 := (publicBatchWrapper86_copies618 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -11638,7 +11638,7 @@ theorem publicBatchWrapper86_f2687 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19825.trans k2 - hc
 
 theorem publicBatchWrapper86_f2688 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 19) = bor (a (.wire 68 67)) (a (.virt 18737)) := by
+    a (.wire 301 19) = bor (a (.wire 72 67)) (a (.virt 18737)) := by
   have c19826 := (publicBatchWrapper86_copies619 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19827 := (publicBatchWrapper86_copies619 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19828 := (publicBatchWrapper86_copies619 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -11871,7 +11871,7 @@ theorem publicBatchWrapper86_f2696 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2697 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 23) = bor (a (.wire 68 67)) (a (.wire 303 47)) := by
+    a (.wire 301 23) = bor (a (.wire 72 67)) (a (.wire 303 47)) := by
   have c19910 := (publicBatchWrapper86_copies622 a h).2.2.2.2.2.2.1
   have c19911 := (publicBatchWrapper86_copies622 a h).2.2.2.2.2.2.2.1
   have c19912 := (publicBatchWrapper86_copies622 a h).2.2.2.2.2.2.2.2.1
@@ -11939,7 +11939,7 @@ theorem publicBatchWrapper86_f2699 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19933.trans k2 - hc
 
 theorem publicBatchWrapper86_f2700 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 27) = bor (a (.wire 70 31)) (a (.virt 18747)) := by
+    a (.wire 301 27) = bor (a (.wire 74 31)) (a (.virt 18747)) := by
   have c19934 := (publicBatchWrapper86_copies622 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19935 := (publicBatchWrapper86_copies622 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c19936 := (publicBatchWrapper86_copies623 a h).1
@@ -12007,7 +12007,7 @@ theorem publicBatchWrapper86_f2702 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c19957.trans k2 - hc
 
 theorem publicBatchWrapper86_f2703 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 31) = bor (a (.wire 70 31)) (a (.virt 18749)) := by
+    a (.wire 301 31) = bor (a (.wire 74 31)) (a (.virt 18749)) := by
   have c19958 := (publicBatchWrapper86_copies623 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19959 := (publicBatchWrapper86_copies623 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c19960 := (publicBatchWrapper86_copies623 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -12240,7 +12240,7 @@ theorem publicBatchWrapper86_f2711 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2712 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 35) = bor (a (.wire 70 31)) (a (.wire 305 27)) := by
+    a (.wire 301 35) = bor (a (.wire 74 31)) (a (.wire 305 27)) := by
   have c20042 := (publicBatchWrapper86_copies626 a h).2.2.2.2.2.2.2.2.2.2.1
   have c20043 := (publicBatchWrapper86_copies626 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c20044 := (publicBatchWrapper86_copies626 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -12308,7 +12308,7 @@ theorem publicBatchWrapper86_f2714 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20065.trans k2 - hc
 
 theorem publicBatchWrapper86_f2715 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 39) = bor (a (.wire 70 75)) (a (.virt 18759)) := by
+    a (.wire 301 39) = bor (a (.wire 74 75)) (a (.virt 18759)) := by
   have c20066 := (publicBatchWrapper86_copies627 a h).2.2.1
   have c20067 := (publicBatchWrapper86_copies627 a h).2.2.2.1
   have c20068 := (publicBatchWrapper86_copies627 a h).2.2.2.2.1
@@ -12376,7 +12376,7 @@ theorem publicBatchWrapper86_f2717 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20089.trans k2 - hc
 
 theorem publicBatchWrapper86_f2718 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 43) = bor (a (.wire 70 75)) (a (.virt 18761)) := by
+    a (.wire 301 43) = bor (a (.wire 74 75)) (a (.virt 18761)) := by
   have c20090 := (publicBatchWrapper86_copies627 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20091 := (publicBatchWrapper86_copies627 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20092 := (publicBatchWrapper86_copies627 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -12609,7 +12609,7 @@ theorem publicBatchWrapper86_f2726 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2727 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 47) = bor (a (.wire 70 75)) (a (.wire 308 7)) := by
+    a (.wire 301 47) = bor (a (.wire 74 75)) (a (.wire 308 7)) := by
   have c20174 := (publicBatchWrapper86_copies630 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20175 := (publicBatchWrapper86_copies630 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20176 := (publicBatchWrapper86_copies630 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -12677,7 +12677,7 @@ theorem publicBatchWrapper86_f2729 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20197.trans k2 - hc
 
 theorem publicBatchWrapper86_f2730 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 51) = bor (a (.wire 72 39)) (a (.virt 18771)) := by
+    a (.wire 301 51) = bor (a (.wire 75 39)) (a (.virt 18771)) := by
   have c20198 := (publicBatchWrapper86_copies631 a h).2.2.2.2.2.2.1
   have c20199 := (publicBatchWrapper86_copies631 a h).2.2.2.2.2.2.2.1
   have c20200 := (publicBatchWrapper86_copies631 a h).2.2.2.2.2.2.2.2.1
@@ -12745,7 +12745,7 @@ theorem publicBatchWrapper86_f2732 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20221.trans k2 - hc
 
 theorem publicBatchWrapper86_f2733 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 55) = bor (a (.wire 72 39)) (a (.virt 18773)) := by
+    a (.wire 301 55) = bor (a (.wire 75 39)) (a (.virt 18773)) := by
   have c20222 := (publicBatchWrapper86_copies631 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20223 := (publicBatchWrapper86_copies631 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c20224 := (publicBatchWrapper86_copies632 a h).1
@@ -12978,7 +12978,7 @@ theorem publicBatchWrapper86_f2741 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2742 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 59) = bor (a (.wire 72 39)) (a (.wire 308 67)) := by
+    a (.wire 301 59) = bor (a (.wire 75 39)) (a (.wire 308 67)) := by
   have c20306 := (publicBatchWrapper86_copies634 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20307 := (publicBatchWrapper86_copies634 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20308 := (publicBatchWrapper86_copies634 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -13046,7 +13046,7 @@ theorem publicBatchWrapper86_f2744 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20329.trans k2 - hc
 
 theorem publicBatchWrapper86_f2745 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 63) = bor (a (.wire 73 3)) (a (.virt 18783)) := by
+    a (.wire 301 63) = bor (a (.wire 77 3)) (a (.virt 18783)) := by
   have c20330 := (publicBatchWrapper86_copies635 a h).2.2.2.2.2.2.2.2.2.2.1
   have c20331 := (publicBatchWrapper86_copies635 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c20332 := (publicBatchWrapper86_copies635 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -13114,7 +13114,7 @@ theorem publicBatchWrapper86_f2747 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20353.trans k2 - hc
 
 theorem publicBatchWrapper86_f2748 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 67) = bor (a (.wire 73 3)) (a (.virt 18785)) := by
+    a (.wire 301 67) = bor (a (.wire 77 3)) (a (.virt 18785)) := by
   have c20354 := (publicBatchWrapper86_copies636 a h).2.2.1
   have c20355 := (publicBatchWrapper86_copies636 a h).2.2.2.1
   have c20356 := (publicBatchWrapper86_copies636 a h).2.2.2.2.1
@@ -13347,7 +13347,7 @@ theorem publicBatchWrapper86_f2756 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2757 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 71) = bor (a (.wire 73 3)) (a (.wire 310 47)) := by
+    a (.wire 301 71) = bor (a (.wire 77 3)) (a (.wire 310 47)) := by
   have c20438 := (publicBatchWrapper86_copies638 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20439 := (publicBatchWrapper86_copies638 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20440 := (publicBatchWrapper86_copies638 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -13415,7 +13415,7 @@ theorem publicBatchWrapper86_f2759 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20461.trans k2 - hc
 
 theorem publicBatchWrapper86_f2760 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 75) = bor (a (.wire 73 47)) (a (.virt 18795)) := by
+    a (.wire 301 75) = bor (a (.wire 77 47)) (a (.virt 18795)) := by
   have c20462 := (publicBatchWrapper86_copies639 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20463 := (publicBatchWrapper86_copies639 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20464 := (publicBatchWrapper86_copies639 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -13483,7 +13483,7 @@ theorem publicBatchWrapper86_f2762 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20485.trans k2 - hc
 
 theorem publicBatchWrapper86_f2763 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 301 79) = bor (a (.wire 73 47)) (a (.virt 18797)) := by
+    a (.wire 301 79) = bor (a (.wire 77 47)) (a (.virt 18797)) := by
   have c20486 := (publicBatchWrapper86_copies640 a h).2.2.2.2.2.2.1
   have c20487 := (publicBatchWrapper86_copies640 a h).2.2.2.2.2.2.2.1
   have c20488 := (publicBatchWrapper86_copies640 a h).2.2.2.2.2.2.2.2.1
@@ -13716,7 +13716,7 @@ theorem publicBatchWrapper86_f2771 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2772 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 3) = bor (a (.wire 73 47)) (a (.wire 312 27)) := by
+    a (.wire 314 3) = bor (a (.wire 77 47)) (a (.wire 312 27)) := by
   have c20570 := (publicBatchWrapper86_copies642 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20571 := (publicBatchWrapper86_copies642 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20572 := (publicBatchWrapper86_copies642 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -13784,7 +13784,7 @@ theorem publicBatchWrapper86_f2774 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20593.trans k2 - hc
 
 theorem publicBatchWrapper86_f2775 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 7) = bor (a (.wire 75 11)) (a (.virt 18807)) := by
+    a (.wire 314 7) = bor (a (.wire 79 11)) (a (.virt 18807)) := by
   have c20594 := (publicBatchWrapper86_copies643 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20595 := (publicBatchWrapper86_copies643 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20596 := (publicBatchWrapper86_copies643 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -13852,7 +13852,7 @@ theorem publicBatchWrapper86_f2777 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20617.trans k2 - hc
 
 theorem publicBatchWrapper86_f2778 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 11) = bor (a (.wire 75 11)) (a (.virt 18809)) := by
+    a (.wire 314 11) = bor (a (.wire 79 11)) (a (.virt 18809)) := by
   have c20618 := (publicBatchWrapper86_copies644 a h).2.2.2.2.2.2.2.2.2.2.1
   have c20619 := (publicBatchWrapper86_copies644 a h).2.2.2.2.2.2.2.2.2.2.2.1
   have c20620 := (publicBatchWrapper86_copies644 a h).2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -14085,7 +14085,7 @@ theorem publicBatchWrapper86_f2786 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2787 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 15) = bor (a (.wire 75 11)) (a (.wire 316 7)) := by
+    a (.wire 314 15) = bor (a (.wire 79 11)) (a (.wire 316 7)) := by
   have c20702 := (publicBatchWrapper86_copies646 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20703 := (publicBatchWrapper86_copies646 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c20704 := (publicBatchWrapper86_copies647 a h).1
@@ -14153,7 +14153,7 @@ theorem publicBatchWrapper86_f2789 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20725.trans k2 - hc
 
 theorem publicBatchWrapper86_f2790 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 19) = bor (a (.wire 75 55)) (a (.virt 18819)) := by
+    a (.wire 314 19) = bor (a (.wire 79 55)) (a (.virt 18819)) := by
   have c20726 := (publicBatchWrapper86_copies647 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20727 := (publicBatchWrapper86_copies647 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20728 := (publicBatchWrapper86_copies647 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -14221,7 +14221,7 @@ theorem publicBatchWrapper86_f2792 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20749.trans k2 - hc
 
 theorem publicBatchWrapper86_f2793 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 23) = bor (a (.wire 75 55)) (a (.virt 18821)) := by
+    a (.wire 314 23) = bor (a (.wire 79 55)) (a (.virt 18821)) := by
   have c20750 := (publicBatchWrapper86_copies648 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20751 := (publicBatchWrapper86_copies648 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20752 := (publicBatchWrapper86_copies648 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -14454,7 +14454,7 @@ theorem publicBatchWrapper86_f2801 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2802 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 27) = bor (a (.wire 75 55)) (a (.wire 316 67)) := by
+    a (.wire 314 27) = bor (a (.wire 79 55)) (a (.wire 316 67)) := by
   have c20834 := (publicBatchWrapper86_copies651 a h).2.2.1
   have c20835 := (publicBatchWrapper86_copies651 a h).2.2.2.1
   have c20836 := (publicBatchWrapper86_copies651 a h).2.2.2.2.1
@@ -14522,7 +14522,7 @@ theorem publicBatchWrapper86_f2804 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20857.trans k2 - hc
 
 theorem publicBatchWrapper86_f2805 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 31) = bor (a (.wire 77 19)) (a (.virt 18831)) := by
+    a (.wire 314 31) = bor (a (.wire 81 19)) (a (.virt 18831)) := by
   have c20858 := (publicBatchWrapper86_copies651 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20859 := (publicBatchWrapper86_copies651 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20860 := (publicBatchWrapper86_copies651 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -14590,7 +14590,7 @@ theorem publicBatchWrapper86_f2807 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20881.trans k2 - hc
 
 theorem publicBatchWrapper86_f2808 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 35) = bor (a (.wire 77 19)) (a (.virt 18833)) := by
+    a (.wire 314 35) = bor (a (.wire 81 19)) (a (.virt 18833)) := by
   have c20882 := (publicBatchWrapper86_copies652 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20883 := (publicBatchWrapper86_copies652 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20884 := (publicBatchWrapper86_copies652 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
@@ -14823,7 +14823,7 @@ theorem publicBatchWrapper86_f2816 (a : Assignment p) (h : Satisfies (publicBatc
   linear_combination hr
 
 theorem publicBatchWrapper86_f2817 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 39) = bor (a (.wire 77 19)) (a (.wire 318 47)) := by
+    a (.wire 314 39) = bor (a (.wire 81 19)) (a (.wire 318 47)) := by
   have c20966 := (publicBatchWrapper86_copies655 a h).2.2.2.2.2.2.1
   have c20967 := (publicBatchWrapper86_copies655 a h).2.2.2.2.2.2.2.1
   have c20968 := (publicBatchWrapper86_copies655 a h).2.2.2.2.2.2.2.2.1
@@ -14891,7 +14891,7 @@ theorem publicBatchWrapper86_f2819 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c20989.trans k2 - hc
 
 theorem publicBatchWrapper86_f2820 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 43) = bor (a (.wire 77 63)) (a (.virt 18843)) := by
+    a (.wire 314 43) = bor (a (.wire 81 63)) (a (.virt 18843)) := by
   have c20990 := (publicBatchWrapper86_copies655 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c20991 := (publicBatchWrapper86_copies655 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
   have c20992 := (publicBatchWrapper86_copies656 a h).1
@@ -14959,7 +14959,7 @@ theorem publicBatchWrapper86_f2822 (a : Assignment p) (h : Satisfies (publicBatc
     linear_combination c21013.trans k2 - hc
 
 theorem publicBatchWrapper86_f2823 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 314 47) = bor (a (.wire 77 63)) (a (.virt 18845)) := by
+    a (.wire 314 47) = bor (a (.wire 81 63)) (a (.virt 18845)) := by
   have c21014 := (publicBatchWrapper86_copies656 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c21015 := (publicBatchWrapper86_copies656 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
   have c21016 := (publicBatchWrapper86_copies656 a h).2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
