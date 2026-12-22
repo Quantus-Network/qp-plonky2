@@ -1,9 +1,9 @@
 //! The recorded leaf circuit (`trace.rs`): the vendored trace parses into the export + calls
 //! the decode generator expects, it matches the `wormholeSpec` lake package when that has
-//! been fetched, its hash calls span the multi-block sponge and `split_le` shapes the
-//! generator handles, the checked-in `Plonky2Spec/Generated/LeafCircuit.lean` is what it
-//! generates, and the bridge walker (`leaf.rs`) recognises the call structure of
-//! `build_leaf_constraints` and emits the checked-in `Plonky2Bridge/Generated/Leaf.lean`.
+//! been fetched, its hash calls span the multi-block sponge shapes the generator handles,
+//! the checked-in `Plonky2Spec/Generated/LeafCircuit.lean` is what it generates, and the
+//! bridge walker (`leaf.rs`) recognises the call structure of `build_leaf_constraints` and
+//! emits the checked-in `Plonky2Bridge/Generated/Leaf.lean`.
 //! See `../formal/PLAN.md` Step 9.
 
 use std::collections::BTreeMap;
@@ -38,7 +38,7 @@ fn leaf_trace_shape() {
     let kinds = |k: &GateKind| t.ex.rows.iter().filter(|r| r.0 == *k).count();
     // Hashes: 2 (unspendable account) + 2 (nullifier) + 1 (leaf) + 16 (levels) + 1 (header).
     assert_eq!(kinds(&GateKind::Poseidon2), 61);
-    assert_eq!(kinds(&GateKind::BaseSum2 { num_limbs: 59 }), 38);
+    assert_eq!(kinds(&GateKind::BaseSum2 { num_limbs: 59 }), 5);
     assert!(t.ex.rows.iter().all(|r| !matches!(r.0, GateKind::Other(_))));
     assert_eq!(t.ex.public_inputs.len(), 11);
     let named: BTreeMap<&str, usize> =
@@ -51,11 +51,10 @@ fn leaf_trace_shape() {
     assert_eq!(named["to_account"], 4);
     assert_eq!(named["account_id"], 4);
     assert_eq!(named["root_hash"], 4);
-    assert_eq!(named["depth"], 1);
-    assert_eq!(named["positions"], 16);
-    assert_eq!(named["is_not_dummy"], 1);
+    assert_eq!(named["active"], 16);
+    assert_eq!(named["pos_bits"], 32);
     for level in 0..16 {
-        assert_eq!(named[format!("siblings_{level}").as_str()], 12);
+        assert_eq!(named[format!("children_{level}").as_str()], 16);
     }
     assert_eq!(named["header_digest"], 28);
 
@@ -73,25 +72,13 @@ fn leaf_trace_shape() {
         BTreeMap::from([(4, 2), (7, 1), (8, 1), (9, 1), (16, 16), (45, 1)])
     );
     let count = |f: fn(&Fact) -> bool| t.calls.iter().filter(|c| f(&c.fact)).count();
-    // transfer_count (2), asset_id, input_amount, block_number + 16 positions.
-    assert_eq!(count(|f| matches!(f, Fact::RangeCheck { .. })), 21);
-    // `is_const_less_than(level, depth, 5)` per level, and `enforce_target_less_than_const`.
-    assert_eq!(count(|f| matches!(f, Fact::SplitLe { bits: 5, .. })), 17);
-    assert_eq!(count(|f| matches!(f, Fact::AssertBool { .. })), 1);
-    assert_eq!(t.calls.len(), 1561);
+    // transfer_count (2), asset_id, input_amount, block_number.
+    assert_eq!(count(|f| matches!(f, Fact::RangeCheck { .. })), 5);
+    assert_eq!(count(|f| matches!(f, Fact::SplitLe { .. })), 0);
+    // 16 `active` flags + 16 × 2 `pos_bits`.
+    assert_eq!(count(|f| matches!(f, Fact::AssertBool { .. })), 48);
+    assert_eq!(t.calls.len(), 489);
     assert!(t.calls.len() > FACT_GROUP, "decode theorem is grouped");
-    let split = t
-        .calls
-        .iter()
-        .find_map(|c| match c.fact {
-            Fact::SplitLe { x, row, bits } => Some((x, row, bits)),
-            _ => None,
-        })
-        .unwrap();
-    let depth = &t.ex.named.iter().find(|(n, _)| n == "depth").unwrap().1;
-    assert_eq!(split.0, depth[0]);
-    assert!(matches!(t.ex.rows[split.1].0, GateKind::BaseSum2 { .. }));
-    assert_eq!(split.2, 5);
     // The header hash chains six rows; its digest is the last row's output.
     let header = t
         .calls
@@ -151,11 +138,8 @@ fn leaf_lean_is_current() {
             .count(),
         1
     );
-    assert_eq!(generated.matches("have hr := baseSum_of_row").count(), 17);
-    assert_eq!(
-        generated.matches("have hr := rangeCheck_of_row").count(),
-        21
-    );
+    assert_eq!(generated.matches("have hr := baseSum_of_row").count(), 0);
+    assert_eq!(generated.matches("have hr := rangeCheck_of_row").count(), 5);
 }
 
 /// `Shape::read` walks the calls positionally, so it must notice when the structure it
@@ -164,20 +148,20 @@ fn leaf_lean_is_current() {
 #[test]
 fn shape_rejects_perturbed_traces() {
     Shape::read(&leaf()).expect("the vendored trace has the leaf's call structure");
-    // The wormhole-address hash must come right after `assert_bool(is_not_dummy)`.
+    // The `active` booleanity assertions must appear in level order.
     let mut swapped = leaf();
     swapped.calls.swap(0, 1);
     let err = Shape::read(&swapped).unwrap_err();
     assert!(
-        err.contains("call 0: expected assert_bool for is_not_dummy"),
+        err.contains("call 0: expected assert_bool for active[0]"),
         "{err}"
     );
-    // Drop the last call: the zk-root binding is incomplete.
+    // Drop the last call: the root binding is incomplete.
     let mut short = leaf();
     short.calls.pop();
     let err = Shape::read(&short).unwrap_err();
     assert!(
-        err.contains("call 1560: expected connect for zk_tree_root binding, but the trace ends"),
+        err.contains("call 488: expected connect for root binding, but the trace ends"),
         "{err}"
     );
     // An extra trailing call.
@@ -210,37 +194,35 @@ fn shape_rejects_perturbed_traces() {
         )),
         "{err}"
     );
-    // A comparator op reading the wrong bit: `is_const_less_than` is checked bit by bit.
-    let mut bit = leaf();
-    let k = bit
+    // A monotonicity `and` reading the wrong active flag.
+    let mut mono = leaf();
+    let k = mono
         .calls
         .iter()
         .position(|c| matches!(c.fact, Fact::And { .. }))
         .unwrap();
-    if let Fact::And { b1, out, .. } = bit.calls[k].fact {
-        bit.calls[k].fact = Fact::And { b1, b2: b1, out };
+    if let Fact::And { b1, out, .. } = mono.calls[k].fact {
+        mono.calls[k].fact = Fact::And { b1, b2: b1, out };
     }
-    let err = Shape::read(&bit).unwrap_err();
+    let err = Shape::read(&mono).unwrap_err();
     assert!(
-        err.contains(&format!(
-            "call {k}: expected and for is_const_less_than(16, depth) bit 4"
-        )),
+        err.contains(&format!("call {k}: expected and for monotonic active[1]")),
         "{err}"
     );
-    // A Merkle level whose child select reads a sibling of the wrong level.
-    let mut sib = leaf();
-    let k = sib
+    // A Merkle level whose child select reads the wrong child target.
+    let mut child = leaf();
+    let k = child
         .calls
         .iter()
         .position(|c| matches!(c.fact, Fact::Select { .. }))
         .unwrap();
-    if let Fact::Select { b, x, out, .. } = sib.calls[k].fact {
-        sib.calls[k].fact = Fact::Select { b, x, y: x, out };
+    if let Fact::Select { b, x, out, .. } = child.calls[k].fact {
+        child.calls[k].fact = Fact::Select { b, x, y: x, out };
     }
-    let err = Shape::read(&sib).unwrap_err();
+    let err = Shape::read(&child).unwrap_err();
     assert!(
         err.contains(&format!(
-            "call {k}: expected select for level 0 child 0 limb 0"
+            "call {k}: expected select for level 0 limb 0 lo 01"
         )),
         "{err}"
     );
@@ -284,11 +266,12 @@ fn leaf_bridge_lean_is_current() {
          \x20   (hp : Poseidon2Rows perm (leafCircuit p) a) :\n\
          \x20   Rleaf (spongeRO perm) (pub a) (wit a) := by\n"
     ));
-    // The depth bound and the sixteen `is_active` comparators, levels and walk steps.
-    assert!(generated.contains("have hdloop : (ltLoop [(cb false, "));
-    assert_eq!(generated.matches("have hloop").count(), 16);
+    // Monotonic active flags, depth bound, and the sixteen witnessed-children levels and walk steps.
+    assert!(generated.contains("have hmono : MonotonicBools (actives a) := "));
+    assert!(generated
+        .contains("have hdepth : activeDepth (actives a) ≤ 16 := activeDepth_le (actives a)"));
     assert_eq!(
-        generated.matches(" := stepUp_of_level perm hpg ").count(),
+        generated.matches(" := stepUp_of_children perm ").count(),
         16
     );
     assert_eq!(
@@ -301,13 +284,13 @@ fn leaf_bridge_lean_is_current() {
             .count(),
         16
     );
-    assert_eq!(generated.matches("· exact pos_lt_four hpg f").count(), 16);
+    assert!(generated.contains("exact levelOfChildren_pos_lt _ _ _ _ _ _"));
     assert!(generated.contains("have hnd := notDummy_spec "));
     assert!(generated.contains("have hburn := dummyBurn_spec "));
-    assert!(generated.contains("have hWA := WA_of_hashes perm hpg f1 f2\n"));
-    assert!(generated.contains("have hnull := Null_of_hashes perm hpg f1522 f1523\n"));
-    assert!(generated.contains("have hhdr := H_of_hash perm f1536\n"));
-    // Every recorded fact but the re-emitted `or(e0, e1)`s is consumed.
+    assert!(generated.contains("have hWA := WA_of_hashes perm hpg f48 f49\n"));
+    assert!(generated.contains("have hnull := Null_of_hashes perm hpg f450 f451\n"));
+    assert!(generated.contains("have hhdr := H_of_hash perm f464\n"));
+    // Every recorded fact is consumed.
     let used: std::collections::BTreeSet<usize> = generated
         .match_indices("have f")
         .map(|(i, _)| {
@@ -319,7 +302,7 @@ fn leaf_bridge_lean_is_current() {
                 .unwrap()
         })
         .collect();
-    assert_eq!(used.len(), 1561 - 16 * 3);
+    assert_eq!(used.len(), 489);
     // The recursion base: an accepted proof of the leaf's tree (`LeafBuilt.lean`) attests
     // `Rleaf` through `proof_sound_leaf` on the certified build.
     assert!(generated.contains("import Plonky2Bridge.LeafBuild"));

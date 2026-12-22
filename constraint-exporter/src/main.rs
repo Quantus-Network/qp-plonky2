@@ -77,8 +77,8 @@ fn write_split(parent: &Path, dir_name: &str, modules: &[(&str, &str)]) -> std::
             write(parent, relative, contents)?;
         }
     }
+    let sub = parent.join(dir_name);
     if !inside.is_empty() {
-        let sub = parent.join(dir_name);
         let removed = constraint_exporter::lean_split::sync_owned_files(&sub, &inside)?;
         for name in removed {
             eprintln!("removed {}", sub.join(name).display());
@@ -89,6 +89,20 @@ fn write_split(parent: &Path, dir_name: &str, modules: &[(&str, &str)]) -> std::
                 sub.join(name).display(),
                 contents.len()
             );
+        }
+    } else if sub
+        .join(constraint_exporter::lean_split::GENERATED_MANIFEST)
+        .is_file()
+    {
+        let removed = constraint_exporter::lean_split::sync_owned_files(&sub, &[])?;
+        for name in removed {
+            eprintln!("removed {}", sub.join(name).display());
+        }
+        let manifest = sub.join(constraint_exporter::lean_split::GENERATED_MANIFEST);
+        fs::remove_file(&manifest)?;
+        eprintln!("removed {}", manifest.display());
+        if fs::read_dir(&sub)?.next().is_none() {
+            fs::remove_dir(&sub)?;
         }
     }
     Ok(())

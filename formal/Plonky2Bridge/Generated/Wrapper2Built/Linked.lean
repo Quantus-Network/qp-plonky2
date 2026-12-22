@@ -30,6 +30,6 @@ variable {p : ℕ}
 /-- Every copy of the export is linked in the certificate. -/
 theorem copies_linked : ∀ xy ∈ (privateBatchWrapper2 p).copies, buildCert.Links xy.1 xy.2 := by
   rw [copies_eq]
-  exact (BuildCert.links_append (BuildCert.links_append (BuildCert.links_append linked_0 linked_505) (BuildCert.links_append linked_1010 linked_1515)) (BuildCert.links_append (BuildCert.links_append linked_2021 linked_2526) (BuildCert.links_append linked_3032 linked_3537)))
+  exact (BuildCert.links_append (BuildCert.links_append (BuildCert.links_append linked_0 linked_494) (BuildCert.links_append linked_988 linked_1482)) (BuildCert.links_append (BuildCert.links_append linked_1977 linked_2471) (BuildCert.links_append linked_2966 linked_3460)))
 
 end Plonky2Bridge.Wrapper2

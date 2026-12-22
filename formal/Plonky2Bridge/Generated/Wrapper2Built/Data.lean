@@ -14,4 +14,3 @@ import Plonky2Bridge.Generated.Wrapper2Built.Data7
 import Plonky2Bridge.Generated.Wrapper2Built.Data8
 import Plonky2Bridge.Generated.Wrapper2Built.Data9
 import Plonky2Bridge.Generated.Wrapper2Built.Data10
-import Plonky2Bridge.Generated.Wrapper2Built.Data11
