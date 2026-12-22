@@ -18,7 +18,7 @@
   is a claim about one build of one circuit, and each part of it is a fact the exporter
   checked on the built system (`built::verify_agrees` in `constraint-exporter`) whose
   digest is the deployed leaf's (`LEAF_CIRCUIT_DIGEST` in `tests/built.rs`, the
-  `leaf_build_matches_deployed_digest` test): the export's 223 rows at rows `0..223`, `σ` along the listed cycles, the
+  `leaf_build_matches_deployed_digest` test): the export's 121 rows at rows `0..121`, `σ` along the listed cycles, the
   constant wires `build` fixed, the location of each target, and the `PublicInputGate`
   and `PoseidonGate` rows `build` added. The exporter's check is Rust, so it is trusted;
   what the kernel verifies is that these facts imply `Refines` and

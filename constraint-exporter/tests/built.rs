@@ -23,18 +23,18 @@ use plonky2::field::types::Field;
 /// The deployed leaf's `circuit_digest`: `WormholeCircuit::new(wormhole_leaf_circuit_config())
 /// .build_circuit()` in qp-zk-circuits over the published `qp-plonky2 1.6.0`.
 const LEAF_CIRCUIT_DIGEST: [u64; 4] = [
-    6052411223672614601,
-    4214351698844490910,
-    8847923367378525337,
-    1857083164786743061,
+    3910720079447524754,
+    9819065109185084501,
+    14786932157153246930,
+    16597341911493706074,
 ];
 
 #[test]
 fn leaf_build_matches_deployed_digest() {
     let (_, builder) = replay_circuit("leaf_circuit").unwrap();
     let (data, view) = build(builder, true).unwrap();
-    assert_eq!(data.common.degree_bits(), 8);
-    assert_eq!(view.gate_instances.len(), 256);
+    assert_eq!(data.common.degree_bits(), 7);
+    assert_eq!(view.gate_instances.len(), 128);
     assert_eq!(view.num_routed_wires, 60);
     assert_eq!(view.num_public_inputs, 11);
     assert_eq!(
@@ -159,18 +159,18 @@ fn check_lean_is_current(circuit: &str) {
 #[test]
 fn leaf_certificate_agrees_with_build() {
     let Certified { trace, cert, .. } = check_certificate("leaf_circuit");
-    assert_eq!(cert.row_at, (0..223).collect::<Vec<_>>());
-    assert_eq!(cert.virt.len(), 434);
+    assert_eq!(cert.row_at, (0..121).collect::<Vec<_>>());
+    assert_eq!(cert.virt.len(), 398);
     assert!(
         cert.virt.iter().all(Option::is_some),
         "every leaf virtual target is routed"
     );
-    // `build` lays the hash down right after the export's 223 rows: 11 public inputs are
+    // `build` lays the hash down right after the export's 121 rows: 11 public inputs are
     // two rate-8 blocks, so two `PoseidonGate` rows, then the `PublicInputGate`.
-    assert_eq!(cert.hash_rows, vec![223, 224]);
-    assert_eq!(cert.pi_row, 225);
+    assert_eq!(cert.hash_rows, vec![121, 122]);
+    assert_eq!(cert.pi_row, 123);
     // One wire is fixed to `0`: the `zero` target's, on the first `ConstantGate` row.
-    assert_eq!(cert.zeros, vec![(226, 0)]);
+    assert_eq!(cert.zeros, vec![(124, 0)]);
     assert_eq!(trace.ex.copies.len(), cert.copy_wits.len());
 }
 

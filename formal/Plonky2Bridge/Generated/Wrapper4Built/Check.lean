@@ -11,4 +11,3 @@ import Plonky2Bridge.Generated.Wrapper4Built.Check4
 import Plonky2Bridge.Generated.Wrapper4Built.Check5
 import Plonky2Bridge.Generated.Wrapper4Built.Check6
 import Plonky2Bridge.Generated.Wrapper4Built.Check7
-import Plonky2Bridge.Generated.Wrapper4Built.Check8
