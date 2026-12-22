@@ -2,7 +2,7 @@ import Plonky2Bridge.Generated.PublicWrapper86.Rel
 
 namespace Plonky2Bridge.PublicWrapper86
 
-open Plonky2Spec (bselect band bnot bor scanStep)
+open Plonky2Spec (band bnot Digest4)
 open Plonky2Spec.Wiring
 open Plonky2Spec.Generated
 open Plonky2Spec.Poseidon2 (St)
@@ -109,7 +109,7 @@ theorem dummyAll (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
 
 
 theorem assetAll (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    ∀ t ∈ rows a, ConsistencyCheck t.1.isDummy t.1.assetId (scanRef (rows a) fun t => t.1.assetId) := by
+    ∀ t ∈ rows a, bnot t.1.isDummy * (t.1.assetId - a (.virt 17206)) = 0 := by
   intro t ht
   rw [show rows a = List.ofFn (fun i => (row a i, inner a i)) from rfl] at ht
   obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ht
@@ -203,7 +203,7 @@ theorem assetAll (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
 
 
 theorem feeAll (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    ∀ t ∈ rows a, ConsistencyCheck t.1.isDummy t.1.fee (scanRef (rows a) fun t => t.1.fee) := by
+    ∀ t ∈ rows a, bnot t.1.isDummy * (t.1.fee - a (.virt 17207)) = 0 := by
   intro t ht
   rw [show rows a = List.ofFn (fun i => (row a i, inner a i)) from rfl] at ht
   obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ht
@@ -297,7 +297,7 @@ theorem feeAll (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
 
 
 theorem blockAll (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    ∀ t ∈ rows a, DigestConsistencyCheck t.1.isDummy t.1.blockHash (blockRef (rows a)) := by
+    ∀ t ∈ rows a, ∀ j, bnot t.1.isDummy * (t.1.blockHash j - blockRef a j) = 0 := by
   intro t ht
   rw [show rows a = List.ofFn (fun i => (row a i, inner a i)) from rfl] at ht
   obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ht
@@ -388,6 +388,100 @@ theorem blockAll (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
   · exact blockAt_83 a h
   · exact blockAt_84 a h
   · exact blockAt_85 a h
+
+
+theorem numberAll (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
+    ∀ t ∈ rows a, bnot t.1.isDummy * (t.1.blockNumber - a (.virt 17212)) = 0 := by
+  intro t ht
+  rw [show rows a = List.ofFn (fun i => (row a i, inner a i)) from rfl] at ht
+  obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ht
+  fin_cases i
+  · exact numberAt_0 a h
+  · exact numberAt_1 a h
+  · exact numberAt_2 a h
+  · exact numberAt_3 a h
+  · exact numberAt_4 a h
+  · exact numberAt_5 a h
+  · exact numberAt_6 a h
+  · exact numberAt_7 a h
+  · exact numberAt_8 a h
+  · exact numberAt_9 a h
+  · exact numberAt_10 a h
+  · exact numberAt_11 a h
+  · exact numberAt_12 a h
+  · exact numberAt_13 a h
+  · exact numberAt_14 a h
+  · exact numberAt_15 a h
+  · exact numberAt_16 a h
+  · exact numberAt_17 a h
+  · exact numberAt_18 a h
+  · exact numberAt_19 a h
+  · exact numberAt_20 a h
+  · exact numberAt_21 a h
+  · exact numberAt_22 a h
+  · exact numberAt_23 a h
+  · exact numberAt_24 a h
+  · exact numberAt_25 a h
+  · exact numberAt_26 a h
+  · exact numberAt_27 a h
+  · exact numberAt_28 a h
+  · exact numberAt_29 a h
+  · exact numberAt_30 a h
+  · exact numberAt_31 a h
+  · exact numberAt_32 a h
+  · exact numberAt_33 a h
+  · exact numberAt_34 a h
+  · exact numberAt_35 a h
+  · exact numberAt_36 a h
+  · exact numberAt_37 a h
+  · exact numberAt_38 a h
+  · exact numberAt_39 a h
+  · exact numberAt_40 a h
+  · exact numberAt_41 a h
+  · exact numberAt_42 a h
+  · exact numberAt_43 a h
+  · exact numberAt_44 a h
+  · exact numberAt_45 a h
+  · exact numberAt_46 a h
+  · exact numberAt_47 a h
+  · exact numberAt_48 a h
+  · exact numberAt_49 a h
+  · exact numberAt_50 a h
+  · exact numberAt_51 a h
+  · exact numberAt_52 a h
+  · exact numberAt_53 a h
+  · exact numberAt_54 a h
+  · exact numberAt_55 a h
+  · exact numberAt_56 a h
+  · exact numberAt_57 a h
+  · exact numberAt_58 a h
+  · exact numberAt_59 a h
+  · exact numberAt_60 a h
+  · exact numberAt_61 a h
+  · exact numberAt_62 a h
+  · exact numberAt_63 a h
+  · exact numberAt_64 a h
+  · exact numberAt_65 a h
+  · exact numberAt_66 a h
+  · exact numberAt_67 a h
+  · exact numberAt_68 a h
+  · exact numberAt_69 a h
+  · exact numberAt_70 a h
+  · exact numberAt_71 a h
+  · exact numberAt_72 a h
+  · exact numberAt_73 a h
+  · exact numberAt_74 a h
+  · exact numberAt_75 a h
+  · exact numberAt_76 a h
+  · exact numberAt_77 a h
+  · exact numberAt_78 a h
+  · exact numberAt_79 a h
+  · exact numberAt_80 a h
+  · exact numberAt_81 a h
+  · exact numberAt_82 a h
+  · exact numberAt_83 a h
+  · exact numberAt_84 a h
+  · exact numberAt_85 a h
 
 
 theorem countAll (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) (hpg : WormholeSpec.goldilocks ≤ p) :

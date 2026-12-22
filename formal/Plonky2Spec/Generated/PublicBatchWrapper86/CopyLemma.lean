@@ -8,4 +8,3 @@ import Plonky2Spec.Generated.PublicBatchWrapper86.CopyLemma1
 import Plonky2Spec.Generated.PublicBatchWrapper86.CopyLemma2
 import Plonky2Spec.Generated.PublicBatchWrapper86.CopyLemma3
 import Plonky2Spec.Generated.PublicBatchWrapper86.CopyLemma4
-import Plonky2Spec.Generated.PublicBatchWrapper86.CopyLemma5

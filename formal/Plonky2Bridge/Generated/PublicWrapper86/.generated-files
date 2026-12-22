@@ -87,14 +87,7 @@ Fwd84.lean
 Fwd85.lean
 Fwd9.lean
 FwdJoin.lean
-Limb0.lean
-Limb1.lean
-Limb2.lean
-Limb3.lean
 Read.lean
 Rel.lean
-Scalar.lean
-Scan.lean
 Sound.lean
-Take.lean
 Tree.lean

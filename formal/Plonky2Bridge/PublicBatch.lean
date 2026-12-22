@@ -3,28 +3,27 @@
 
   `build_public_batch_constraints` (wormhole/aggregator/src/public_batch/circuit/
   circuit_logic.rs) does, per inner private-batch proof:
-    * `is_dummy_i = bytes_digest_eq(block_hash_i, 0)`;
-    * a first-real prefix scan (`scanStep`) selecting the header (block hash limbs,
-      block number, asset id, fee) from the first non-dummy inner, initial value zero;
-    * `or(is_dummy_i, is_equal(field_i, ref)) == 1` for asset id, fee and block hash;
-    * `mul(not(is_dummy_i), ·)` on every exit-slot limb and nullifier limb, forwarded in
-      order;
+    * `is_dummy_i = bytes_digest_eq(block_hash_i, 0)`, `is_real_i = not(is_dummy_i)`;
+    * witnessed public header references `(asset_id_ref, volume_fee_bps_ref, block_hash_ref,
+      block_number_ref)` with multiplicative consistency `is_real_i * (field_i - ref) == 0`;
+    * an `and`-fold `all_dummy = is_dummy_0 ∧ … ∧ is_dummy_{n-1}` with all-dummy zeroing
+      `all_dummy * ref == 0` on every header reference;
+    * `mul(is_real_i, ·)` on every exit-slot limb and nullifier limb, forwarded in order;
     * the constant `n_inner · slots_per_inner` as the slot-count header.
 
   This module lifts each of those through `ZMod.val` into the conjuncts of
   `WormholeSpec.RPublicBatch` (`public_batch_val`) and re-attests each inner's `RPrivateBatch`
   (`public_batch_end_to_end`). As in the private-batch bridge,
   the *decode* hypotheses (which public-input wire carries which spec value) are the explicit
-  boundary; the dummy flag's meaning, the header selection, the consistency checks and the
+  boundary; the dummy flag's meaning, the header reference, the consistency checks and the
   forwarding masks are all derived from the gadget lemmas rather than assumed.
 -/
 import Plonky2Bridge
 
 namespace Plonky2Bridge
 
-open Plonky2Spec (IsBool bselect band bnot bor bnot_isBool bnot_eq_one Digest4 scanStep
-  firstRealVal scanFirst_correct real_block_matches IsEqual isEqual_isBool isEqual_iff digestEq
-  bytesDigestEq_spec)
+open Plonky2Spec (IsBool band bnot bor Digest4 real_block_matches IsEqual isEqual_isBool
+  isEqual_iff digestEq bytesDigestEq_spec)
 open WormholeSpec (Digest RandomOracle PrivateBatchOutput PublicBatchOutput RPublicBatch
   isDummyInner isRealInnerB forwardedSlots forwardedNullifiers innerReferenceFromFirstReal
   ExitSlot RPrivateBatch RPublicBatch_totalExitSlots)
@@ -83,106 +82,107 @@ theorem isRealInnerB_eq_true_iff {o : PrivateBatchOutput} :
     isRealInnerB o = true ↔ ¬ isDummyInner o := by
   simp [isRealInnerB]
 
-/-- `bnot is_dummy = 1` is exactly the spec's real-inner test. -/
-theorem real_flag_iff {t : InnerPair p} (hb : IsBool t.1.isDummy)
-    (hd : t.1.isDummy = 1 ↔ isDummyInner t.2) :
-    bnot t.1.isDummy = 1 ↔ isRealInnerB t.2 = true := by
-  rw [bnot_eq_one, isRealInnerB_eq_true_iff, ← hd]
-  rcases hb with h0 | h1
-  · rw [h0]; simp
-  · rw [h1]; simp
-
-/-! ### The header scan -/
-
-/-- The reference the first-real scan produces for a per-inner field `f`, starting from the
-    zero initial reference the circuit uses. -/
-def scanRef (rows : List (InnerPair p)) (f : InnerPair p → ZMod p) : ZMod p :=
-  (List.foldl scanStep (0, 0) (rows.map fun t => (bnot t.1.isDummy, f t))).2
-
-/-- The scanned block-hash reference, limb by limb. -/
-def blockRef (rows : List (InnerPair p)) : Digest4 p :=
-  fun j => scanRef rows (fun t => t.1.blockHash j)
-
 theorem bnot_zero : bnot (0 : ZMod p) = 1 := by simp [bnot]
 theorem bor_zero_left (x : ZMod p) : bor 0 x = x := by simp [bor]
 theorem band_one_right (x : ZMod p) : band x 1 = x := by simp [band]
 
-theorem firstRealVal_find? (f : InnerPair p → ZMod p) (init : ZMod p) :
-    ∀ rows : List (InnerPair p), (∀ t ∈ rows, IsBool t.1.isDummy) →
-    (∀ t ∈ rows, t.1.isDummy = 1 ↔ isDummyInner t.2) →
-    firstRealVal init (rows.map fun t => (bnot t.1.isDummy, f t))
-      = match rows.find? (fun t => isRealInnerB t.2) with
-        | some t => f t
-        | none => init := by
-  intro rows
-  induction rows with
-  | nil => intros; rfl
-  | cons t rest ih =>
-      intro hb hd
-      have ht : bnot t.1.isDummy = 1 ↔ isRealInnerB t.2 = true :=
-        real_flag_iff (hb t List.mem_cons_self) (hd t List.mem_cons_self)
-      have ih' := ih (fun q hq => hb q (List.mem_cons_of_mem _ hq))
-        (fun q hq => hd q (List.mem_cons_of_mem _ hq))
-      simp only [List.map_cons, firstRealVal, List.find?_cons]
-      by_cases hr : isRealInnerB t.2 = true
-      · rw [if_pos (ht.mpr hr), hr]
-      · rw [if_neg (fun h => hr (ht.mp h)), ih']
-        cases hr' : isRealInnerB t.2
-        · rfl
-        · exact absurd hr' hr
+/-! ### Witnessed header references and multiplicative consistency -/
 
-/-- `scanRef` is the first real inner's field value (`scanFirst_correct` + `firstRealVal_find?`),
-    or zero when every inner is dummy. -/
-theorem scanRef_eq (rows : List (InnerPair p)) (f : InnerPair p → ZMod p)
-    (hb : ∀ t ∈ rows, IsBool t.1.isDummy)
-    (hd : ∀ t ∈ rows, t.1.isDummy = 1 ↔ isDummyInner t.2) :
-    scanRef rows f
-      = match rows.find? (fun t => isRealInnerB t.2) with
-        | some t => f t
-        | none => 0 := by
-  unfold scanRef
-  rw [scanFirst_correct _ _ (by
-    intro rv hrv
-    obtain ⟨t, ht, rfl⟩ := List.mem_map.1 hrv
-    exact bnot_isBool (hb t ht))]
-  exact firstRealVal_find? f 0 rows hb hd
+/-- Left `band`-fold of `isDummy` across the rows (`1` when every row is dummy). -/
+def allDummyF (rows : List (InnerPair p)) : ZMod p :=
+  match rows with
+  | [] => 1
+  | t :: rest => List.foldl band t.1.isDummy (rest.map fun q => q.1.isDummy)
 
-/-- **Header bridge.** The four scanned references, read through `.val`, are the spec's
-    `innerReferenceFromFirstReal` (including the all-dummy zero case). -/
+theorem foldl_band_eq_one : ∀ (init : ZMod p) (xs : List (ZMod p)),
+    init = 1 → (∀ x ∈ xs, x = 1) → List.foldl band init xs = 1
+  | _, [], hinit, _ => hinit
+  | init, x :: xs, hinit, hxs => by
+      rw [List.foldl_cons, hinit, hxs x List.mem_cons_self]
+      exact foldl_band_eq_one _ xs (by simp [band])
+        (fun y hy => hxs y (List.mem_cons_of_mem _ hy))
+
+theorem allDummyF_eq_one {rows : List (InnerPair p)}
+    (hall : ∀ t ∈ rows, t.1.isDummy = 1) :
+    allDummyF rows = 1 := by
+  cases rows with
+  | nil => rfl
+  | cons t rest =>
+      apply foldl_band_eq_one
+      · exact hall t List.mem_cons_self
+      · intro x hx
+        obtain ⟨q, hq, rfl⟩ := List.mem_map.1 hx
+        exact hall q (List.mem_cons_of_mem _ hq)
+
+/-- Multiplicative consistency `bnot is_dummy * (x - ref) = 0`: any real row (`is_dummy ≠ 1`)
+    forces `x = ref`. -/
+theorem mulConsistency_eq {is_dummy x ref : ZMod p} (hb : IsBool is_dummy)
+    (hnd : is_dummy ≠ 1) (h : bnot is_dummy * (x - ref) = 0) : x = ref := by
+  have h0 : is_dummy = 0 := hb.resolve_right hnd
+  rw [h0, bnot_zero, one_mul] at h
+  exact sub_eq_zero.mp h
+
+/-- **Header bridge.** Witnessed header references forced equal to every real inner's header
+    and zeroed when all inners are dummy satisfy `innerReferenceFromFirstReal`. -/
 theorem innerReference_val_bridge (rows : List (InnerPair p)) {out : PublicBatchOutput}
+    {assetRef feeRef numRef : ZMod p} {blockRef : Digest4 p}
     (hb : ∀ t ∈ rows, IsBool t.1.isDummy)
     (hd : ∀ t ∈ rows, t.1.isDummy = 1 ↔ isDummyInner t.2)
     (hdecBlock : ∀ t ∈ rows, valDigest t.1.blockHash = t.2.blockHash)
     (hdecNum : ∀ t ∈ rows, t.1.blockNumber.val = t.2.blockNumber)
     (hdecAsset : ∀ t ∈ rows, t.1.assetId.val = t.2.assetId)
     (hdecFee : ∀ t ∈ rows, t.1.fee.val = t.2.volumeFeeBps)
-    (hblock : out.blockHash = valDigest (blockRef rows))
-    (hnum : out.blockNumber = (scanRef rows fun t => t.1.blockNumber).val)
-    (hasset : out.assetId = (scanRef rows fun t => t.1.assetId).val)
-    (hfee : out.volumeFeeBps = (scanRef rows fun t => t.1.fee).val) :
+    (hblock : out.blockHash = valDigest blockRef)
+    (hnum : out.blockNumber = numRef.val)
+    (hasset : out.assetId = assetRef.val)
+    (hfee : out.volumeFeeBps = feeRef.val)
+    (hcAsset : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.assetId - assetRef) = 0)
+    (hcFee : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.fee - feeRef) = 0)
+    (hcBlock : ∀ t ∈ rows, ∀ j, bnot t.1.isDummy * (t.1.blockHash j - blockRef j) = 0)
+    (hcNum : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.blockNumber - numRef) = 0)
+    (hzAsset : allDummyF rows * assetRef = 0)
+    (hzFee : allDummyF rows * feeRef = 0)
+    (hzBlock : ∀ j, allDummyF rows * blockRef j = 0)
+    (hzNum : allDummyF rows * numRef = 0) :
     innerReferenceFromFirstReal (rows.map Prod.snd) out := by
   unfold innerReferenceFromFirstReal
   have hfm : (rows.map Prod.snd).find? isRealInnerB
       = (rows.find? fun t => isRealInnerB t.2).map Prod.snd := List.find?_map
   rw [hfm]
-  have hblockRef : blockRef rows
-      = match rows.find? (fun t => isRealInnerB t.2) with
-        | some t => t.1.blockHash
-        | none => zeroDigest4 := by
-    funext j
-    unfold blockRef
-    rw [scanRef_eq rows _ hb hd]
-    cases rows.find? (fun t => isRealInnerB t.2) <;> rfl
-  rw [hblock, hnum, hasset, hfee, hblockRef, scanRef_eq rows _ hb hd, scanRef_eq rows _ hb hd,
-    scanRef_eq rows _ hb hd]
   cases hf : rows.find? (fun t => isRealInnerB t.2) with
   | none =>
       simp only [Option.map_none]
+      have hall : ∀ t ∈ rows, t.1.isDummy = 1 := by
+        intro t ht
+        have hnf := List.find?_eq_none.mp hf t ht
+        have hdum : isDummyInner t.2 := by
+          by_contra hnr
+          exact hnf (isRealInnerB_eq_true_iff.mpr hnr)
+        exact (hd t ht).mpr hdum
+      have had : allDummyF rows = 1 := allDummyF_eq_one hall
+      rw [had, one_mul] at hzAsset hzFee hzNum
+      have hzb : blockRef = zeroDigest4 := by
+        funext j
+        have hzj := hzBlock j
+        rwa [had, one_mul] at hzj
+      rw [hblock, hnum, hasset, hfee, hzb, hzNum, hzAsset, hzFee]
       exact ⟨valDigest_zeroDigest4, ZMod.val_zero, ZMod.val_zero, ZMod.val_zero⟩
   | some t =>
       have ht : t ∈ rows := List.mem_of_find?_eq_some hf
+      have hreal : ¬ isDummyInner t.2 :=
+        isRealInnerB_eq_true_iff.mp (List.find?_some (p := fun q : InnerPair p => isRealInnerB q.2) hf)
+      have hnd : t.1.isDummy ≠ 1 := fun h1 => hreal ((hd t ht).mp h1)
       simp only [Option.map_some]
-      exact ⟨hdecBlock t ht, hdecNum t ht, hdecAsset t ht, hdecFee t ht⟩
+      refine ⟨?_, ?_, ?_, ?_⟩
+      · rw [hblock, ← hdecBlock t ht]
+        exact (congrArg valDigest
+          (funext fun j => mulConsistency_eq (hb t ht) hnd (hcBlock t ht j))).symm
+      · rw [hnum, ← hdecNum t ht]
+        exact (congrArg ZMod.val (mulConsistency_eq (hb t ht) hnd (hcNum t ht))).symm
+      · rw [hasset, ← hdecAsset t ht]
+        exact (congrArg ZMod.val (mulConsistency_eq (hb t ht) hnd (hcAsset t ht))).symm
+      · rw [hfee, ← hdecFee t ht]
+        exact (congrArg ZMod.val (mulConsistency_eq (hb t ht) hnd (hcFee t ht))).symm
 
 /-! ### Metadata consistency -/
 
@@ -210,28 +210,33 @@ theorem digestConsistency_val {is_dummy : ZMod p} {x ref : Digest4 p} (hb : IsBo
   obtain ⟨hm, hmEq⟩ := bytesDigestEq_spec heq
   exact congrArg valDigest (real_block_matches hb hm hcons hmEq hnd)
 
-/-- **Metadata bridge.** Every non-dummy inner agrees with the scanned header. -/
+/-- **Metadata bridge.** Every non-dummy inner agrees with the witnessed header references. -/
 theorem innerMetadata_val_bridge (rows : List (InnerPair p)) {out : PublicBatchOutput}
+    {assetRef feeRef : ZMod p} {blockRef : Digest4 p}
     (hb : ∀ t ∈ rows, IsBool t.1.isDummy)
     (hd : ∀ t ∈ rows, t.1.isDummy = 1 ↔ isDummyInner t.2)
     (hdecBlock : ∀ t ∈ rows, valDigest t.1.blockHash = t.2.blockHash)
     (hdecAsset : ∀ t ∈ rows, t.1.assetId.val = t.2.assetId)
     (hdecFee : ∀ t ∈ rows, t.1.fee.val = t.2.volumeFeeBps)
-    (hblock : out.blockHash = valDigest (blockRef rows))
-    (hasset : out.assetId = (scanRef rows fun t => t.1.assetId).val)
-    (hfee : out.volumeFeeBps = (scanRef rows fun t => t.1.fee).val)
-    (hcAsset : ∀ t ∈ rows, ConsistencyCheck t.1.isDummy t.1.assetId (scanRef rows fun t => t.1.assetId))
-    (hcFee : ∀ t ∈ rows, ConsistencyCheck t.1.isDummy t.1.fee (scanRef rows fun t => t.1.fee))
-    (hcBlock : ∀ t ∈ rows, DigestConsistencyCheck t.1.isDummy t.1.blockHash (blockRef rows)) :
+    (hblock : out.blockHash = valDigest blockRef)
+    (hasset : out.assetId = assetRef.val)
+    (hfee : out.volumeFeeBps = feeRef.val)
+    (hcAsset : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.assetId - assetRef) = 0)
+    (hcFee : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.fee - feeRef) = 0)
+    (hcBlock : ∀ t ∈ rows, ∀ j, bnot t.1.isDummy * (t.1.blockHash j - blockRef j) = 0) :
     ∀ o ∈ rows.map Prod.snd, ¬ isDummyInner o →
       o.assetId = out.assetId ∧ o.volumeFeeBps = out.volumeFeeBps ∧ o.blockHash = out.blockHash := by
   intro o ho hreal
   obtain ⟨t, ht, rfl⟩ := List.mem_map.1 ho
   have hnd : t.1.isDummy ≠ 1 := fun h1 => hreal ((hd t ht).mp h1)
   refine ⟨?_, ?_, ?_⟩
-  · rw [hasset, ← hdecAsset t ht]; exact consistency_val (hb t ht) hnd (hcAsset t ht)
-  · rw [hfee, ← hdecFee t ht]; exact consistency_val (hb t ht) hnd (hcFee t ht)
-  · rw [hblock, ← hdecBlock t ht]; exact digestConsistency_val (hb t ht) hnd (hcBlock t ht)
+  · rw [hasset, ← hdecAsset t ht]
+    exact congrArg ZMod.val (mulConsistency_eq (hb t ht) hnd (hcAsset t ht))
+  · rw [hfee, ← hdecFee t ht]
+    exact congrArg ZMod.val (mulConsistency_eq (hb t ht) hnd (hcFee t ht))
+  · rw [hblock, ← hdecBlock t ht]
+    exact congrArg valDigest
+      (funext fun j => mulConsistency_eq (hb t ht) hnd (hcBlock t ht j))
 
 /-! ### Forwarding -/
 
@@ -287,14 +292,14 @@ theorem forwardedSlotsF_length (rows : List (InnerPair p)) {k : ℕ}
 
 /-- **Wrapper-logic `.val` composition (public batch).** From the gadget *constraints* —
     the per-limb `is_equal` witnesses of each `bytes_digest_eq(block_hash_i, 0)` dummy check
-    (`DummyCheck`), the `or(is_dummy, is_equal(·, ref)) == 1` consistency constraints with
-    their `is_equal` witnesses (`ConsistencyCheck` / `DigestConsistencyCheck`) — plus the
-    header wires as the first-real scan results and the forwarded regions decoded from the
-    masked field regions, the public-batch wrapper satisfies `RPublicBatch`. Booleanity of
-    the dummy flags and every equality flag's meaning are derived (`isEqual_isBool`,
-    `isEqual_iff`, `bytesDigestEq_spec`), not assumed. -/
+    (`DummyCheck`), the multiplicative consistency constraints
+    `bnot is_dummy * (field - ref) = 0`, and the all-dummy zeroing constraints
+    `allDummyF rows * ref = 0` — plus the witnessed header outputs and the forwarded regions
+    decoded from the masked field regions, the public-batch wrapper satisfies `RPublicBatch`.
+    Booleanity of the dummy flags is derived (`bytesDigestEq_spec`), not assumed. -/
 theorem public_batch_val (ro : RandomOracle) (rows : List (InnerPair p)) {addr : Digest}
     {out : PublicBatchOutput} {k : ℕ}
+    {assetRef feeRef numRef : ZMod p} {blockRef : Digest4 p}
     (haddr : out.aggregatorAddress = addr)
     -- dummy checks: `bytes_digest_eq(block_hash_i, 0)` constraints
     (hdummy : ∀ t ∈ rows, DummyCheck t.1)
@@ -305,15 +310,21 @@ theorem public_batch_val (ro : RandomOracle) (rows : List (InnerPair p)) {addr :
     (hdecFee : ∀ t ∈ rows, t.1.fee.val = t.2.volumeFeeBps)
     (hdecSlots : ∀ t ∈ rows, t.1.slots.map valSlot = t.2.exitSlots)
     (hdecNulls : ∀ t ∈ rows, t.1.nulls.map valDigest = t.2.nullifiers)
-    -- header outputs are the scan results
-    (hblock : out.blockHash = valDigest (blockRef rows))
-    (hnum : out.blockNumber = (scanRef rows fun t => t.1.blockNumber).val)
-    (hasset : out.assetId = (scanRef rows fun t => t.1.assetId).val)
-    (hfee : out.volumeFeeBps = (scanRef rows fun t => t.1.fee).val)
-    -- consistency constraints
-    (hcAsset : ∀ t ∈ rows, ConsistencyCheck t.1.isDummy t.1.assetId (scanRef rows fun t => t.1.assetId))
-    (hcFee : ∀ t ∈ rows, ConsistencyCheck t.1.isDummy t.1.fee (scanRef rows fun t => t.1.fee))
-    (hcBlock : ∀ t ∈ rows, DigestConsistencyCheck t.1.isDummy t.1.blockHash (blockRef rows))
+    -- header outputs are the witnessed references
+    (hblock : out.blockHash = valDigest blockRef)
+    (hnum : out.blockNumber = numRef.val)
+    (hasset : out.assetId = assetRef.val)
+    (hfee : out.volumeFeeBps = feeRef.val)
+    -- multiplicative consistency constraints
+    (hcAsset : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.assetId - assetRef) = 0)
+    (hcFee : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.fee - feeRef) = 0)
+    (hcBlock : ∀ t ∈ rows, ∀ j, bnot t.1.isDummy * (t.1.blockHash j - blockRef j) = 0)
+    (hcNum : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.blockNumber - numRef) = 0)
+    -- all-dummy zeroing constraints
+    (hzAsset : allDummyF rows * assetRef = 0)
+    (hzFee : allDummyF rows * feeRef = 0)
+    (hzBlock : ∀ j, allDummyF rows * blockRef j = 0)
+    (hzNum : allDummyF rows * numRef = 0)
     -- forwarded regions and the slot-count constants
     (hexits : out.exitSlots = (forwardedSlotsF rows).map valSlot)
     (hnulls : out.nullifiers = (forwardedNullsF rows).map valDigest)
@@ -326,7 +337,8 @@ theorem public_batch_val (ro : RandomOracle) (rows : List (InnerPair p)) {addr :
   have hd : ∀ t ∈ rows, t.1.isDummy = 1 ↔ isDummyInner t.2 :=
     fun t ht => innerDummy_val (hdummy t ht) (hdecBlock t ht)
   refine ⟨haddr,
-    innerReference_val_bridge rows hb hd hdecBlock hdecNum hdecAsset hdecFee hblock hnum hasset hfee,
+    innerReference_val_bridge rows hb hd hdecBlock hdecNum hdecAsset hdecFee hblock hnum hasset hfee
+      hcAsset hcFee hcBlock hcNum hzAsset hzFee hzBlock hzNum,
     innerMetadata_val_bridge rows hb hd hdecBlock hdecAsset hdecFee hblock hasset hfee
       hcAsset hcFee hcBlock,
     ?_, ?_, ?_, ?_⟩
@@ -346,6 +358,7 @@ theorem public_batch_val (ro : RandomOracle) (rows : List (InnerPair p)) {addr :
     standard-axioms-only. -/
 theorem public_batch_end_to_end (ro : RandomOracle) (rows : List (InnerPair p)) {addr : Digest}
     {out : PublicBatchOutput} {k : ℕ}
+    {assetRef feeRef numRef : ZMod p} {blockRef : Digest4 p}
     (haddr : out.aggregatorAddress = addr)
     (hdummy : ∀ t ∈ rows, DummyCheck t.1)
     (hdecBlock : ∀ t ∈ rows, valDigest t.1.blockHash = t.2.blockHash)
@@ -354,13 +367,18 @@ theorem public_batch_end_to_end (ro : RandomOracle) (rows : List (InnerPair p)) 
     (hdecFee : ∀ t ∈ rows, t.1.fee.val = t.2.volumeFeeBps)
     (hdecSlots : ∀ t ∈ rows, t.1.slots.map valSlot = t.2.exitSlots)
     (hdecNulls : ∀ t ∈ rows, t.1.nulls.map valDigest = t.2.nullifiers)
-    (hblock : out.blockHash = valDigest (blockRef rows))
-    (hnum : out.blockNumber = (scanRef rows fun t => t.1.blockNumber).val)
-    (hasset : out.assetId = (scanRef rows fun t => t.1.assetId).val)
-    (hfee : out.volumeFeeBps = (scanRef rows fun t => t.1.fee).val)
-    (hcAsset : ∀ t ∈ rows, ConsistencyCheck t.1.isDummy t.1.assetId (scanRef rows fun t => t.1.assetId))
-    (hcFee : ∀ t ∈ rows, ConsistencyCheck t.1.isDummy t.1.fee (scanRef rows fun t => t.1.fee))
-    (hcBlock : ∀ t ∈ rows, DigestConsistencyCheck t.1.isDummy t.1.blockHash (blockRef rows))
+    (hblock : out.blockHash = valDigest blockRef)
+    (hnum : out.blockNumber = numRef.val)
+    (hasset : out.assetId = assetRef.val)
+    (hfee : out.volumeFeeBps = feeRef.val)
+    (hcAsset : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.assetId - assetRef) = 0)
+    (hcFee : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.fee - feeRef) = 0)
+    (hcBlock : ∀ t ∈ rows, ∀ j, bnot t.1.isDummy * (t.1.blockHash j - blockRef j) = 0)
+    (hcNum : ∀ t ∈ rows, bnot t.1.isDummy * (t.1.blockNumber - numRef) = 0)
+    (hzAsset : allDummyF rows * assetRef = 0)
+    (hzFee : allDummyF rows * feeRef = 0)
+    (hzBlock : ∀ j, allDummyF rows * blockRef j = 0)
+    (hzNum : allDummyF rows * numRef = 0)
     (hexits : out.exitSlots = (forwardedSlotsF rows).map valSlot)
     (hnulls : out.nullifiers = (forwardedNullsF rows).map valDigest)
     (hshape : ∀ t ∈ rows, t.1.slots.length = k)
@@ -372,7 +390,8 @@ theorem public_batch_end_to_end (ro : RandomOracle) (rows : List (InnerPair p)) 
       ∧ out.totalExitSlots = ((rows.map Prod.snd).map fun o => o.exitSlots.length).sum
       ∧ ∀ o ∈ rows.map Prod.snd, ∃ leaves us, RPrivateBatch ro leaves us o := by
   have hR := public_batch_val ro rows haddr hdummy hdecBlock hdecNum hdecAsset hdecFee hdecSlots
-    hdecNulls hblock hnum hasset hfee hcAsset hcFee hcBlock hexits hnulls hshape hcount htot
+    hdecNulls hblock hnum hasset hfee hcAsset hcFee hcBlock hcNum hzAsset hzFee hzBlock hzNum
+    hexits hnulls hshape hcount htot
   exact ⟨hR, RPublicBatch_totalExitSlots hR, hinner⟩
 
 end Plonky2Bridge
