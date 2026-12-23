@@ -9,7 +9,6 @@ CopyLemma1.lean
 CopyLemma2.lean
 CopyLemma3.lean
 CopyLemma4.lean
-CopyLemma5.lean
 Decode.lean
 Decode0.lean
 Decode1.lean
@@ -28,7 +27,6 @@ Fact17.lean
 Fact18.lean
 Fact19.lean
 Fact2.lean
-Fact20.lean
 Fact3.lean
 Fact4.lean
 Fact5.lean

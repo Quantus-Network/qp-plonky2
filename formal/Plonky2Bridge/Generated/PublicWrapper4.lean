@@ -4,7 +4,7 @@
   regenerate with `cargo run -p qp-plonky2-constraint-exporter --bin export-constraints`.
 
   Step 8e — `Generated/PublicBatchWrapper4.lean` proves, from `Satisfies` on the wiring the
-  real `CircuitBuilder` emitted, the meaning of each of the 208 gadget calls
+  real `CircuitBuilder` emitted, the meaning of each of the 209 gadget calls
   `build_public_batch_constraints` made over 4 `2`-leaf private batches. This module
   reads the inner outputs and the aggregated output off the named targets and public inputs
   and discharges every hypothesis of `public_batch_val` (`Plonky2Bridge/PublicBatch.lean`),
@@ -18,7 +18,7 @@ import Plonky2Spec.Generated.PublicBatchWrapper4
 
 namespace Plonky2Bridge.PublicWrapper4
 
-open Plonky2Spec (bselect band bnot bor scanStep)
+open Plonky2Spec (band bnot Digest4)
 open Plonky2Spec.Wiring
 open Plonky2Spec.Generated
 open Plonky2Spec.Poseidon2 (St)
@@ -43,8 +43,8 @@ noncomputable def innerPis : Fin 4 → Fin 26 → Target
 noncomputable def row (a : Assignment p) : Fin 4 → InnerRow p
   | 0 =>
     { blockHash := fun j => a (innerPis 0 ⟨3 + j, by omega⟩)
-      dummyEq := ![a (.virt 112), a (.virt 114), a (.virt 116), a (.virt 118)]
-      dummyInv := ![a (.virt 113), a (.virt 115), a (.virt 117), a (.virt 119)]
+      dummyEq := ![a (.virt 119), a (.virt 121), a (.virt 123), a (.virt 125)]
+      dummyInv := ![a (.virt 120), a (.virt 122), a (.virt 124), a (.virt 126)]
       blockNumber := a (innerPis 0 7), assetId := a (innerPis 0 1), fee := a (innerPis 0 2)
       slots := [(a (innerPis 0 8), fun j => a (innerPis 0 ⟨9 + j, by omega⟩)),
         (a (innerPis 0 13), fun j => a (innerPis 0 ⟨14 + j, by omega⟩))]
@@ -52,8 +52,8 @@ noncomputable def row (a : Assignment p) : Fin 4 → InnerRow p
         fun j => a (innerPis 0 ⟨22 + j, by omega⟩)] }
   | 1 =>
     { blockHash := fun j => a (innerPis 1 ⟨3 + j, by omega⟩)
-      dummyEq := ![a (.virt 120), a (.virt 122), a (.virt 124), a (.virt 126)]
-      dummyInv := ![a (.virt 121), a (.virt 123), a (.virt 125), a (.virt 127)]
+      dummyEq := ![a (.virt 127), a (.virt 129), a (.virt 131), a (.virt 133)]
+      dummyInv := ![a (.virt 128), a (.virt 130), a (.virt 132), a (.virt 134)]
       blockNumber := a (innerPis 1 7), assetId := a (innerPis 1 1), fee := a (innerPis 1 2)
       slots := [(a (innerPis 1 8), fun j => a (innerPis 1 ⟨9 + j, by omega⟩)),
         (a (innerPis 1 13), fun j => a (innerPis 1 ⟨14 + j, by omega⟩))]
@@ -61,8 +61,8 @@ noncomputable def row (a : Assignment p) : Fin 4 → InnerRow p
         fun j => a (innerPis 1 ⟨22 + j, by omega⟩)] }
   | 2 =>
     { blockHash := fun j => a (innerPis 2 ⟨3 + j, by omega⟩)
-      dummyEq := ![a (.virt 128), a (.virt 130), a (.virt 132), a (.virt 134)]
-      dummyInv := ![a (.virt 129), a (.virt 131), a (.virt 133), a (.virt 135)]
+      dummyEq := ![a (.virt 135), a (.virt 137), a (.virt 139), a (.virt 141)]
+      dummyInv := ![a (.virt 136), a (.virt 138), a (.virt 140), a (.virt 142)]
       blockNumber := a (innerPis 2 7), assetId := a (innerPis 2 1), fee := a (innerPis 2 2)
       slots := [(a (innerPis 2 8), fun j => a (innerPis 2 ⟨9 + j, by omega⟩)),
         (a (innerPis 2 13), fun j => a (innerPis 2 ⟨14 + j, by omega⟩))]
@@ -70,8 +70,8 @@ noncomputable def row (a : Assignment p) : Fin 4 → InnerRow p
         fun j => a (innerPis 2 ⟨22 + j, by omega⟩)] }
   | 3 =>
     { blockHash := fun j => a (innerPis 3 ⟨3 + j, by omega⟩)
-      dummyEq := ![a (.virt 136), a (.virt 138), a (.virt 140), a (.virt 142)]
-      dummyInv := ![a (.virt 137), a (.virt 139), a (.virt 141), a (.virt 143)]
+      dummyEq := ![a (.virt 143), a (.virt 145), a (.virt 147), a (.virt 149)]
+      dummyInv := ![a (.virt 144), a (.virt 146), a (.virt 148), a (.virt 150)]
       blockNumber := a (innerPis 3 7), assetId := a (innerPis 3 1), fee := a (innerPis 3 2)
       slots := [(a (innerPis 3 8), fun j => a (innerPis 3 ⟨9 + j, by omega⟩)),
         (a (innerPis 3 13), fun j => a (innerPis 3 ⟨14 + j, by omega⟩))]
@@ -79,8 +79,8 @@ noncomputable def row (a : Assignment p) : Fin 4 → InnerRow p
         fun j => a (innerPis 3 ⟨22 + j, by omega⟩)] }
   | _ =>
     { blockHash := fun j => a (innerPis 0 ⟨3 + j, by omega⟩)
-      dummyEq := ![a (.virt 112), a (.virt 114), a (.virt 116), a (.virt 118)]
-      dummyInv := ![a (.virt 113), a (.virt 115), a (.virt 117), a (.virt 119)]
+      dummyEq := ![a (.virt 119), a (.virt 121), a (.virt 123), a (.virt 125)]
+      dummyInv := ![a (.virt 120), a (.virt 122), a (.virt 124), a (.virt 126)]
       blockNumber := a (innerPis 0 7), assetId := a (innerPis 0 1), fee := a (innerPis 0 2)
       slots := [(a (innerPis 0 8), fun j => a (innerPis 0 ⟨9 + j, by omega⟩)),
         (a (innerPis 0 13), fun j => a (innerPis 0 ⟨14 + j, by omega⟩))]
@@ -103,32 +103,35 @@ theorem rows_inners (a : Assignment p) : (rows a).map Prod.snd = inners a := rfl
 /-- The `aggregator_address` witness, decoded. -/
 noncomputable def addr (a : Assignment p) : Digest := valDigest fun j => a (publicBatchWrapper4.aggregator_address j)
 
+/-- The witnessed `block_hash_ref` target vector. -/
+noncomputable def blockRef (a : Assignment p) : Digest4 p := fun j => a (publicBatchWrapper4.block_hash_ref j)
+
 /-- Public input `k` of the wrapper, decoded through `.val`. -/
 noncomputable def pv (a : Assignment p) (k : ℕ) : Felt :=
   (a ((publicBatchWrapper4 p).publicInputs.getD k (.virt 0))).val
 
 /-- Inner `i`'s forwarded exit slots, read off the wiring. -/
 noncomputable def exitChunk (a : Assignment p) : Fin 4 → List ExitSlot
-  | 0 => [⟨(a (.wire 16 47)).val, ⟨(a (.wire 16 51)).val, (a (.wire 16 55)).val, (a (.wire 16 59)).val, (a (.wire 16 63)).val⟩⟩,
-      ⟨(a (.wire 16 67)).val, ⟨(a (.wire 16 71)).val, (a (.wire 16 75)).val, (a (.wire 16 79)).val, (a (.wire 17 3)).val⟩⟩]
-  | 1 => [⟨(a (.wire 17 7)).val, ⟨(a (.wire 17 11)).val, (a (.wire 17 15)).val, (a (.wire 17 19)).val, (a (.wire 17 23)).val⟩⟩,
-      ⟨(a (.wire 17 27)).val, ⟨(a (.wire 17 31)).val, (a (.wire 17 35)).val, (a (.wire 17 39)).val, (a (.wire 17 43)).val⟩⟩]
-  | 2 => [⟨(a (.wire 17 47)).val, ⟨(a (.wire 17 51)).val, (a (.wire 17 55)).val, (a (.wire 17 59)).val, (a (.wire 17 63)).val⟩⟩,
-      ⟨(a (.wire 17 67)).val, ⟨(a (.wire 17 71)).val, (a (.wire 17 75)).val, (a (.wire 17 79)).val, (a (.wire 18 3)).val⟩⟩]
-  | 3 => [⟨(a (.wire 18 7)).val, ⟨(a (.wire 18 11)).val, (a (.wire 18 15)).val, (a (.wire 18 19)).val, (a (.wire 18 23)).val⟩⟩,
-      ⟨(a (.wire 18 27)).val, ⟨(a (.wire 18 31)).val, (a (.wire 18 35)).val, (a (.wire 18 39)).val, (a (.wire 18 43)).val⟩⟩]
+  | 0 => [⟨(a (.wire 8 27)).val, ⟨(a (.wire 8 31)).val, (a (.wire 8 35)).val, (a (.wire 8 39)).val, (a (.wire 8 43)).val⟩⟩,
+      ⟨(a (.wire 8 47)).val, ⟨(a (.wire 8 51)).val, (a (.wire 8 55)).val, (a (.wire 8 59)).val, (a (.wire 8 63)).val⟩⟩]
+  | 1 => [⟨(a (.wire 8 67)).val, ⟨(a (.wire 8 71)).val, (a (.wire 8 75)).val, (a (.wire 8 79)).val, (a (.wire 9 3)).val⟩⟩,
+      ⟨(a (.wire 9 7)).val, ⟨(a (.wire 9 11)).val, (a (.wire 9 15)).val, (a (.wire 9 19)).val, (a (.wire 9 23)).val⟩⟩]
+  | 2 => [⟨(a (.wire 9 27)).val, ⟨(a (.wire 9 31)).val, (a (.wire 9 35)).val, (a (.wire 9 39)).val, (a (.wire 9 43)).val⟩⟩,
+      ⟨(a (.wire 9 47)).val, ⟨(a (.wire 9 51)).val, (a (.wire 9 55)).val, (a (.wire 9 59)).val, (a (.wire 9 63)).val⟩⟩]
+  | 3 => [⟨(a (.wire 9 67)).val, ⟨(a (.wire 9 71)).val, (a (.wire 9 75)).val, (a (.wire 9 79)).val, (a (.wire 10 3)).val⟩⟩,
+      ⟨(a (.wire 10 7)).val, ⟨(a (.wire 10 11)).val, (a (.wire 10 15)).val, (a (.wire 10 19)).val, (a (.wire 10 23)).val⟩⟩]
   | _ => []
 
 /-- Inner `i`'s forwarded nullifiers, read off the wiring. -/
 noncomputable def nullChunk (a : Assignment p) : Fin 4 → List Digest
-  | 0 => [⟨(a (.wire 18 47)).val, (a (.wire 18 51)).val, (a (.wire 18 55)).val, (a (.wire 18 59)).val⟩,
-      ⟨(a (.wire 18 63)).val, (a (.wire 18 67)).val, (a (.wire 18 71)).val, (a (.wire 18 75)).val⟩]
-  | 1 => [⟨(a (.wire 18 79)).val, (a (.wire 19 3)).val, (a (.wire 19 7)).val, (a (.wire 19 11)).val⟩,
-      ⟨(a (.wire 19 15)).val, (a (.wire 19 19)).val, (a (.wire 19 23)).val, (a (.wire 19 27)).val⟩]
-  | 2 => [⟨(a (.wire 19 31)).val, (a (.wire 19 35)).val, (a (.wire 19 39)).val, (a (.wire 19 43)).val⟩,
-      ⟨(a (.wire 19 47)).val, (a (.wire 19 51)).val, (a (.wire 19 55)).val, (a (.wire 19 59)).val⟩]
-  | 3 => [⟨(a (.wire 19 63)).val, (a (.wire 19 67)).val, (a (.wire 19 71)).val, (a (.wire 19 75)).val⟩,
-      ⟨(a (.wire 19 79)).val, (a (.wire 20 3)).val, (a (.wire 20 7)).val, (a (.wire 20 11)).val⟩]
+  | 0 => [⟨(a (.wire 10 27)).val, (a (.wire 10 31)).val, (a (.wire 10 35)).val, (a (.wire 10 39)).val⟩,
+      ⟨(a (.wire 10 43)).val, (a (.wire 10 47)).val, (a (.wire 10 51)).val, (a (.wire 10 55)).val⟩]
+  | 1 => [⟨(a (.wire 10 59)).val, (a (.wire 10 63)).val, (a (.wire 10 67)).val, (a (.wire 10 71)).val⟩,
+      ⟨(a (.wire 10 75)).val, (a (.wire 10 79)).val, (a (.wire 11 3)).val, (a (.wire 11 7)).val⟩]
+  | 2 => [⟨(a (.wire 11 11)).val, (a (.wire 11 15)).val, (a (.wire 11 19)).val, (a (.wire 11 23)).val⟩,
+      ⟨(a (.wire 11 27)).val, (a (.wire 11 31)).val, (a (.wire 11 35)).val, (a (.wire 11 39)).val⟩]
+  | 3 => [⟨(a (.wire 11 43)).val, (a (.wire 11 47)).val, (a (.wire 11 51)).val, (a (.wire 11 55)).val⟩,
+      ⟨(a (.wire 11 59)).val, (a (.wire 11 63)).val, (a (.wire 11 67)).val, (a (.wire 11 71)).val⟩]
   | _ => []
 
 /-- The aggregated output at the public-batch layout: `[aggregator_address(4), asset_id,
@@ -139,16 +142,6 @@ noncomputable def out (a : Assignment p) : PublicBatchOutput :=
     blockHash := ⟨pv a 6, pv a 7, pv a 8, pv a 9⟩, blockNumber := pv a 10, totalExitSlots := pv a 11,
     exitSlots := exitChunk a 0 ++ (exitChunk a 1 ++ (exitChunk a 2 ++ (exitChunk a 3 ++ ([])))),
     nullifiers := nullChunk a 0 ++ (nullChunk a 1 ++ (nullChunk a 2 ++ (nullChunk a 3 ++ ([])))) }
-
-/-! ### The 4-row scan -/
-
-/-- `scanRef` over 4 rows, as the circuit's `select` chain: `take_0` is `is_real_0`
-    (`and(is_real_0, not(false))` folds), `take_i` is `and(is_real_i, not(found_{i-1}))`. -/
-theorem scanRef_4 (t0 t1 t2 t3 : InnerPair p) (f : InnerPair p → ZMod p) :
-    scanRef [t0, t1, t2, t3] f
-      = bselect (band (bnot t3.1.isDummy) (bnot (bor (bor (bnot t0.1.isDummy) (bnot t1.1.isDummy)) (bnot t2.1.isDummy)))) (f t3) (bselect (band (bnot t2.1.isDummy) (bnot (bor (bnot t0.1.isDummy) (bnot t1.1.isDummy)))) (f t2) (bselect (band (bnot t1.1.isDummy) (bnot (bnot t0.1.isDummy))) (f t1) (bselect (bnot t0.1.isDummy) (f t0) 0))) := by
-  simp only [scanRef, List.map_cons, List.map_nil, List.foldl_cons, List.foldl_nil, scanStep,
-    bor_zero_left, bnot_zero, band_one_right]
 
 /-! ### Composition -/
 
@@ -162,226 +155,74 @@ theorem consts (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
 theorem exitChunk_eq_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     exitChunk a 0 = ((row a 0).slots.map (maskSlot (row a 0).isDummy)).map valSlot := by
   unfold exitChunk
-  have hr : a (.wire 2 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper4_f11 a h), (publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
-  simp only [(publicBatchWrapper4_f136 a h), (publicBatchWrapper4_f137 a h), (publicBatchWrapper4_f138 a h), (publicBatchWrapper4_f139 a h), (publicBatchWrapper4_f140 a h), (publicBatchWrapper4_f141 a h), (publicBatchWrapper4_f142 a h), (publicBatchWrapper4_f143 a h), (publicBatchWrapper4_f144 a h), (publicBatchWrapper4_f145 a h)]
+  have hr : a (.wire 1 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper4_f11 a h), (publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
+  simp only [(publicBatchWrapper4_f137 a h), (publicBatchWrapper4_f138 a h), (publicBatchWrapper4_f139 a h), (publicBatchWrapper4_f140 a h), (publicBatchWrapper4_f141 a h), (publicBatchWrapper4_f142 a h), (publicBatchWrapper4_f143 a h), (publicBatchWrapper4_f144 a h), (publicBatchWrapper4_f145 a h), (publicBatchWrapper4_f146 a h)]
   rw [hr]
   rfl
 
 theorem nullChunk_eq_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     nullChunk a 0 = ((row a 0).nulls.map fun x j => bnot (row a 0).isDummy * x j).map valDigest := by
   unfold nullChunk
-  have hr : a (.wire 2 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper4_f11 a h), (publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
-  simp only [(publicBatchWrapper4_f176 a h), (publicBatchWrapper4_f177 a h), (publicBatchWrapper4_f178 a h), (publicBatchWrapper4_f179 a h), (publicBatchWrapper4_f180 a h), (publicBatchWrapper4_f181 a h), (publicBatchWrapper4_f182 a h), (publicBatchWrapper4_f183 a h)]
+  have hr : a (.wire 1 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper4_f11 a h), (publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
+  simp only [(publicBatchWrapper4_f177 a h), (publicBatchWrapper4_f178 a h), (publicBatchWrapper4_f179 a h), (publicBatchWrapper4_f180 a h), (publicBatchWrapper4_f181 a h), (publicBatchWrapper4_f182 a h), (publicBatchWrapper4_f183 a h), (publicBatchWrapper4_f184 a h)]
   rw [hr]
   rfl
 
 theorem exitChunk_eq_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     exitChunk a 1 = ((row a 1).slots.map (maskSlot (row a 1).isDummy)).map valSlot := by
   unfold exitChunk
-  have hr : a (.wire 2 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper4_f19 a h), (publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
-  simp only [(publicBatchWrapper4_f146 a h), (publicBatchWrapper4_f147 a h), (publicBatchWrapper4_f148 a h), (publicBatchWrapper4_f149 a h), (publicBatchWrapper4_f150 a h), (publicBatchWrapper4_f151 a h), (publicBatchWrapper4_f152 a h), (publicBatchWrapper4_f153 a h), (publicBatchWrapper4_f154 a h), (publicBatchWrapper4_f155 a h)]
+  have hr : a (.wire 1 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper4_f19 a h), (publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
+  simp only [(publicBatchWrapper4_f147 a h), (publicBatchWrapper4_f148 a h), (publicBatchWrapper4_f149 a h), (publicBatchWrapper4_f150 a h), (publicBatchWrapper4_f151 a h), (publicBatchWrapper4_f152 a h), (publicBatchWrapper4_f153 a h), (publicBatchWrapper4_f154 a h), (publicBatchWrapper4_f155 a h), (publicBatchWrapper4_f156 a h)]
   rw [hr]
   rfl
 
 theorem nullChunk_eq_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     nullChunk a 1 = ((row a 1).nulls.map fun x j => bnot (row a 1).isDummy * x j).map valDigest := by
   unfold nullChunk
-  have hr : a (.wire 2 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper4_f19 a h), (publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
-  simp only [(publicBatchWrapper4_f184 a h), (publicBatchWrapper4_f185 a h), (publicBatchWrapper4_f186 a h), (publicBatchWrapper4_f187 a h), (publicBatchWrapper4_f188 a h), (publicBatchWrapper4_f189 a h), (publicBatchWrapper4_f190 a h), (publicBatchWrapper4_f191 a h)]
+  have hr : a (.wire 1 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper4_f19 a h), (publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
+  simp only [(publicBatchWrapper4_f185 a h), (publicBatchWrapper4_f186 a h), (publicBatchWrapper4_f187 a h), (publicBatchWrapper4_f188 a h), (publicBatchWrapper4_f189 a h), (publicBatchWrapper4_f190 a h), (publicBatchWrapper4_f191 a h), (publicBatchWrapper4_f192 a h)]
   rw [hr]
   rfl
 
 theorem exitChunk_eq_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     exitChunk a 2 = ((row a 2).slots.map (maskSlot (row a 2).isDummy)).map valSlot := by
   unfold exitChunk
-  have hr : a (.wire 4 27) = bnot (row a 2).isDummy := by rw [(publicBatchWrapper4_f27 a h), (publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
-  simp only [(publicBatchWrapper4_f156 a h), (publicBatchWrapper4_f157 a h), (publicBatchWrapper4_f158 a h), (publicBatchWrapper4_f159 a h), (publicBatchWrapper4_f160 a h), (publicBatchWrapper4_f161 a h), (publicBatchWrapper4_f162 a h), (publicBatchWrapper4_f163 a h), (publicBatchWrapper4_f164 a h), (publicBatchWrapper4_f165 a h)]
+  have hr : a (.wire 3 27) = bnot (row a 2).isDummy := by rw [(publicBatchWrapper4_f27 a h), (publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
+  simp only [(publicBatchWrapper4_f157 a h), (publicBatchWrapper4_f158 a h), (publicBatchWrapper4_f159 a h), (publicBatchWrapper4_f160 a h), (publicBatchWrapper4_f161 a h), (publicBatchWrapper4_f162 a h), (publicBatchWrapper4_f163 a h), (publicBatchWrapper4_f164 a h), (publicBatchWrapper4_f165 a h), (publicBatchWrapper4_f166 a h)]
   rw [hr]
   rfl
 
 theorem nullChunk_eq_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     nullChunk a 2 = ((row a 2).nulls.map fun x j => bnot (row a 2).isDummy * x j).map valDigest := by
   unfold nullChunk
-  have hr : a (.wire 4 27) = bnot (row a 2).isDummy := by rw [(publicBatchWrapper4_f27 a h), (publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
-  simp only [(publicBatchWrapper4_f192 a h), (publicBatchWrapper4_f193 a h), (publicBatchWrapper4_f194 a h), (publicBatchWrapper4_f195 a h), (publicBatchWrapper4_f196 a h), (publicBatchWrapper4_f197 a h), (publicBatchWrapper4_f198 a h), (publicBatchWrapper4_f199 a h)]
+  have hr : a (.wire 3 27) = bnot (row a 2).isDummy := by rw [(publicBatchWrapper4_f27 a h), (publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
+  simp only [(publicBatchWrapper4_f193 a h), (publicBatchWrapper4_f194 a h), (publicBatchWrapper4_f195 a h), (publicBatchWrapper4_f196 a h), (publicBatchWrapper4_f197 a h), (publicBatchWrapper4_f198 a h), (publicBatchWrapper4_f199 a h), (publicBatchWrapper4_f200 a h)]
   rw [hr]
   rfl
 
 theorem exitChunk_eq_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     exitChunk a 3 = ((row a 3).slots.map (maskSlot (row a 3).isDummy)).map valSlot := by
   unfold exitChunk
-  have hr : a (.wire 4 63) = bnot (row a 3).isDummy := by rw [(publicBatchWrapper4_f35 a h), (publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
-  simp only [(publicBatchWrapper4_f166 a h), (publicBatchWrapper4_f167 a h), (publicBatchWrapper4_f168 a h), (publicBatchWrapper4_f169 a h), (publicBatchWrapper4_f170 a h), (publicBatchWrapper4_f171 a h), (publicBatchWrapper4_f172 a h), (publicBatchWrapper4_f173 a h), (publicBatchWrapper4_f174 a h), (publicBatchWrapper4_f175 a h)]
+  have hr : a (.wire 3 63) = bnot (row a 3).isDummy := by rw [(publicBatchWrapper4_f35 a h), (publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
+  simp only [(publicBatchWrapper4_f167 a h), (publicBatchWrapper4_f168 a h), (publicBatchWrapper4_f169 a h), (publicBatchWrapper4_f170 a h), (publicBatchWrapper4_f171 a h), (publicBatchWrapper4_f172 a h), (publicBatchWrapper4_f173 a h), (publicBatchWrapper4_f174 a h), (publicBatchWrapper4_f175 a h), (publicBatchWrapper4_f176 a h)]
   rw [hr]
   rfl
 
 theorem nullChunk_eq_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     nullChunk a 3 = ((row a 3).nulls.map fun x j => bnot (row a 3).isDummy * x j).map valDigest := by
   unfold nullChunk
-  have hr : a (.wire 4 63) = bnot (row a 3).isDummy := by rw [(publicBatchWrapper4_f35 a h), (publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
-  simp only [(publicBatchWrapper4_f200 a h), (publicBatchWrapper4_f201 a h), (publicBatchWrapper4_f202 a h), (publicBatchWrapper4_f203 a h), (publicBatchWrapper4_f204 a h), (publicBatchWrapper4_f205 a h), (publicBatchWrapper4_f206 a h), (publicBatchWrapper4_f207 a h)]
+  have hr : a (.wire 3 63) = bnot (row a 3).isDummy := by rw [(publicBatchWrapper4_f35 a h), (publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
+  simp only [(publicBatchWrapper4_f201 a h), (publicBatchWrapper4_f202 a h), (publicBatchWrapper4_f203 a h), (publicBatchWrapper4_f204 a h), (publicBatchWrapper4_f205 a h), (publicBatchWrapper4_f206 a h), (publicBatchWrapper4_f207 a h), (publicBatchWrapper4_f208 a h)]
   rw [hr]
   rfl
 
-/-- The take wire of inner `i` (`is_real` for inner 0, where the scan folds). -/
-noncomputable def takeWire : Fin 4 → Target
-  | 0 => .wire 2 35
-  | 1 => .wire 5 35
-  | 2 => .wire 5 39
-  | 3 => .wire 5 43
-  | _ => .wire 2 35
-
-theorem realEq_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 2 35) = (bnot (row a 0).isDummy) := by
-  have hd : a (.wire 1 59) = (row a 0).isDummy := by rw [(publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
-  rw [(publicBatchWrapper4_f11 a h), hd]
-
-theorem takeEq_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 2 35) = (bnot (row a 0).isDummy) := by
-  exact realEq_0 a h
-
-theorem realEq_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 2 71) = (bnot (row a 1).isDummy) := by
-  have hd : a (.wire 3 23) = (row a 1).isDummy := by rw [(publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
-  rw [(publicBatchWrapper4_f19 a h), hd]
-
-theorem foundEq_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 0 51) = (bor (bnot (row a 0).isDummy) (bnot (row a 1).isDummy)) := by
-  have hd : a (.wire 3 23) = (row a 1).isDummy := by rw [(publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
-  rw [(publicBatchWrapper4_f55 a h)]
-  rw [(publicBatchWrapper4_f19 a h), hd]
-  rw [realEq_0 a h]
-
-theorem takeEq_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 5 35) = (band (bnot (row a 1).isDummy) (bnot (bnot (row a 0).isDummy))) := by
-  have hd : a (.wire 3 23) = (row a 1).isDummy := by rw [(publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
-  rw [(publicBatchWrapper4_f47 a h)]
-  rw [(publicBatchWrapper4_f19 a h), hd]
-  rw [(publicBatchWrapper4_f46 a h)]
-  rw [realEq_0 a h]
-
-theorem realEq_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 4 27) = (bnot (row a 2).isDummy) := by
-  have hd : a (.wire 3 67) = (row a 2).isDummy := by rw [(publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
-  rw [(publicBatchWrapper4_f27 a h), hd]
-
-theorem foundEq_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 0 55) = (bor (bor (bnot (row a 0).isDummy) (bnot (row a 1).isDummy)) (bnot (row a 2).isDummy)) := by
-  have hd : a (.wire 3 67) = (row a 2).isDummy := by rw [(publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
-  rw [(publicBatchWrapper4_f65 a h)]
-  rw [(publicBatchWrapper4_f27 a h), hd]
-  rw [foundEq_1 a h]
-
-theorem takeEq_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 5 39) = (band (bnot (row a 2).isDummy) (bnot (bor (bnot (row a 0).isDummy) (bnot (row a 1).isDummy)))) := by
-  have hd : a (.wire 3 67) = (row a 2).isDummy := by rw [(publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
-  rw [(publicBatchWrapper4_f57 a h)]
-  rw [(publicBatchWrapper4_f27 a h), hd]
-  rw [(publicBatchWrapper4_f56 a h)]
-  rw [foundEq_1 a h]
-
-theorem realEq_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 4 63) = (bnot (row a 3).isDummy) := by
-  have hd : a (.wire 5 31) = (row a 3).isDummy := by rw [(publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
-  rw [(publicBatchWrapper4_f35 a h), hd]
-
-theorem takeEq_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 5 43) = (band (bnot (row a 3).isDummy) (bnot (bor (bor (bnot (row a 0).isDummy) (bnot (row a 1).isDummy)) (bnot (row a 2).isDummy)))) := by
-  have hd : a (.wire 5 31) = (row a 3).isDummy := by rw [(publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
-  rw [(publicBatchWrapper4_f67 a h)]
-  rw [(publicBatchWrapper4_f35 a h), hd]
-  rw [(publicBatchWrapper4_f66 a h)]
-  rw [foundEq_2 a h]
-
-theorem selChain_eq (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ∀ x0 x1 x2 x3 : ZMod p, bselect (a (.wire 5 43)) x3 (bselect (a (.wire 5 39)) x2 (bselect (a (.wire 5 35)) x1 (bselect (a (.wire 2 35)) x0 0)))
-      = bselect (band (bnot (row a 3).isDummy) (bnot (bor (bor (bnot (row a 0).isDummy) (bnot (row a 1).isDummy)) (bnot (row a 2).isDummy)))) x3 (bselect (band (bnot (row a 2).isDummy) (bnot (bor (bnot (row a 0).isDummy) (bnot (row a 1).isDummy)))) x2 (bselect (band (bnot (row a 1).isDummy) (bnot (bnot (row a 0).isDummy))) x1 (bselect (bnot (row a 0).isDummy) x0 0))) := by
-  intro x0 x1 x2 x3
-  rw [takeEq_3 a h]
-  rw [takeEq_2 a h]
-  rw [takeEq_1 a h]
-  rw [takeEq_0 a h]
-
-theorem blockLimb_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 63) = blockRef (rows a) 0 := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  rw [(publicBatchWrapper4_f68 a h)]
-  rw [(publicBatchWrapper4_f58 a h)]
-  rw [(publicBatchWrapper4_f48 a h)]
-  rw [(publicBatchWrapper4_f38 a h)]
-  rw [kzero, selChain_eq a h]
-  rw [blockRef, rows, scanRef_4]
-  rfl
-
-theorem blockLimb_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 71) = blockRef (rows a) 1 := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  rw [(publicBatchWrapper4_f69 a h)]
-  rw [(publicBatchWrapper4_f59 a h)]
-  rw [(publicBatchWrapper4_f49 a h)]
-  rw [(publicBatchWrapper4_f39 a h)]
-  rw [kzero, selChain_eq a h]
-  rw [blockRef, rows, scanRef_4]
-  rfl
-
-theorem blockLimb_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 8 79) = blockRef (rows a) 2 := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  rw [(publicBatchWrapper4_f70 a h)]
-  rw [(publicBatchWrapper4_f60 a h)]
-  rw [(publicBatchWrapper4_f50 a h)]
-  rw [(publicBatchWrapper4_f40 a h)]
-  rw [kzero, selChain_eq a h]
-  rw [blockRef, rows, scanRef_4]
-  rfl
-
-theorem blockLimb_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 7) = blockRef (rows a) 3 := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  rw [(publicBatchWrapper4_f71 a h)]
-  rw [(publicBatchWrapper4_f61 a h)]
-  rw [(publicBatchWrapper4_f51 a h)]
-  rw [(publicBatchWrapper4_f41 a h)]
-  rw [kzero, selChain_eq a h]
-  rw [blockRef, rows, scanRef_4]
-  rfl
-
-theorem scan_sn (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 15) = scanRef (rows a) fun t => t.1.blockNumber := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  rw [(publicBatchWrapper4_f72 a h)]
-  rw [(publicBatchWrapper4_f62 a h)]
-  rw [(publicBatchWrapper4_f52 a h)]
-  rw [(publicBatchWrapper4_f42 a h)]
-  rw [kzero, selChain_eq a h]
-  rw [rows, scanRef_4]
-  rfl
-
-theorem scan_sa (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 23) = scanRef (rows a) fun t => t.1.assetId := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  rw [(publicBatchWrapper4_f73 a h)]
-  rw [(publicBatchWrapper4_f63 a h)]
-  rw [(publicBatchWrapper4_f53 a h)]
-  rw [(publicBatchWrapper4_f43 a h)]
-  rw [kzero, selChain_eq a h]
-  rw [rows, scanRef_4]
-  rfl
-
-theorem scan_sf (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    a (.wire 9 31) = scanRef (rows a) fun t => t.1.fee := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  rw [(publicBatchWrapper4_f74 a h)]
-  rw [(publicBatchWrapper4_f64 a h)]
-  rw [(publicBatchWrapper4_f54 a h)]
-  rw [(publicBatchWrapper4_f44 a h)]
-  rw [kzero, selChain_eq a h]
-  rw [rows, scanRef_4]
-  rfl
+theorem dummyWireEq_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    a (.wire 0 59) = (row a 0).isDummy := by
+  rw [(publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
 
 theorem dummyAt_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     DummyCheck (row a 0) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
   intro j; fin_cases j
   · have e := (publicBatchWrapper4_f4 a h); rw [kzero] at e; exact e
   · have e := (publicBatchWrapper4_f5 a h); rw [kzero] at e; exact e
@@ -389,51 +230,55 @@ theorem dummyAt_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
   · have e := (publicBatchWrapper4_f7 a h); rw [kzero] at e; exact e
 
 theorem assetAt_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ConsistencyCheck (row a 0).isDummy (row a 0).assetId
-      (scanRef (rows a) fun t => t.1.assetId) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 1 59) = (row a 0).isDummy := by rw [(publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
-  exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper4_f76 a h), by rw [← hd, ← (publicBatchWrapper4_f77 a h), (publicBatchWrapper4_f78 a h), kone]⟩
+    bnot (row a 0).isDummy * ((row a 0).assetId - a (.virt 112)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 1 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper4_f11 a h), dummyWireEq_0 a h]
+  show bnot (row a 0).isDummy * (a (.virt 1) - a (.virt 112)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f36 a h), ← (publicBatchWrapper4_f37 a h), (publicBatchWrapper4_f38 a h), kzero]
 
 theorem feeAt_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ConsistencyCheck (row a 0).isDummy (row a 0).fee
-      (scanRef (rows a) fun t => t.1.fee) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 1 59) = (row a 0).isDummy := by rw [(publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
-  exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper4_f79 a h), by rw [← hd, ← (publicBatchWrapper4_f80 a h), (publicBatchWrapper4_f81 a h), kone]⟩
+    bnot (row a 0).isDummy * ((row a 0).fee - a (.virt 113)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 1 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper4_f11 a h), dummyWireEq_0 a h]
+  show bnot (row a 0).isDummy * (a (.virt 2) - a (.virt 113)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f39 a h), ← (publicBatchWrapper4_f40 a h), (publicBatchWrapper4_f41 a h), kzero]
 
 theorem blockAt_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    DigestConsistencyCheck (row a 0).isDummy (row a 0).blockHash (blockRef (rows a)) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 1 59) = (row a 0).isDummy := by rw [(publicBatchWrapper4_f10 a h), (publicBatchWrapper4_f8 a h), (publicBatchWrapper4_f9 a h)]; rfl
-  have hblk : ∀ j, a (![.wire 8 63, .wire 8 71, .wire 8 79, .wire 9 7] j) = blockRef (rows a) j := by
-    intro j; fin_cases j
-    · exact blockLimb_0 a h
-    · exact blockLimb_1 a h
-    · exact blockLimb_2 a h
-    · exact blockLimb_3 a h
-  refine ⟨![a (.virt 148), a (.virt 150), a (.virt 152), a (.virt 154)],
-    ![a (.virt 149), a (.virt 151), a (.virt 153), a (.virt 155)], ?_, ?_⟩
-  · intro j; rw [← hblk j]; fin_cases j
-    · exact (publicBatchWrapper4_f82 a h)
-    · exact (publicBatchWrapper4_f83 a h)
-    · exact (publicBatchWrapper4_f84 a h)
-    · exact (publicBatchWrapper4_f85 a h)
-  · show bor (row a 0).isDummy (band (band (a (.virt 148)) (a (.virt 150)))
-      (band (a (.virt 152)) (a (.virt 154)))) = 1
-    rw [← hd, ← (publicBatchWrapper4_f86 a h), ← (publicBatchWrapper4_f87 a h), ← (publicBatchWrapper4_f88 a h), ← (publicBatchWrapper4_f89 a h), (publicBatchWrapper4_f90 a h), kone]
+    ∀ j, bnot (row a 0).isDummy * ((row a 0).blockHash j - blockRef a j) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 1 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper4_f11 a h), dummyWireEq_0 a h]
+  intro j; fin_cases j
+  · show bnot (row a 0).isDummy * (a (.virt 3) - a (.virt 114)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f42 a h), ← (publicBatchWrapper4_f43 a h), (publicBatchWrapper4_f44 a h), kzero]
+  · show bnot (row a 0).isDummy * (a (.virt 4) - a (.virt 115)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f45 a h), ← (publicBatchWrapper4_f46 a h), (publicBatchWrapper4_f47 a h), kzero]
+  · show bnot (row a 0).isDummy * (a (.virt 5) - a (.virt 116)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f48 a h), ← (publicBatchWrapper4_f49 a h), (publicBatchWrapper4_f50 a h), kzero]
+  · show bnot (row a 0).isDummy * (a (.virt 6) - a (.virt 117)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f51 a h), ← (publicBatchWrapper4_f52 a h), (publicBatchWrapper4_f53 a h), kzero]
+
+theorem numberAt_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    bnot (row a 0).isDummy * ((row a 0).blockNumber - a (.virt 118)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 1 35) = bnot (row a 0).isDummy := by rw [(publicBatchWrapper4_f11 a h), dummyWireEq_0 a h]
+  show bnot (row a 0).isDummy * (a (.virt 7) - a (.virt 118)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f54 a h), ← (publicBatchWrapper4_f55 a h), (publicBatchWrapper4_f56 a h), kzero]
 
 theorem countAt_0 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a)
     (hpg : WormholeSpec.goldilocks ≤ p) :
     (inner a 0).numExitSlots = 2 := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
   have hc : (2 : ℕ) < p := lt_of_lt_of_le (by decide) hpg
   show (a (.virt 0)).val = 2
   rw [(publicBatchWrapper4_f0 a h), kslots, ← Nat.cast_ofNat, ZMod.val_natCast_of_lt hc]
 
+theorem dummyWireEq_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    a (.wire 2 23) = (row a 1).isDummy := by
+  rw [(publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
+
 theorem dummyAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     DummyCheck (row a 1) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
   intro j; fin_cases j
   · have e := (publicBatchWrapper4_f12 a h); rw [kzero] at e; exact e
   · have e := (publicBatchWrapper4_f13 a h); rw [kzero] at e; exact e
@@ -441,51 +286,55 @@ theorem dummyAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
   · have e := (publicBatchWrapper4_f15 a h); rw [kzero] at e; exact e
 
 theorem assetAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ConsistencyCheck (row a 1).isDummy (row a 1).assetId
-      (scanRef (rows a) fun t => t.1.assetId) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 3 23) = (row a 1).isDummy := by rw [(publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
-  exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper4_f91 a h), by rw [← hd, ← (publicBatchWrapper4_f92 a h), (publicBatchWrapper4_f93 a h), kone]⟩
+    bnot (row a 1).isDummy * ((row a 1).assetId - a (.virt 112)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 1 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper4_f19 a h), dummyWireEq_1 a h]
+  show bnot (row a 1).isDummy * (a (.virt 31) - a (.virt 112)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f57 a h), ← (publicBatchWrapper4_f58 a h), (publicBatchWrapper4_f59 a h), kzero]
 
 theorem feeAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ConsistencyCheck (row a 1).isDummy (row a 1).fee
-      (scanRef (rows a) fun t => t.1.fee) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 3 23) = (row a 1).isDummy := by rw [(publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
-  exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper4_f94 a h), by rw [← hd, ← (publicBatchWrapper4_f95 a h), (publicBatchWrapper4_f96 a h), kone]⟩
+    bnot (row a 1).isDummy * ((row a 1).fee - a (.virt 113)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 1 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper4_f19 a h), dummyWireEq_1 a h]
+  show bnot (row a 1).isDummy * (a (.virt 32) - a (.virt 113)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f60 a h), ← (publicBatchWrapper4_f61 a h), (publicBatchWrapper4_f62 a h), kzero]
 
 theorem blockAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    DigestConsistencyCheck (row a 1).isDummy (row a 1).blockHash (blockRef (rows a)) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 3 23) = (row a 1).isDummy := by rw [(publicBatchWrapper4_f18 a h), (publicBatchWrapper4_f16 a h), (publicBatchWrapper4_f17 a h)]; rfl
-  have hblk : ∀ j, a (![.wire 8 63, .wire 8 71, .wire 8 79, .wire 9 7] j) = blockRef (rows a) j := by
-    intro j; fin_cases j
-    · exact blockLimb_0 a h
-    · exact blockLimb_1 a h
-    · exact blockLimb_2 a h
-    · exact blockLimb_3 a h
-  refine ⟨![a (.virt 160), a (.virt 162), a (.virt 164), a (.virt 166)],
-    ![a (.virt 161), a (.virt 163), a (.virt 165), a (.virt 167)], ?_, ?_⟩
-  · intro j; rw [← hblk j]; fin_cases j
-    · exact (publicBatchWrapper4_f97 a h)
-    · exact (publicBatchWrapper4_f98 a h)
-    · exact (publicBatchWrapper4_f99 a h)
-    · exact (publicBatchWrapper4_f100 a h)
-  · show bor (row a 1).isDummy (band (band (a (.virt 160)) (a (.virt 162)))
-      (band (a (.virt 164)) (a (.virt 166)))) = 1
-    rw [← hd, ← (publicBatchWrapper4_f101 a h), ← (publicBatchWrapper4_f102 a h), ← (publicBatchWrapper4_f103 a h), ← (publicBatchWrapper4_f104 a h), (publicBatchWrapper4_f105 a h), kone]
+    ∀ j, bnot (row a 1).isDummy * ((row a 1).blockHash j - blockRef a j) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 1 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper4_f19 a h), dummyWireEq_1 a h]
+  intro j; fin_cases j
+  · show bnot (row a 1).isDummy * (a (.virt 33) - a (.virt 114)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f63 a h), ← (publicBatchWrapper4_f64 a h), (publicBatchWrapper4_f65 a h), kzero]
+  · show bnot (row a 1).isDummy * (a (.virt 34) - a (.virt 115)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f66 a h), ← (publicBatchWrapper4_f67 a h), (publicBatchWrapper4_f68 a h), kzero]
+  · show bnot (row a 1).isDummy * (a (.virt 35) - a (.virt 116)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f69 a h), ← (publicBatchWrapper4_f70 a h), (publicBatchWrapper4_f71 a h), kzero]
+  · show bnot (row a 1).isDummy * (a (.virt 36) - a (.virt 117)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f72 a h), ← (publicBatchWrapper4_f73 a h), (publicBatchWrapper4_f74 a h), kzero]
+
+theorem numberAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    bnot (row a 1).isDummy * ((row a 1).blockNumber - a (.virt 118)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 1 71) = bnot (row a 1).isDummy := by rw [(publicBatchWrapper4_f19 a h), dummyWireEq_1 a h]
+  show bnot (row a 1).isDummy * (a (.virt 37) - a (.virt 118)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f75 a h), ← (publicBatchWrapper4_f76 a h), (publicBatchWrapper4_f77 a h), kzero]
 
 theorem countAt_1 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a)
     (hpg : WormholeSpec.goldilocks ≤ p) :
     (inner a 1).numExitSlots = 2 := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
   have hc : (2 : ℕ) < p := lt_of_lt_of_le (by decide) hpg
   show (a (.virt 30)).val = 2
   rw [(publicBatchWrapper4_f1 a h), kslots, ← Nat.cast_ofNat, ZMod.val_natCast_of_lt hc]
 
+theorem dummyWireEq_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    a (.wire 2 67) = (row a 2).isDummy := by
+  rw [(publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
+
 theorem dummyAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     DummyCheck (row a 2) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
   intro j; fin_cases j
   · have e := (publicBatchWrapper4_f20 a h); rw [kzero] at e; exact e
   · have e := (publicBatchWrapper4_f21 a h); rw [kzero] at e; exact e
@@ -493,51 +342,55 @@ theorem dummyAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
   · have e := (publicBatchWrapper4_f23 a h); rw [kzero] at e; exact e
 
 theorem assetAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ConsistencyCheck (row a 2).isDummy (row a 2).assetId
-      (scanRef (rows a) fun t => t.1.assetId) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 3 67) = (row a 2).isDummy := by rw [(publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
-  exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper4_f106 a h), by rw [← hd, ← (publicBatchWrapper4_f107 a h), (publicBatchWrapper4_f108 a h), kone]⟩
+    bnot (row a 2).isDummy * ((row a 2).assetId - a (.virt 112)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 3 27) = bnot (row a 2).isDummy := by rw [(publicBatchWrapper4_f27 a h), dummyWireEq_2 a h]
+  show bnot (row a 2).isDummy * (a (.virt 57) - a (.virt 112)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f78 a h), ← (publicBatchWrapper4_f79 a h), (publicBatchWrapper4_f80 a h), kzero]
 
 theorem feeAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ConsistencyCheck (row a 2).isDummy (row a 2).fee
-      (scanRef (rows a) fun t => t.1.fee) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 3 67) = (row a 2).isDummy := by rw [(publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
-  exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper4_f109 a h), by rw [← hd, ← (publicBatchWrapper4_f110 a h), (publicBatchWrapper4_f111 a h), kone]⟩
+    bnot (row a 2).isDummy * ((row a 2).fee - a (.virt 113)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 3 27) = bnot (row a 2).isDummy := by rw [(publicBatchWrapper4_f27 a h), dummyWireEq_2 a h]
+  show bnot (row a 2).isDummy * (a (.virt 58) - a (.virt 113)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f81 a h), ← (publicBatchWrapper4_f82 a h), (publicBatchWrapper4_f83 a h), kzero]
 
 theorem blockAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    DigestConsistencyCheck (row a 2).isDummy (row a 2).blockHash (blockRef (rows a)) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 3 67) = (row a 2).isDummy := by rw [(publicBatchWrapper4_f26 a h), (publicBatchWrapper4_f24 a h), (publicBatchWrapper4_f25 a h)]; rfl
-  have hblk : ∀ j, a (![.wire 8 63, .wire 8 71, .wire 8 79, .wire 9 7] j) = blockRef (rows a) j := by
-    intro j; fin_cases j
-    · exact blockLimb_0 a h
-    · exact blockLimb_1 a h
-    · exact blockLimb_2 a h
-    · exact blockLimb_3 a h
-  refine ⟨![a (.virt 172), a (.virt 174), a (.virt 176), a (.virt 178)],
-    ![a (.virt 173), a (.virt 175), a (.virt 177), a (.virt 179)], ?_, ?_⟩
-  · intro j; rw [← hblk j]; fin_cases j
-    · exact (publicBatchWrapper4_f112 a h)
-    · exact (publicBatchWrapper4_f113 a h)
-    · exact (publicBatchWrapper4_f114 a h)
-    · exact (publicBatchWrapper4_f115 a h)
-  · show bor (row a 2).isDummy (band (band (a (.virt 172)) (a (.virt 174)))
-      (band (a (.virt 176)) (a (.virt 178)))) = 1
-    rw [← hd, ← (publicBatchWrapper4_f116 a h), ← (publicBatchWrapper4_f117 a h), ← (publicBatchWrapper4_f118 a h), ← (publicBatchWrapper4_f119 a h), (publicBatchWrapper4_f120 a h), kone]
+    ∀ j, bnot (row a 2).isDummy * ((row a 2).blockHash j - blockRef a j) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 3 27) = bnot (row a 2).isDummy := by rw [(publicBatchWrapper4_f27 a h), dummyWireEq_2 a h]
+  intro j; fin_cases j
+  · show bnot (row a 2).isDummy * (a (.virt 59) - a (.virt 114)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f84 a h), ← (publicBatchWrapper4_f85 a h), (publicBatchWrapper4_f86 a h), kzero]
+  · show bnot (row a 2).isDummy * (a (.virt 60) - a (.virt 115)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f87 a h), ← (publicBatchWrapper4_f88 a h), (publicBatchWrapper4_f89 a h), kzero]
+  · show bnot (row a 2).isDummy * (a (.virt 61) - a (.virt 116)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f90 a h), ← (publicBatchWrapper4_f91 a h), (publicBatchWrapper4_f92 a h), kzero]
+  · show bnot (row a 2).isDummy * (a (.virt 62) - a (.virt 117)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f93 a h), ← (publicBatchWrapper4_f94 a h), (publicBatchWrapper4_f95 a h), kzero]
+
+theorem numberAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    bnot (row a 2).isDummy * ((row a 2).blockNumber - a (.virt 118)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 3 27) = bnot (row a 2).isDummy := by rw [(publicBatchWrapper4_f27 a h), dummyWireEq_2 a h]
+  show bnot (row a 2).isDummy * (a (.virt 63) - a (.virt 118)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f96 a h), ← (publicBatchWrapper4_f97 a h), (publicBatchWrapper4_f98 a h), kzero]
 
 theorem countAt_2 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a)
     (hpg : WormholeSpec.goldilocks ≤ p) :
     (inner a 2).numExitSlots = 2 := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
   have hc : (2 : ℕ) < p := lt_of_lt_of_le (by decide) hpg
   show (a (.virt 56)).val = 2
   rw [(publicBatchWrapper4_f2 a h), kslots, ← Nat.cast_ofNat, ZMod.val_natCast_of_lt hc]
 
+theorem dummyWireEq_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    a (.wire 4 31) = (row a 3).isDummy := by
+  rw [(publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
+
 theorem dummyAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     DummyCheck (row a 3) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
   intro j; fin_cases j
   · have e := (publicBatchWrapper4_f28 a h); rw [kzero] at e; exact e
   · have e := (publicBatchWrapper4_f29 a h); rw [kzero] at e; exact e
@@ -545,47 +398,87 @@ theorem dummyAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
   · have e := (publicBatchWrapper4_f31 a h); rw [kzero] at e; exact e
 
 theorem assetAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ConsistencyCheck (row a 3).isDummy (row a 3).assetId
-      (scanRef (rows a) fun t => t.1.assetId) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 5 31) = (row a 3).isDummy := by rw [(publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
-  exact ⟨_, _, scan_sa a h ▸ (publicBatchWrapper4_f121 a h), by rw [← hd, ← (publicBatchWrapper4_f122 a h), (publicBatchWrapper4_f123 a h), kone]⟩
+    bnot (row a 3).isDummy * ((row a 3).assetId - a (.virt 112)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 3 63) = bnot (row a 3).isDummy := by rw [(publicBatchWrapper4_f35 a h), dummyWireEq_3 a h]
+  show bnot (row a 3).isDummy * (a (.virt 83) - a (.virt 112)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f99 a h), ← (publicBatchWrapper4_f100 a h), (publicBatchWrapper4_f101 a h), kzero]
 
 theorem feeAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ConsistencyCheck (row a 3).isDummy (row a 3).fee
-      (scanRef (rows a) fun t => t.1.fee) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 5 31) = (row a 3).isDummy := by rw [(publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
-  exact ⟨_, _, scan_sf a h ▸ (publicBatchWrapper4_f124 a h), by rw [← hd, ← (publicBatchWrapper4_f125 a h), (publicBatchWrapper4_f126 a h), kone]⟩
+    bnot (row a 3).isDummy * ((row a 3).fee - a (.virt 113)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 3 63) = bnot (row a 3).isDummy := by rw [(publicBatchWrapper4_f35 a h), dummyWireEq_3 a h]
+  show bnot (row a 3).isDummy * (a (.virt 84) - a (.virt 113)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f102 a h), ← (publicBatchWrapper4_f103 a h), (publicBatchWrapper4_f104 a h), kzero]
 
 theorem blockAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    DigestConsistencyCheck (row a 3).isDummy (row a 3).blockHash (blockRef (rows a)) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hd : a (.wire 5 31) = (row a 3).isDummy := by rw [(publicBatchWrapper4_f34 a h), (publicBatchWrapper4_f32 a h), (publicBatchWrapper4_f33 a h)]; rfl
-  have hblk : ∀ j, a (![.wire 8 63, .wire 8 71, .wire 8 79, .wire 9 7] j) = blockRef (rows a) j := by
-    intro j; fin_cases j
-    · exact blockLimb_0 a h
-    · exact blockLimb_1 a h
-    · exact blockLimb_2 a h
-    · exact blockLimb_3 a h
-  refine ⟨![a (.virt 184), a (.virt 186), a (.virt 188), a (.virt 190)],
-    ![a (.virt 185), a (.virt 187), a (.virt 189), a (.virt 191)], ?_, ?_⟩
-  · intro j; rw [← hblk j]; fin_cases j
-    · exact (publicBatchWrapper4_f127 a h)
-    · exact (publicBatchWrapper4_f128 a h)
-    · exact (publicBatchWrapper4_f129 a h)
-    · exact (publicBatchWrapper4_f130 a h)
-  · show bor (row a 3).isDummy (band (band (a (.virt 184)) (a (.virt 186)))
-      (band (a (.virt 188)) (a (.virt 190)))) = 1
-    rw [← hd, ← (publicBatchWrapper4_f131 a h), ← (publicBatchWrapper4_f132 a h), ← (publicBatchWrapper4_f133 a h), ← (publicBatchWrapper4_f134 a h), (publicBatchWrapper4_f135 a h), kone]
+    ∀ j, bnot (row a 3).isDummy * ((row a 3).blockHash j - blockRef a j) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 3 63) = bnot (row a 3).isDummy := by rw [(publicBatchWrapper4_f35 a h), dummyWireEq_3 a h]
+  intro j; fin_cases j
+  · show bnot (row a 3).isDummy * (a (.virt 85) - a (.virt 114)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f105 a h), ← (publicBatchWrapper4_f106 a h), (publicBatchWrapper4_f107 a h), kzero]
+  · show bnot (row a 3).isDummy * (a (.virt 86) - a (.virt 115)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f108 a h), ← (publicBatchWrapper4_f109 a h), (publicBatchWrapper4_f110 a h), kzero]
+  · show bnot (row a 3).isDummy * (a (.virt 87) - a (.virt 116)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f111 a h), ← (publicBatchWrapper4_f112 a h), (publicBatchWrapper4_f113 a h), kzero]
+  · show bnot (row a 3).isDummy * (a (.virt 88) - a (.virt 117)) = 0
+    rw [← hr, ← (publicBatchWrapper4_f114 a h), ← (publicBatchWrapper4_f115 a h), (publicBatchWrapper4_f116 a h), kzero]
+
+theorem numberAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    bnot (row a 3).isDummy * ((row a 3).blockNumber - a (.virt 118)) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  have hr : a (.wire 3 63) = bnot (row a 3).isDummy := by rw [(publicBatchWrapper4_f35 a h), dummyWireEq_3 a h]
+  show bnot (row a 3).isDummy * (a (.virt 89) - a (.virt 118)) = 0
+  rw [← hr, ← (publicBatchWrapper4_f117 a h), ← (publicBatchWrapper4_f118 a h), (publicBatchWrapper4_f119 a h), kzero]
 
 theorem countAt_3 (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a)
     (hpg : WormholeSpec.goldilocks ≤ p) :
     (inner a 3).numExitSlots = 2 := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
   have hc : (2 : ℕ) < p := lt_of_lt_of_le (by decide) hpg
   show (a (.virt 82)).val = 2
   rw [(publicBatchWrapper4_f3 a h), kslots, ← Nat.cast_ofNat, ZMod.val_natCast_of_lt hc]
+
+theorem allDummy_eq (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    a (.wire 6 75) = allDummyF (rows a) := by
+  unfold allDummyF rows
+  simp only [List.map_cons, List.map_nil, List.foldl_cons, List.foldl_nil]
+  rw [(publicBatchWrapper4_f122 a h)]
+  rw [(publicBatchWrapper4_f121 a h)]
+  rw [(publicBatchWrapper4_f120 a h)]
+  rw [dummyWireEq_0 a h]
+  rw [dummyWireEq_1 a h]
+  rw [dummyWireEq_2 a h]
+  rw [dummyWireEq_3 a h]
+
+theorem zeroAsset (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    allDummyF (rows a) * a (.virt 112) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  rw [← allDummy_eq a h, ← (publicBatchWrapper4_f123 a h), (publicBatchWrapper4_f124 a h), kzero]
+
+theorem zeroFee (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    allDummyF (rows a) * a (.virt 113) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  rw [← allDummy_eq a h, ← (publicBatchWrapper4_f125 a h), (publicBatchWrapper4_f126 a h), kzero]
+
+theorem zeroBlock (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    ∀ j, allDummyF (rows a) * blockRef a j = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  intro j; fin_cases j
+  · show allDummyF (rows a) * a (.virt 114) = 0
+    rw [← allDummy_eq a h, ← (publicBatchWrapper4_f127 a h), (publicBatchWrapper4_f128 a h), kzero]
+  · show allDummyF (rows a) * a (.virt 115) = 0
+    rw [← allDummy_eq a h, ← (publicBatchWrapper4_f129 a h), (publicBatchWrapper4_f130 a h), kzero]
+  · show allDummyF (rows a) * a (.virt 116) = 0
+    rw [← allDummy_eq a h, ← (publicBatchWrapper4_f131 a h), (publicBatchWrapper4_f132 a h), kzero]
+  · show allDummyF (rows a) * a (.virt 117) = 0
+    rw [← allDummy_eq a h, ← (publicBatchWrapper4_f133 a h), (publicBatchWrapper4_f134 a h), kzero]
+
+theorem zeroNumber (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    allDummyF (rows a) * a (.virt 118) = 0 := by
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  rw [← allDummy_eq a h, ← (publicBatchWrapper4_f135 a h), (publicBatchWrapper4_f136 a h), kzero]
 
 theorem dummyAll (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     ∀ t ∈ rows a, DummyCheck t.1 := by
@@ -599,7 +492,7 @@ theorem dummyAll (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
   · exact dummyAt_3 a h
 
 theorem assetAll (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ∀ t ∈ rows a, ConsistencyCheck t.1.isDummy t.1.assetId (scanRef (rows a) fun t => t.1.assetId) := by
+    ∀ t ∈ rows a, bnot t.1.isDummy * (t.1.assetId - a (.virt 112)) = 0 := by
   intro t ht
   rw [show rows a = List.ofFn (fun i => (row a i, inner a i)) from rfl] at ht
   obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ht
@@ -610,7 +503,7 @@ theorem assetAll (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
   · exact assetAt_3 a h
 
 theorem feeAll (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ∀ t ∈ rows a, ConsistencyCheck t.1.isDummy t.1.fee (scanRef (rows a) fun t => t.1.fee) := by
+    ∀ t ∈ rows a, bnot t.1.isDummy * (t.1.fee - a (.virt 113)) = 0 := by
   intro t ht
   rw [show rows a = List.ofFn (fun i => (row a i, inner a i)) from rfl] at ht
   obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ht
@@ -621,7 +514,7 @@ theorem feeAll (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
   · exact feeAt_3 a h
 
 theorem blockAll (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
-    ∀ t ∈ rows a, DigestConsistencyCheck t.1.isDummy t.1.blockHash (blockRef (rows a)) := by
+    ∀ t ∈ rows a, ∀ j, bnot t.1.isDummy * (t.1.blockHash j - blockRef a j) = 0 := by
   intro t ht
   rw [show rows a = List.ofFn (fun i => (row a i, inner a i)) from rfl] at ht
   obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ht
@@ -630,6 +523,17 @@ theorem blockAll (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
   · exact blockAt_1 a h
   · exact blockAt_2 a h
   · exact blockAt_3 a h
+
+theorem numberAll (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
+    ∀ t ∈ rows a, bnot t.1.isDummy * (t.1.blockNumber - a (.virt 118)) = 0 := by
+  intro t ht
+  rw [show rows a = List.ofFn (fun i => (row a i, inner a i)) from rfl] at ht
+  obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ht
+  fin_cases i
+  · exact numberAt_0 a h
+  · exact numberAt_1 a h
+  · exact numberAt_2 a h
+  · exact numberAt_3 a h
 
 theorem countAll (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) (hpg : WormholeSpec.goldilocks ≤ p) :
     ∀ t ∈ rows a, t.2.numExitSlots = 2 := by
@@ -712,41 +616,17 @@ theorem nullFwd (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
 theorem sound (ro : RandomOracle) (hpg : WormholeSpec.goldilocks ≤ p)
     (a : Assignment p) (h : Satisfies (publicBatchWrapper4 p) a) :
     RPublicBatch ro (inners a) (addr a) (out a) := by
-  obtain ⟨kzero, kone, kslots, ktot⟩ := consts a h
-  have hblk : ∀ j, a (![.wire 8 63, .wire 8 71, .wire 8 79, .wire 9 7] j) = blockRef (rows a) j := by
-    intro j
-    fin_cases j
-    · exact blockLimb_0 a h
-    · exact blockLimb_1 a h
-    · exact blockLimb_2 a h
-    · exact blockLimb_3 a h
-  have hb0 : a (.wire 8 63) = blockRef (rows a) 0 := hblk 0
-  have hb1 : a (.wire 8 71) = blockRef (rows a) 1 := hblk 1
-  have hb2 : a (.wire 8 79) = blockRef (rows a) 2 := hblk 2
-  have hb3 : a (.wire 9 7) = blockRef (rows a) 3 := hblk 3
-  have hsnR := scan_sn a h
-  have hsaR := scan_sa a h
-  have hsfR := scan_sf a h
-  refine public_batch_val ro (rows a) (k := 2) rfl
+  obtain ⟨kzero, _, kslots, ktot⟩ := consts a h
+  refine public_batch_val ro (rows a) (k := 2) (blockRef := blockRef a) rfl
     (dummyAll a h) (decBlock a) (decNum a) (decAsset a) (decFee a)
-    (decSlots a) (decNulls a) ?_ ?_ ?_ ?_
-    (assetAll a h) (feeAll a h) (blockAll a h)
+    (decSlots a) (decNulls a) rfl rfl rfl rfl
+    (assetAll a h) (feeAll a h) (blockAll a h) (numberAll a h)
+    (zeroAsset a h) (zeroFee a h) (zeroBlock a h) (zeroNumber a h)
     (exitFwd a h) (nullFwd a h) (shapeAll a) (countAll a h hpg) ?_
-  · -- header: block hash
-    show (⟨(a (.wire 8 63)).val, (a (.wire 8 71)).val, (a (.wire 8 79)).val, (a (.wire 9 7)).val⟩ : Digest)
-      = ⟨(blockRef (rows a) 0).val, (blockRef (rows a) 1).val, (blockRef (rows a) 2).val,
-          (blockRef (rows a) 3).val⟩
-    rw [hb0, hb1, hb2, hb3]
-  · show (a (.wire 9 15)).val = _
-    rw [hsnR]
-  · show (a (.wire 9 23)).val = _
-    rw [hsaR]
-  · show (a (.wire 9 31)).val = _
-    rw [hsfR]
-  · show (a (.virt 29)).val = 4 * 2
-    rw [ktot]
-    have hc : (8 : ℕ) < p := lt_of_lt_of_le (by decide) hpg
-    rw [← Nat.cast_ofNat, ZMod.val_natCast_of_lt hc]
+  show (a (.virt 29)).val = 4 * 2
+  rw [ktot]
+  have hc : (8 : ℕ) < p := lt_of_lt_of_le (by decide) hpg
+  rw [← Nat.cast_ofNat, ZMod.val_natCast_of_lt hc]
 
 /-! ### The wrapper as a recursion tree (PLAN.md Step 10) -/
 

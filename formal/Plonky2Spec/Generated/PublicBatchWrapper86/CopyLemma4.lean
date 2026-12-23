@@ -26,2950 +26,6 @@ set_option Elab.async false
 
 variable {p : ℕ} [Fact p.Prime]
 
-theorem publicBatchWrapper86_copies1913 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16356) = a (.wire 989 13) ∧ a (.wire 82 71) = a (.wire 989 14) ∧ a (.wire 82 71) = a (.wire 989 16) ∧ a (.virt 16357) = a (.wire 989 17) ∧ a (.wire 82 71) = a (.wire 989 18) ∧ a (.wire 82 71) = a (.wire 989 20) ∧ a (.virt 16358) = a (.wire 989 21) ∧ a (.wire 82 71) = a (.wire 989 22) ∧ a (.wire 82 71) = a (.wire 989 24) ∧ a (.virt 16359) = a (.wire 989 25) ∧ a (.wire 82 71) = a (.wire 989 26) ∧ a (.wire 82 71) = a (.wire 989 28) ∧ a (.virt 16360) = a (.wire 989 29) ∧ a (.wire 82 71) = a (.wire 989 30) ∧ a (.wire 82 71) = a (.wire 989 32) ∧ a (.virt 16361) = a (.wire 989 33) ∧ a (.wire 82 71) = a (.wire 989 34) ∧ a (.wire 82 71) = a (.wire 989 36) ∧ a (.virt 16362) = a (.wire 989 37) ∧ a (.wire 82 71) = a (.wire 989 38) ∧ a (.wire 82 71) = a (.wire 989 40) ∧ a (.virt 16363) = a (.wire 989 41) ∧ a (.wire 82 71) = a (.wire 989 42) ∧ a (.wire 82 71) = a (.wire 989 44) ∧ a (.virt 16364) = a (.wire 989 45) ∧ a (.wire 82 71) = a (.wire 989 46) ∧ a (.wire 82 71) = a (.wire 989 48) ∧ a (.virt 16365) = a (.wire 989 49) ∧ a (.wire 82 71) = a (.wire 989 50) ∧ a (.wire 82 71) = a (.wire 989 52) ∧ a (.virt 16366) = a (.wire 989 53) ∧ a (.wire 82 71) = a (.wire 989 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1913, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1913, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1914 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 82 71) = a (.wire 989 56) ∧ a (.virt 16367) = a (.wire 989 57) ∧ a (.wire 82 71) = a (.wire 989 58) ∧ a (.wire 82 71) = a (.wire 989 60) ∧ a (.virt 16368) = a (.wire 989 61) ∧ a (.wire 82 71) = a (.wire 989 62) ∧ a (.wire 82 71) = a (.wire 989 64) ∧ a (.virt 16369) = a (.wire 989 65) ∧ a (.wire 82 71) = a (.wire 989 66) ∧ a (.wire 84 27) = a (.wire 989 68) ∧ a (.virt 16410) = a (.wire 989 69) ∧ a (.wire 84 27) = a (.wire 989 70) ∧ a (.wire 84 27) = a (.wire 989 72) ∧ a (.virt 16411) = a (.wire 989 73) ∧ a (.wire 84 27) = a (.wire 989 74) ∧ a (.wire 84 27) = a (.wire 989 76) ∧ a (.virt 16412) = a (.wire 989 77) ∧ a (.wire 84 27) = a (.wire 989 78) ∧ a (.wire 84 27) = a (.wire 990 0) ∧ a (.virt 16413) = a (.wire 990 1) ∧ a (.wire 84 27) = a (.wire 990 2) ∧ a (.wire 84 27) = a (.wire 990 4) ∧ a (.virt 16414) = a (.wire 990 5) ∧ a (.wire 84 27) = a (.wire 990 6) ∧ a (.wire 84 27) = a (.wire 990 8) ∧ a (.virt 16415) = a (.wire 990 9) ∧ a (.wire 84 27) = a (.wire 990 10) ∧ a (.wire 84 27) = a (.wire 990 12) ∧ a (.virt 16416) = a (.wire 990 13) ∧ a (.wire 84 27) = a (.wire 990 14) ∧ a (.wire 84 27) = a (.wire 990 16) ∧ a (.virt 16417) = a (.wire 990 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1914, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1914, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1915 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 990 18) ∧ a (.wire 84 27) = a (.wire 990 20) ∧ a (.virt 16418) = a (.wire 990 21) ∧ a (.wire 84 27) = a (.wire 990 22) ∧ a (.wire 84 27) = a (.wire 990 24) ∧ a (.virt 16419) = a (.wire 990 25) ∧ a (.wire 84 27) = a (.wire 990 26) ∧ a (.wire 84 27) = a (.wire 990 28) ∧ a (.virt 16420) = a (.wire 990 29) ∧ a (.wire 84 27) = a (.wire 990 30) ∧ a (.wire 84 27) = a (.wire 990 32) ∧ a (.virt 16421) = a (.wire 990 33) ∧ a (.wire 84 27) = a (.wire 990 34) ∧ a (.wire 84 27) = a (.wire 990 36) ∧ a (.virt 16422) = a (.wire 990 37) ∧ a (.wire 84 27) = a (.wire 990 38) ∧ a (.wire 84 27) = a (.wire 990 40) ∧ a (.virt 16423) = a (.wire 990 41) ∧ a (.wire 84 27) = a (.wire 990 42) ∧ a (.wire 84 27) = a (.wire 990 44) ∧ a (.virt 16424) = a (.wire 990 45) ∧ a (.wire 84 27) = a (.wire 990 46) ∧ a (.wire 84 27) = a (.wire 990 48) ∧ a (.virt 16425) = a (.wire 990 49) ∧ a (.wire 84 27) = a (.wire 990 50) ∧ a (.wire 84 27) = a (.wire 990 52) ∧ a (.virt 16426) = a (.wire 990 53) ∧ a (.wire 84 27) = a (.wire 990 54) ∧ a (.wire 84 27) = a (.wire 990 56) ∧ a (.virt 16427) = a (.wire 990 57) ∧ a (.wire 84 27) = a (.wire 990 58) ∧ a (.wire 84 27) = a (.wire 990 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1915, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1915, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1916 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16428) = a (.wire 990 61) ∧ a (.wire 84 27) = a (.wire 990 62) ∧ a (.wire 84 27) = a (.wire 990 64) ∧ a (.virt 16429) = a (.wire 990 65) ∧ a (.wire 84 27) = a (.wire 990 66) ∧ a (.wire 84 27) = a (.wire 990 68) ∧ a (.virt 16430) = a (.wire 990 69) ∧ a (.wire 84 27) = a (.wire 990 70) ∧ a (.wire 84 27) = a (.wire 990 72) ∧ a (.virt 16431) = a (.wire 990 73) ∧ a (.wire 84 27) = a (.wire 990 74) ∧ a (.wire 84 27) = a (.wire 990 76) ∧ a (.virt 16432) = a (.wire 990 77) ∧ a (.wire 84 27) = a (.wire 990 78) ∧ a (.wire 84 27) = a (.wire 991 0) ∧ a (.virt 16433) = a (.wire 991 1) ∧ a (.wire 84 27) = a (.wire 991 2) ∧ a (.wire 84 27) = a (.wire 991 4) ∧ a (.virt 16434) = a (.wire 991 5) ∧ a (.wire 84 27) = a (.wire 991 6) ∧ a (.wire 84 27) = a (.wire 991 8) ∧ a (.virt 16435) = a (.wire 991 9) ∧ a (.wire 84 27) = a (.wire 991 10) ∧ a (.wire 84 27) = a (.wire 991 12) ∧ a (.virt 16436) = a (.wire 991 13) ∧ a (.wire 84 27) = a (.wire 991 14) ∧ a (.wire 84 27) = a (.wire 991 16) ∧ a (.virt 16437) = a (.wire 991 17) ∧ a (.wire 84 27) = a (.wire 991 18) ∧ a (.wire 84 27) = a (.wire 991 20) ∧ a (.virt 16438) = a (.wire 991 21) ∧ a (.wire 84 27) = a (.wire 991 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1916, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1916, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1917 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 991 24) ∧ a (.virt 16439) = a (.wire 991 25) ∧ a (.wire 84 27) = a (.wire 991 26) ∧ a (.wire 84 27) = a (.wire 991 28) ∧ a (.virt 16440) = a (.wire 991 29) ∧ a (.wire 84 27) = a (.wire 991 30) ∧ a (.wire 84 27) = a (.wire 991 32) ∧ a (.virt 16441) = a (.wire 991 33) ∧ a (.wire 84 27) = a (.wire 991 34) ∧ a (.wire 84 27) = a (.wire 991 36) ∧ a (.virt 16442) = a (.wire 991 37) ∧ a (.wire 84 27) = a (.wire 991 38) ∧ a (.wire 84 27) = a (.wire 991 40) ∧ a (.virt 16443) = a (.wire 991 41) ∧ a (.wire 84 27) = a (.wire 991 42) ∧ a (.wire 84 27) = a (.wire 991 44) ∧ a (.virt 16444) = a (.wire 991 45) ∧ a (.wire 84 27) = a (.wire 991 46) ∧ a (.wire 84 27) = a (.wire 991 48) ∧ a (.virt 16445) = a (.wire 991 49) ∧ a (.wire 84 27) = a (.wire 991 50) ∧ a (.wire 84 27) = a (.wire 991 52) ∧ a (.virt 16446) = a (.wire 991 53) ∧ a (.wire 84 27) = a (.wire 991 54) ∧ a (.wire 84 27) = a (.wire 991 56) ∧ a (.virt 16447) = a (.wire 991 57) ∧ a (.wire 84 27) = a (.wire 991 58) ∧ a (.wire 84 27) = a (.wire 991 60) ∧ a (.virt 16448) = a (.wire 991 61) ∧ a (.wire 84 27) = a (.wire 991 62) ∧ a (.wire 84 27) = a (.wire 991 64) ∧ a (.virt 16449) = a (.wire 991 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1917, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1917, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1918 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 991 66) ∧ a (.wire 84 27) = a (.wire 991 68) ∧ a (.virt 16450) = a (.wire 991 69) ∧ a (.wire 84 27) = a (.wire 991 70) ∧ a (.wire 84 27) = a (.wire 991 72) ∧ a (.virt 16451) = a (.wire 991 73) ∧ a (.wire 84 27) = a (.wire 991 74) ∧ a (.wire 84 27) = a (.wire 991 76) ∧ a (.virt 16452) = a (.wire 991 77) ∧ a (.wire 84 27) = a (.wire 991 78) ∧ a (.wire 84 27) = a (.wire 992 0) ∧ a (.virt 16453) = a (.wire 992 1) ∧ a (.wire 84 27) = a (.wire 992 2) ∧ a (.wire 84 27) = a (.wire 992 4) ∧ a (.virt 16454) = a (.wire 992 5) ∧ a (.wire 84 27) = a (.wire 992 6) ∧ a (.wire 84 27) = a (.wire 992 8) ∧ a (.virt 16455) = a (.wire 992 9) ∧ a (.wire 84 27) = a (.wire 992 10) ∧ a (.wire 84 27) = a (.wire 992 12) ∧ a (.virt 16456) = a (.wire 992 13) ∧ a (.wire 84 27) = a (.wire 992 14) ∧ a (.wire 84 27) = a (.wire 992 16) ∧ a (.virt 16457) = a (.wire 992 17) ∧ a (.wire 84 27) = a (.wire 992 18) ∧ a (.wire 84 27) = a (.wire 992 20) ∧ a (.virt 16458) = a (.wire 992 21) ∧ a (.wire 84 27) = a (.wire 992 22) ∧ a (.wire 84 27) = a (.wire 992 24) ∧ a (.virt 16459) = a (.wire 992 25) ∧ a (.wire 84 27) = a (.wire 992 26) ∧ a (.wire 84 27) = a (.wire 992 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1918, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1918, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1919 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16460) = a (.wire 992 29) ∧ a (.wire 84 27) = a (.wire 992 30) ∧ a (.wire 84 27) = a (.wire 992 32) ∧ a (.virt 16461) = a (.wire 992 33) ∧ a (.wire 84 27) = a (.wire 992 34) ∧ a (.wire 84 27) = a (.wire 992 36) ∧ a (.virt 16462) = a (.wire 992 37) ∧ a (.wire 84 27) = a (.wire 992 38) ∧ a (.wire 84 27) = a (.wire 992 40) ∧ a (.virt 16463) = a (.wire 992 41) ∧ a (.wire 84 27) = a (.wire 992 42) ∧ a (.wire 84 27) = a (.wire 992 44) ∧ a (.virt 16464) = a (.wire 992 45) ∧ a (.wire 84 27) = a (.wire 992 46) ∧ a (.wire 84 27) = a (.wire 992 48) ∧ a (.virt 16465) = a (.wire 992 49) ∧ a (.wire 84 27) = a (.wire 992 50) ∧ a (.wire 84 27) = a (.wire 992 52) ∧ a (.virt 16466) = a (.wire 992 53) ∧ a (.wire 84 27) = a (.wire 992 54) ∧ a (.wire 84 27) = a (.wire 992 56) ∧ a (.virt 16467) = a (.wire 992 57) ∧ a (.wire 84 27) = a (.wire 992 58) ∧ a (.wire 84 27) = a (.wire 992 60) ∧ a (.virt 16468) = a (.wire 992 61) ∧ a (.wire 84 27) = a (.wire 992 62) ∧ a (.wire 84 27) = a (.wire 992 64) ∧ a (.virt 16469) = a (.wire 992 65) ∧ a (.wire 84 27) = a (.wire 992 66) ∧ a (.wire 84 27) = a (.wire 992 68) ∧ a (.virt 16470) = a (.wire 992 69) ∧ a (.wire 84 27) = a (.wire 992 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1919, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1919, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1920 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 992 72) ∧ a (.virt 16471) = a (.wire 992 73) ∧ a (.wire 84 27) = a (.wire 992 74) ∧ a (.wire 84 27) = a (.wire 992 76) ∧ a (.virt 16472) = a (.wire 992 77) ∧ a (.wire 84 27) = a (.wire 992 78) ∧ a (.wire 84 27) = a (.wire 993 0) ∧ a (.virt 16473) = a (.wire 993 1) ∧ a (.wire 84 27) = a (.wire 993 2) ∧ a (.wire 84 27) = a (.wire 993 4) ∧ a (.virt 16474) = a (.wire 993 5) ∧ a (.wire 84 27) = a (.wire 993 6) ∧ a (.wire 84 27) = a (.wire 993 8) ∧ a (.virt 16475) = a (.wire 993 9) ∧ a (.wire 84 27) = a (.wire 993 10) ∧ a (.wire 84 27) = a (.wire 993 12) ∧ a (.virt 16476) = a (.wire 993 13) ∧ a (.wire 84 27) = a (.wire 993 14) ∧ a (.wire 84 27) = a (.wire 993 16) ∧ a (.virt 16477) = a (.wire 993 17) ∧ a (.wire 84 27) = a (.wire 993 18) ∧ a (.wire 84 27) = a (.wire 993 20) ∧ a (.virt 16478) = a (.wire 993 21) ∧ a (.wire 84 27) = a (.wire 993 22) ∧ a (.wire 84 27) = a (.wire 993 24) ∧ a (.virt 16479) = a (.wire 993 25) ∧ a (.wire 84 27) = a (.wire 993 26) ∧ a (.wire 84 27) = a (.wire 993 28) ∧ a (.virt 16480) = a (.wire 993 29) ∧ a (.wire 84 27) = a (.wire 993 30) ∧ a (.wire 84 27) = a (.wire 993 32) ∧ a (.virt 16481) = a (.wire 993 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1920, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1920, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1921 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 993 34) ∧ a (.wire 84 27) = a (.wire 993 36) ∧ a (.virt 16482) = a (.wire 993 37) ∧ a (.wire 84 27) = a (.wire 993 38) ∧ a (.wire 84 27) = a (.wire 993 40) ∧ a (.virt 16483) = a (.wire 993 41) ∧ a (.wire 84 27) = a (.wire 993 42) ∧ a (.wire 84 27) = a (.wire 993 44) ∧ a (.virt 16484) = a (.wire 993 45) ∧ a (.wire 84 27) = a (.wire 993 46) ∧ a (.wire 84 27) = a (.wire 993 48) ∧ a (.virt 16485) = a (.wire 993 49) ∧ a (.wire 84 27) = a (.wire 993 50) ∧ a (.wire 84 27) = a (.wire 993 52) ∧ a (.virt 16486) = a (.wire 993 53) ∧ a (.wire 84 27) = a (.wire 993 54) ∧ a (.wire 84 27) = a (.wire 993 56) ∧ a (.virt 16487) = a (.wire 993 57) ∧ a (.wire 84 27) = a (.wire 993 58) ∧ a (.wire 84 27) = a (.wire 993 60) ∧ a (.virt 16488) = a (.wire 993 61) ∧ a (.wire 84 27) = a (.wire 993 62) ∧ a (.wire 84 27) = a (.wire 993 64) ∧ a (.virt 16489) = a (.wire 993 65) ∧ a (.wire 84 27) = a (.wire 993 66) ∧ a (.wire 84 27) = a (.wire 993 68) ∧ a (.virt 16490) = a (.wire 993 69) ∧ a (.wire 84 27) = a (.wire 993 70) ∧ a (.wire 84 27) = a (.wire 993 72) ∧ a (.virt 16491) = a (.wire 993 73) ∧ a (.wire 84 27) = a (.wire 993 74) ∧ a (.wire 84 27) = a (.wire 993 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1921, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1921, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1922 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16492) = a (.wire 993 77) ∧ a (.wire 84 27) = a (.wire 993 78) ∧ a (.wire 84 27) = a (.wire 994 0) ∧ a (.virt 16493) = a (.wire 994 1) ∧ a (.wire 84 27) = a (.wire 994 2) ∧ a (.wire 84 27) = a (.wire 994 4) ∧ a (.virt 16494) = a (.wire 994 5) ∧ a (.wire 84 27) = a (.wire 994 6) ∧ a (.wire 84 27) = a (.wire 994 8) ∧ a (.virt 16495) = a (.wire 994 9) ∧ a (.wire 84 27) = a (.wire 994 10) ∧ a (.wire 84 27) = a (.wire 994 12) ∧ a (.virt 16496) = a (.wire 994 13) ∧ a (.wire 84 27) = a (.wire 994 14) ∧ a (.wire 84 27) = a (.wire 994 16) ∧ a (.virt 16497) = a (.wire 994 17) ∧ a (.wire 84 27) = a (.wire 994 18) ∧ a (.wire 84 27) = a (.wire 994 20) ∧ a (.virt 16498) = a (.wire 994 21) ∧ a (.wire 84 27) = a (.wire 994 22) ∧ a (.wire 84 27) = a (.wire 994 24) ∧ a (.virt 16499) = a (.wire 994 25) ∧ a (.wire 84 27) = a (.wire 994 26) ∧ a (.wire 84 27) = a (.wire 994 28) ∧ a (.virt 16500) = a (.wire 994 29) ∧ a (.wire 84 27) = a (.wire 994 30) ∧ a (.wire 84 27) = a (.wire 994 32) ∧ a (.virt 16501) = a (.wire 994 33) ∧ a (.wire 84 27) = a (.wire 994 34) ∧ a (.wire 84 27) = a (.wire 994 36) ∧ a (.virt 16502) = a (.wire 994 37) ∧ a (.wire 84 27) = a (.wire 994 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1922, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1922, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1923 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 994 40) ∧ a (.virt 16503) = a (.wire 994 41) ∧ a (.wire 84 27) = a (.wire 994 42) ∧ a (.wire 84 27) = a (.wire 994 44) ∧ a (.virt 16504) = a (.wire 994 45) ∧ a (.wire 84 27) = a (.wire 994 46) ∧ a (.wire 84 27) = a (.wire 994 48) ∧ a (.virt 16505) = a (.wire 994 49) ∧ a (.wire 84 27) = a (.wire 994 50) ∧ a (.wire 84 27) = a (.wire 994 52) ∧ a (.virt 16506) = a (.wire 994 53) ∧ a (.wire 84 27) = a (.wire 994 54) ∧ a (.wire 84 27) = a (.wire 994 56) ∧ a (.virt 16507) = a (.wire 994 57) ∧ a (.wire 84 27) = a (.wire 994 58) ∧ a (.wire 84 27) = a (.wire 994 60) ∧ a (.virt 16508) = a (.wire 994 61) ∧ a (.wire 84 27) = a (.wire 994 62) ∧ a (.wire 84 27) = a (.wire 994 64) ∧ a (.virt 16509) = a (.wire 994 65) ∧ a (.wire 84 27) = a (.wire 994 66) ∧ a (.wire 84 27) = a (.wire 994 68) ∧ a (.virt 16510) = a (.wire 994 69) ∧ a (.wire 84 27) = a (.wire 994 70) ∧ a (.wire 84 27) = a (.wire 994 72) ∧ a (.virt 16511) = a (.wire 994 73) ∧ a (.wire 84 27) = a (.wire 994 74) ∧ a (.wire 84 27) = a (.wire 994 76) ∧ a (.virt 16512) = a (.wire 994 77) ∧ a (.wire 84 27) = a (.wire 994 78) ∧ a (.wire 84 27) = a (.wire 995 0) ∧ a (.virt 16513) = a (.wire 995 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1923, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1923, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1924 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 995 2) ∧ a (.wire 84 27) = a (.wire 995 4) ∧ a (.virt 16514) = a (.wire 995 5) ∧ a (.wire 84 27) = a (.wire 995 6) ∧ a (.wire 84 27) = a (.wire 995 8) ∧ a (.virt 16515) = a (.wire 995 9) ∧ a (.wire 84 27) = a (.wire 995 10) ∧ a (.wire 84 27) = a (.wire 995 12) ∧ a (.virt 16516) = a (.wire 995 13) ∧ a (.wire 84 27) = a (.wire 995 14) ∧ a (.wire 84 27) = a (.wire 995 16) ∧ a (.virt 16517) = a (.wire 995 17) ∧ a (.wire 84 27) = a (.wire 995 18) ∧ a (.wire 84 27) = a (.wire 995 20) ∧ a (.virt 16518) = a (.wire 995 21) ∧ a (.wire 84 27) = a (.wire 995 22) ∧ a (.wire 84 27) = a (.wire 995 24) ∧ a (.virt 16519) = a (.wire 995 25) ∧ a (.wire 84 27) = a (.wire 995 26) ∧ a (.wire 84 27) = a (.wire 995 28) ∧ a (.virt 16520) = a (.wire 995 29) ∧ a (.wire 84 27) = a (.wire 995 30) ∧ a (.wire 84 27) = a (.wire 995 32) ∧ a (.virt 16521) = a (.wire 995 33) ∧ a (.wire 84 27) = a (.wire 995 34) ∧ a (.wire 84 27) = a (.wire 995 36) ∧ a (.virt 16522) = a (.wire 995 37) ∧ a (.wire 84 27) = a (.wire 995 38) ∧ a (.wire 84 27) = a (.wire 995 40) ∧ a (.virt 16523) = a (.wire 995 41) ∧ a (.wire 84 27) = a (.wire 995 42) ∧ a (.wire 84 27) = a (.wire 995 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1924, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1924, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1925 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16524) = a (.wire 995 45) ∧ a (.wire 84 27) = a (.wire 995 46) ∧ a (.wire 84 27) = a (.wire 995 48) ∧ a (.virt 16525) = a (.wire 995 49) ∧ a (.wire 84 27) = a (.wire 995 50) ∧ a (.wire 84 27) = a (.wire 995 52) ∧ a (.virt 16526) = a (.wire 995 53) ∧ a (.wire 84 27) = a (.wire 995 54) ∧ a (.wire 84 27) = a (.wire 995 56) ∧ a (.virt 16527) = a (.wire 995 57) ∧ a (.wire 84 27) = a (.wire 995 58) ∧ a (.wire 84 27) = a (.wire 995 60) ∧ a (.virt 16528) = a (.wire 995 61) ∧ a (.wire 84 27) = a (.wire 995 62) ∧ a (.wire 84 27) = a (.wire 995 64) ∧ a (.virt 16529) = a (.wire 995 65) ∧ a (.wire 84 27) = a (.wire 995 66) ∧ a (.wire 84 27) = a (.wire 995 68) ∧ a (.virt 16530) = a (.wire 995 69) ∧ a (.wire 84 27) = a (.wire 995 70) ∧ a (.wire 84 27) = a (.wire 995 72) ∧ a (.virt 16531) = a (.wire 995 73) ∧ a (.wire 84 27) = a (.wire 995 74) ∧ a (.wire 84 27) = a (.wire 995 76) ∧ a (.virt 16532) = a (.wire 995 77) ∧ a (.wire 84 27) = a (.wire 995 78) ∧ a (.wire 84 27) = a (.wire 996 0) ∧ a (.virt 16533) = a (.wire 996 1) ∧ a (.wire 84 27) = a (.wire 996 2) ∧ a (.wire 84 27) = a (.wire 996 4) ∧ a (.virt 16534) = a (.wire 996 5) ∧ a (.wire 84 27) = a (.wire 996 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1925, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1925, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1926 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 996 8) ∧ a (.virt 16535) = a (.wire 996 9) ∧ a (.wire 84 27) = a (.wire 996 10) ∧ a (.wire 84 27) = a (.wire 996 12) ∧ a (.virt 16536) = a (.wire 996 13) ∧ a (.wire 84 27) = a (.wire 996 14) ∧ a (.wire 84 27) = a (.wire 996 16) ∧ a (.virt 16537) = a (.wire 996 17) ∧ a (.wire 84 27) = a (.wire 996 18) ∧ a (.wire 84 27) = a (.wire 996 20) ∧ a (.virt 16538) = a (.wire 996 21) ∧ a (.wire 84 27) = a (.wire 996 22) ∧ a (.wire 84 27) = a (.wire 996 24) ∧ a (.virt 16539) = a (.wire 996 25) ∧ a (.wire 84 27) = a (.wire 996 26) ∧ a (.wire 84 27) = a (.wire 996 28) ∧ a (.virt 16540) = a (.wire 996 29) ∧ a (.wire 84 27) = a (.wire 996 30) ∧ a (.wire 84 27) = a (.wire 996 32) ∧ a (.virt 16541) = a (.wire 996 33) ∧ a (.wire 84 27) = a (.wire 996 34) ∧ a (.wire 84 27) = a (.wire 996 36) ∧ a (.virt 16542) = a (.wire 996 37) ∧ a (.wire 84 27) = a (.wire 996 38) ∧ a (.wire 84 27) = a (.wire 996 40) ∧ a (.virt 16543) = a (.wire 996 41) ∧ a (.wire 84 27) = a (.wire 996 42) ∧ a (.wire 84 27) = a (.wire 996 44) ∧ a (.virt 16544) = a (.wire 996 45) ∧ a (.wire 84 27) = a (.wire 996 46) ∧ a (.wire 84 27) = a (.wire 996 48) ∧ a (.virt 16545) = a (.wire 996 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1926, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1926, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1927 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 996 50) ∧ a (.wire 84 27) = a (.wire 996 52) ∧ a (.virt 16546) = a (.wire 996 53) ∧ a (.wire 84 27) = a (.wire 996 54) ∧ a (.wire 84 27) = a (.wire 996 56) ∧ a (.virt 16547) = a (.wire 996 57) ∧ a (.wire 84 27) = a (.wire 996 58) ∧ a (.wire 84 27) = a (.wire 996 60) ∧ a (.virt 16548) = a (.wire 996 61) ∧ a (.wire 84 27) = a (.wire 996 62) ∧ a (.wire 84 27) = a (.wire 996 64) ∧ a (.virt 16549) = a (.wire 996 65) ∧ a (.wire 84 27) = a (.wire 996 66) ∧ a (.wire 84 27) = a (.wire 996 68) ∧ a (.virt 16550) = a (.wire 996 69) ∧ a (.wire 84 27) = a (.wire 996 70) ∧ a (.wire 84 27) = a (.wire 996 72) ∧ a (.virt 16551) = a (.wire 996 73) ∧ a (.wire 84 27) = a (.wire 996 74) ∧ a (.wire 84 27) = a (.wire 996 76) ∧ a (.virt 16552) = a (.wire 996 77) ∧ a (.wire 84 27) = a (.wire 996 78) ∧ a (.wire 84 27) = a (.wire 997 0) ∧ a (.virt 16553) = a (.wire 997 1) ∧ a (.wire 84 27) = a (.wire 997 2) ∧ a (.wire 84 27) = a (.wire 997 4) ∧ a (.virt 16554) = a (.wire 997 5) ∧ a (.wire 84 27) = a (.wire 997 6) ∧ a (.wire 84 27) = a (.wire 997 8) ∧ a (.virt 16555) = a (.wire 997 9) ∧ a (.wire 84 27) = a (.wire 997 10) ∧ a (.wire 84 27) = a (.wire 997 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1927, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1927, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1928 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16556) = a (.wire 997 13) ∧ a (.wire 84 27) = a (.wire 997 14) ∧ a (.wire 84 27) = a (.wire 997 16) ∧ a (.virt 16557) = a (.wire 997 17) ∧ a (.wire 84 27) = a (.wire 997 18) ∧ a (.wire 84 27) = a (.wire 997 20) ∧ a (.virt 16558) = a (.wire 997 21) ∧ a (.wire 84 27) = a (.wire 997 22) ∧ a (.wire 84 27) = a (.wire 997 24) ∧ a (.virt 16559) = a (.wire 997 25) ∧ a (.wire 84 27) = a (.wire 997 26) ∧ a (.wire 84 27) = a (.wire 997 28) ∧ a (.virt 16560) = a (.wire 997 29) ∧ a (.wire 84 27) = a (.wire 997 30) ∧ a (.wire 84 27) = a (.wire 997 32) ∧ a (.virt 16561) = a (.wire 997 33) ∧ a (.wire 84 27) = a (.wire 997 34) ∧ a (.wire 84 27) = a (.wire 997 36) ∧ a (.virt 16562) = a (.wire 997 37) ∧ a (.wire 84 27) = a (.wire 997 38) ∧ a (.wire 84 27) = a (.wire 997 40) ∧ a (.virt 16563) = a (.wire 997 41) ∧ a (.wire 84 27) = a (.wire 997 42) ∧ a (.wire 84 27) = a (.wire 997 44) ∧ a (.virt 16564) = a (.wire 997 45) ∧ a (.wire 84 27) = a (.wire 997 46) ∧ a (.wire 84 27) = a (.wire 997 48) ∧ a (.virt 16565) = a (.wire 997 49) ∧ a (.wire 84 27) = a (.wire 997 50) ∧ a (.wire 84 27) = a (.wire 997 52) ∧ a (.virt 16566) = a (.wire 997 53) ∧ a (.wire 84 27) = a (.wire 997 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1928, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1928, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1929 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 997 56) ∧ a (.virt 16567) = a (.wire 997 57) ∧ a (.wire 84 27) = a (.wire 997 58) ∧ a (.wire 84 27) = a (.wire 997 60) ∧ a (.virt 16568) = a (.wire 997 61) ∧ a (.wire 84 27) = a (.wire 997 62) ∧ a (.wire 84 27) = a (.wire 997 64) ∧ a (.virt 16569) = a (.wire 997 65) ∧ a (.wire 84 27) = a (.wire 997 66) ∧ a (.wire 84 63) = a (.wire 997 68) ∧ a (.virt 16610) = a (.wire 997 69) ∧ a (.wire 84 63) = a (.wire 997 70) ∧ a (.wire 84 63) = a (.wire 997 72) ∧ a (.virt 16611) = a (.wire 997 73) ∧ a (.wire 84 63) = a (.wire 997 74) ∧ a (.wire 84 63) = a (.wire 997 76) ∧ a (.virt 16612) = a (.wire 997 77) ∧ a (.wire 84 63) = a (.wire 997 78) ∧ a (.wire 84 63) = a (.wire 998 0) ∧ a (.virt 16613) = a (.wire 998 1) ∧ a (.wire 84 63) = a (.wire 998 2) ∧ a (.wire 84 63) = a (.wire 998 4) ∧ a (.virt 16614) = a (.wire 998 5) ∧ a (.wire 84 63) = a (.wire 998 6) ∧ a (.wire 84 63) = a (.wire 998 8) ∧ a (.virt 16615) = a (.wire 998 9) ∧ a (.wire 84 63) = a (.wire 998 10) ∧ a (.wire 84 63) = a (.wire 998 12) ∧ a (.virt 16616) = a (.wire 998 13) ∧ a (.wire 84 63) = a (.wire 998 14) ∧ a (.wire 84 63) = a (.wire 998 16) ∧ a (.virt 16617) = a (.wire 998 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1929, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1929, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1930 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 998 18) ∧ a (.wire 84 63) = a (.wire 998 20) ∧ a (.virt 16618) = a (.wire 998 21) ∧ a (.wire 84 63) = a (.wire 998 22) ∧ a (.wire 84 63) = a (.wire 998 24) ∧ a (.virt 16619) = a (.wire 998 25) ∧ a (.wire 84 63) = a (.wire 998 26) ∧ a (.wire 84 63) = a (.wire 998 28) ∧ a (.virt 16620) = a (.wire 998 29) ∧ a (.wire 84 63) = a (.wire 998 30) ∧ a (.wire 84 63) = a (.wire 998 32) ∧ a (.virt 16621) = a (.wire 998 33) ∧ a (.wire 84 63) = a (.wire 998 34) ∧ a (.wire 84 63) = a (.wire 998 36) ∧ a (.virt 16622) = a (.wire 998 37) ∧ a (.wire 84 63) = a (.wire 998 38) ∧ a (.wire 84 63) = a (.wire 998 40) ∧ a (.virt 16623) = a (.wire 998 41) ∧ a (.wire 84 63) = a (.wire 998 42) ∧ a (.wire 84 63) = a (.wire 998 44) ∧ a (.virt 16624) = a (.wire 998 45) ∧ a (.wire 84 63) = a (.wire 998 46) ∧ a (.wire 84 63) = a (.wire 998 48) ∧ a (.virt 16625) = a (.wire 998 49) ∧ a (.wire 84 63) = a (.wire 998 50) ∧ a (.wire 84 63) = a (.wire 998 52) ∧ a (.virt 16626) = a (.wire 998 53) ∧ a (.wire 84 63) = a (.wire 998 54) ∧ a (.wire 84 63) = a (.wire 998 56) ∧ a (.virt 16627) = a (.wire 998 57) ∧ a (.wire 84 63) = a (.wire 998 58) ∧ a (.wire 84 63) = a (.wire 998 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1930, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1930, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1931 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16628) = a (.wire 998 61) ∧ a (.wire 84 63) = a (.wire 998 62) ∧ a (.wire 84 63) = a (.wire 998 64) ∧ a (.virt 16629) = a (.wire 998 65) ∧ a (.wire 84 63) = a (.wire 998 66) ∧ a (.wire 84 63) = a (.wire 998 68) ∧ a (.virt 16630) = a (.wire 998 69) ∧ a (.wire 84 63) = a (.wire 998 70) ∧ a (.wire 84 63) = a (.wire 998 72) ∧ a (.virt 16631) = a (.wire 998 73) ∧ a (.wire 84 63) = a (.wire 998 74) ∧ a (.wire 84 63) = a (.wire 998 76) ∧ a (.virt 16632) = a (.wire 998 77) ∧ a (.wire 84 63) = a (.wire 998 78) ∧ a (.wire 84 63) = a (.wire 999 0) ∧ a (.virt 16633) = a (.wire 999 1) ∧ a (.wire 84 63) = a (.wire 999 2) ∧ a (.wire 84 63) = a (.wire 999 4) ∧ a (.virt 16634) = a (.wire 999 5) ∧ a (.wire 84 63) = a (.wire 999 6) ∧ a (.wire 84 63) = a (.wire 999 8) ∧ a (.virt 16635) = a (.wire 999 9) ∧ a (.wire 84 63) = a (.wire 999 10) ∧ a (.wire 84 63) = a (.wire 999 12) ∧ a (.virt 16636) = a (.wire 999 13) ∧ a (.wire 84 63) = a (.wire 999 14) ∧ a (.wire 84 63) = a (.wire 999 16) ∧ a (.virt 16637) = a (.wire 999 17) ∧ a (.wire 84 63) = a (.wire 999 18) ∧ a (.wire 84 63) = a (.wire 999 20) ∧ a (.virt 16638) = a (.wire 999 21) ∧ a (.wire 84 63) = a (.wire 999 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1931, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1931, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1932 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 999 24) ∧ a (.virt 16639) = a (.wire 999 25) ∧ a (.wire 84 63) = a (.wire 999 26) ∧ a (.wire 84 63) = a (.wire 999 28) ∧ a (.virt 16640) = a (.wire 999 29) ∧ a (.wire 84 63) = a (.wire 999 30) ∧ a (.wire 84 63) = a (.wire 999 32) ∧ a (.virt 16641) = a (.wire 999 33) ∧ a (.wire 84 63) = a (.wire 999 34) ∧ a (.wire 84 63) = a (.wire 999 36) ∧ a (.virt 16642) = a (.wire 999 37) ∧ a (.wire 84 63) = a (.wire 999 38) ∧ a (.wire 84 63) = a (.wire 999 40) ∧ a (.virt 16643) = a (.wire 999 41) ∧ a (.wire 84 63) = a (.wire 999 42) ∧ a (.wire 84 63) = a (.wire 999 44) ∧ a (.virt 16644) = a (.wire 999 45) ∧ a (.wire 84 63) = a (.wire 999 46) ∧ a (.wire 84 63) = a (.wire 999 48) ∧ a (.virt 16645) = a (.wire 999 49) ∧ a (.wire 84 63) = a (.wire 999 50) ∧ a (.wire 84 63) = a (.wire 999 52) ∧ a (.virt 16646) = a (.wire 999 53) ∧ a (.wire 84 63) = a (.wire 999 54) ∧ a (.wire 84 63) = a (.wire 999 56) ∧ a (.virt 16647) = a (.wire 999 57) ∧ a (.wire 84 63) = a (.wire 999 58) ∧ a (.wire 84 63) = a (.wire 999 60) ∧ a (.virt 16648) = a (.wire 999 61) ∧ a (.wire 84 63) = a (.wire 999 62) ∧ a (.wire 84 63) = a (.wire 999 64) ∧ a (.virt 16649) = a (.wire 999 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1932, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1932, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1933 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 999 66) ∧ a (.wire 84 63) = a (.wire 999 68) ∧ a (.virt 16650) = a (.wire 999 69) ∧ a (.wire 84 63) = a (.wire 999 70) ∧ a (.wire 84 63) = a (.wire 999 72) ∧ a (.virt 16651) = a (.wire 999 73) ∧ a (.wire 84 63) = a (.wire 999 74) ∧ a (.wire 84 63) = a (.wire 999 76) ∧ a (.virt 16652) = a (.wire 999 77) ∧ a (.wire 84 63) = a (.wire 999 78) ∧ a (.wire 84 63) = a (.wire 1000 0) ∧ a (.virt 16653) = a (.wire 1000 1) ∧ a (.wire 84 63) = a (.wire 1000 2) ∧ a (.wire 84 63) = a (.wire 1000 4) ∧ a (.virt 16654) = a (.wire 1000 5) ∧ a (.wire 84 63) = a (.wire 1000 6) ∧ a (.wire 84 63) = a (.wire 1000 8) ∧ a (.virt 16655) = a (.wire 1000 9) ∧ a (.wire 84 63) = a (.wire 1000 10) ∧ a (.wire 84 63) = a (.wire 1000 12) ∧ a (.virt 16656) = a (.wire 1000 13) ∧ a (.wire 84 63) = a (.wire 1000 14) ∧ a (.wire 84 63) = a (.wire 1000 16) ∧ a (.virt 16657) = a (.wire 1000 17) ∧ a (.wire 84 63) = a (.wire 1000 18) ∧ a (.wire 84 63) = a (.wire 1000 20) ∧ a (.virt 16658) = a (.wire 1000 21) ∧ a (.wire 84 63) = a (.wire 1000 22) ∧ a (.wire 84 63) = a (.wire 1000 24) ∧ a (.virt 16659) = a (.wire 1000 25) ∧ a (.wire 84 63) = a (.wire 1000 26) ∧ a (.wire 84 63) = a (.wire 1000 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1933, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1933, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1934 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16660) = a (.wire 1000 29) ∧ a (.wire 84 63) = a (.wire 1000 30) ∧ a (.wire 84 63) = a (.wire 1000 32) ∧ a (.virt 16661) = a (.wire 1000 33) ∧ a (.wire 84 63) = a (.wire 1000 34) ∧ a (.wire 84 63) = a (.wire 1000 36) ∧ a (.virt 16662) = a (.wire 1000 37) ∧ a (.wire 84 63) = a (.wire 1000 38) ∧ a (.wire 84 63) = a (.wire 1000 40) ∧ a (.virt 16663) = a (.wire 1000 41) ∧ a (.wire 84 63) = a (.wire 1000 42) ∧ a (.wire 84 63) = a (.wire 1000 44) ∧ a (.virt 16664) = a (.wire 1000 45) ∧ a (.wire 84 63) = a (.wire 1000 46) ∧ a (.wire 84 63) = a (.wire 1000 48) ∧ a (.virt 16665) = a (.wire 1000 49) ∧ a (.wire 84 63) = a (.wire 1000 50) ∧ a (.wire 84 63) = a (.wire 1000 52) ∧ a (.virt 16666) = a (.wire 1000 53) ∧ a (.wire 84 63) = a (.wire 1000 54) ∧ a (.wire 84 63) = a (.wire 1000 56) ∧ a (.virt 16667) = a (.wire 1000 57) ∧ a (.wire 84 63) = a (.wire 1000 58) ∧ a (.wire 84 63) = a (.wire 1000 60) ∧ a (.virt 16668) = a (.wire 1000 61) ∧ a (.wire 84 63) = a (.wire 1000 62) ∧ a (.wire 84 63) = a (.wire 1000 64) ∧ a (.virt 16669) = a (.wire 1000 65) ∧ a (.wire 84 63) = a (.wire 1000 66) ∧ a (.wire 84 63) = a (.wire 1000 68) ∧ a (.virt 16670) = a (.wire 1000 69) ∧ a (.wire 84 63) = a (.wire 1000 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1934, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1934, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1935 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 1000 72) ∧ a (.virt 16671) = a (.wire 1000 73) ∧ a (.wire 84 63) = a (.wire 1000 74) ∧ a (.wire 84 63) = a (.wire 1000 76) ∧ a (.virt 16672) = a (.wire 1000 77) ∧ a (.wire 84 63) = a (.wire 1000 78) ∧ a (.wire 84 63) = a (.wire 1001 0) ∧ a (.virt 16673) = a (.wire 1001 1) ∧ a (.wire 84 63) = a (.wire 1001 2) ∧ a (.wire 84 63) = a (.wire 1001 4) ∧ a (.virt 16674) = a (.wire 1001 5) ∧ a (.wire 84 63) = a (.wire 1001 6) ∧ a (.wire 84 63) = a (.wire 1001 8) ∧ a (.virt 16675) = a (.wire 1001 9) ∧ a (.wire 84 63) = a (.wire 1001 10) ∧ a (.wire 84 63) = a (.wire 1001 12) ∧ a (.virt 16676) = a (.wire 1001 13) ∧ a (.wire 84 63) = a (.wire 1001 14) ∧ a (.wire 84 63) = a (.wire 1001 16) ∧ a (.virt 16677) = a (.wire 1001 17) ∧ a (.wire 84 63) = a (.wire 1001 18) ∧ a (.wire 84 63) = a (.wire 1001 20) ∧ a (.virt 16678) = a (.wire 1001 21) ∧ a (.wire 84 63) = a (.wire 1001 22) ∧ a (.wire 84 63) = a (.wire 1001 24) ∧ a (.virt 16679) = a (.wire 1001 25) ∧ a (.wire 84 63) = a (.wire 1001 26) ∧ a (.wire 84 63) = a (.wire 1001 28) ∧ a (.virt 16680) = a (.wire 1001 29) ∧ a (.wire 84 63) = a (.wire 1001 30) ∧ a (.wire 84 63) = a (.wire 1001 32) ∧ a (.virt 16681) = a (.wire 1001 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1935, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1935, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1936 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 1001 34) ∧ a (.wire 84 63) = a (.wire 1001 36) ∧ a (.virt 16682) = a (.wire 1001 37) ∧ a (.wire 84 63) = a (.wire 1001 38) ∧ a (.wire 84 63) = a (.wire 1001 40) ∧ a (.virt 16683) = a (.wire 1001 41) ∧ a (.wire 84 63) = a (.wire 1001 42) ∧ a (.wire 84 63) = a (.wire 1001 44) ∧ a (.virt 16684) = a (.wire 1001 45) ∧ a (.wire 84 63) = a (.wire 1001 46) ∧ a (.wire 84 63) = a (.wire 1001 48) ∧ a (.virt 16685) = a (.wire 1001 49) ∧ a (.wire 84 63) = a (.wire 1001 50) ∧ a (.wire 84 63) = a (.wire 1001 52) ∧ a (.virt 16686) = a (.wire 1001 53) ∧ a (.wire 84 63) = a (.wire 1001 54) ∧ a (.wire 84 63) = a (.wire 1001 56) ∧ a (.virt 16687) = a (.wire 1001 57) ∧ a (.wire 84 63) = a (.wire 1001 58) ∧ a (.wire 84 63) = a (.wire 1001 60) ∧ a (.virt 16688) = a (.wire 1001 61) ∧ a (.wire 84 63) = a (.wire 1001 62) ∧ a (.wire 84 63) = a (.wire 1001 64) ∧ a (.virt 16689) = a (.wire 1001 65) ∧ a (.wire 84 63) = a (.wire 1001 66) ∧ a (.wire 84 63) = a (.wire 1001 68) ∧ a (.virt 16690) = a (.wire 1001 69) ∧ a (.wire 84 63) = a (.wire 1001 70) ∧ a (.wire 84 63) = a (.wire 1001 72) ∧ a (.virt 16691) = a (.wire 1001 73) ∧ a (.wire 84 63) = a (.wire 1001 74) ∧ a (.wire 84 63) = a (.wire 1001 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1936, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1936, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1937 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16692) = a (.wire 1001 77) ∧ a (.wire 84 63) = a (.wire 1001 78) ∧ a (.wire 84 63) = a (.wire 1002 0) ∧ a (.virt 16693) = a (.wire 1002 1) ∧ a (.wire 84 63) = a (.wire 1002 2) ∧ a (.wire 84 63) = a (.wire 1002 4) ∧ a (.virt 16694) = a (.wire 1002 5) ∧ a (.wire 84 63) = a (.wire 1002 6) ∧ a (.wire 84 63) = a (.wire 1002 8) ∧ a (.virt 16695) = a (.wire 1002 9) ∧ a (.wire 84 63) = a (.wire 1002 10) ∧ a (.wire 84 63) = a (.wire 1002 12) ∧ a (.virt 16696) = a (.wire 1002 13) ∧ a (.wire 84 63) = a (.wire 1002 14) ∧ a (.wire 84 63) = a (.wire 1002 16) ∧ a (.virt 16697) = a (.wire 1002 17) ∧ a (.wire 84 63) = a (.wire 1002 18) ∧ a (.wire 84 63) = a (.wire 1002 20) ∧ a (.virt 16698) = a (.wire 1002 21) ∧ a (.wire 84 63) = a (.wire 1002 22) ∧ a (.wire 84 63) = a (.wire 1002 24) ∧ a (.virt 16699) = a (.wire 1002 25) ∧ a (.wire 84 63) = a (.wire 1002 26) ∧ a (.wire 84 63) = a (.wire 1002 28) ∧ a (.virt 16700) = a (.wire 1002 29) ∧ a (.wire 84 63) = a (.wire 1002 30) ∧ a (.wire 84 63) = a (.wire 1002 32) ∧ a (.virt 16701) = a (.wire 1002 33) ∧ a (.wire 84 63) = a (.wire 1002 34) ∧ a (.wire 84 63) = a (.wire 1002 36) ∧ a (.virt 16702) = a (.wire 1002 37) ∧ a (.wire 84 63) = a (.wire 1002 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1937, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1937, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1938 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 1002 40) ∧ a (.virt 16703) = a (.wire 1002 41) ∧ a (.wire 84 63) = a (.wire 1002 42) ∧ a (.wire 84 63) = a (.wire 1002 44) ∧ a (.virt 16704) = a (.wire 1002 45) ∧ a (.wire 84 63) = a (.wire 1002 46) ∧ a (.wire 84 63) = a (.wire 1002 48) ∧ a (.virt 16705) = a (.wire 1002 49) ∧ a (.wire 84 63) = a (.wire 1002 50) ∧ a (.wire 84 63) = a (.wire 1002 52) ∧ a (.virt 16706) = a (.wire 1002 53) ∧ a (.wire 84 63) = a (.wire 1002 54) ∧ a (.wire 84 63) = a (.wire 1002 56) ∧ a (.virt 16707) = a (.wire 1002 57) ∧ a (.wire 84 63) = a (.wire 1002 58) ∧ a (.wire 84 63) = a (.wire 1002 60) ∧ a (.virt 16708) = a (.wire 1002 61) ∧ a (.wire 84 63) = a (.wire 1002 62) ∧ a (.wire 84 63) = a (.wire 1002 64) ∧ a (.virt 16709) = a (.wire 1002 65) ∧ a (.wire 84 63) = a (.wire 1002 66) ∧ a (.wire 84 63) = a (.wire 1002 68) ∧ a (.virt 16710) = a (.wire 1002 69) ∧ a (.wire 84 63) = a (.wire 1002 70) ∧ a (.wire 84 63) = a (.wire 1002 72) ∧ a (.virt 16711) = a (.wire 1002 73) ∧ a (.wire 84 63) = a (.wire 1002 74) ∧ a (.wire 84 63) = a (.wire 1002 76) ∧ a (.virt 16712) = a (.wire 1002 77) ∧ a (.wire 84 63) = a (.wire 1002 78) ∧ a (.wire 84 63) = a (.wire 1003 0) ∧ a (.virt 16713) = a (.wire 1003 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1938, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1938, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1939 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 1003 2) ∧ a (.wire 84 63) = a (.wire 1003 4) ∧ a (.virt 16714) = a (.wire 1003 5) ∧ a (.wire 84 63) = a (.wire 1003 6) ∧ a (.wire 84 63) = a (.wire 1003 8) ∧ a (.virt 16715) = a (.wire 1003 9) ∧ a (.wire 84 63) = a (.wire 1003 10) ∧ a (.wire 84 63) = a (.wire 1003 12) ∧ a (.virt 16716) = a (.wire 1003 13) ∧ a (.wire 84 63) = a (.wire 1003 14) ∧ a (.wire 84 63) = a (.wire 1003 16) ∧ a (.virt 16717) = a (.wire 1003 17) ∧ a (.wire 84 63) = a (.wire 1003 18) ∧ a (.wire 84 63) = a (.wire 1003 20) ∧ a (.virt 16718) = a (.wire 1003 21) ∧ a (.wire 84 63) = a (.wire 1003 22) ∧ a (.wire 84 63) = a (.wire 1003 24) ∧ a (.virt 16719) = a (.wire 1003 25) ∧ a (.wire 84 63) = a (.wire 1003 26) ∧ a (.wire 84 63) = a (.wire 1003 28) ∧ a (.virt 16720) = a (.wire 1003 29) ∧ a (.wire 84 63) = a (.wire 1003 30) ∧ a (.wire 84 63) = a (.wire 1003 32) ∧ a (.virt 16721) = a (.wire 1003 33) ∧ a (.wire 84 63) = a (.wire 1003 34) ∧ a (.wire 84 63) = a (.wire 1003 36) ∧ a (.virt 16722) = a (.wire 1003 37) ∧ a (.wire 84 63) = a (.wire 1003 38) ∧ a (.wire 84 63) = a (.wire 1003 40) ∧ a (.virt 16723) = a (.wire 1003 41) ∧ a (.wire 84 63) = a (.wire 1003 42) ∧ a (.wire 84 63) = a (.wire 1003 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1939, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1939, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1940 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16724) = a (.wire 1003 45) ∧ a (.wire 84 63) = a (.wire 1003 46) ∧ a (.wire 84 63) = a (.wire 1003 48) ∧ a (.virt 16725) = a (.wire 1003 49) ∧ a (.wire 84 63) = a (.wire 1003 50) ∧ a (.wire 84 63) = a (.wire 1003 52) ∧ a (.virt 16726) = a (.wire 1003 53) ∧ a (.wire 84 63) = a (.wire 1003 54) ∧ a (.wire 84 63) = a (.wire 1003 56) ∧ a (.virt 16727) = a (.wire 1003 57) ∧ a (.wire 84 63) = a (.wire 1003 58) ∧ a (.wire 84 63) = a (.wire 1003 60) ∧ a (.virt 16728) = a (.wire 1003 61) ∧ a (.wire 84 63) = a (.wire 1003 62) ∧ a (.wire 84 63) = a (.wire 1003 64) ∧ a (.virt 16729) = a (.wire 1003 65) ∧ a (.wire 84 63) = a (.wire 1003 66) ∧ a (.wire 84 63) = a (.wire 1003 68) ∧ a (.virt 16730) = a (.wire 1003 69) ∧ a (.wire 84 63) = a (.wire 1003 70) ∧ a (.wire 84 63) = a (.wire 1003 72) ∧ a (.virt 16731) = a (.wire 1003 73) ∧ a (.wire 84 63) = a (.wire 1003 74) ∧ a (.wire 84 63) = a (.wire 1003 76) ∧ a (.virt 16732) = a (.wire 1003 77) ∧ a (.wire 84 63) = a (.wire 1003 78) ∧ a (.wire 84 63) = a (.wire 1004 0) ∧ a (.virt 16733) = a (.wire 1004 1) ∧ a (.wire 84 63) = a (.wire 1004 2) ∧ a (.wire 84 63) = a (.wire 1004 4) ∧ a (.virt 16734) = a (.wire 1004 5) ∧ a (.wire 84 63) = a (.wire 1004 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1940, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1940, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1941 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 1004 8) ∧ a (.virt 16735) = a (.wire 1004 9) ∧ a (.wire 84 63) = a (.wire 1004 10) ∧ a (.wire 84 63) = a (.wire 1004 12) ∧ a (.virt 16736) = a (.wire 1004 13) ∧ a (.wire 84 63) = a (.wire 1004 14) ∧ a (.wire 84 63) = a (.wire 1004 16) ∧ a (.virt 16737) = a (.wire 1004 17) ∧ a (.wire 84 63) = a (.wire 1004 18) ∧ a (.wire 84 63) = a (.wire 1004 20) ∧ a (.virt 16738) = a (.wire 1004 21) ∧ a (.wire 84 63) = a (.wire 1004 22) ∧ a (.wire 84 63) = a (.wire 1004 24) ∧ a (.virt 16739) = a (.wire 1004 25) ∧ a (.wire 84 63) = a (.wire 1004 26) ∧ a (.wire 84 63) = a (.wire 1004 28) ∧ a (.virt 16740) = a (.wire 1004 29) ∧ a (.wire 84 63) = a (.wire 1004 30) ∧ a (.wire 84 63) = a (.wire 1004 32) ∧ a (.virt 16741) = a (.wire 1004 33) ∧ a (.wire 84 63) = a (.wire 1004 34) ∧ a (.wire 84 63) = a (.wire 1004 36) ∧ a (.virt 16742) = a (.wire 1004 37) ∧ a (.wire 84 63) = a (.wire 1004 38) ∧ a (.wire 84 63) = a (.wire 1004 40) ∧ a (.virt 16743) = a (.wire 1004 41) ∧ a (.wire 84 63) = a (.wire 1004 42) ∧ a (.wire 84 63) = a (.wire 1004 44) ∧ a (.virt 16744) = a (.wire 1004 45) ∧ a (.wire 84 63) = a (.wire 1004 46) ∧ a (.wire 84 63) = a (.wire 1004 48) ∧ a (.virt 16745) = a (.wire 1004 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1941, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1941, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1942 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 1004 50) ∧ a (.wire 84 63) = a (.wire 1004 52) ∧ a (.virt 16746) = a (.wire 1004 53) ∧ a (.wire 84 63) = a (.wire 1004 54) ∧ a (.wire 84 63) = a (.wire 1004 56) ∧ a (.virt 16747) = a (.wire 1004 57) ∧ a (.wire 84 63) = a (.wire 1004 58) ∧ a (.wire 84 63) = a (.wire 1004 60) ∧ a (.virt 16748) = a (.wire 1004 61) ∧ a (.wire 84 63) = a (.wire 1004 62) ∧ a (.wire 84 63) = a (.wire 1004 64) ∧ a (.virt 16749) = a (.wire 1004 65) ∧ a (.wire 84 63) = a (.wire 1004 66) ∧ a (.wire 84 63) = a (.wire 1004 68) ∧ a (.virt 16750) = a (.wire 1004 69) ∧ a (.wire 84 63) = a (.wire 1004 70) ∧ a (.wire 84 63) = a (.wire 1004 72) ∧ a (.virt 16751) = a (.wire 1004 73) ∧ a (.wire 84 63) = a (.wire 1004 74) ∧ a (.wire 84 63) = a (.wire 1004 76) ∧ a (.virt 16752) = a (.wire 1004 77) ∧ a (.wire 84 63) = a (.wire 1004 78) ∧ a (.wire 84 63) = a (.wire 1005 0) ∧ a (.virt 16753) = a (.wire 1005 1) ∧ a (.wire 84 63) = a (.wire 1005 2) ∧ a (.wire 84 63) = a (.wire 1005 4) ∧ a (.virt 16754) = a (.wire 1005 5) ∧ a (.wire 84 63) = a (.wire 1005 6) ∧ a (.wire 84 63) = a (.wire 1005 8) ∧ a (.virt 16755) = a (.wire 1005 9) ∧ a (.wire 84 63) = a (.wire 1005 10) ∧ a (.wire 84 63) = a (.wire 1005 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1942, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1942, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1943 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16756) = a (.wire 1005 13) ∧ a (.wire 84 63) = a (.wire 1005 14) ∧ a (.wire 84 63) = a (.wire 1005 16) ∧ a (.virt 16757) = a (.wire 1005 17) ∧ a (.wire 84 63) = a (.wire 1005 18) ∧ a (.wire 84 63) = a (.wire 1005 20) ∧ a (.virt 16758) = a (.wire 1005 21) ∧ a (.wire 84 63) = a (.wire 1005 22) ∧ a (.wire 84 63) = a (.wire 1005 24) ∧ a (.virt 16759) = a (.wire 1005 25) ∧ a (.wire 84 63) = a (.wire 1005 26) ∧ a (.wire 84 63) = a (.wire 1005 28) ∧ a (.virt 16760) = a (.wire 1005 29) ∧ a (.wire 84 63) = a (.wire 1005 30) ∧ a (.wire 84 63) = a (.wire 1005 32) ∧ a (.virt 16761) = a (.wire 1005 33) ∧ a (.wire 84 63) = a (.wire 1005 34) ∧ a (.wire 84 63) = a (.wire 1005 36) ∧ a (.virt 16762) = a (.wire 1005 37) ∧ a (.wire 84 63) = a (.wire 1005 38) ∧ a (.wire 84 63) = a (.wire 1005 40) ∧ a (.virt 16763) = a (.wire 1005 41) ∧ a (.wire 84 63) = a (.wire 1005 42) ∧ a (.wire 84 63) = a (.wire 1005 44) ∧ a (.virt 16764) = a (.wire 1005 45) ∧ a (.wire 84 63) = a (.wire 1005 46) ∧ a (.wire 84 63) = a (.wire 1005 48) ∧ a (.virt 16765) = a (.wire 1005 49) ∧ a (.wire 84 63) = a (.wire 1005 50) ∧ a (.wire 84 63) = a (.wire 1005 52) ∧ a (.virt 16766) = a (.wire 1005 53) ∧ a (.wire 84 63) = a (.wire 1005 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1943, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1943, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1944 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 1005 56) ∧ a (.virt 16767) = a (.wire 1005 57) ∧ a (.wire 84 63) = a (.wire 1005 58) ∧ a (.wire 84 63) = a (.wire 1005 60) ∧ a (.virt 16768) = a (.wire 1005 61) ∧ a (.wire 84 63) = a (.wire 1005 62) ∧ a (.wire 84 63) = a (.wire 1005 64) ∧ a (.virt 16769) = a (.wire 1005 65) ∧ a (.wire 84 63) = a (.wire 1005 66) ∧ a (.wire 87 19) = a (.wire 1005 68) ∧ a (.virt 16810) = a (.wire 1005 69) ∧ a (.wire 87 19) = a (.wire 1005 70) ∧ a (.wire 87 19) = a (.wire 1005 72) ∧ a (.virt 16811) = a (.wire 1005 73) ∧ a (.wire 87 19) = a (.wire 1005 74) ∧ a (.wire 87 19) = a (.wire 1005 76) ∧ a (.virt 16812) = a (.wire 1005 77) ∧ a (.wire 87 19) = a (.wire 1005 78) ∧ a (.wire 87 19) = a (.wire 1006 0) ∧ a (.virt 16813) = a (.wire 1006 1) ∧ a (.wire 87 19) = a (.wire 1006 2) ∧ a (.wire 87 19) = a (.wire 1006 4) ∧ a (.virt 16814) = a (.wire 1006 5) ∧ a (.wire 87 19) = a (.wire 1006 6) ∧ a (.wire 87 19) = a (.wire 1006 8) ∧ a (.virt 16815) = a (.wire 1006 9) ∧ a (.wire 87 19) = a (.wire 1006 10) ∧ a (.wire 87 19) = a (.wire 1006 12) ∧ a (.virt 16816) = a (.wire 1006 13) ∧ a (.wire 87 19) = a (.wire 1006 14) ∧ a (.wire 87 19) = a (.wire 1006 16) ∧ a (.virt 16817) = a (.wire 1006 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1944, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1944, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1945 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1006 18) ∧ a (.wire 87 19) = a (.wire 1006 20) ∧ a (.virt 16818) = a (.wire 1006 21) ∧ a (.wire 87 19) = a (.wire 1006 22) ∧ a (.wire 87 19) = a (.wire 1006 24) ∧ a (.virt 16819) = a (.wire 1006 25) ∧ a (.wire 87 19) = a (.wire 1006 26) ∧ a (.wire 87 19) = a (.wire 1006 28) ∧ a (.virt 16820) = a (.wire 1006 29) ∧ a (.wire 87 19) = a (.wire 1006 30) ∧ a (.wire 87 19) = a (.wire 1006 32) ∧ a (.virt 16821) = a (.wire 1006 33) ∧ a (.wire 87 19) = a (.wire 1006 34) ∧ a (.wire 87 19) = a (.wire 1006 36) ∧ a (.virt 16822) = a (.wire 1006 37) ∧ a (.wire 87 19) = a (.wire 1006 38) ∧ a (.wire 87 19) = a (.wire 1006 40) ∧ a (.virt 16823) = a (.wire 1006 41) ∧ a (.wire 87 19) = a (.wire 1006 42) ∧ a (.wire 87 19) = a (.wire 1006 44) ∧ a (.virt 16824) = a (.wire 1006 45) ∧ a (.wire 87 19) = a (.wire 1006 46) ∧ a (.wire 87 19) = a (.wire 1006 48) ∧ a (.virt 16825) = a (.wire 1006 49) ∧ a (.wire 87 19) = a (.wire 1006 50) ∧ a (.wire 87 19) = a (.wire 1006 52) ∧ a (.virt 16826) = a (.wire 1006 53) ∧ a (.wire 87 19) = a (.wire 1006 54) ∧ a (.wire 87 19) = a (.wire 1006 56) ∧ a (.virt 16827) = a (.wire 1006 57) ∧ a (.wire 87 19) = a (.wire 1006 58) ∧ a (.wire 87 19) = a (.wire 1006 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1945, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1945, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1946 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16828) = a (.wire 1006 61) ∧ a (.wire 87 19) = a (.wire 1006 62) ∧ a (.wire 87 19) = a (.wire 1006 64) ∧ a (.virt 16829) = a (.wire 1006 65) ∧ a (.wire 87 19) = a (.wire 1006 66) ∧ a (.wire 87 19) = a (.wire 1006 68) ∧ a (.virt 16830) = a (.wire 1006 69) ∧ a (.wire 87 19) = a (.wire 1006 70) ∧ a (.wire 87 19) = a (.wire 1006 72) ∧ a (.virt 16831) = a (.wire 1006 73) ∧ a (.wire 87 19) = a (.wire 1006 74) ∧ a (.wire 87 19) = a (.wire 1006 76) ∧ a (.virt 16832) = a (.wire 1006 77) ∧ a (.wire 87 19) = a (.wire 1006 78) ∧ a (.wire 87 19) = a (.wire 1007 0) ∧ a (.virt 16833) = a (.wire 1007 1) ∧ a (.wire 87 19) = a (.wire 1007 2) ∧ a (.wire 87 19) = a (.wire 1007 4) ∧ a (.virt 16834) = a (.wire 1007 5) ∧ a (.wire 87 19) = a (.wire 1007 6) ∧ a (.wire 87 19) = a (.wire 1007 8) ∧ a (.virt 16835) = a (.wire 1007 9) ∧ a (.wire 87 19) = a (.wire 1007 10) ∧ a (.wire 87 19) = a (.wire 1007 12) ∧ a (.virt 16836) = a (.wire 1007 13) ∧ a (.wire 87 19) = a (.wire 1007 14) ∧ a (.wire 87 19) = a (.wire 1007 16) ∧ a (.virt 16837) = a (.wire 1007 17) ∧ a (.wire 87 19) = a (.wire 1007 18) ∧ a (.wire 87 19) = a (.wire 1007 20) ∧ a (.virt 16838) = a (.wire 1007 21) ∧ a (.wire 87 19) = a (.wire 1007 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1946, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1946, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1947 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1007 24) ∧ a (.virt 16839) = a (.wire 1007 25) ∧ a (.wire 87 19) = a (.wire 1007 26) ∧ a (.wire 87 19) = a (.wire 1007 28) ∧ a (.virt 16840) = a (.wire 1007 29) ∧ a (.wire 87 19) = a (.wire 1007 30) ∧ a (.wire 87 19) = a (.wire 1007 32) ∧ a (.virt 16841) = a (.wire 1007 33) ∧ a (.wire 87 19) = a (.wire 1007 34) ∧ a (.wire 87 19) = a (.wire 1007 36) ∧ a (.virt 16842) = a (.wire 1007 37) ∧ a (.wire 87 19) = a (.wire 1007 38) ∧ a (.wire 87 19) = a (.wire 1007 40) ∧ a (.virt 16843) = a (.wire 1007 41) ∧ a (.wire 87 19) = a (.wire 1007 42) ∧ a (.wire 87 19) = a (.wire 1007 44) ∧ a (.virt 16844) = a (.wire 1007 45) ∧ a (.wire 87 19) = a (.wire 1007 46) ∧ a (.wire 87 19) = a (.wire 1007 48) ∧ a (.virt 16845) = a (.wire 1007 49) ∧ a (.wire 87 19) = a (.wire 1007 50) ∧ a (.wire 87 19) = a (.wire 1007 52) ∧ a (.virt 16846) = a (.wire 1007 53) ∧ a (.wire 87 19) = a (.wire 1007 54) ∧ a (.wire 87 19) = a (.wire 1007 56) ∧ a (.virt 16847) = a (.wire 1007 57) ∧ a (.wire 87 19) = a (.wire 1007 58) ∧ a (.wire 87 19) = a (.wire 1007 60) ∧ a (.virt 16848) = a (.wire 1007 61) ∧ a (.wire 87 19) = a (.wire 1007 62) ∧ a (.wire 87 19) = a (.wire 1007 64) ∧ a (.virt 16849) = a (.wire 1007 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1947, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1947, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1948 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1007 66) ∧ a (.wire 87 19) = a (.wire 1007 68) ∧ a (.virt 16850) = a (.wire 1007 69) ∧ a (.wire 87 19) = a (.wire 1007 70) ∧ a (.wire 87 19) = a (.wire 1007 72) ∧ a (.virt 16851) = a (.wire 1007 73) ∧ a (.wire 87 19) = a (.wire 1007 74) ∧ a (.wire 87 19) = a (.wire 1007 76) ∧ a (.virt 16852) = a (.wire 1007 77) ∧ a (.wire 87 19) = a (.wire 1007 78) ∧ a (.wire 87 19) = a (.wire 1008 0) ∧ a (.virt 16853) = a (.wire 1008 1) ∧ a (.wire 87 19) = a (.wire 1008 2) ∧ a (.wire 87 19) = a (.wire 1008 4) ∧ a (.virt 16854) = a (.wire 1008 5) ∧ a (.wire 87 19) = a (.wire 1008 6) ∧ a (.wire 87 19) = a (.wire 1008 8) ∧ a (.virt 16855) = a (.wire 1008 9) ∧ a (.wire 87 19) = a (.wire 1008 10) ∧ a (.wire 87 19) = a (.wire 1008 12) ∧ a (.virt 16856) = a (.wire 1008 13) ∧ a (.wire 87 19) = a (.wire 1008 14) ∧ a (.wire 87 19) = a (.wire 1008 16) ∧ a (.virt 16857) = a (.wire 1008 17) ∧ a (.wire 87 19) = a (.wire 1008 18) ∧ a (.wire 87 19) = a (.wire 1008 20) ∧ a (.virt 16858) = a (.wire 1008 21) ∧ a (.wire 87 19) = a (.wire 1008 22) ∧ a (.wire 87 19) = a (.wire 1008 24) ∧ a (.virt 16859) = a (.wire 1008 25) ∧ a (.wire 87 19) = a (.wire 1008 26) ∧ a (.wire 87 19) = a (.wire 1008 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1948, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1948, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1949 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16860) = a (.wire 1008 29) ∧ a (.wire 87 19) = a (.wire 1008 30) ∧ a (.wire 87 19) = a (.wire 1008 32) ∧ a (.virt 16861) = a (.wire 1008 33) ∧ a (.wire 87 19) = a (.wire 1008 34) ∧ a (.wire 87 19) = a (.wire 1008 36) ∧ a (.virt 16862) = a (.wire 1008 37) ∧ a (.wire 87 19) = a (.wire 1008 38) ∧ a (.wire 87 19) = a (.wire 1008 40) ∧ a (.virt 16863) = a (.wire 1008 41) ∧ a (.wire 87 19) = a (.wire 1008 42) ∧ a (.wire 87 19) = a (.wire 1008 44) ∧ a (.virt 16864) = a (.wire 1008 45) ∧ a (.wire 87 19) = a (.wire 1008 46) ∧ a (.wire 87 19) = a (.wire 1008 48) ∧ a (.virt 16865) = a (.wire 1008 49) ∧ a (.wire 87 19) = a (.wire 1008 50) ∧ a (.wire 87 19) = a (.wire 1008 52) ∧ a (.virt 16866) = a (.wire 1008 53) ∧ a (.wire 87 19) = a (.wire 1008 54) ∧ a (.wire 87 19) = a (.wire 1008 56) ∧ a (.virt 16867) = a (.wire 1008 57) ∧ a (.wire 87 19) = a (.wire 1008 58) ∧ a (.wire 87 19) = a (.wire 1008 60) ∧ a (.virt 16868) = a (.wire 1008 61) ∧ a (.wire 87 19) = a (.wire 1008 62) ∧ a (.wire 87 19) = a (.wire 1008 64) ∧ a (.virt 16869) = a (.wire 1008 65) ∧ a (.wire 87 19) = a (.wire 1008 66) ∧ a (.wire 87 19) = a (.wire 1008 68) ∧ a (.virt 16870) = a (.wire 1008 69) ∧ a (.wire 87 19) = a (.wire 1008 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1949, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1949, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1950 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1008 72) ∧ a (.virt 16871) = a (.wire 1008 73) ∧ a (.wire 87 19) = a (.wire 1008 74) ∧ a (.wire 87 19) = a (.wire 1008 76) ∧ a (.virt 16872) = a (.wire 1008 77) ∧ a (.wire 87 19) = a (.wire 1008 78) ∧ a (.wire 87 19) = a (.wire 1009 0) ∧ a (.virt 16873) = a (.wire 1009 1) ∧ a (.wire 87 19) = a (.wire 1009 2) ∧ a (.wire 87 19) = a (.wire 1009 4) ∧ a (.virt 16874) = a (.wire 1009 5) ∧ a (.wire 87 19) = a (.wire 1009 6) ∧ a (.wire 87 19) = a (.wire 1009 8) ∧ a (.virt 16875) = a (.wire 1009 9) ∧ a (.wire 87 19) = a (.wire 1009 10) ∧ a (.wire 87 19) = a (.wire 1009 12) ∧ a (.virt 16876) = a (.wire 1009 13) ∧ a (.wire 87 19) = a (.wire 1009 14) ∧ a (.wire 87 19) = a (.wire 1009 16) ∧ a (.virt 16877) = a (.wire 1009 17) ∧ a (.wire 87 19) = a (.wire 1009 18) ∧ a (.wire 87 19) = a (.wire 1009 20) ∧ a (.virt 16878) = a (.wire 1009 21) ∧ a (.wire 87 19) = a (.wire 1009 22) ∧ a (.wire 87 19) = a (.wire 1009 24) ∧ a (.virt 16879) = a (.wire 1009 25) ∧ a (.wire 87 19) = a (.wire 1009 26) ∧ a (.wire 87 19) = a (.wire 1009 28) ∧ a (.virt 16880) = a (.wire 1009 29) ∧ a (.wire 87 19) = a (.wire 1009 30) ∧ a (.wire 87 19) = a (.wire 1009 32) ∧ a (.virt 16881) = a (.wire 1009 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1950, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1950, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1951 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1009 34) ∧ a (.wire 87 19) = a (.wire 1009 36) ∧ a (.virt 16882) = a (.wire 1009 37) ∧ a (.wire 87 19) = a (.wire 1009 38) ∧ a (.wire 87 19) = a (.wire 1009 40) ∧ a (.virt 16883) = a (.wire 1009 41) ∧ a (.wire 87 19) = a (.wire 1009 42) ∧ a (.wire 87 19) = a (.wire 1009 44) ∧ a (.virt 16884) = a (.wire 1009 45) ∧ a (.wire 87 19) = a (.wire 1009 46) ∧ a (.wire 87 19) = a (.wire 1009 48) ∧ a (.virt 16885) = a (.wire 1009 49) ∧ a (.wire 87 19) = a (.wire 1009 50) ∧ a (.wire 87 19) = a (.wire 1009 52) ∧ a (.virt 16886) = a (.wire 1009 53) ∧ a (.wire 87 19) = a (.wire 1009 54) ∧ a (.wire 87 19) = a (.wire 1009 56) ∧ a (.virt 16887) = a (.wire 1009 57) ∧ a (.wire 87 19) = a (.wire 1009 58) ∧ a (.wire 87 19) = a (.wire 1009 60) ∧ a (.virt 16888) = a (.wire 1009 61) ∧ a (.wire 87 19) = a (.wire 1009 62) ∧ a (.wire 87 19) = a (.wire 1009 64) ∧ a (.virt 16889) = a (.wire 1009 65) ∧ a (.wire 87 19) = a (.wire 1009 66) ∧ a (.wire 87 19) = a (.wire 1009 68) ∧ a (.virt 16890) = a (.wire 1009 69) ∧ a (.wire 87 19) = a (.wire 1009 70) ∧ a (.wire 87 19) = a (.wire 1009 72) ∧ a (.virt 16891) = a (.wire 1009 73) ∧ a (.wire 87 19) = a (.wire 1009 74) ∧ a (.wire 87 19) = a (.wire 1009 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1951, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1951, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1952 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16892) = a (.wire 1009 77) ∧ a (.wire 87 19) = a (.wire 1009 78) ∧ a (.wire 87 19) = a (.wire 1010 0) ∧ a (.virt 16893) = a (.wire 1010 1) ∧ a (.wire 87 19) = a (.wire 1010 2) ∧ a (.wire 87 19) = a (.wire 1010 4) ∧ a (.virt 16894) = a (.wire 1010 5) ∧ a (.wire 87 19) = a (.wire 1010 6) ∧ a (.wire 87 19) = a (.wire 1010 8) ∧ a (.virt 16895) = a (.wire 1010 9) ∧ a (.wire 87 19) = a (.wire 1010 10) ∧ a (.wire 87 19) = a (.wire 1010 12) ∧ a (.virt 16896) = a (.wire 1010 13) ∧ a (.wire 87 19) = a (.wire 1010 14) ∧ a (.wire 87 19) = a (.wire 1010 16) ∧ a (.virt 16897) = a (.wire 1010 17) ∧ a (.wire 87 19) = a (.wire 1010 18) ∧ a (.wire 87 19) = a (.wire 1010 20) ∧ a (.virt 16898) = a (.wire 1010 21) ∧ a (.wire 87 19) = a (.wire 1010 22) ∧ a (.wire 87 19) = a (.wire 1010 24) ∧ a (.virt 16899) = a (.wire 1010 25) ∧ a (.wire 87 19) = a (.wire 1010 26) ∧ a (.wire 87 19) = a (.wire 1010 28) ∧ a (.virt 16900) = a (.wire 1010 29) ∧ a (.wire 87 19) = a (.wire 1010 30) ∧ a (.wire 87 19) = a (.wire 1010 32) ∧ a (.virt 16901) = a (.wire 1010 33) ∧ a (.wire 87 19) = a (.wire 1010 34) ∧ a (.wire 87 19) = a (.wire 1010 36) ∧ a (.virt 16902) = a (.wire 1010 37) ∧ a (.wire 87 19) = a (.wire 1010 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1952, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1952, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1953 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1010 40) ∧ a (.virt 16903) = a (.wire 1010 41) ∧ a (.wire 87 19) = a (.wire 1010 42) ∧ a (.wire 87 19) = a (.wire 1010 44) ∧ a (.virt 16904) = a (.wire 1010 45) ∧ a (.wire 87 19) = a (.wire 1010 46) ∧ a (.wire 87 19) = a (.wire 1010 48) ∧ a (.virt 16905) = a (.wire 1010 49) ∧ a (.wire 87 19) = a (.wire 1010 50) ∧ a (.wire 87 19) = a (.wire 1010 52) ∧ a (.virt 16906) = a (.wire 1010 53) ∧ a (.wire 87 19) = a (.wire 1010 54) ∧ a (.wire 87 19) = a (.wire 1010 56) ∧ a (.virt 16907) = a (.wire 1010 57) ∧ a (.wire 87 19) = a (.wire 1010 58) ∧ a (.wire 87 19) = a (.wire 1010 60) ∧ a (.virt 16908) = a (.wire 1010 61) ∧ a (.wire 87 19) = a (.wire 1010 62) ∧ a (.wire 87 19) = a (.wire 1010 64) ∧ a (.virt 16909) = a (.wire 1010 65) ∧ a (.wire 87 19) = a (.wire 1010 66) ∧ a (.wire 87 19) = a (.wire 1010 68) ∧ a (.virt 16910) = a (.wire 1010 69) ∧ a (.wire 87 19) = a (.wire 1010 70) ∧ a (.wire 87 19) = a (.wire 1010 72) ∧ a (.virt 16911) = a (.wire 1010 73) ∧ a (.wire 87 19) = a (.wire 1010 74) ∧ a (.wire 87 19) = a (.wire 1010 76) ∧ a (.virt 16912) = a (.wire 1010 77) ∧ a (.wire 87 19) = a (.wire 1010 78) ∧ a (.wire 87 19) = a (.wire 1011 0) ∧ a (.virt 16913) = a (.wire 1011 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1953, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1953, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1954 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1011 2) ∧ a (.wire 87 19) = a (.wire 1011 4) ∧ a (.virt 16914) = a (.wire 1011 5) ∧ a (.wire 87 19) = a (.wire 1011 6) ∧ a (.wire 87 19) = a (.wire 1011 8) ∧ a (.virt 16915) = a (.wire 1011 9) ∧ a (.wire 87 19) = a (.wire 1011 10) ∧ a (.wire 87 19) = a (.wire 1011 12) ∧ a (.virt 16916) = a (.wire 1011 13) ∧ a (.wire 87 19) = a (.wire 1011 14) ∧ a (.wire 87 19) = a (.wire 1011 16) ∧ a (.virt 16917) = a (.wire 1011 17) ∧ a (.wire 87 19) = a (.wire 1011 18) ∧ a (.wire 87 19) = a (.wire 1011 20) ∧ a (.virt 16918) = a (.wire 1011 21) ∧ a (.wire 87 19) = a (.wire 1011 22) ∧ a (.wire 87 19) = a (.wire 1011 24) ∧ a (.virt 16919) = a (.wire 1011 25) ∧ a (.wire 87 19) = a (.wire 1011 26) ∧ a (.wire 87 19) = a (.wire 1011 28) ∧ a (.virt 16920) = a (.wire 1011 29) ∧ a (.wire 87 19) = a (.wire 1011 30) ∧ a (.wire 87 19) = a (.wire 1011 32) ∧ a (.virt 16921) = a (.wire 1011 33) ∧ a (.wire 87 19) = a (.wire 1011 34) ∧ a (.wire 87 19) = a (.wire 1011 36) ∧ a (.virt 16922) = a (.wire 1011 37) ∧ a (.wire 87 19) = a (.wire 1011 38) ∧ a (.wire 87 19) = a (.wire 1011 40) ∧ a (.virt 16923) = a (.wire 1011 41) ∧ a (.wire 87 19) = a (.wire 1011 42) ∧ a (.wire 87 19) = a (.wire 1011 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1954, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1954, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1955 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16924) = a (.wire 1011 45) ∧ a (.wire 87 19) = a (.wire 1011 46) ∧ a (.wire 87 19) = a (.wire 1011 48) ∧ a (.virt 16925) = a (.wire 1011 49) ∧ a (.wire 87 19) = a (.wire 1011 50) ∧ a (.wire 87 19) = a (.wire 1011 52) ∧ a (.virt 16926) = a (.wire 1011 53) ∧ a (.wire 87 19) = a (.wire 1011 54) ∧ a (.wire 87 19) = a (.wire 1011 56) ∧ a (.virt 16927) = a (.wire 1011 57) ∧ a (.wire 87 19) = a (.wire 1011 58) ∧ a (.wire 87 19) = a (.wire 1011 60) ∧ a (.virt 16928) = a (.wire 1011 61) ∧ a (.wire 87 19) = a (.wire 1011 62) ∧ a (.wire 87 19) = a (.wire 1011 64) ∧ a (.virt 16929) = a (.wire 1011 65) ∧ a (.wire 87 19) = a (.wire 1011 66) ∧ a (.wire 87 19) = a (.wire 1011 68) ∧ a (.virt 16930) = a (.wire 1011 69) ∧ a (.wire 87 19) = a (.wire 1011 70) ∧ a (.wire 87 19) = a (.wire 1011 72) ∧ a (.virt 16931) = a (.wire 1011 73) ∧ a (.wire 87 19) = a (.wire 1011 74) ∧ a (.wire 87 19) = a (.wire 1011 76) ∧ a (.virt 16932) = a (.wire 1011 77) ∧ a (.wire 87 19) = a (.wire 1011 78) ∧ a (.wire 87 19) = a (.wire 1012 0) ∧ a (.virt 16933) = a (.wire 1012 1) ∧ a (.wire 87 19) = a (.wire 1012 2) ∧ a (.wire 87 19) = a (.wire 1012 4) ∧ a (.virt 16934) = a (.wire 1012 5) ∧ a (.wire 87 19) = a (.wire 1012 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1955, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1955, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1956 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1012 8) ∧ a (.virt 16935) = a (.wire 1012 9) ∧ a (.wire 87 19) = a (.wire 1012 10) ∧ a (.wire 87 19) = a (.wire 1012 12) ∧ a (.virt 16936) = a (.wire 1012 13) ∧ a (.wire 87 19) = a (.wire 1012 14) ∧ a (.wire 87 19) = a (.wire 1012 16) ∧ a (.virt 16937) = a (.wire 1012 17) ∧ a (.wire 87 19) = a (.wire 1012 18) ∧ a (.wire 87 19) = a (.wire 1012 20) ∧ a (.virt 16938) = a (.wire 1012 21) ∧ a (.wire 87 19) = a (.wire 1012 22) ∧ a (.wire 87 19) = a (.wire 1012 24) ∧ a (.virt 16939) = a (.wire 1012 25) ∧ a (.wire 87 19) = a (.wire 1012 26) ∧ a (.wire 87 19) = a (.wire 1012 28) ∧ a (.virt 16940) = a (.wire 1012 29) ∧ a (.wire 87 19) = a (.wire 1012 30) ∧ a (.wire 87 19) = a (.wire 1012 32) ∧ a (.virt 16941) = a (.wire 1012 33) ∧ a (.wire 87 19) = a (.wire 1012 34) ∧ a (.wire 87 19) = a (.wire 1012 36) ∧ a (.virt 16942) = a (.wire 1012 37) ∧ a (.wire 87 19) = a (.wire 1012 38) ∧ a (.wire 87 19) = a (.wire 1012 40) ∧ a (.virt 16943) = a (.wire 1012 41) ∧ a (.wire 87 19) = a (.wire 1012 42) ∧ a (.wire 87 19) = a (.wire 1012 44) ∧ a (.virt 16944) = a (.wire 1012 45) ∧ a (.wire 87 19) = a (.wire 1012 46) ∧ a (.wire 87 19) = a (.wire 1012 48) ∧ a (.virt 16945) = a (.wire 1012 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1956, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1956, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1957 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1012 50) ∧ a (.wire 87 19) = a (.wire 1012 52) ∧ a (.virt 16946) = a (.wire 1012 53) ∧ a (.wire 87 19) = a (.wire 1012 54) ∧ a (.wire 87 19) = a (.wire 1012 56) ∧ a (.virt 16947) = a (.wire 1012 57) ∧ a (.wire 87 19) = a (.wire 1012 58) ∧ a (.wire 87 19) = a (.wire 1012 60) ∧ a (.virt 16948) = a (.wire 1012 61) ∧ a (.wire 87 19) = a (.wire 1012 62) ∧ a (.wire 87 19) = a (.wire 1012 64) ∧ a (.virt 16949) = a (.wire 1012 65) ∧ a (.wire 87 19) = a (.wire 1012 66) ∧ a (.wire 87 19) = a (.wire 1012 68) ∧ a (.virt 16950) = a (.wire 1012 69) ∧ a (.wire 87 19) = a (.wire 1012 70) ∧ a (.wire 87 19) = a (.wire 1012 72) ∧ a (.virt 16951) = a (.wire 1012 73) ∧ a (.wire 87 19) = a (.wire 1012 74) ∧ a (.wire 87 19) = a (.wire 1012 76) ∧ a (.virt 16952) = a (.wire 1012 77) ∧ a (.wire 87 19) = a (.wire 1012 78) ∧ a (.wire 87 19) = a (.wire 1013 0) ∧ a (.virt 16953) = a (.wire 1013 1) ∧ a (.wire 87 19) = a (.wire 1013 2) ∧ a (.wire 87 19) = a (.wire 1013 4) ∧ a (.virt 16954) = a (.wire 1013 5) ∧ a (.wire 87 19) = a (.wire 1013 6) ∧ a (.wire 87 19) = a (.wire 1013 8) ∧ a (.virt 16955) = a (.wire 1013 9) ∧ a (.wire 87 19) = a (.wire 1013 10) ∧ a (.wire 87 19) = a (.wire 1013 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1957, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1957, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1958 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16956) = a (.wire 1013 13) ∧ a (.wire 87 19) = a (.wire 1013 14) ∧ a (.wire 87 19) = a (.wire 1013 16) ∧ a (.virt 16957) = a (.wire 1013 17) ∧ a (.wire 87 19) = a (.wire 1013 18) ∧ a (.wire 87 19) = a (.wire 1013 20) ∧ a (.virt 16958) = a (.wire 1013 21) ∧ a (.wire 87 19) = a (.wire 1013 22) ∧ a (.wire 87 19) = a (.wire 1013 24) ∧ a (.virt 16959) = a (.wire 1013 25) ∧ a (.wire 87 19) = a (.wire 1013 26) ∧ a (.wire 87 19) = a (.wire 1013 28) ∧ a (.virt 16960) = a (.wire 1013 29) ∧ a (.wire 87 19) = a (.wire 1013 30) ∧ a (.wire 87 19) = a (.wire 1013 32) ∧ a (.virt 16961) = a (.wire 1013 33) ∧ a (.wire 87 19) = a (.wire 1013 34) ∧ a (.wire 87 19) = a (.wire 1013 36) ∧ a (.virt 16962) = a (.wire 1013 37) ∧ a (.wire 87 19) = a (.wire 1013 38) ∧ a (.wire 87 19) = a (.wire 1013 40) ∧ a (.virt 16963) = a (.wire 1013 41) ∧ a (.wire 87 19) = a (.wire 1013 42) ∧ a (.wire 87 19) = a (.wire 1013 44) ∧ a (.virt 16964) = a (.wire 1013 45) ∧ a (.wire 87 19) = a (.wire 1013 46) ∧ a (.wire 87 19) = a (.wire 1013 48) ∧ a (.virt 16965) = a (.wire 1013 49) ∧ a (.wire 87 19) = a (.wire 1013 50) ∧ a (.wire 87 19) = a (.wire 1013 52) ∧ a (.virt 16966) = a (.wire 1013 53) ∧ a (.wire 87 19) = a (.wire 1013 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1958, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1958, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1959 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1013 56) ∧ a (.virt 16967) = a (.wire 1013 57) ∧ a (.wire 87 19) = a (.wire 1013 58) ∧ a (.wire 87 19) = a (.wire 1013 60) ∧ a (.virt 16968) = a (.wire 1013 61) ∧ a (.wire 87 19) = a (.wire 1013 62) ∧ a (.wire 87 19) = a (.wire 1013 64) ∧ a (.virt 16969) = a (.wire 1013 65) ∧ a (.wire 87 19) = a (.wire 1013 66) ∧ a (.wire 87 55) = a (.wire 1013 68) ∧ a (.virt 17010) = a (.wire 1013 69) ∧ a (.wire 87 55) = a (.wire 1013 70) ∧ a (.wire 87 55) = a (.wire 1013 72) ∧ a (.virt 17011) = a (.wire 1013 73) ∧ a (.wire 87 55) = a (.wire 1013 74) ∧ a (.wire 87 55) = a (.wire 1013 76) ∧ a (.virt 17012) = a (.wire 1013 77) ∧ a (.wire 87 55) = a (.wire 1013 78) ∧ a (.wire 87 55) = a (.wire 1014 0) ∧ a (.virt 17013) = a (.wire 1014 1) ∧ a (.wire 87 55) = a (.wire 1014 2) ∧ a (.wire 87 55) = a (.wire 1014 4) ∧ a (.virt 17014) = a (.wire 1014 5) ∧ a (.wire 87 55) = a (.wire 1014 6) ∧ a (.wire 87 55) = a (.wire 1014 8) ∧ a (.virt 17015) = a (.wire 1014 9) ∧ a (.wire 87 55) = a (.wire 1014 10) ∧ a (.wire 87 55) = a (.wire 1014 12) ∧ a (.virt 17016) = a (.wire 1014 13) ∧ a (.wire 87 55) = a (.wire 1014 14) ∧ a (.wire 87 55) = a (.wire 1014 16) ∧ a (.virt 17017) = a (.wire 1014 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1959, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1959, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1960 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1014 18) ∧ a (.wire 87 55) = a (.wire 1014 20) ∧ a (.virt 17018) = a (.wire 1014 21) ∧ a (.wire 87 55) = a (.wire 1014 22) ∧ a (.wire 87 55) = a (.wire 1014 24) ∧ a (.virt 17019) = a (.wire 1014 25) ∧ a (.wire 87 55) = a (.wire 1014 26) ∧ a (.wire 87 55) = a (.wire 1014 28) ∧ a (.virt 17020) = a (.wire 1014 29) ∧ a (.wire 87 55) = a (.wire 1014 30) ∧ a (.wire 87 55) = a (.wire 1014 32) ∧ a (.virt 17021) = a (.wire 1014 33) ∧ a (.wire 87 55) = a (.wire 1014 34) ∧ a (.wire 87 55) = a (.wire 1014 36) ∧ a (.virt 17022) = a (.wire 1014 37) ∧ a (.wire 87 55) = a (.wire 1014 38) ∧ a (.wire 87 55) = a (.wire 1014 40) ∧ a (.virt 17023) = a (.wire 1014 41) ∧ a (.wire 87 55) = a (.wire 1014 42) ∧ a (.wire 87 55) = a (.wire 1014 44) ∧ a (.virt 17024) = a (.wire 1014 45) ∧ a (.wire 87 55) = a (.wire 1014 46) ∧ a (.wire 87 55) = a (.wire 1014 48) ∧ a (.virt 17025) = a (.wire 1014 49) ∧ a (.wire 87 55) = a (.wire 1014 50) ∧ a (.wire 87 55) = a (.wire 1014 52) ∧ a (.virt 17026) = a (.wire 1014 53) ∧ a (.wire 87 55) = a (.wire 1014 54) ∧ a (.wire 87 55) = a (.wire 1014 56) ∧ a (.virt 17027) = a (.wire 1014 57) ∧ a (.wire 87 55) = a (.wire 1014 58) ∧ a (.wire 87 55) = a (.wire 1014 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1960, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1960, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1961 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 17028) = a (.wire 1014 61) ∧ a (.wire 87 55) = a (.wire 1014 62) ∧ a (.wire 87 55) = a (.wire 1014 64) ∧ a (.virt 17029) = a (.wire 1014 65) ∧ a (.wire 87 55) = a (.wire 1014 66) ∧ a (.wire 87 55) = a (.wire 1014 68) ∧ a (.virt 17030) = a (.wire 1014 69) ∧ a (.wire 87 55) = a (.wire 1014 70) ∧ a (.wire 87 55) = a (.wire 1014 72) ∧ a (.virt 17031) = a (.wire 1014 73) ∧ a (.wire 87 55) = a (.wire 1014 74) ∧ a (.wire 87 55) = a (.wire 1014 76) ∧ a (.virt 17032) = a (.wire 1014 77) ∧ a (.wire 87 55) = a (.wire 1014 78) ∧ a (.wire 87 55) = a (.wire 1015 0) ∧ a (.virt 17033) = a (.wire 1015 1) ∧ a (.wire 87 55) = a (.wire 1015 2) ∧ a (.wire 87 55) = a (.wire 1015 4) ∧ a (.virt 17034) = a (.wire 1015 5) ∧ a (.wire 87 55) = a (.wire 1015 6) ∧ a (.wire 87 55) = a (.wire 1015 8) ∧ a (.virt 17035) = a (.wire 1015 9) ∧ a (.wire 87 55) = a (.wire 1015 10) ∧ a (.wire 87 55) = a (.wire 1015 12) ∧ a (.virt 17036) = a (.wire 1015 13) ∧ a (.wire 87 55) = a (.wire 1015 14) ∧ a (.wire 87 55) = a (.wire 1015 16) ∧ a (.virt 17037) = a (.wire 1015 17) ∧ a (.wire 87 55) = a (.wire 1015 18) ∧ a (.wire 87 55) = a (.wire 1015 20) ∧ a (.virt 17038) = a (.wire 1015 21) ∧ a (.wire 87 55) = a (.wire 1015 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1961, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1961, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1962 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1015 24) ∧ a (.virt 17039) = a (.wire 1015 25) ∧ a (.wire 87 55) = a (.wire 1015 26) ∧ a (.wire 87 55) = a (.wire 1015 28) ∧ a (.virt 17040) = a (.wire 1015 29) ∧ a (.wire 87 55) = a (.wire 1015 30) ∧ a (.wire 87 55) = a (.wire 1015 32) ∧ a (.virt 17041) = a (.wire 1015 33) ∧ a (.wire 87 55) = a (.wire 1015 34) ∧ a (.wire 87 55) = a (.wire 1015 36) ∧ a (.virt 17042) = a (.wire 1015 37) ∧ a (.wire 87 55) = a (.wire 1015 38) ∧ a (.wire 87 55) = a (.wire 1015 40) ∧ a (.virt 17043) = a (.wire 1015 41) ∧ a (.wire 87 55) = a (.wire 1015 42) ∧ a (.wire 87 55) = a (.wire 1015 44) ∧ a (.virt 17044) = a (.wire 1015 45) ∧ a (.wire 87 55) = a (.wire 1015 46) ∧ a (.wire 87 55) = a (.wire 1015 48) ∧ a (.virt 17045) = a (.wire 1015 49) ∧ a (.wire 87 55) = a (.wire 1015 50) ∧ a (.wire 87 55) = a (.wire 1015 52) ∧ a (.virt 17046) = a (.wire 1015 53) ∧ a (.wire 87 55) = a (.wire 1015 54) ∧ a (.wire 87 55) = a (.wire 1015 56) ∧ a (.virt 17047) = a (.wire 1015 57) ∧ a (.wire 87 55) = a (.wire 1015 58) ∧ a (.wire 87 55) = a (.wire 1015 60) ∧ a (.virt 17048) = a (.wire 1015 61) ∧ a (.wire 87 55) = a (.wire 1015 62) ∧ a (.wire 87 55) = a (.wire 1015 64) ∧ a (.virt 17049) = a (.wire 1015 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1962, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1962, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1963 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1015 66) ∧ a (.wire 87 55) = a (.wire 1015 68) ∧ a (.virt 17050) = a (.wire 1015 69) ∧ a (.wire 87 55) = a (.wire 1015 70) ∧ a (.wire 87 55) = a (.wire 1015 72) ∧ a (.virt 17051) = a (.wire 1015 73) ∧ a (.wire 87 55) = a (.wire 1015 74) ∧ a (.wire 87 55) = a (.wire 1015 76) ∧ a (.virt 17052) = a (.wire 1015 77) ∧ a (.wire 87 55) = a (.wire 1015 78) ∧ a (.wire 87 55) = a (.wire 1016 0) ∧ a (.virt 17053) = a (.wire 1016 1) ∧ a (.wire 87 55) = a (.wire 1016 2) ∧ a (.wire 87 55) = a (.wire 1016 4) ∧ a (.virt 17054) = a (.wire 1016 5) ∧ a (.wire 87 55) = a (.wire 1016 6) ∧ a (.wire 87 55) = a (.wire 1016 8) ∧ a (.virt 17055) = a (.wire 1016 9) ∧ a (.wire 87 55) = a (.wire 1016 10) ∧ a (.wire 87 55) = a (.wire 1016 12) ∧ a (.virt 17056) = a (.wire 1016 13) ∧ a (.wire 87 55) = a (.wire 1016 14) ∧ a (.wire 87 55) = a (.wire 1016 16) ∧ a (.virt 17057) = a (.wire 1016 17) ∧ a (.wire 87 55) = a (.wire 1016 18) ∧ a (.wire 87 55) = a (.wire 1016 20) ∧ a (.virt 17058) = a (.wire 1016 21) ∧ a (.wire 87 55) = a (.wire 1016 22) ∧ a (.wire 87 55) = a (.wire 1016 24) ∧ a (.virt 17059) = a (.wire 1016 25) ∧ a (.wire 87 55) = a (.wire 1016 26) ∧ a (.wire 87 55) = a (.wire 1016 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1963, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1963, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1964 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 17060) = a (.wire 1016 29) ∧ a (.wire 87 55) = a (.wire 1016 30) ∧ a (.wire 87 55) = a (.wire 1016 32) ∧ a (.virt 17061) = a (.wire 1016 33) ∧ a (.wire 87 55) = a (.wire 1016 34) ∧ a (.wire 87 55) = a (.wire 1016 36) ∧ a (.virt 17062) = a (.wire 1016 37) ∧ a (.wire 87 55) = a (.wire 1016 38) ∧ a (.wire 87 55) = a (.wire 1016 40) ∧ a (.virt 17063) = a (.wire 1016 41) ∧ a (.wire 87 55) = a (.wire 1016 42) ∧ a (.wire 87 55) = a (.wire 1016 44) ∧ a (.virt 17064) = a (.wire 1016 45) ∧ a (.wire 87 55) = a (.wire 1016 46) ∧ a (.wire 87 55) = a (.wire 1016 48) ∧ a (.virt 17065) = a (.wire 1016 49) ∧ a (.wire 87 55) = a (.wire 1016 50) ∧ a (.wire 87 55) = a (.wire 1016 52) ∧ a (.virt 17066) = a (.wire 1016 53) ∧ a (.wire 87 55) = a (.wire 1016 54) ∧ a (.wire 87 55) = a (.wire 1016 56) ∧ a (.virt 17067) = a (.wire 1016 57) ∧ a (.wire 87 55) = a (.wire 1016 58) ∧ a (.wire 87 55) = a (.wire 1016 60) ∧ a (.virt 17068) = a (.wire 1016 61) ∧ a (.wire 87 55) = a (.wire 1016 62) ∧ a (.wire 87 55) = a (.wire 1016 64) ∧ a (.virt 17069) = a (.wire 1016 65) ∧ a (.wire 87 55) = a (.wire 1016 66) ∧ a (.wire 87 55) = a (.wire 1016 68) ∧ a (.virt 17070) = a (.wire 1016 69) ∧ a (.wire 87 55) = a (.wire 1016 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1964, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1964, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1965 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1016 72) ∧ a (.virt 17071) = a (.wire 1016 73) ∧ a (.wire 87 55) = a (.wire 1016 74) ∧ a (.wire 87 55) = a (.wire 1016 76) ∧ a (.virt 17072) = a (.wire 1016 77) ∧ a (.wire 87 55) = a (.wire 1016 78) ∧ a (.wire 87 55) = a (.wire 1017 0) ∧ a (.virt 17073) = a (.wire 1017 1) ∧ a (.wire 87 55) = a (.wire 1017 2) ∧ a (.wire 87 55) = a (.wire 1017 4) ∧ a (.virt 17074) = a (.wire 1017 5) ∧ a (.wire 87 55) = a (.wire 1017 6) ∧ a (.wire 87 55) = a (.wire 1017 8) ∧ a (.virt 17075) = a (.wire 1017 9) ∧ a (.wire 87 55) = a (.wire 1017 10) ∧ a (.wire 87 55) = a (.wire 1017 12) ∧ a (.virt 17076) = a (.wire 1017 13) ∧ a (.wire 87 55) = a (.wire 1017 14) ∧ a (.wire 87 55) = a (.wire 1017 16) ∧ a (.virt 17077) = a (.wire 1017 17) ∧ a (.wire 87 55) = a (.wire 1017 18) ∧ a (.wire 87 55) = a (.wire 1017 20) ∧ a (.virt 17078) = a (.wire 1017 21) ∧ a (.wire 87 55) = a (.wire 1017 22) ∧ a (.wire 87 55) = a (.wire 1017 24) ∧ a (.virt 17079) = a (.wire 1017 25) ∧ a (.wire 87 55) = a (.wire 1017 26) ∧ a (.wire 87 55) = a (.wire 1017 28) ∧ a (.virt 17080) = a (.wire 1017 29) ∧ a (.wire 87 55) = a (.wire 1017 30) ∧ a (.wire 87 55) = a (.wire 1017 32) ∧ a (.virt 17081) = a (.wire 1017 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1965, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1965, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1966 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1017 34) ∧ a (.wire 87 55) = a (.wire 1017 36) ∧ a (.virt 17082) = a (.wire 1017 37) ∧ a (.wire 87 55) = a (.wire 1017 38) ∧ a (.wire 87 55) = a (.wire 1017 40) ∧ a (.virt 17083) = a (.wire 1017 41) ∧ a (.wire 87 55) = a (.wire 1017 42) ∧ a (.wire 87 55) = a (.wire 1017 44) ∧ a (.virt 17084) = a (.wire 1017 45) ∧ a (.wire 87 55) = a (.wire 1017 46) ∧ a (.wire 87 55) = a (.wire 1017 48) ∧ a (.virt 17085) = a (.wire 1017 49) ∧ a (.wire 87 55) = a (.wire 1017 50) ∧ a (.wire 87 55) = a (.wire 1017 52) ∧ a (.virt 17086) = a (.wire 1017 53) ∧ a (.wire 87 55) = a (.wire 1017 54) ∧ a (.wire 87 55) = a (.wire 1017 56) ∧ a (.virt 17087) = a (.wire 1017 57) ∧ a (.wire 87 55) = a (.wire 1017 58) ∧ a (.wire 87 55) = a (.wire 1017 60) ∧ a (.virt 17088) = a (.wire 1017 61) ∧ a (.wire 87 55) = a (.wire 1017 62) ∧ a (.wire 87 55) = a (.wire 1017 64) ∧ a (.virt 17089) = a (.wire 1017 65) ∧ a (.wire 87 55) = a (.wire 1017 66) ∧ a (.wire 87 55) = a (.wire 1017 68) ∧ a (.virt 17090) = a (.wire 1017 69) ∧ a (.wire 87 55) = a (.wire 1017 70) ∧ a (.wire 87 55) = a (.wire 1017 72) ∧ a (.virt 17091) = a (.wire 1017 73) ∧ a (.wire 87 55) = a (.wire 1017 74) ∧ a (.wire 87 55) = a (.wire 1017 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1966, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1966, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1967 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 17092) = a (.wire 1017 77) ∧ a (.wire 87 55) = a (.wire 1017 78) ∧ a (.wire 87 55) = a (.wire 1018 0) ∧ a (.virt 17093) = a (.wire 1018 1) ∧ a (.wire 87 55) = a (.wire 1018 2) ∧ a (.wire 87 55) = a (.wire 1018 4) ∧ a (.virt 17094) = a (.wire 1018 5) ∧ a (.wire 87 55) = a (.wire 1018 6) ∧ a (.wire 87 55) = a (.wire 1018 8) ∧ a (.virt 17095) = a (.wire 1018 9) ∧ a (.wire 87 55) = a (.wire 1018 10) ∧ a (.wire 87 55) = a (.wire 1018 12) ∧ a (.virt 17096) = a (.wire 1018 13) ∧ a (.wire 87 55) = a (.wire 1018 14) ∧ a (.wire 87 55) = a (.wire 1018 16) ∧ a (.virt 17097) = a (.wire 1018 17) ∧ a (.wire 87 55) = a (.wire 1018 18) ∧ a (.wire 87 55) = a (.wire 1018 20) ∧ a (.virt 17098) = a (.wire 1018 21) ∧ a (.wire 87 55) = a (.wire 1018 22) ∧ a (.wire 87 55) = a (.wire 1018 24) ∧ a (.virt 17099) = a (.wire 1018 25) ∧ a (.wire 87 55) = a (.wire 1018 26) ∧ a (.wire 87 55) = a (.wire 1018 28) ∧ a (.virt 17100) = a (.wire 1018 29) ∧ a (.wire 87 55) = a (.wire 1018 30) ∧ a (.wire 87 55) = a (.wire 1018 32) ∧ a (.virt 17101) = a (.wire 1018 33) ∧ a (.wire 87 55) = a (.wire 1018 34) ∧ a (.wire 87 55) = a (.wire 1018 36) ∧ a (.virt 17102) = a (.wire 1018 37) ∧ a (.wire 87 55) = a (.wire 1018 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1967, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1967, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1968 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1018 40) ∧ a (.virt 17103) = a (.wire 1018 41) ∧ a (.wire 87 55) = a (.wire 1018 42) ∧ a (.wire 87 55) = a (.wire 1018 44) ∧ a (.virt 17104) = a (.wire 1018 45) ∧ a (.wire 87 55) = a (.wire 1018 46) ∧ a (.wire 87 55) = a (.wire 1018 48) ∧ a (.virt 17105) = a (.wire 1018 49) ∧ a (.wire 87 55) = a (.wire 1018 50) ∧ a (.wire 87 55) = a (.wire 1018 52) ∧ a (.virt 17106) = a (.wire 1018 53) ∧ a (.wire 87 55) = a (.wire 1018 54) ∧ a (.wire 87 55) = a (.wire 1018 56) ∧ a (.virt 17107) = a (.wire 1018 57) ∧ a (.wire 87 55) = a (.wire 1018 58) ∧ a (.wire 87 55) = a (.wire 1018 60) ∧ a (.virt 17108) = a (.wire 1018 61) ∧ a (.wire 87 55) = a (.wire 1018 62) ∧ a (.wire 87 55) = a (.wire 1018 64) ∧ a (.virt 17109) = a (.wire 1018 65) ∧ a (.wire 87 55) = a (.wire 1018 66) ∧ a (.wire 87 55) = a (.wire 1018 68) ∧ a (.virt 17110) = a (.wire 1018 69) ∧ a (.wire 87 55) = a (.wire 1018 70) ∧ a (.wire 87 55) = a (.wire 1018 72) ∧ a (.virt 17111) = a (.wire 1018 73) ∧ a (.wire 87 55) = a (.wire 1018 74) ∧ a (.wire 87 55) = a (.wire 1018 76) ∧ a (.virt 17112) = a (.wire 1018 77) ∧ a (.wire 87 55) = a (.wire 1018 78) ∧ a (.wire 87 55) = a (.wire 1019 0) ∧ a (.virt 17113) = a (.wire 1019 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1968, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1968, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1969 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1019 2) ∧ a (.wire 87 55) = a (.wire 1019 4) ∧ a (.virt 17114) = a (.wire 1019 5) ∧ a (.wire 87 55) = a (.wire 1019 6) ∧ a (.wire 87 55) = a (.wire 1019 8) ∧ a (.virt 17115) = a (.wire 1019 9) ∧ a (.wire 87 55) = a (.wire 1019 10) ∧ a (.wire 87 55) = a (.wire 1019 12) ∧ a (.virt 17116) = a (.wire 1019 13) ∧ a (.wire 87 55) = a (.wire 1019 14) ∧ a (.wire 87 55) = a (.wire 1019 16) ∧ a (.virt 17117) = a (.wire 1019 17) ∧ a (.wire 87 55) = a (.wire 1019 18) ∧ a (.wire 87 55) = a (.wire 1019 20) ∧ a (.virt 17118) = a (.wire 1019 21) ∧ a (.wire 87 55) = a (.wire 1019 22) ∧ a (.wire 87 55) = a (.wire 1019 24) ∧ a (.virt 17119) = a (.wire 1019 25) ∧ a (.wire 87 55) = a (.wire 1019 26) ∧ a (.wire 87 55) = a (.wire 1019 28) ∧ a (.virt 17120) = a (.wire 1019 29) ∧ a (.wire 87 55) = a (.wire 1019 30) ∧ a (.wire 87 55) = a (.wire 1019 32) ∧ a (.virt 17121) = a (.wire 1019 33) ∧ a (.wire 87 55) = a (.wire 1019 34) ∧ a (.wire 87 55) = a (.wire 1019 36) ∧ a (.virt 17122) = a (.wire 1019 37) ∧ a (.wire 87 55) = a (.wire 1019 38) ∧ a (.wire 87 55) = a (.wire 1019 40) ∧ a (.virt 17123) = a (.wire 1019 41) ∧ a (.wire 87 55) = a (.wire 1019 42) ∧ a (.wire 87 55) = a (.wire 1019 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1969, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1969, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1970 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 17124) = a (.wire 1019 45) ∧ a (.wire 87 55) = a (.wire 1019 46) ∧ a (.wire 87 55) = a (.wire 1019 48) ∧ a (.virt 17125) = a (.wire 1019 49) ∧ a (.wire 87 55) = a (.wire 1019 50) ∧ a (.wire 87 55) = a (.wire 1019 52) ∧ a (.virt 17126) = a (.wire 1019 53) ∧ a (.wire 87 55) = a (.wire 1019 54) ∧ a (.wire 87 55) = a (.wire 1019 56) ∧ a (.virt 17127) = a (.wire 1019 57) ∧ a (.wire 87 55) = a (.wire 1019 58) ∧ a (.wire 87 55) = a (.wire 1019 60) ∧ a (.virt 17128) = a (.wire 1019 61) ∧ a (.wire 87 55) = a (.wire 1019 62) ∧ a (.wire 87 55) = a (.wire 1019 64) ∧ a (.virt 17129) = a (.wire 1019 65) ∧ a (.wire 87 55) = a (.wire 1019 66) ∧ a (.wire 87 55) = a (.wire 1019 68) ∧ a (.virt 17130) = a (.wire 1019 69) ∧ a (.wire 87 55) = a (.wire 1019 70) ∧ a (.wire 87 55) = a (.wire 1019 72) ∧ a (.virt 17131) = a (.wire 1019 73) ∧ a (.wire 87 55) = a (.wire 1019 74) ∧ a (.wire 87 55) = a (.wire 1019 76) ∧ a (.virt 17132) = a (.wire 1019 77) ∧ a (.wire 87 55) = a (.wire 1019 78) ∧ a (.wire 87 55) = a (.wire 1020 0) ∧ a (.virt 17133) = a (.wire 1020 1) ∧ a (.wire 87 55) = a (.wire 1020 2) ∧ a (.wire 87 55) = a (.wire 1020 4) ∧ a (.virt 17134) = a (.wire 1020 5) ∧ a (.wire 87 55) = a (.wire 1020 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1970, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1970, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1971 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1020 8) ∧ a (.virt 17135) = a (.wire 1020 9) ∧ a (.wire 87 55) = a (.wire 1020 10) ∧ a (.wire 87 55) = a (.wire 1020 12) ∧ a (.virt 17136) = a (.wire 1020 13) ∧ a (.wire 87 55) = a (.wire 1020 14) ∧ a (.wire 87 55) = a (.wire 1020 16) ∧ a (.virt 17137) = a (.wire 1020 17) ∧ a (.wire 87 55) = a (.wire 1020 18) ∧ a (.wire 87 55) = a (.wire 1020 20) ∧ a (.virt 17138) = a (.wire 1020 21) ∧ a (.wire 87 55) = a (.wire 1020 22) ∧ a (.wire 87 55) = a (.wire 1020 24) ∧ a (.virt 17139) = a (.wire 1020 25) ∧ a (.wire 87 55) = a (.wire 1020 26) ∧ a (.wire 87 55) = a (.wire 1020 28) ∧ a (.virt 17140) = a (.wire 1020 29) ∧ a (.wire 87 55) = a (.wire 1020 30) ∧ a (.wire 87 55) = a (.wire 1020 32) ∧ a (.virt 17141) = a (.wire 1020 33) ∧ a (.wire 87 55) = a (.wire 1020 34) ∧ a (.wire 87 55) = a (.wire 1020 36) ∧ a (.virt 17142) = a (.wire 1020 37) ∧ a (.wire 87 55) = a (.wire 1020 38) ∧ a (.wire 87 55) = a (.wire 1020 40) ∧ a (.virt 17143) = a (.wire 1020 41) ∧ a (.wire 87 55) = a (.wire 1020 42) ∧ a (.wire 87 55) = a (.wire 1020 44) ∧ a (.virt 17144) = a (.wire 1020 45) ∧ a (.wire 87 55) = a (.wire 1020 46) ∧ a (.wire 87 55) = a (.wire 1020 48) ∧ a (.virt 17145) = a (.wire 1020 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1971, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1971, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1972 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1020 50) ∧ a (.wire 87 55) = a (.wire 1020 52) ∧ a (.virt 17146) = a (.wire 1020 53) ∧ a (.wire 87 55) = a (.wire 1020 54) ∧ a (.wire 87 55) = a (.wire 1020 56) ∧ a (.virt 17147) = a (.wire 1020 57) ∧ a (.wire 87 55) = a (.wire 1020 58) ∧ a (.wire 87 55) = a (.wire 1020 60) ∧ a (.virt 17148) = a (.wire 1020 61) ∧ a (.wire 87 55) = a (.wire 1020 62) ∧ a (.wire 87 55) = a (.wire 1020 64) ∧ a (.virt 17149) = a (.wire 1020 65) ∧ a (.wire 87 55) = a (.wire 1020 66) ∧ a (.wire 87 55) = a (.wire 1020 68) ∧ a (.virt 17150) = a (.wire 1020 69) ∧ a (.wire 87 55) = a (.wire 1020 70) ∧ a (.wire 87 55) = a (.wire 1020 72) ∧ a (.virt 17151) = a (.wire 1020 73) ∧ a (.wire 87 55) = a (.wire 1020 74) ∧ a (.wire 87 55) = a (.wire 1020 76) ∧ a (.virt 17152) = a (.wire 1020 77) ∧ a (.wire 87 55) = a (.wire 1020 78) ∧ a (.wire 87 55) = a (.wire 1021 0) ∧ a (.virt 17153) = a (.wire 1021 1) ∧ a (.wire 87 55) = a (.wire 1021 2) ∧ a (.wire 87 55) = a (.wire 1021 4) ∧ a (.virt 17154) = a (.wire 1021 5) ∧ a (.wire 87 55) = a (.wire 1021 6) ∧ a (.wire 87 55) = a (.wire 1021 8) ∧ a (.virt 17155) = a (.wire 1021 9) ∧ a (.wire 87 55) = a (.wire 1021 10) ∧ a (.wire 87 55) = a (.wire 1021 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1972, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1972, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1973 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 17156) = a (.wire 1021 13) ∧ a (.wire 87 55) = a (.wire 1021 14) ∧ a (.wire 87 55) = a (.wire 1021 16) ∧ a (.virt 17157) = a (.wire 1021 17) ∧ a (.wire 87 55) = a (.wire 1021 18) ∧ a (.wire 87 55) = a (.wire 1021 20) ∧ a (.virt 17158) = a (.wire 1021 21) ∧ a (.wire 87 55) = a (.wire 1021 22) ∧ a (.wire 87 55) = a (.wire 1021 24) ∧ a (.virt 17159) = a (.wire 1021 25) ∧ a (.wire 87 55) = a (.wire 1021 26) ∧ a (.wire 87 55) = a (.wire 1021 28) ∧ a (.virt 17160) = a (.wire 1021 29) ∧ a (.wire 87 55) = a (.wire 1021 30) ∧ a (.wire 87 55) = a (.wire 1021 32) ∧ a (.virt 17161) = a (.wire 1021 33) ∧ a (.wire 87 55) = a (.wire 1021 34) ∧ a (.wire 87 55) = a (.wire 1021 36) ∧ a (.virt 17162) = a (.wire 1021 37) ∧ a (.wire 87 55) = a (.wire 1021 38) ∧ a (.wire 87 55) = a (.wire 1021 40) ∧ a (.virt 17163) = a (.wire 1021 41) ∧ a (.wire 87 55) = a (.wire 1021 42) ∧ a (.wire 87 55) = a (.wire 1021 44) ∧ a (.virt 17164) = a (.wire 1021 45) ∧ a (.wire 87 55) = a (.wire 1021 46) ∧ a (.wire 87 55) = a (.wire 1021 48) ∧ a (.virt 17165) = a (.wire 1021 49) ∧ a (.wire 87 55) = a (.wire 1021 50) ∧ a (.wire 87 55) = a (.wire 1021 52) ∧ a (.virt 17166) = a (.wire 1021 53) ∧ a (.wire 87 55) = a (.wire 1021 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1973, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1973, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1974 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1021 56) ∧ a (.virt 17167) = a (.wire 1021 57) ∧ a (.wire 87 55) = a (.wire 1021 58) ∧ a (.wire 87 55) = a (.wire 1021 60) ∧ a (.virt 17168) = a (.wire 1021 61) ∧ a (.wire 87 55) = a (.wire 1021 62) ∧ a (.wire 87 55) = a (.wire 1021 64) ∧ a (.virt 17169) = a (.wire 1021 65) ∧ a (.wire 87 55) = a (.wire 1021 66) ∧ a (.wire 2 35) = a (.wire 1021 68) ∧ a (.virt 168) = a (.wire 1021 69) ∧ a (.wire 2 35) = a (.wire 1021 70) ∧ a (.wire 2 35) = a (.wire 1021 72) ∧ a (.virt 169) = a (.wire 1021 73) ∧ a (.wire 2 35) = a (.wire 1021 74) ∧ a (.wire 2 35) = a (.wire 1021 76) ∧ a (.virt 170) = a (.wire 1021 77) ∧ a (.wire 2 35) = a (.wire 1021 78) ∧ a (.wire 2 35) = a (.wire 1022 0) ∧ a (.virt 171) = a (.wire 1022 1) ∧ a (.wire 2 35) = a (.wire 1022 2) ∧ a (.wire 2 35) = a (.wire 1022 4) ∧ a (.virt 172) = a (.wire 1022 5) ∧ a (.wire 2 35) = a (.wire 1022 6) ∧ a (.wire 2 35) = a (.wire 1022 8) ∧ a (.virt 173) = a (.wire 1022 9) ∧ a (.wire 2 35) = a (.wire 1022 10) ∧ a (.wire 2 35) = a (.wire 1022 12) ∧ a (.virt 174) = a (.wire 1022 13) ∧ a (.wire 2 35) = a (.wire 1022 14) ∧ a (.wire 2 35) = a (.wire 1022 16) ∧ a (.virt 175) = a (.wire 1022 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1974, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1974, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1975 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 2 35) = a (.wire 1022 18) ∧ a (.wire 2 35) = a (.wire 1022 20) ∧ a (.virt 176) = a (.wire 1022 21) ∧ a (.wire 2 35) = a (.wire 1022 22) ∧ a (.wire 2 35) = a (.wire 1022 24) ∧ a (.virt 177) = a (.wire 1022 25) ∧ a (.wire 2 35) = a (.wire 1022 26) ∧ a (.wire 2 35) = a (.wire 1022 28) ∧ a (.virt 178) = a (.wire 1022 29) ∧ a (.wire 2 35) = a (.wire 1022 30) ∧ a (.wire 2 35) = a (.wire 1022 32) ∧ a (.virt 179) = a (.wire 1022 33) ∧ a (.wire 2 35) = a (.wire 1022 34) ∧ a (.wire 2 35) = a (.wire 1022 36) ∧ a (.virt 180) = a (.wire 1022 37) ∧ a (.wire 2 35) = a (.wire 1022 38) ∧ a (.wire 2 35) = a (.wire 1022 40) ∧ a (.virt 181) = a (.wire 1022 41) ∧ a (.wire 2 35) = a (.wire 1022 42) ∧ a (.wire 2 35) = a (.wire 1022 44) ∧ a (.virt 182) = a (.wire 1022 45) ∧ a (.wire 2 35) = a (.wire 1022 46) ∧ a (.wire 2 35) = a (.wire 1022 48) ∧ a (.virt 183) = a (.wire 1022 49) ∧ a (.wire 2 35) = a (.wire 1022 50) ∧ a (.wire 2 35) = a (.wire 1022 52) ∧ a (.virt 184) = a (.wire 1022 53) ∧ a (.wire 2 35) = a (.wire 1022 54) ∧ a (.wire 2 35) = a (.wire 1022 56) ∧ a (.virt 185) = a (.wire 1022 57) ∧ a (.wire 2 35) = a (.wire 1022 58) ∧ a (.wire 2 35) = a (.wire 1022 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1975, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1975, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1976 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 186) = a (.wire 1022 61) ∧ a (.wire 2 35) = a (.wire 1022 62) ∧ a (.wire 2 35) = a (.wire 1022 64) ∧ a (.virt 187) = a (.wire 1022 65) ∧ a (.wire 2 35) = a (.wire 1022 66) ∧ a (.wire 2 35) = a (.wire 1022 68) ∧ a (.virt 188) = a (.wire 1022 69) ∧ a (.wire 2 35) = a (.wire 1022 70) ∧ a (.wire 2 35) = a (.wire 1022 72) ∧ a (.virt 189) = a (.wire 1022 73) ∧ a (.wire 2 35) = a (.wire 1022 74) ∧ a (.wire 2 35) = a (.wire 1022 76) ∧ a (.virt 190) = a (.wire 1022 77) ∧ a (.wire 2 35) = a (.wire 1022 78) ∧ a (.wire 2 35) = a (.wire 1023 0) ∧ a (.virt 191) = a (.wire 1023 1) ∧ a (.wire 2 35) = a (.wire 1023 2) ∧ a (.wire 2 35) = a (.wire 1023 4) ∧ a (.virt 192) = a (.wire 1023 5) ∧ a (.wire 2 35) = a (.wire 1023 6) ∧ a (.wire 2 35) = a (.wire 1023 8) ∧ a (.virt 193) = a (.wire 1023 9) ∧ a (.wire 2 35) = a (.wire 1023 10) ∧ a (.wire 2 35) = a (.wire 1023 12) ∧ a (.virt 194) = a (.wire 1023 13) ∧ a (.wire 2 35) = a (.wire 1023 14) ∧ a (.wire 2 35) = a (.wire 1023 16) ∧ a (.virt 195) = a (.wire 1023 17) ∧ a (.wire 2 35) = a (.wire 1023 18) ∧ a (.wire 2 35) = a (.wire 1023 20) ∧ a (.virt 196) = a (.wire 1023 21) ∧ a (.wire 2 35) = a (.wire 1023 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1976, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1976, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1977 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 2 35) = a (.wire 1023 24) ∧ a (.virt 197) = a (.wire 1023 25) ∧ a (.wire 2 35) = a (.wire 1023 26) ∧ a (.wire 2 35) = a (.wire 1023 28) ∧ a (.virt 198) = a (.wire 1023 29) ∧ a (.wire 2 35) = a (.wire 1023 30) ∧ a (.wire 2 35) = a (.wire 1023 32) ∧ a (.virt 199) = a (.wire 1023 33) ∧ a (.wire 2 35) = a (.wire 1023 34) ∧ a (.wire 2 71) = a (.wire 1023 36) ∧ a (.virt 370) = a (.wire 1023 37) ∧ a (.wire 2 71) = a (.wire 1023 38) ∧ a (.wire 2 71) = a (.wire 1023 40) ∧ a (.virt 371) = a (.wire 1023 41) ∧ a (.wire 2 71) = a (.wire 1023 42) ∧ a (.wire 2 71) = a (.wire 1023 44) ∧ a (.virt 372) = a (.wire 1023 45) ∧ a (.wire 2 71) = a (.wire 1023 46) ∧ a (.wire 2 71) = a (.wire 1023 48) ∧ a (.virt 373) = a (.wire 1023 49) ∧ a (.wire 2 71) = a (.wire 1023 50) ∧ a (.wire 2 71) = a (.wire 1023 52) ∧ a (.virt 374) = a (.wire 1023 53) ∧ a (.wire 2 71) = a (.wire 1023 54) ∧ a (.wire 2 71) = a (.wire 1023 56) ∧ a (.virt 375) = a (.wire 1023 57) ∧ a (.wire 2 71) = a (.wire 1023 58) ∧ a (.wire 2 71) = a (.wire 1023 60) ∧ a (.virt 376) = a (.wire 1023 61) ∧ a (.wire 2 71) = a (.wire 1023 62) ∧ a (.wire 2 71) = a (.wire 1023 64) ∧ a (.virt 377) = a (.wire 1023 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1977, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1977, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1978 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 2 71) = a (.wire 1023 66) ∧ a (.wire 2 71) = a (.wire 1023 68) ∧ a (.virt 378) = a (.wire 1023 69) ∧ a (.wire 2 71) = a (.wire 1023 70) ∧ a (.wire 2 71) = a (.wire 1023 72) ∧ a (.virt 379) = a (.wire 1023 73) ∧ a (.wire 2 71) = a (.wire 1023 74) ∧ a (.wire 2 71) = a (.wire 1023 76) ∧ a (.virt 380) = a (.wire 1023 77) ∧ a (.wire 2 71) = a (.wire 1023 78) ∧ a (.wire 2 71) = a (.wire 1024 0) ∧ a (.virt 381) = a (.wire 1024 1) ∧ a (.wire 2 71) = a (.wire 1024 2) ∧ a (.wire 2 71) = a (.wire 1024 4) ∧ a (.virt 382) = a (.wire 1024 5) ∧ a (.wire 2 71) = a (.wire 1024 6) ∧ a (.wire 2 71) = a (.wire 1024 8) ∧ a (.virt 383) = a (.wire 1024 9) ∧ a (.wire 2 71) = a (.wire 1024 10) ∧ a (.wire 2 71) = a (.wire 1024 12) ∧ a (.virt 384) = a (.wire 1024 13) ∧ a (.wire 2 71) = a (.wire 1024 14) ∧ a (.wire 2 71) = a (.wire 1024 16) ∧ a (.virt 385) = a (.wire 1024 17) ∧ a (.wire 2 71) = a (.wire 1024 18) ∧ a (.wire 2 71) = a (.wire 1024 20) ∧ a (.virt 386) = a (.wire 1024 21) ∧ a (.wire 2 71) = a (.wire 1024 22) ∧ a (.wire 2 71) = a (.wire 1024 24) ∧ a (.virt 387) = a (.wire 1024 25) ∧ a (.wire 2 71) = a (.wire 1024 26) ∧ a (.wire 2 71) = a (.wire 1024 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1978, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1978, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1979 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 388) = a (.wire 1024 29) ∧ a (.wire 2 71) = a (.wire 1024 30) ∧ a (.wire 2 71) = a (.wire 1024 32) ∧ a (.virt 389) = a (.wire 1024 33) ∧ a (.wire 2 71) = a (.wire 1024 34) ∧ a (.wire 2 71) = a (.wire 1024 36) ∧ a (.virt 390) = a (.wire 1024 37) ∧ a (.wire 2 71) = a (.wire 1024 38) ∧ a (.wire 2 71) = a (.wire 1024 40) ∧ a (.virt 391) = a (.wire 1024 41) ∧ a (.wire 2 71) = a (.wire 1024 42) ∧ a (.wire 2 71) = a (.wire 1024 44) ∧ a (.virt 392) = a (.wire 1024 45) ∧ a (.wire 2 71) = a (.wire 1024 46) ∧ a (.wire 2 71) = a (.wire 1024 48) ∧ a (.virt 393) = a (.wire 1024 49) ∧ a (.wire 2 71) = a (.wire 1024 50) ∧ a (.wire 2 71) = a (.wire 1024 52) ∧ a (.virt 394) = a (.wire 1024 53) ∧ a (.wire 2 71) = a (.wire 1024 54) ∧ a (.wire 2 71) = a (.wire 1024 56) ∧ a (.virt 395) = a (.wire 1024 57) ∧ a (.wire 2 71) = a (.wire 1024 58) ∧ a (.wire 2 71) = a (.wire 1024 60) ∧ a (.virt 396) = a (.wire 1024 61) ∧ a (.wire 2 71) = a (.wire 1024 62) ∧ a (.wire 2 71) = a (.wire 1024 64) ∧ a (.virt 397) = a (.wire 1024 65) ∧ a (.wire 2 71) = a (.wire 1024 66) ∧ a (.wire 2 71) = a (.wire 1024 68) ∧ a (.virt 398) = a (.wire 1024 69) ∧ a (.wire 2 71) = a (.wire 1024 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1979, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1979, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1980 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 2 71) = a (.wire 1024 72) ∧ a (.virt 399) = a (.wire 1024 73) ∧ a (.wire 2 71) = a (.wire 1024 74) ∧ a (.wire 2 71) = a (.wire 1024 76) ∧ a (.virt 400) = a (.wire 1024 77) ∧ a (.wire 2 71) = a (.wire 1024 78) ∧ a (.wire 2 71) = a (.wire 1025 0) ∧ a (.virt 401) = a (.wire 1025 1) ∧ a (.wire 2 71) = a (.wire 1025 2) ∧ a (.wire 4 27) = a (.wire 1025 4) ∧ a (.virt 570) = a (.wire 1025 5) ∧ a (.wire 4 27) = a (.wire 1025 6) ∧ a (.wire 4 27) = a (.wire 1025 8) ∧ a (.virt 571) = a (.wire 1025 9) ∧ a (.wire 4 27) = a (.wire 1025 10) ∧ a (.wire 4 27) = a (.wire 1025 12) ∧ a (.virt 572) = a (.wire 1025 13) ∧ a (.wire 4 27) = a (.wire 1025 14) ∧ a (.wire 4 27) = a (.wire 1025 16) ∧ a (.virt 573) = a (.wire 1025 17) ∧ a (.wire 4 27) = a (.wire 1025 18) ∧ a (.wire 4 27) = a (.wire 1025 20) ∧ a (.virt 574) = a (.wire 1025 21) ∧ a (.wire 4 27) = a (.wire 1025 22) ∧ a (.wire 4 27) = a (.wire 1025 24) ∧ a (.virt 575) = a (.wire 1025 25) ∧ a (.wire 4 27) = a (.wire 1025 26) ∧ a (.wire 4 27) = a (.wire 1025 28) ∧ a (.virt 576) = a (.wire 1025 29) ∧ a (.wire 4 27) = a (.wire 1025 30) ∧ a (.wire 4 27) = a (.wire 1025 32) ∧ a (.virt 577) = a (.wire 1025 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1980, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1980, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1981 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 4 27) = a (.wire 1025 34) ∧ a (.wire 4 27) = a (.wire 1025 36) ∧ a (.virt 578) = a (.wire 1025 37) ∧ a (.wire 4 27) = a (.wire 1025 38) ∧ a (.wire 4 27) = a (.wire 1025 40) ∧ a (.virt 579) = a (.wire 1025 41) ∧ a (.wire 4 27) = a (.wire 1025 42) ∧ a (.wire 4 27) = a (.wire 1025 44) ∧ a (.virt 580) = a (.wire 1025 45) ∧ a (.wire 4 27) = a (.wire 1025 46) ∧ a (.wire 4 27) = a (.wire 1025 48) ∧ a (.virt 581) = a (.wire 1025 49) ∧ a (.wire 4 27) = a (.wire 1025 50) ∧ a (.wire 4 27) = a (.wire 1025 52) ∧ a (.virt 582) = a (.wire 1025 53) ∧ a (.wire 4 27) = a (.wire 1025 54) ∧ a (.wire 4 27) = a (.wire 1025 56) ∧ a (.virt 583) = a (.wire 1025 57) ∧ a (.wire 4 27) = a (.wire 1025 58) ∧ a (.wire 4 27) = a (.wire 1025 60) ∧ a (.virt 584) = a (.wire 1025 61) ∧ a (.wire 4 27) = a (.wire 1025 62) ∧ a (.wire 4 27) = a (.wire 1025 64) ∧ a (.virt 585) = a (.wire 1025 65) ∧ a (.wire 4 27) = a (.wire 1025 66) ∧ a (.wire 4 27) = a (.wire 1025 68) ∧ a (.virt 586) = a (.wire 1025 69) ∧ a (.wire 4 27) = a (.wire 1025 70) ∧ a (.wire 4 27) = a (.wire 1025 72) ∧ a (.virt 587) = a (.wire 1025 73) ∧ a (.wire 4 27) = a (.wire 1025 74) ∧ a (.wire 4 27) = a (.wire 1025 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1981, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1981, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1982 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 588) = a (.wire 1025 77) ∧ a (.wire 4 27) = a (.wire 1025 78) ∧ a (.wire 4 27) = a (.wire 1026 0) ∧ a (.virt 589) = a (.wire 1026 1) ∧ a (.wire 4 27) = a (.wire 1026 2) ∧ a (.wire 4 27) = a (.wire 1026 4) ∧ a (.virt 590) = a (.wire 1026 5) ∧ a (.wire 4 27) = a (.wire 1026 6) ∧ a (.wire 4 27) = a (.wire 1026 8) ∧ a (.virt 591) = a (.wire 1026 9) ∧ a (.wire 4 27) = a (.wire 1026 10) ∧ a (.wire 4 27) = a (.wire 1026 12) ∧ a (.virt 592) = a (.wire 1026 13) ∧ a (.wire 4 27) = a (.wire 1026 14) ∧ a (.wire 4 27) = a (.wire 1026 16) ∧ a (.virt 593) = a (.wire 1026 17) ∧ a (.wire 4 27) = a (.wire 1026 18) ∧ a (.wire 4 27) = a (.wire 1026 20) ∧ a (.virt 594) = a (.wire 1026 21) ∧ a (.wire 4 27) = a (.wire 1026 22) ∧ a (.wire 4 27) = a (.wire 1026 24) ∧ a (.virt 595) = a (.wire 1026 25) ∧ a (.wire 4 27) = a (.wire 1026 26) ∧ a (.wire 4 27) = a (.wire 1026 28) ∧ a (.virt 596) = a (.wire 1026 29) ∧ a (.wire 4 27) = a (.wire 1026 30) ∧ a (.wire 4 27) = a (.wire 1026 32) ∧ a (.virt 597) = a (.wire 1026 33) ∧ a (.wire 4 27) = a (.wire 1026 34) ∧ a (.wire 4 27) = a (.wire 1026 36) ∧ a (.virt 598) = a (.wire 1026 37) ∧ a (.wire 4 27) = a (.wire 1026 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1982, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1982, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1983 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 4 27) = a (.wire 1026 40) ∧ a (.virt 599) = a (.wire 1026 41) ∧ a (.wire 4 27) = a (.wire 1026 42) ∧ a (.wire 4 27) = a (.wire 1026 44) ∧ a (.virt 600) = a (.wire 1026 45) ∧ a (.wire 4 27) = a (.wire 1026 46) ∧ a (.wire 4 27) = a (.wire 1026 48) ∧ a (.virt 601) = a (.wire 1026 49) ∧ a (.wire 4 27) = a (.wire 1026 50) ∧ a (.wire 4 63) = a (.wire 1026 52) ∧ a (.virt 770) = a (.wire 1026 53) ∧ a (.wire 4 63) = a (.wire 1026 54) ∧ a (.wire 4 63) = a (.wire 1026 56) ∧ a (.virt 771) = a (.wire 1026 57) ∧ a (.wire 4 63) = a (.wire 1026 58) ∧ a (.wire 4 63) = a (.wire 1026 60) ∧ a (.virt 772) = a (.wire 1026 61) ∧ a (.wire 4 63) = a (.wire 1026 62) ∧ a (.wire 4 63) = a (.wire 1026 64) ∧ a (.virt 773) = a (.wire 1026 65) ∧ a (.wire 4 63) = a (.wire 1026 66) ∧ a (.wire 4 63) = a (.wire 1026 68) ∧ a (.virt 774) = a (.wire 1026 69) ∧ a (.wire 4 63) = a (.wire 1026 70) ∧ a (.wire 4 63) = a (.wire 1026 72) ∧ a (.virt 775) = a (.wire 1026 73) ∧ a (.wire 4 63) = a (.wire 1026 74) ∧ a (.wire 4 63) = a (.wire 1026 76) ∧ a (.virt 776) = a (.wire 1026 77) ∧ a (.wire 4 63) = a (.wire 1026 78) ∧ a (.wire 4 63) = a (.wire 1027 0) ∧ a (.virt 777) = a (.wire 1027 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1983, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1983, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1984 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 4 63) = a (.wire 1027 2) ∧ a (.wire 4 63) = a (.wire 1027 4) ∧ a (.virt 778) = a (.wire 1027 5) ∧ a (.wire 4 63) = a (.wire 1027 6) ∧ a (.wire 4 63) = a (.wire 1027 8) ∧ a (.virt 779) = a (.wire 1027 9) ∧ a (.wire 4 63) = a (.wire 1027 10) ∧ a (.wire 4 63) = a (.wire 1027 12) ∧ a (.virt 780) = a (.wire 1027 13) ∧ a (.wire 4 63) = a (.wire 1027 14) ∧ a (.wire 4 63) = a (.wire 1027 16) ∧ a (.virt 781) = a (.wire 1027 17) ∧ a (.wire 4 63) = a (.wire 1027 18) ∧ a (.wire 4 63) = a (.wire 1027 20) ∧ a (.virt 782) = a (.wire 1027 21) ∧ a (.wire 4 63) = a (.wire 1027 22) ∧ a (.wire 4 63) = a (.wire 1027 24) ∧ a (.virt 783) = a (.wire 1027 25) ∧ a (.wire 4 63) = a (.wire 1027 26) ∧ a (.wire 4 63) = a (.wire 1027 28) ∧ a (.virt 784) = a (.wire 1027 29) ∧ a (.wire 4 63) = a (.wire 1027 30) ∧ a (.wire 4 63) = a (.wire 1027 32) ∧ a (.virt 785) = a (.wire 1027 33) ∧ a (.wire 4 63) = a (.wire 1027 34) ∧ a (.wire 4 63) = a (.wire 1027 36) ∧ a (.virt 786) = a (.wire 1027 37) ∧ a (.wire 4 63) = a (.wire 1027 38) ∧ a (.wire 4 63) = a (.wire 1027 40) ∧ a (.virt 787) = a (.wire 1027 41) ∧ a (.wire 4 63) = a (.wire 1027 42) ∧ a (.wire 4 63) = a (.wire 1027 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1984, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1984, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1985 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 788) = a (.wire 1027 45) ∧ a (.wire 4 63) = a (.wire 1027 46) ∧ a (.wire 4 63) = a (.wire 1027 48) ∧ a (.virt 789) = a (.wire 1027 49) ∧ a (.wire 4 63) = a (.wire 1027 50) ∧ a (.wire 4 63) = a (.wire 1027 52) ∧ a (.virt 790) = a (.wire 1027 53) ∧ a (.wire 4 63) = a (.wire 1027 54) ∧ a (.wire 4 63) = a (.wire 1027 56) ∧ a (.virt 791) = a (.wire 1027 57) ∧ a (.wire 4 63) = a (.wire 1027 58) ∧ a (.wire 4 63) = a (.wire 1027 60) ∧ a (.virt 792) = a (.wire 1027 61) ∧ a (.wire 4 63) = a (.wire 1027 62) ∧ a (.wire 4 63) = a (.wire 1027 64) ∧ a (.virt 793) = a (.wire 1027 65) ∧ a (.wire 4 63) = a (.wire 1027 66) ∧ a (.wire 4 63) = a (.wire 1027 68) ∧ a (.virt 794) = a (.wire 1027 69) ∧ a (.wire 4 63) = a (.wire 1027 70) ∧ a (.wire 4 63) = a (.wire 1027 72) ∧ a (.virt 795) = a (.wire 1027 73) ∧ a (.wire 4 63) = a (.wire 1027 74) ∧ a (.wire 4 63) = a (.wire 1027 76) ∧ a (.virt 796) = a (.wire 1027 77) ∧ a (.wire 4 63) = a (.wire 1027 78) ∧ a (.wire 4 63) = a (.wire 1028 0) ∧ a (.virt 797) = a (.wire 1028 1) ∧ a (.wire 4 63) = a (.wire 1028 2) ∧ a (.wire 4 63) = a (.wire 1028 4) ∧ a (.virt 798) = a (.wire 1028 5) ∧ a (.wire 4 63) = a (.wire 1028 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1985, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1985, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1986 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 4 63) = a (.wire 1028 8) ∧ a (.virt 799) = a (.wire 1028 9) ∧ a (.wire 4 63) = a (.wire 1028 10) ∧ a (.wire 4 63) = a (.wire 1028 12) ∧ a (.virt 800) = a (.wire 1028 13) ∧ a (.wire 4 63) = a (.wire 1028 14) ∧ a (.wire 4 63) = a (.wire 1028 16) ∧ a (.virt 801) = a (.wire 1028 17) ∧ a (.wire 4 63) = a (.wire 1028 18) ∧ a (.wire 7 19) = a (.wire 1028 20) ∧ a (.virt 970) = a (.wire 1028 21) ∧ a (.wire 7 19) = a (.wire 1028 22) ∧ a (.wire 7 19) = a (.wire 1028 24) ∧ a (.virt 971) = a (.wire 1028 25) ∧ a (.wire 7 19) = a (.wire 1028 26) ∧ a (.wire 7 19) = a (.wire 1028 28) ∧ a (.virt 972) = a (.wire 1028 29) ∧ a (.wire 7 19) = a (.wire 1028 30) ∧ a (.wire 7 19) = a (.wire 1028 32) ∧ a (.virt 973) = a (.wire 1028 33) ∧ a (.wire 7 19) = a (.wire 1028 34) ∧ a (.wire 7 19) = a (.wire 1028 36) ∧ a (.virt 974) = a (.wire 1028 37) ∧ a (.wire 7 19) = a (.wire 1028 38) ∧ a (.wire 7 19) = a (.wire 1028 40) ∧ a (.virt 975) = a (.wire 1028 41) ∧ a (.wire 7 19) = a (.wire 1028 42) ∧ a (.wire 7 19) = a (.wire 1028 44) ∧ a (.virt 976) = a (.wire 1028 45) ∧ a (.wire 7 19) = a (.wire 1028 46) ∧ a (.wire 7 19) = a (.wire 1028 48) ∧ a (.virt 977) = a (.wire 1028 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1986, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1986, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1987 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 7 19) = a (.wire 1028 50) ∧ a (.wire 7 19) = a (.wire 1028 52) ∧ a (.virt 978) = a (.wire 1028 53) ∧ a (.wire 7 19) = a (.wire 1028 54) ∧ a (.wire 7 19) = a (.wire 1028 56) ∧ a (.virt 979) = a (.wire 1028 57) ∧ a (.wire 7 19) = a (.wire 1028 58) ∧ a (.wire 7 19) = a (.wire 1028 60) ∧ a (.virt 980) = a (.wire 1028 61) ∧ a (.wire 7 19) = a (.wire 1028 62) ∧ a (.wire 7 19) = a (.wire 1028 64) ∧ a (.virt 981) = a (.wire 1028 65) ∧ a (.wire 7 19) = a (.wire 1028 66) ∧ a (.wire 7 19) = a (.wire 1028 68) ∧ a (.virt 982) = a (.wire 1028 69) ∧ a (.wire 7 19) = a (.wire 1028 70) ∧ a (.wire 7 19) = a (.wire 1028 72) ∧ a (.virt 983) = a (.wire 1028 73) ∧ a (.wire 7 19) = a (.wire 1028 74) ∧ a (.wire 7 19) = a (.wire 1028 76) ∧ a (.virt 984) = a (.wire 1028 77) ∧ a (.wire 7 19) = a (.wire 1028 78) ∧ a (.wire 7 19) = a (.wire 1029 0) ∧ a (.virt 985) = a (.wire 1029 1) ∧ a (.wire 7 19) = a (.wire 1029 2) ∧ a (.wire 7 19) = a (.wire 1029 4) ∧ a (.virt 986) = a (.wire 1029 5) ∧ a (.wire 7 19) = a (.wire 1029 6) ∧ a (.wire 7 19) = a (.wire 1029 8) ∧ a (.virt 987) = a (.wire 1029 9) ∧ a (.wire 7 19) = a (.wire 1029 10) ∧ a (.wire 7 19) = a (.wire 1029 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1987, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies1987, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1988 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 988) = a (.wire 1029 13) ∧ a (.wire 7 19) = a (.wire 1029 14) ∧ a (.wire 7 19) = a (.wire 1029 16) ∧ a (.virt 989) = a (.wire 1029 17) ∧ a (.wire 7 19) = a (.wire 1029 18) ∧ a (.wire 7 19) = a (.wire 1029 20) ∧ a (.virt 990) = a (.wire 1029 21) ∧ a (.wire 7 19) = a (.wire 1029 22) ∧ a (.wire 7 19) = a (.wire 1029 24) ∧ a (.virt 991) = a (.wire 1029 25) ∧ a (.wire 7 19) = a (.wire 1029 26) ∧ a (.wire 7 19) = a (.wire 1029 28) ∧ a (.virt 992) = a (.wire 1029 29) ∧ a (.wire 7 19) = a (.wire 1029 30) ∧ a (.wire 7 19) = a (.wire 1029 32) ∧ a (.virt 993) = a (.wire 1029 33) ∧ a (.wire 7 19) = a (.wire 1029 34) ∧ a (.wire 7 19) = a (.wire 1029 36) ∧ a (.virt 994) = a (.wire 1029 37) ∧ a (.wire 7 19) = a (.wire 1029 38) ∧ a (.wire 7 19) = a (.wire 1029 40) ∧ a (.virt 995) = a (.wire 1029 41) ∧ a (.wire 7 19) = a (.wire 1029 42) ∧ a (.wire 7 19) = a (.wire 1029 44) ∧ a (.virt 996) = a (.wire 1029 45) ∧ a (.wire 7 19) = a (.wire 1029 46) ∧ a (.wire 7 19) = a (.wire 1029 48) ∧ a (.virt 997) = a (.wire 1029 49) ∧ a (.wire 7 19) = a (.wire 1029 50) ∧ a (.wire 7 19) = a (.wire 1029 52) ∧ a (.virt 998) = a (.wire 1029 53) ∧ a (.wire 7 19) = a (.wire 1029 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1988, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1988, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1989 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 7 19) = a (.wire 1029 56) ∧ a (.virt 999) = a (.wire 1029 57) ∧ a (.wire 7 19) = a (.wire 1029 58) ∧ a (.wire 7 19) = a (.wire 1029 60) ∧ a (.virt 1000) = a (.wire 1029 61) ∧ a (.wire 7 19) = a (.wire 1029 62) ∧ a (.wire 7 19) = a (.wire 1029 64) ∧ a (.virt 1001) = a (.wire 1029 65) ∧ a (.wire 7 19) = a (.wire 1029 66) ∧ a (.wire 7 55) = a (.wire 1029 68) ∧ a (.virt 1170) = a (.wire 1029 69) ∧ a (.wire 7 55) = a (.wire 1029 70) ∧ a (.wire 7 55) = a (.wire 1029 72) ∧ a (.virt 1171) = a (.wire 1029 73) ∧ a (.wire 7 55) = a (.wire 1029 74) ∧ a (.wire 7 55) = a (.wire 1029 76) ∧ a (.virt 1172) = a (.wire 1029 77) ∧ a (.wire 7 55) = a (.wire 1029 78) ∧ a (.wire 7 55) = a (.wire 1030 0) ∧ a (.virt 1173) = a (.wire 1030 1) ∧ a (.wire 7 55) = a (.wire 1030 2) ∧ a (.wire 7 55) = a (.wire 1030 4) ∧ a (.virt 1174) = a (.wire 1030 5) ∧ a (.wire 7 55) = a (.wire 1030 6) ∧ a (.wire 7 55) = a (.wire 1030 8) ∧ a (.virt 1175) = a (.wire 1030 9) ∧ a (.wire 7 55) = a (.wire 1030 10) ∧ a (.wire 7 55) = a (.wire 1030 12) ∧ a (.virt 1176) = a (.wire 1030 13) ∧ a (.wire 7 55) = a (.wire 1030 14) ∧ a (.wire 7 55) = a (.wire 1030 16) ∧ a (.virt 1177) = a (.wire 1030 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1989, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1989, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1990 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 7 55) = a (.wire 1030 18) ∧ a (.wire 7 55) = a (.wire 1030 20) ∧ a (.virt 1178) = a (.wire 1030 21) ∧ a (.wire 7 55) = a (.wire 1030 22) ∧ a (.wire 7 55) = a (.wire 1030 24) ∧ a (.virt 1179) = a (.wire 1030 25) ∧ a (.wire 7 55) = a (.wire 1030 26) ∧ a (.wire 7 55) = a (.wire 1030 28) ∧ a (.virt 1180) = a (.wire 1030 29) ∧ a (.wire 7 55) = a (.wire 1030 30) ∧ a (.wire 7 55) = a (.wire 1030 32) ∧ a (.virt 1181) = a (.wire 1030 33) ∧ a (.wire 7 55) = a (.wire 1030 34) ∧ a (.wire 7 55) = a (.wire 1030 36) ∧ a (.virt 1182) = a (.wire 1030 37) ∧ a (.wire 7 55) = a (.wire 1030 38) ∧ a (.wire 7 55) = a (.wire 1030 40) ∧ a (.virt 1183) = a (.wire 1030 41) ∧ a (.wire 7 55) = a (.wire 1030 42) ∧ a (.wire 7 55) = a (.wire 1030 44) ∧ a (.virt 1184) = a (.wire 1030 45) ∧ a (.wire 7 55) = a (.wire 1030 46) ∧ a (.wire 7 55) = a (.wire 1030 48) ∧ a (.virt 1185) = a (.wire 1030 49) ∧ a (.wire 7 55) = a (.wire 1030 50) ∧ a (.wire 7 55) = a (.wire 1030 52) ∧ a (.virt 1186) = a (.wire 1030 53) ∧ a (.wire 7 55) = a (.wire 1030 54) ∧ a (.wire 7 55) = a (.wire 1030 56) ∧ a (.virt 1187) = a (.wire 1030 57) ∧ a (.wire 7 55) = a (.wire 1030 58) ∧ a (.wire 7 55) = a (.wire 1030 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1990, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1990, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1991 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 1188) = a (.wire 1030 61) ∧ a (.wire 7 55) = a (.wire 1030 62) ∧ a (.wire 7 55) = a (.wire 1030 64) ∧ a (.virt 1189) = a (.wire 1030 65) ∧ a (.wire 7 55) = a (.wire 1030 66) ∧ a (.wire 7 55) = a (.wire 1030 68) ∧ a (.virt 1190) = a (.wire 1030 69) ∧ a (.wire 7 55) = a (.wire 1030 70) ∧ a (.wire 7 55) = a (.wire 1030 72) ∧ a (.virt 1191) = a (.wire 1030 73) ∧ a (.wire 7 55) = a (.wire 1030 74) ∧ a (.wire 7 55) = a (.wire 1030 76) ∧ a (.virt 1192) = a (.wire 1030 77) ∧ a (.wire 7 55) = a (.wire 1030 78) ∧ a (.wire 7 55) = a (.wire 1031 0) ∧ a (.virt 1193) = a (.wire 1031 1) ∧ a (.wire 7 55) = a (.wire 1031 2) ∧ a (.wire 7 55) = a (.wire 1031 4) ∧ a (.virt 1194) = a (.wire 1031 5) ∧ a (.wire 7 55) = a (.wire 1031 6) ∧ a (.wire 7 55) = a (.wire 1031 8) ∧ a (.virt 1195) = a (.wire 1031 9) ∧ a (.wire 7 55) = a (.wire 1031 10) ∧ a (.wire 7 55) = a (.wire 1031 12) ∧ a (.virt 1196) = a (.wire 1031 13) ∧ a (.wire 7 55) = a (.wire 1031 14) ∧ a (.wire 7 55) = a (.wire 1031 16) ∧ a (.virt 1197) = a (.wire 1031 17) ∧ a (.wire 7 55) = a (.wire 1031 18) ∧ a (.wire 7 55) = a (.wire 1031 20) ∧ a (.virt 1198) = a (.wire 1031 21) ∧ a (.wire 7 55) = a (.wire 1031 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1991, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1991, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1992 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 7 55) = a (.wire 1031 24) ∧ a (.virt 1199) = a (.wire 1031 25) ∧ a (.wire 7 55) = a (.wire 1031 26) ∧ a (.wire 7 55) = a (.wire 1031 28) ∧ a (.virt 1200) = a (.wire 1031 29) ∧ a (.wire 7 55) = a (.wire 1031 30) ∧ a (.wire 7 55) = a (.wire 1031 32) ∧ a (.virt 1201) = a (.wire 1031 33) ∧ a (.wire 7 55) = a (.wire 1031 34) ∧ a (.wire 9 11) = a (.wire 1031 36) ∧ a (.virt 1370) = a (.wire 1031 37) ∧ a (.wire 9 11) = a (.wire 1031 38) ∧ a (.wire 9 11) = a (.wire 1031 40) ∧ a (.virt 1371) = a (.wire 1031 41) ∧ a (.wire 9 11) = a (.wire 1031 42) ∧ a (.wire 9 11) = a (.wire 1031 44) ∧ a (.virt 1372) = a (.wire 1031 45) ∧ a (.wire 9 11) = a (.wire 1031 46) ∧ a (.wire 9 11) = a (.wire 1031 48) ∧ a (.virt 1373) = a (.wire 1031 49) ∧ a (.wire 9 11) = a (.wire 1031 50) ∧ a (.wire 9 11) = a (.wire 1031 52) ∧ a (.virt 1374) = a (.wire 1031 53) ∧ a (.wire 9 11) = a (.wire 1031 54) ∧ a (.wire 9 11) = a (.wire 1031 56) ∧ a (.virt 1375) = a (.wire 1031 57) ∧ a (.wire 9 11) = a (.wire 1031 58) ∧ a (.wire 9 11) = a (.wire 1031 60) ∧ a (.virt 1376) = a (.wire 1031 61) ∧ a (.wire 9 11) = a (.wire 1031 62) ∧ a (.wire 9 11) = a (.wire 1031 64) ∧ a (.virt 1377) = a (.wire 1031 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1992, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1992, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1993 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 9 11) = a (.wire 1031 66) ∧ a (.wire 9 11) = a (.wire 1031 68) ∧ a (.virt 1378) = a (.wire 1031 69) ∧ a (.wire 9 11) = a (.wire 1031 70) ∧ a (.wire 9 11) = a (.wire 1031 72) ∧ a (.virt 1379) = a (.wire 1031 73) ∧ a (.wire 9 11) = a (.wire 1031 74) ∧ a (.wire 9 11) = a (.wire 1031 76) ∧ a (.virt 1380) = a (.wire 1031 77) ∧ a (.wire 9 11) = a (.wire 1031 78) ∧ a (.wire 9 11) = a (.wire 1032 0) ∧ a (.virt 1381) = a (.wire 1032 1) ∧ a (.wire 9 11) = a (.wire 1032 2) ∧ a (.wire 9 11) = a (.wire 1032 4) ∧ a (.virt 1382) = a (.wire 1032 5) ∧ a (.wire 9 11) = a (.wire 1032 6) ∧ a (.wire 9 11) = a (.wire 1032 8) ∧ a (.virt 1383) = a (.wire 1032 9) ∧ a (.wire 9 11) = a (.wire 1032 10) ∧ a (.wire 9 11) = a (.wire 1032 12) ∧ a (.virt 1384) = a (.wire 1032 13) ∧ a (.wire 9 11) = a (.wire 1032 14) ∧ a (.wire 9 11) = a (.wire 1032 16) ∧ a (.virt 1385) = a (.wire 1032 17) ∧ a (.wire 9 11) = a (.wire 1032 18) ∧ a (.wire 9 11) = a (.wire 1032 20) ∧ a (.virt 1386) = a (.wire 1032 21) ∧ a (.wire 9 11) = a (.wire 1032 22) ∧ a (.wire 9 11) = a (.wire 1032 24) ∧ a (.virt 1387) = a (.wire 1032 25) ∧ a (.wire 9 11) = a (.wire 1032 26) ∧ a (.wire 9 11) = a (.wire 1032 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1993, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1993, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1994 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 1388) = a (.wire 1032 29) ∧ a (.wire 9 11) = a (.wire 1032 30) ∧ a (.wire 9 11) = a (.wire 1032 32) ∧ a (.virt 1389) = a (.wire 1032 33) ∧ a (.wire 9 11) = a (.wire 1032 34) ∧ a (.wire 9 11) = a (.wire 1032 36) ∧ a (.virt 1390) = a (.wire 1032 37) ∧ a (.wire 9 11) = a (.wire 1032 38) ∧ a (.wire 9 11) = a (.wire 1032 40) ∧ a (.virt 1391) = a (.wire 1032 41) ∧ a (.wire 9 11) = a (.wire 1032 42) ∧ a (.wire 9 11) = a (.wire 1032 44) ∧ a (.virt 1392) = a (.wire 1032 45) ∧ a (.wire 9 11) = a (.wire 1032 46) ∧ a (.wire 9 11) = a (.wire 1032 48) ∧ a (.virt 1393) = a (.wire 1032 49) ∧ a (.wire 9 11) = a (.wire 1032 50) ∧ a (.wire 9 11) = a (.wire 1032 52) ∧ a (.virt 1394) = a (.wire 1032 53) ∧ a (.wire 9 11) = a (.wire 1032 54) ∧ a (.wire 9 11) = a (.wire 1032 56) ∧ a (.virt 1395) = a (.wire 1032 57) ∧ a (.wire 9 11) = a (.wire 1032 58) ∧ a (.wire 9 11) = a (.wire 1032 60) ∧ a (.virt 1396) = a (.wire 1032 61) ∧ a (.wire 9 11) = a (.wire 1032 62) ∧ a (.wire 9 11) = a (.wire 1032 64) ∧ a (.virt 1397) = a (.wire 1032 65) ∧ a (.wire 9 11) = a (.wire 1032 66) ∧ a (.wire 9 11) = a (.wire 1032 68) ∧ a (.virt 1398) = a (.wire 1032 69) ∧ a (.wire 9 11) = a (.wire 1032 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1994, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1994, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1995 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 9 11) = a (.wire 1032 72) ∧ a (.virt 1399) = a (.wire 1032 73) ∧ a (.wire 9 11) = a (.wire 1032 74) ∧ a (.wire 9 11) = a (.wire 1032 76) ∧ a (.virt 1400) = a (.wire 1032 77) ∧ a (.wire 9 11) = a (.wire 1032 78) ∧ a (.wire 9 11) = a (.wire 1033 0) ∧ a (.virt 1401) = a (.wire 1033 1) ∧ a (.wire 9 11) = a (.wire 1033 2) ∧ a (.wire 9 47) = a (.wire 1033 4) ∧ a (.virt 1570) = a (.wire 1033 5) ∧ a (.wire 9 47) = a (.wire 1033 6) ∧ a (.wire 9 47) = a (.wire 1033 8) ∧ a (.virt 1571) = a (.wire 1033 9) ∧ a (.wire 9 47) = a (.wire 1033 10) ∧ a (.wire 9 47) = a (.wire 1033 12) ∧ a (.virt 1572) = a (.wire 1033 13) ∧ a (.wire 9 47) = a (.wire 1033 14) ∧ a (.wire 9 47) = a (.wire 1033 16) ∧ a (.virt 1573) = a (.wire 1033 17) ∧ a (.wire 9 47) = a (.wire 1033 18) ∧ a (.wire 9 47) = a (.wire 1033 20) ∧ a (.virt 1574) = a (.wire 1033 21) ∧ a (.wire 9 47) = a (.wire 1033 22) ∧ a (.wire 9 47) = a (.wire 1033 24) ∧ a (.virt 1575) = a (.wire 1033 25) ∧ a (.wire 9 47) = a (.wire 1033 26) ∧ a (.wire 9 47) = a (.wire 1033 28) ∧ a (.virt 1576) = a (.wire 1033 29) ∧ a (.wire 9 47) = a (.wire 1033 30) ∧ a (.wire 9 47) = a (.wire 1033 32) ∧ a (.virt 1577) = a (.wire 1033 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1995, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1995, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1996 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 9 47) = a (.wire 1033 34) ∧ a (.wire 9 47) = a (.wire 1033 36) ∧ a (.virt 1578) = a (.wire 1033 37) ∧ a (.wire 9 47) = a (.wire 1033 38) ∧ a (.wire 9 47) = a (.wire 1033 40) ∧ a (.virt 1579) = a (.wire 1033 41) ∧ a (.wire 9 47) = a (.wire 1033 42) ∧ a (.wire 9 47) = a (.wire 1033 44) ∧ a (.virt 1580) = a (.wire 1033 45) ∧ a (.wire 9 47) = a (.wire 1033 46) ∧ a (.wire 9 47) = a (.wire 1033 48) ∧ a (.virt 1581) = a (.wire 1033 49) ∧ a (.wire 9 47) = a (.wire 1033 50) ∧ a (.wire 9 47) = a (.wire 1033 52) ∧ a (.virt 1582) = a (.wire 1033 53) ∧ a (.wire 9 47) = a (.wire 1033 54) ∧ a (.wire 9 47) = a (.wire 1033 56) ∧ a (.virt 1583) = a (.wire 1033 57) ∧ a (.wire 9 47) = a (.wire 1033 58) ∧ a (.wire 9 47) = a (.wire 1033 60) ∧ a (.virt 1584) = a (.wire 1033 61) ∧ a (.wire 9 47) = a (.wire 1033 62) ∧ a (.wire 9 47) = a (.wire 1033 64) ∧ a (.virt 1585) = a (.wire 1033 65) ∧ a (.wire 9 47) = a (.wire 1033 66) ∧ a (.wire 9 47) = a (.wire 1033 68) ∧ a (.virt 1586) = a (.wire 1033 69) ∧ a (.wire 9 47) = a (.wire 1033 70) ∧ a (.wire 9 47) = a (.wire 1033 72) ∧ a (.virt 1587) = a (.wire 1033 73) ∧ a (.wire 9 47) = a (.wire 1033 74) ∧ a (.wire 9 47) = a (.wire 1033 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1996, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1996, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1997 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 1588) = a (.wire 1033 77) ∧ a (.wire 9 47) = a (.wire 1033 78) ∧ a (.wire 9 47) = a (.wire 1034 0) ∧ a (.virt 1589) = a (.wire 1034 1) ∧ a (.wire 9 47) = a (.wire 1034 2) ∧ a (.wire 9 47) = a (.wire 1034 4) ∧ a (.virt 1590) = a (.wire 1034 5) ∧ a (.wire 9 47) = a (.wire 1034 6) ∧ a (.wire 9 47) = a (.wire 1034 8) ∧ a (.virt 1591) = a (.wire 1034 9) ∧ a (.wire 9 47) = a (.wire 1034 10) ∧ a (.wire 9 47) = a (.wire 1034 12) ∧ a (.virt 1592) = a (.wire 1034 13) ∧ a (.wire 9 47) = a (.wire 1034 14) ∧ a (.wire 9 47) = a (.wire 1034 16) ∧ a (.virt 1593) = a (.wire 1034 17) ∧ a (.wire 9 47) = a (.wire 1034 18) ∧ a (.wire 9 47) = a (.wire 1034 20) ∧ a (.virt 1594) = a (.wire 1034 21) ∧ a (.wire 9 47) = a (.wire 1034 22) ∧ a (.wire 9 47) = a (.wire 1034 24) ∧ a (.virt 1595) = a (.wire 1034 25) ∧ a (.wire 9 47) = a (.wire 1034 26) ∧ a (.wire 9 47) = a (.wire 1034 28) ∧ a (.virt 1596) = a (.wire 1034 29) ∧ a (.wire 9 47) = a (.wire 1034 30) ∧ a (.wire 9 47) = a (.wire 1034 32) ∧ a (.virt 1597) = a (.wire 1034 33) ∧ a (.wire 9 47) = a (.wire 1034 34) ∧ a (.wire 9 47) = a (.wire 1034 36) ∧ a (.virt 1598) = a (.wire 1034 37) ∧ a (.wire 9 47) = a (.wire 1034 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1997, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1997, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1998 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 9 47) = a (.wire 1034 40) ∧ a (.virt 1599) = a (.wire 1034 41) ∧ a (.wire 9 47) = a (.wire 1034 42) ∧ a (.wire 9 47) = a (.wire 1034 44) ∧ a (.virt 1600) = a (.wire 1034 45) ∧ a (.wire 9 47) = a (.wire 1034 46) ∧ a (.wire 9 47) = a (.wire 1034 48) ∧ a (.virt 1601) = a (.wire 1034 49) ∧ a (.wire 9 47) = a (.wire 1034 50) ∧ a (.wire 11 3) = a (.wire 1034 52) ∧ a (.virt 1770) = a (.wire 1034 53) ∧ a (.wire 11 3) = a (.wire 1034 54) ∧ a (.wire 11 3) = a (.wire 1034 56) ∧ a (.virt 1771) = a (.wire 1034 57) ∧ a (.wire 11 3) = a (.wire 1034 58) ∧ a (.wire 11 3) = a (.wire 1034 60) ∧ a (.virt 1772) = a (.wire 1034 61) ∧ a (.wire 11 3) = a (.wire 1034 62) ∧ a (.wire 11 3) = a (.wire 1034 64) ∧ a (.virt 1773) = a (.wire 1034 65) ∧ a (.wire 11 3) = a (.wire 1034 66) ∧ a (.wire 11 3) = a (.wire 1034 68) ∧ a (.virt 1774) = a (.wire 1034 69) ∧ a (.wire 11 3) = a (.wire 1034 70) ∧ a (.wire 11 3) = a (.wire 1034 72) ∧ a (.virt 1775) = a (.wire 1034 73) ∧ a (.wire 11 3) = a (.wire 1034 74) ∧ a (.wire 11 3) = a (.wire 1034 76) ∧ a (.virt 1776) = a (.wire 1034 77) ∧ a (.wire 11 3) = a (.wire 1034 78) ∧ a (.wire 11 3) = a (.wire 1035 0) ∧ a (.virt 1777) = a (.wire 1035 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1998, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1998, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies1999 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 11 3) = a (.wire 1035 2) ∧ a (.wire 11 3) = a (.wire 1035 4) ∧ a (.virt 1778) = a (.wire 1035 5) ∧ a (.wire 11 3) = a (.wire 1035 6) ∧ a (.wire 11 3) = a (.wire 1035 8) ∧ a (.virt 1779) = a (.wire 1035 9) ∧ a (.wire 11 3) = a (.wire 1035 10) ∧ a (.wire 11 3) = a (.wire 1035 12) ∧ a (.virt 1780) = a (.wire 1035 13) ∧ a (.wire 11 3) = a (.wire 1035 14) ∧ a (.wire 11 3) = a (.wire 1035 16) ∧ a (.virt 1781) = a (.wire 1035 17) ∧ a (.wire 11 3) = a (.wire 1035 18) ∧ a (.wire 11 3) = a (.wire 1035 20) ∧ a (.virt 1782) = a (.wire 1035 21) ∧ a (.wire 11 3) = a (.wire 1035 22) ∧ a (.wire 11 3) = a (.wire 1035 24) ∧ a (.virt 1783) = a (.wire 1035 25) ∧ a (.wire 11 3) = a (.wire 1035 26) ∧ a (.wire 11 3) = a (.wire 1035 28) ∧ a (.virt 1784) = a (.wire 1035 29) ∧ a (.wire 11 3) = a (.wire 1035 30) ∧ a (.wire 11 3) = a (.wire 1035 32) ∧ a (.virt 1785) = a (.wire 1035 33) ∧ a (.wire 11 3) = a (.wire 1035 34) ∧ a (.wire 11 3) = a (.wire 1035 36) ∧ a (.virt 1786) = a (.wire 1035 37) ∧ a (.wire 11 3) = a (.wire 1035 38) ∧ a (.wire 11 3) = a (.wire 1035 40) ∧ a (.virt 1787) = a (.wire 1035 41) ∧ a (.wire 11 3) = a (.wire 1035 42) ∧ a (.wire 11 3) = a (.wire 1035 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies1999, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies1999, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2000 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 1788) = a (.wire 1035 45) ∧ a (.wire 11 3) = a (.wire 1035 46) ∧ a (.wire 11 3) = a (.wire 1035 48) ∧ a (.virt 1789) = a (.wire 1035 49) ∧ a (.wire 11 3) = a (.wire 1035 50) ∧ a (.wire 11 3) = a (.wire 1035 52) ∧ a (.virt 1790) = a (.wire 1035 53) ∧ a (.wire 11 3) = a (.wire 1035 54) ∧ a (.wire 11 3) = a (.wire 1035 56) ∧ a (.virt 1791) = a (.wire 1035 57) ∧ a (.wire 11 3) = a (.wire 1035 58) ∧ a (.wire 11 3) = a (.wire 1035 60) ∧ a (.virt 1792) = a (.wire 1035 61) ∧ a (.wire 11 3) = a (.wire 1035 62) ∧ a (.wire 11 3) = a (.wire 1035 64) ∧ a (.virt 1793) = a (.wire 1035 65) ∧ a (.wire 11 3) = a (.wire 1035 66) ∧ a (.wire 11 3) = a (.wire 1035 68) ∧ a (.virt 1794) = a (.wire 1035 69) ∧ a (.wire 11 3) = a (.wire 1035 70) ∧ a (.wire 11 3) = a (.wire 1035 72) ∧ a (.virt 1795) = a (.wire 1035 73) ∧ a (.wire 11 3) = a (.wire 1035 74) ∧ a (.wire 11 3) = a (.wire 1035 76) ∧ a (.virt 1796) = a (.wire 1035 77) ∧ a (.wire 11 3) = a (.wire 1035 78) ∧ a (.wire 11 3) = a (.wire 1036 0) ∧ a (.virt 1797) = a (.wire 1036 1) ∧ a (.wire 11 3) = a (.wire 1036 2) ∧ a (.wire 11 3) = a (.wire 1036 4) ∧ a (.virt 1798) = a (.wire 1036 5) ∧ a (.wire 11 3) = a (.wire 1036 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2000, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2000, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2001 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 11 3) = a (.wire 1036 8) ∧ a (.virt 1799) = a (.wire 1036 9) ∧ a (.wire 11 3) = a (.wire 1036 10) ∧ a (.wire 11 3) = a (.wire 1036 12) ∧ a (.virt 1800) = a (.wire 1036 13) ∧ a (.wire 11 3) = a (.wire 1036 14) ∧ a (.wire 11 3) = a (.wire 1036 16) ∧ a (.virt 1801) = a (.wire 1036 17) ∧ a (.wire 11 3) = a (.wire 1036 18) ∧ a (.wire 11 39) = a (.wire 1036 20) ∧ a (.virt 1970) = a (.wire 1036 21) ∧ a (.wire 11 39) = a (.wire 1036 22) ∧ a (.wire 11 39) = a (.wire 1036 24) ∧ a (.virt 1971) = a (.wire 1036 25) ∧ a (.wire 11 39) = a (.wire 1036 26) ∧ a (.wire 11 39) = a (.wire 1036 28) ∧ a (.virt 1972) = a (.wire 1036 29) ∧ a (.wire 11 39) = a (.wire 1036 30) ∧ a (.wire 11 39) = a (.wire 1036 32) ∧ a (.virt 1973) = a (.wire 1036 33) ∧ a (.wire 11 39) = a (.wire 1036 34) ∧ a (.wire 11 39) = a (.wire 1036 36) ∧ a (.virt 1974) = a (.wire 1036 37) ∧ a (.wire 11 39) = a (.wire 1036 38) ∧ a (.wire 11 39) = a (.wire 1036 40) ∧ a (.virt 1975) = a (.wire 1036 41) ∧ a (.wire 11 39) = a (.wire 1036 42) ∧ a (.wire 11 39) = a (.wire 1036 44) ∧ a (.virt 1976) = a (.wire 1036 45) ∧ a (.wire 11 39) = a (.wire 1036 46) ∧ a (.wire 11 39) = a (.wire 1036 48) ∧ a (.virt 1977) = a (.wire 1036 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2001, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2001, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2002 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 11 39) = a (.wire 1036 50) ∧ a (.wire 11 39) = a (.wire 1036 52) ∧ a (.virt 1978) = a (.wire 1036 53) ∧ a (.wire 11 39) = a (.wire 1036 54) ∧ a (.wire 11 39) = a (.wire 1036 56) ∧ a (.virt 1979) = a (.wire 1036 57) ∧ a (.wire 11 39) = a (.wire 1036 58) ∧ a (.wire 11 39) = a (.wire 1036 60) ∧ a (.virt 1980) = a (.wire 1036 61) ∧ a (.wire 11 39) = a (.wire 1036 62) ∧ a (.wire 11 39) = a (.wire 1036 64) ∧ a (.virt 1981) = a (.wire 1036 65) ∧ a (.wire 11 39) = a (.wire 1036 66) ∧ a (.wire 11 39) = a (.wire 1036 68) ∧ a (.virt 1982) = a (.wire 1036 69) ∧ a (.wire 11 39) = a (.wire 1036 70) ∧ a (.wire 11 39) = a (.wire 1036 72) ∧ a (.virt 1983) = a (.wire 1036 73) ∧ a (.wire 11 39) = a (.wire 1036 74) ∧ a (.wire 11 39) = a (.wire 1036 76) ∧ a (.virt 1984) = a (.wire 1036 77) ∧ a (.wire 11 39) = a (.wire 1036 78) ∧ a (.wire 11 39) = a (.wire 1037 0) ∧ a (.virt 1985) = a (.wire 1037 1) ∧ a (.wire 11 39) = a (.wire 1037 2) ∧ a (.wire 11 39) = a (.wire 1037 4) ∧ a (.virt 1986) = a (.wire 1037 5) ∧ a (.wire 11 39) = a (.wire 1037 6) ∧ a (.wire 11 39) = a (.wire 1037 8) ∧ a (.virt 1987) = a (.wire 1037 9) ∧ a (.wire 11 39) = a (.wire 1037 10) ∧ a (.wire 11 39) = a (.wire 1037 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2002, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2002, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2003 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 1988) = a (.wire 1037 13) ∧ a (.wire 11 39) = a (.wire 1037 14) ∧ a (.wire 11 39) = a (.wire 1037 16) ∧ a (.virt 1989) = a (.wire 1037 17) ∧ a (.wire 11 39) = a (.wire 1037 18) ∧ a (.wire 11 39) = a (.wire 1037 20) ∧ a (.virt 1990) = a (.wire 1037 21) ∧ a (.wire 11 39) = a (.wire 1037 22) ∧ a (.wire 11 39) = a (.wire 1037 24) ∧ a (.virt 1991) = a (.wire 1037 25) ∧ a (.wire 11 39) = a (.wire 1037 26) ∧ a (.wire 11 39) = a (.wire 1037 28) ∧ a (.virt 1992) = a (.wire 1037 29) ∧ a (.wire 11 39) = a (.wire 1037 30) ∧ a (.wire 11 39) = a (.wire 1037 32) ∧ a (.virt 1993) = a (.wire 1037 33) ∧ a (.wire 11 39) = a (.wire 1037 34) ∧ a (.wire 11 39) = a (.wire 1037 36) ∧ a (.virt 1994) = a (.wire 1037 37) ∧ a (.wire 11 39) = a (.wire 1037 38) ∧ a (.wire 11 39) = a (.wire 1037 40) ∧ a (.virt 1995) = a (.wire 1037 41) ∧ a (.wire 11 39) = a (.wire 1037 42) ∧ a (.wire 11 39) = a (.wire 1037 44) ∧ a (.virt 1996) = a (.wire 1037 45) ∧ a (.wire 11 39) = a (.wire 1037 46) ∧ a (.wire 11 39) = a (.wire 1037 48) ∧ a (.virt 1997) = a (.wire 1037 49) ∧ a (.wire 11 39) = a (.wire 1037 50) ∧ a (.wire 11 39) = a (.wire 1037 52) ∧ a (.virt 1998) = a (.wire 1037 53) ∧ a (.wire 11 39) = a (.wire 1037 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2003, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2003, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2004 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 11 39) = a (.wire 1037 56) ∧ a (.virt 1999) = a (.wire 1037 57) ∧ a (.wire 11 39) = a (.wire 1037 58) ∧ a (.wire 11 39) = a (.wire 1037 60) ∧ a (.virt 2000) = a (.wire 1037 61) ∧ a (.wire 11 39) = a (.wire 1037 62) ∧ a (.wire 11 39) = a (.wire 1037 64) ∧ a (.virt 2001) = a (.wire 1037 65) ∧ a (.wire 11 39) = a (.wire 1037 66) ∧ a (.wire 11 75) = a (.wire 1037 68) ∧ a (.virt 2170) = a (.wire 1037 69) ∧ a (.wire 11 75) = a (.wire 1037 70) ∧ a (.wire 11 75) = a (.wire 1037 72) ∧ a (.virt 2171) = a (.wire 1037 73) ∧ a (.wire 11 75) = a (.wire 1037 74) ∧ a (.wire 11 75) = a (.wire 1037 76) ∧ a (.virt 2172) = a (.wire 1037 77) ∧ a (.wire 11 75) = a (.wire 1037 78) ∧ a (.wire 11 75) = a (.wire 1038 0) ∧ a (.virt 2173) = a (.wire 1038 1) ∧ a (.wire 11 75) = a (.wire 1038 2) ∧ a (.wire 11 75) = a (.wire 1038 4) ∧ a (.virt 2174) = a (.wire 1038 5) ∧ a (.wire 11 75) = a (.wire 1038 6) ∧ a (.wire 11 75) = a (.wire 1038 8) ∧ a (.virt 2175) = a (.wire 1038 9) ∧ a (.wire 11 75) = a (.wire 1038 10) ∧ a (.wire 11 75) = a (.wire 1038 12) ∧ a (.virt 2176) = a (.wire 1038 13) ∧ a (.wire 11 75) = a (.wire 1038 14) ∧ a (.wire 11 75) = a (.wire 1038 16) ∧ a (.virt 2177) = a (.wire 1038 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2004, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2004, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2005 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 11 75) = a (.wire 1038 18) ∧ a (.wire 11 75) = a (.wire 1038 20) ∧ a (.virt 2178) = a (.wire 1038 21) ∧ a (.wire 11 75) = a (.wire 1038 22) ∧ a (.wire 11 75) = a (.wire 1038 24) ∧ a (.virt 2179) = a (.wire 1038 25) ∧ a (.wire 11 75) = a (.wire 1038 26) ∧ a (.wire 11 75) = a (.wire 1038 28) ∧ a (.virt 2180) = a (.wire 1038 29) ∧ a (.wire 11 75) = a (.wire 1038 30) ∧ a (.wire 11 75) = a (.wire 1038 32) ∧ a (.virt 2181) = a (.wire 1038 33) ∧ a (.wire 11 75) = a (.wire 1038 34) ∧ a (.wire 11 75) = a (.wire 1038 36) ∧ a (.virt 2182) = a (.wire 1038 37) ∧ a (.wire 11 75) = a (.wire 1038 38) ∧ a (.wire 11 75) = a (.wire 1038 40) ∧ a (.virt 2183) = a (.wire 1038 41) ∧ a (.wire 11 75) = a (.wire 1038 42) ∧ a (.wire 11 75) = a (.wire 1038 44) ∧ a (.virt 2184) = a (.wire 1038 45) ∧ a (.wire 11 75) = a (.wire 1038 46) ∧ a (.wire 11 75) = a (.wire 1038 48) ∧ a (.virt 2185) = a (.wire 1038 49) ∧ a (.wire 11 75) = a (.wire 1038 50) ∧ a (.wire 11 75) = a (.wire 1038 52) ∧ a (.virt 2186) = a (.wire 1038 53) ∧ a (.wire 11 75) = a (.wire 1038 54) ∧ a (.wire 11 75) = a (.wire 1038 56) ∧ a (.virt 2187) = a (.wire 1038 57) ∧ a (.wire 11 75) = a (.wire 1038 58) ∧ a (.wire 11 75) = a (.wire 1038 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2005, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2005, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2006 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 2188) = a (.wire 1038 61) ∧ a (.wire 11 75) = a (.wire 1038 62) ∧ a (.wire 11 75) = a (.wire 1038 64) ∧ a (.virt 2189) = a (.wire 1038 65) ∧ a (.wire 11 75) = a (.wire 1038 66) ∧ a (.wire 11 75) = a (.wire 1038 68) ∧ a (.virt 2190) = a (.wire 1038 69) ∧ a (.wire 11 75) = a (.wire 1038 70) ∧ a (.wire 11 75) = a (.wire 1038 72) ∧ a (.virt 2191) = a (.wire 1038 73) ∧ a (.wire 11 75) = a (.wire 1038 74) ∧ a (.wire 11 75) = a (.wire 1038 76) ∧ a (.virt 2192) = a (.wire 1038 77) ∧ a (.wire 11 75) = a (.wire 1038 78) ∧ a (.wire 11 75) = a (.wire 1039 0) ∧ a (.virt 2193) = a (.wire 1039 1) ∧ a (.wire 11 75) = a (.wire 1039 2) ∧ a (.wire 11 75) = a (.wire 1039 4) ∧ a (.virt 2194) = a (.wire 1039 5) ∧ a (.wire 11 75) = a (.wire 1039 6) ∧ a (.wire 11 75) = a (.wire 1039 8) ∧ a (.virt 2195) = a (.wire 1039 9) ∧ a (.wire 11 75) = a (.wire 1039 10) ∧ a (.wire 11 75) = a (.wire 1039 12) ∧ a (.virt 2196) = a (.wire 1039 13) ∧ a (.wire 11 75) = a (.wire 1039 14) ∧ a (.wire 11 75) = a (.wire 1039 16) ∧ a (.virt 2197) = a (.wire 1039 17) ∧ a (.wire 11 75) = a (.wire 1039 18) ∧ a (.wire 11 75) = a (.wire 1039 20) ∧ a (.virt 2198) = a (.wire 1039 21) ∧ a (.wire 11 75) = a (.wire 1039 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2006, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2006, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2007 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 11 75) = a (.wire 1039 24) ∧ a (.virt 2199) = a (.wire 1039 25) ∧ a (.wire 11 75) = a (.wire 1039 26) ∧ a (.wire 11 75) = a (.wire 1039 28) ∧ a (.virt 2200) = a (.wire 1039 29) ∧ a (.wire 11 75) = a (.wire 1039 30) ∧ a (.wire 11 75) = a (.wire 1039 32) ∧ a (.virt 2201) = a (.wire 1039 33) ∧ a (.wire 11 75) = a (.wire 1039 34) ∧ a (.wire 13 31) = a (.wire 1039 36) ∧ a (.virt 2370) = a (.wire 1039 37) ∧ a (.wire 13 31) = a (.wire 1039 38) ∧ a (.wire 13 31) = a (.wire 1039 40) ∧ a (.virt 2371) = a (.wire 1039 41) ∧ a (.wire 13 31) = a (.wire 1039 42) ∧ a (.wire 13 31) = a (.wire 1039 44) ∧ a (.virt 2372) = a (.wire 1039 45) ∧ a (.wire 13 31) = a (.wire 1039 46) ∧ a (.wire 13 31) = a (.wire 1039 48) ∧ a (.virt 2373) = a (.wire 1039 49) ∧ a (.wire 13 31) = a (.wire 1039 50) ∧ a (.wire 13 31) = a (.wire 1039 52) ∧ a (.virt 2374) = a (.wire 1039 53) ∧ a (.wire 13 31) = a (.wire 1039 54) ∧ a (.wire 13 31) = a (.wire 1039 56) ∧ a (.virt 2375) = a (.wire 1039 57) ∧ a (.wire 13 31) = a (.wire 1039 58) ∧ a (.wire 13 31) = a (.wire 1039 60) ∧ a (.virt 2376) = a (.wire 1039 61) ∧ a (.wire 13 31) = a (.wire 1039 62) ∧ a (.wire 13 31) = a (.wire 1039 64) ∧ a (.virt 2377) = a (.wire 1039 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2007, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2007, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2008 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 13 31) = a (.wire 1039 66) ∧ a (.wire 13 31) = a (.wire 1039 68) ∧ a (.virt 2378) = a (.wire 1039 69) ∧ a (.wire 13 31) = a (.wire 1039 70) ∧ a (.wire 13 31) = a (.wire 1039 72) ∧ a (.virt 2379) = a (.wire 1039 73) ∧ a (.wire 13 31) = a (.wire 1039 74) ∧ a (.wire 13 31) = a (.wire 1039 76) ∧ a (.virt 2380) = a (.wire 1039 77) ∧ a (.wire 13 31) = a (.wire 1039 78) ∧ a (.wire 13 31) = a (.wire 1040 0) ∧ a (.virt 2381) = a (.wire 1040 1) ∧ a (.wire 13 31) = a (.wire 1040 2) ∧ a (.wire 13 31) = a (.wire 1040 4) ∧ a (.virt 2382) = a (.wire 1040 5) ∧ a (.wire 13 31) = a (.wire 1040 6) ∧ a (.wire 13 31) = a (.wire 1040 8) ∧ a (.virt 2383) = a (.wire 1040 9) ∧ a (.wire 13 31) = a (.wire 1040 10) ∧ a (.wire 13 31) = a (.wire 1040 12) ∧ a (.virt 2384) = a (.wire 1040 13) ∧ a (.wire 13 31) = a (.wire 1040 14) ∧ a (.wire 13 31) = a (.wire 1040 16) ∧ a (.virt 2385) = a (.wire 1040 17) ∧ a (.wire 13 31) = a (.wire 1040 18) ∧ a (.wire 13 31) = a (.wire 1040 20) ∧ a (.virt 2386) = a (.wire 1040 21) ∧ a (.wire 13 31) = a (.wire 1040 22) ∧ a (.wire 13 31) = a (.wire 1040 24) ∧ a (.virt 2387) = a (.wire 1040 25) ∧ a (.wire 13 31) = a (.wire 1040 26) ∧ a (.wire 13 31) = a (.wire 1040 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2008, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2008, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2009 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 2388) = a (.wire 1040 29) ∧ a (.wire 13 31) = a (.wire 1040 30) ∧ a (.wire 13 31) = a (.wire 1040 32) ∧ a (.virt 2389) = a (.wire 1040 33) ∧ a (.wire 13 31) = a (.wire 1040 34) ∧ a (.wire 13 31) = a (.wire 1040 36) ∧ a (.virt 2390) = a (.wire 1040 37) ∧ a (.wire 13 31) = a (.wire 1040 38) ∧ a (.wire 13 31) = a (.wire 1040 40) ∧ a (.virt 2391) = a (.wire 1040 41) ∧ a (.wire 13 31) = a (.wire 1040 42) ∧ a (.wire 13 31) = a (.wire 1040 44) ∧ a (.virt 2392) = a (.wire 1040 45) ∧ a (.wire 13 31) = a (.wire 1040 46) ∧ a (.wire 13 31) = a (.wire 1040 48) ∧ a (.virt 2393) = a (.wire 1040 49) ∧ a (.wire 13 31) = a (.wire 1040 50) ∧ a (.wire 13 31) = a (.wire 1040 52) ∧ a (.virt 2394) = a (.wire 1040 53) ∧ a (.wire 13 31) = a (.wire 1040 54) ∧ a (.wire 13 31) = a (.wire 1040 56) ∧ a (.virt 2395) = a (.wire 1040 57) ∧ a (.wire 13 31) = a (.wire 1040 58) ∧ a (.wire 13 31) = a (.wire 1040 60) ∧ a (.virt 2396) = a (.wire 1040 61) ∧ a (.wire 13 31) = a (.wire 1040 62) ∧ a (.wire 13 31) = a (.wire 1040 64) ∧ a (.virt 2397) = a (.wire 1040 65) ∧ a (.wire 13 31) = a (.wire 1040 66) ∧ a (.wire 13 31) = a (.wire 1040 68) ∧ a (.virt 2398) = a (.wire 1040 69) ∧ a (.wire 13 31) = a (.wire 1040 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2009, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2009, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2010 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 13 31) = a (.wire 1040 72) ∧ a (.virt 2399) = a (.wire 1040 73) ∧ a (.wire 13 31) = a (.wire 1040 74) ∧ a (.wire 13 31) = a (.wire 1040 76) ∧ a (.virt 2400) = a (.wire 1040 77) ∧ a (.wire 13 31) = a (.wire 1040 78) ∧ a (.wire 13 31) = a (.wire 1041 0) ∧ a (.virt 2401) = a (.wire 1041 1) ∧ a (.wire 13 31) = a (.wire 1041 2) ∧ a (.wire 13 67) = a (.wire 1041 4) ∧ a (.virt 2570) = a (.wire 1041 5) ∧ a (.wire 13 67) = a (.wire 1041 6) ∧ a (.wire 13 67) = a (.wire 1041 8) ∧ a (.virt 2571) = a (.wire 1041 9) ∧ a (.wire 13 67) = a (.wire 1041 10) ∧ a (.wire 13 67) = a (.wire 1041 12) ∧ a (.virt 2572) = a (.wire 1041 13) ∧ a (.wire 13 67) = a (.wire 1041 14) ∧ a (.wire 13 67) = a (.wire 1041 16) ∧ a (.virt 2573) = a (.wire 1041 17) ∧ a (.wire 13 67) = a (.wire 1041 18) ∧ a (.wire 13 67) = a (.wire 1041 20) ∧ a (.virt 2574) = a (.wire 1041 21) ∧ a (.wire 13 67) = a (.wire 1041 22) ∧ a (.wire 13 67) = a (.wire 1041 24) ∧ a (.virt 2575) = a (.wire 1041 25) ∧ a (.wire 13 67) = a (.wire 1041 26) ∧ a (.wire 13 67) = a (.wire 1041 28) ∧ a (.virt 2576) = a (.wire 1041 29) ∧ a (.wire 13 67) = a (.wire 1041 30) ∧ a (.wire 13 67) = a (.wire 1041 32) ∧ a (.virt 2577) = a (.wire 1041 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2010, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2010, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2011 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 13 67) = a (.wire 1041 34) ∧ a (.wire 13 67) = a (.wire 1041 36) ∧ a (.virt 2578) = a (.wire 1041 37) ∧ a (.wire 13 67) = a (.wire 1041 38) ∧ a (.wire 13 67) = a (.wire 1041 40) ∧ a (.virt 2579) = a (.wire 1041 41) ∧ a (.wire 13 67) = a (.wire 1041 42) ∧ a (.wire 13 67) = a (.wire 1041 44) ∧ a (.virt 2580) = a (.wire 1041 45) ∧ a (.wire 13 67) = a (.wire 1041 46) ∧ a (.wire 13 67) = a (.wire 1041 48) ∧ a (.virt 2581) = a (.wire 1041 49) ∧ a (.wire 13 67) = a (.wire 1041 50) ∧ a (.wire 13 67) = a (.wire 1041 52) ∧ a (.virt 2582) = a (.wire 1041 53) ∧ a (.wire 13 67) = a (.wire 1041 54) ∧ a (.wire 13 67) = a (.wire 1041 56) ∧ a (.virt 2583) = a (.wire 1041 57) ∧ a (.wire 13 67) = a (.wire 1041 58) ∧ a (.wire 13 67) = a (.wire 1041 60) ∧ a (.virt 2584) = a (.wire 1041 61) ∧ a (.wire 13 67) = a (.wire 1041 62) ∧ a (.wire 13 67) = a (.wire 1041 64) ∧ a (.virt 2585) = a (.wire 1041 65) ∧ a (.wire 13 67) = a (.wire 1041 66) ∧ a (.wire 13 67) = a (.wire 1041 68) ∧ a (.virt 2586) = a (.wire 1041 69) ∧ a (.wire 13 67) = a (.wire 1041 70) ∧ a (.wire 13 67) = a (.wire 1041 72) ∧ a (.virt 2587) = a (.wire 1041 73) ∧ a (.wire 13 67) = a (.wire 1041 74) ∧ a (.wire 13 67) = a (.wire 1041 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2011, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2011, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2012 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 2588) = a (.wire 1041 77) ∧ a (.wire 13 67) = a (.wire 1041 78) ∧ a (.wire 13 67) = a (.wire 1042 0) ∧ a (.virt 2589) = a (.wire 1042 1) ∧ a (.wire 13 67) = a (.wire 1042 2) ∧ a (.wire 13 67) = a (.wire 1042 4) ∧ a (.virt 2590) = a (.wire 1042 5) ∧ a (.wire 13 67) = a (.wire 1042 6) ∧ a (.wire 13 67) = a (.wire 1042 8) ∧ a (.virt 2591) = a (.wire 1042 9) ∧ a (.wire 13 67) = a (.wire 1042 10) ∧ a (.wire 13 67) = a (.wire 1042 12) ∧ a (.virt 2592) = a (.wire 1042 13) ∧ a (.wire 13 67) = a (.wire 1042 14) ∧ a (.wire 13 67) = a (.wire 1042 16) ∧ a (.virt 2593) = a (.wire 1042 17) ∧ a (.wire 13 67) = a (.wire 1042 18) ∧ a (.wire 13 67) = a (.wire 1042 20) ∧ a (.virt 2594) = a (.wire 1042 21) ∧ a (.wire 13 67) = a (.wire 1042 22) ∧ a (.wire 13 67) = a (.wire 1042 24) ∧ a (.virt 2595) = a (.wire 1042 25) ∧ a (.wire 13 67) = a (.wire 1042 26) ∧ a (.wire 13 67) = a (.wire 1042 28) ∧ a (.virt 2596) = a (.wire 1042 29) ∧ a (.wire 13 67) = a (.wire 1042 30) ∧ a (.wire 13 67) = a (.wire 1042 32) ∧ a (.virt 2597) = a (.wire 1042 33) ∧ a (.wire 13 67) = a (.wire 1042 34) ∧ a (.wire 13 67) = a (.wire 1042 36) ∧ a (.virt 2598) = a (.wire 1042 37) ∧ a (.wire 13 67) = a (.wire 1042 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2012, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2012, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2013 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 13 67) = a (.wire 1042 40) ∧ a (.virt 2599) = a (.wire 1042 41) ∧ a (.wire 13 67) = a (.wire 1042 42) ∧ a (.wire 13 67) = a (.wire 1042 44) ∧ a (.virt 2600) = a (.wire 1042 45) ∧ a (.wire 13 67) = a (.wire 1042 46) ∧ a (.wire 13 67) = a (.wire 1042 48) ∧ a (.virt 2601) = a (.wire 1042 49) ∧ a (.wire 13 67) = a (.wire 1042 50) ∧ a (.wire 16 23) = a (.wire 1042 52) ∧ a (.virt 2770) = a (.wire 1042 53) ∧ a (.wire 16 23) = a (.wire 1042 54) ∧ a (.wire 16 23) = a (.wire 1042 56) ∧ a (.virt 2771) = a (.wire 1042 57) ∧ a (.wire 16 23) = a (.wire 1042 58) ∧ a (.wire 16 23) = a (.wire 1042 60) ∧ a (.virt 2772) = a (.wire 1042 61) ∧ a (.wire 16 23) = a (.wire 1042 62) ∧ a (.wire 16 23) = a (.wire 1042 64) ∧ a (.virt 2773) = a (.wire 1042 65) ∧ a (.wire 16 23) = a (.wire 1042 66) ∧ a (.wire 16 23) = a (.wire 1042 68) ∧ a (.virt 2774) = a (.wire 1042 69) ∧ a (.wire 16 23) = a (.wire 1042 70) ∧ a (.wire 16 23) = a (.wire 1042 72) ∧ a (.virt 2775) = a (.wire 1042 73) ∧ a (.wire 16 23) = a (.wire 1042 74) ∧ a (.wire 16 23) = a (.wire 1042 76) ∧ a (.virt 2776) = a (.wire 1042 77) ∧ a (.wire 16 23) = a (.wire 1042 78) ∧ a (.wire 16 23) = a (.wire 1043 0) ∧ a (.virt 2777) = a (.wire 1043 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2013, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2013, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2014 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 16 23) = a (.wire 1043 2) ∧ a (.wire 16 23) = a (.wire 1043 4) ∧ a (.virt 2778) = a (.wire 1043 5) ∧ a (.wire 16 23) = a (.wire 1043 6) ∧ a (.wire 16 23) = a (.wire 1043 8) ∧ a (.virt 2779) = a (.wire 1043 9) ∧ a (.wire 16 23) = a (.wire 1043 10) ∧ a (.wire 16 23) = a (.wire 1043 12) ∧ a (.virt 2780) = a (.wire 1043 13) ∧ a (.wire 16 23) = a (.wire 1043 14) ∧ a (.wire 16 23) = a (.wire 1043 16) ∧ a (.virt 2781) = a (.wire 1043 17) ∧ a (.wire 16 23) = a (.wire 1043 18) ∧ a (.wire 16 23) = a (.wire 1043 20) ∧ a (.virt 2782) = a (.wire 1043 21) ∧ a (.wire 16 23) = a (.wire 1043 22) ∧ a (.wire 16 23) = a (.wire 1043 24) ∧ a (.virt 2783) = a (.wire 1043 25) ∧ a (.wire 16 23) = a (.wire 1043 26) ∧ a (.wire 16 23) = a (.wire 1043 28) ∧ a (.virt 2784) = a (.wire 1043 29) ∧ a (.wire 16 23) = a (.wire 1043 30) ∧ a (.wire 16 23) = a (.wire 1043 32) ∧ a (.virt 2785) = a (.wire 1043 33) ∧ a (.wire 16 23) = a (.wire 1043 34) ∧ a (.wire 16 23) = a (.wire 1043 36) ∧ a (.virt 2786) = a (.wire 1043 37) ∧ a (.wire 16 23) = a (.wire 1043 38) ∧ a (.wire 16 23) = a (.wire 1043 40) ∧ a (.virt 2787) = a (.wire 1043 41) ∧ a (.wire 16 23) = a (.wire 1043 42) ∧ a (.wire 16 23) = a (.wire 1043 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2014, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2014, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2015 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 2788) = a (.wire 1043 45) ∧ a (.wire 16 23) = a (.wire 1043 46) ∧ a (.wire 16 23) = a (.wire 1043 48) ∧ a (.virt 2789) = a (.wire 1043 49) ∧ a (.wire 16 23) = a (.wire 1043 50) ∧ a (.wire 16 23) = a (.wire 1043 52) ∧ a (.virt 2790) = a (.wire 1043 53) ∧ a (.wire 16 23) = a (.wire 1043 54) ∧ a (.wire 16 23) = a (.wire 1043 56) ∧ a (.virt 2791) = a (.wire 1043 57) ∧ a (.wire 16 23) = a (.wire 1043 58) ∧ a (.wire 16 23) = a (.wire 1043 60) ∧ a (.virt 2792) = a (.wire 1043 61) ∧ a (.wire 16 23) = a (.wire 1043 62) ∧ a (.wire 16 23) = a (.wire 1043 64) ∧ a (.virt 2793) = a (.wire 1043 65) ∧ a (.wire 16 23) = a (.wire 1043 66) ∧ a (.wire 16 23) = a (.wire 1043 68) ∧ a (.virt 2794) = a (.wire 1043 69) ∧ a (.wire 16 23) = a (.wire 1043 70) ∧ a (.wire 16 23) = a (.wire 1043 72) ∧ a (.virt 2795) = a (.wire 1043 73) ∧ a (.wire 16 23) = a (.wire 1043 74) ∧ a (.wire 16 23) = a (.wire 1043 76) ∧ a (.virt 2796) = a (.wire 1043 77) ∧ a (.wire 16 23) = a (.wire 1043 78) ∧ a (.wire 16 23) = a (.wire 1044 0) ∧ a (.virt 2797) = a (.wire 1044 1) ∧ a (.wire 16 23) = a (.wire 1044 2) ∧ a (.wire 16 23) = a (.wire 1044 4) ∧ a (.virt 2798) = a (.wire 1044 5) ∧ a (.wire 16 23) = a (.wire 1044 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2015, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2015, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2016 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 16 23) = a (.wire 1044 8) ∧ a (.virt 2799) = a (.wire 1044 9) ∧ a (.wire 16 23) = a (.wire 1044 10) ∧ a (.wire 16 23) = a (.wire 1044 12) ∧ a (.virt 2800) = a (.wire 1044 13) ∧ a (.wire 16 23) = a (.wire 1044 14) ∧ a (.wire 16 23) = a (.wire 1044 16) ∧ a (.virt 2801) = a (.wire 1044 17) ∧ a (.wire 16 23) = a (.wire 1044 18) ∧ a (.wire 16 59) = a (.wire 1044 20) ∧ a (.virt 2970) = a (.wire 1044 21) ∧ a (.wire 16 59) = a (.wire 1044 22) ∧ a (.wire 16 59) = a (.wire 1044 24) ∧ a (.virt 2971) = a (.wire 1044 25) ∧ a (.wire 16 59) = a (.wire 1044 26) ∧ a (.wire 16 59) = a (.wire 1044 28) ∧ a (.virt 2972) = a (.wire 1044 29) ∧ a (.wire 16 59) = a (.wire 1044 30) ∧ a (.wire 16 59) = a (.wire 1044 32) ∧ a (.virt 2973) = a (.wire 1044 33) ∧ a (.wire 16 59) = a (.wire 1044 34) ∧ a (.wire 16 59) = a (.wire 1044 36) ∧ a (.virt 2974) = a (.wire 1044 37) ∧ a (.wire 16 59) = a (.wire 1044 38) ∧ a (.wire 16 59) = a (.wire 1044 40) ∧ a (.virt 2975) = a (.wire 1044 41) ∧ a (.wire 16 59) = a (.wire 1044 42) ∧ a (.wire 16 59) = a (.wire 1044 44) ∧ a (.virt 2976) = a (.wire 1044 45) ∧ a (.wire 16 59) = a (.wire 1044 46) ∧ a (.wire 16 59) = a (.wire 1044 48) ∧ a (.virt 2977) = a (.wire 1044 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2016, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2016, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2017 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 16 59) = a (.wire 1044 50) ∧ a (.wire 16 59) = a (.wire 1044 52) ∧ a (.virt 2978) = a (.wire 1044 53) ∧ a (.wire 16 59) = a (.wire 1044 54) ∧ a (.wire 16 59) = a (.wire 1044 56) ∧ a (.virt 2979) = a (.wire 1044 57) ∧ a (.wire 16 59) = a (.wire 1044 58) ∧ a (.wire 16 59) = a (.wire 1044 60) ∧ a (.virt 2980) = a (.wire 1044 61) ∧ a (.wire 16 59) = a (.wire 1044 62) ∧ a (.wire 16 59) = a (.wire 1044 64) ∧ a (.virt 2981) = a (.wire 1044 65) ∧ a (.wire 16 59) = a (.wire 1044 66) ∧ a (.wire 16 59) = a (.wire 1044 68) ∧ a (.virt 2982) = a (.wire 1044 69) ∧ a (.wire 16 59) = a (.wire 1044 70) ∧ a (.wire 16 59) = a (.wire 1044 72) ∧ a (.virt 2983) = a (.wire 1044 73) ∧ a (.wire 16 59) = a (.wire 1044 74) ∧ a (.wire 16 59) = a (.wire 1044 76) ∧ a (.virt 2984) = a (.wire 1044 77) ∧ a (.wire 16 59) = a (.wire 1044 78) ∧ a (.wire 16 59) = a (.wire 1045 0) ∧ a (.virt 2985) = a (.wire 1045 1) ∧ a (.wire 16 59) = a (.wire 1045 2) ∧ a (.wire 16 59) = a (.wire 1045 4) ∧ a (.virt 2986) = a (.wire 1045 5) ∧ a (.wire 16 59) = a (.wire 1045 6) ∧ a (.wire 16 59) = a (.wire 1045 8) ∧ a (.virt 2987) = a (.wire 1045 9) ∧ a (.wire 16 59) = a (.wire 1045 10) ∧ a (.wire 16 59) = a (.wire 1045 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2017, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2017, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2018 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 2988) = a (.wire 1045 13) ∧ a (.wire 16 59) = a (.wire 1045 14) ∧ a (.wire 16 59) = a (.wire 1045 16) ∧ a (.virt 2989) = a (.wire 1045 17) ∧ a (.wire 16 59) = a (.wire 1045 18) ∧ a (.wire 16 59) = a (.wire 1045 20) ∧ a (.virt 2990) = a (.wire 1045 21) ∧ a (.wire 16 59) = a (.wire 1045 22) ∧ a (.wire 16 59) = a (.wire 1045 24) ∧ a (.virt 2991) = a (.wire 1045 25) ∧ a (.wire 16 59) = a (.wire 1045 26) ∧ a (.wire 16 59) = a (.wire 1045 28) ∧ a (.virt 2992) = a (.wire 1045 29) ∧ a (.wire 16 59) = a (.wire 1045 30) ∧ a (.wire 16 59) = a (.wire 1045 32) ∧ a (.virt 2993) = a (.wire 1045 33) ∧ a (.wire 16 59) = a (.wire 1045 34) ∧ a (.wire 16 59) = a (.wire 1045 36) ∧ a (.virt 2994) = a (.wire 1045 37) ∧ a (.wire 16 59) = a (.wire 1045 38) ∧ a (.wire 16 59) = a (.wire 1045 40) ∧ a (.virt 2995) = a (.wire 1045 41) ∧ a (.wire 16 59) = a (.wire 1045 42) ∧ a (.wire 16 59) = a (.wire 1045 44) ∧ a (.virt 2996) = a (.wire 1045 45) ∧ a (.wire 16 59) = a (.wire 1045 46) ∧ a (.wire 16 59) = a (.wire 1045 48) ∧ a (.virt 2997) = a (.wire 1045 49) ∧ a (.wire 16 59) = a (.wire 1045 50) ∧ a (.wire 16 59) = a (.wire 1045 52) ∧ a (.virt 2998) = a (.wire 1045 53) ∧ a (.wire 16 59) = a (.wire 1045 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2018, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2018, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2019 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 16 59) = a (.wire 1045 56) ∧ a (.virt 2999) = a (.wire 1045 57) ∧ a (.wire 16 59) = a (.wire 1045 58) ∧ a (.wire 16 59) = a (.wire 1045 60) ∧ a (.virt 3000) = a (.wire 1045 61) ∧ a (.wire 16 59) = a (.wire 1045 62) ∧ a (.wire 16 59) = a (.wire 1045 64) ∧ a (.virt 3001) = a (.wire 1045 65) ∧ a (.wire 16 59) = a (.wire 1045 66) ∧ a (.wire 18 15) = a (.wire 1045 68) ∧ a (.virt 3170) = a (.wire 1045 69) ∧ a (.wire 18 15) = a (.wire 1045 70) ∧ a (.wire 18 15) = a (.wire 1045 72) ∧ a (.virt 3171) = a (.wire 1045 73) ∧ a (.wire 18 15) = a (.wire 1045 74) ∧ a (.wire 18 15) = a (.wire 1045 76) ∧ a (.virt 3172) = a (.wire 1045 77) ∧ a (.wire 18 15) = a (.wire 1045 78) ∧ a (.wire 18 15) = a (.wire 1046 0) ∧ a (.virt 3173) = a (.wire 1046 1) ∧ a (.wire 18 15) = a (.wire 1046 2) ∧ a (.wire 18 15) = a (.wire 1046 4) ∧ a (.virt 3174) = a (.wire 1046 5) ∧ a (.wire 18 15) = a (.wire 1046 6) ∧ a (.wire 18 15) = a (.wire 1046 8) ∧ a (.virt 3175) = a (.wire 1046 9) ∧ a (.wire 18 15) = a (.wire 1046 10) ∧ a (.wire 18 15) = a (.wire 1046 12) ∧ a (.virt 3176) = a (.wire 1046 13) ∧ a (.wire 18 15) = a (.wire 1046 14) ∧ a (.wire 18 15) = a (.wire 1046 16) ∧ a (.virt 3177) = a (.wire 1046 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2019, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2019, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2020 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 18 15) = a (.wire 1046 18) ∧ a (.wire 18 15) = a (.wire 1046 20) ∧ a (.virt 3178) = a (.wire 1046 21) ∧ a (.wire 18 15) = a (.wire 1046 22) ∧ a (.wire 18 15) = a (.wire 1046 24) ∧ a (.virt 3179) = a (.wire 1046 25) ∧ a (.wire 18 15) = a (.wire 1046 26) ∧ a (.wire 18 15) = a (.wire 1046 28) ∧ a (.virt 3180) = a (.wire 1046 29) ∧ a (.wire 18 15) = a (.wire 1046 30) ∧ a (.wire 18 15) = a (.wire 1046 32) ∧ a (.virt 3181) = a (.wire 1046 33) ∧ a (.wire 18 15) = a (.wire 1046 34) ∧ a (.wire 18 15) = a (.wire 1046 36) ∧ a (.virt 3182) = a (.wire 1046 37) ∧ a (.wire 18 15) = a (.wire 1046 38) ∧ a (.wire 18 15) = a (.wire 1046 40) ∧ a (.virt 3183) = a (.wire 1046 41) ∧ a (.wire 18 15) = a (.wire 1046 42) ∧ a (.wire 18 15) = a (.wire 1046 44) ∧ a (.virt 3184) = a (.wire 1046 45) ∧ a (.wire 18 15) = a (.wire 1046 46) ∧ a (.wire 18 15) = a (.wire 1046 48) ∧ a (.virt 3185) = a (.wire 1046 49) ∧ a (.wire 18 15) = a (.wire 1046 50) ∧ a (.wire 18 15) = a (.wire 1046 52) ∧ a (.virt 3186) = a (.wire 1046 53) ∧ a (.wire 18 15) = a (.wire 1046 54) ∧ a (.wire 18 15) = a (.wire 1046 56) ∧ a (.virt 3187) = a (.wire 1046 57) ∧ a (.wire 18 15) = a (.wire 1046 58) ∧ a (.wire 18 15) = a (.wire 1046 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2020, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2020, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2021 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 3188) = a (.wire 1046 61) ∧ a (.wire 18 15) = a (.wire 1046 62) ∧ a (.wire 18 15) = a (.wire 1046 64) ∧ a (.virt 3189) = a (.wire 1046 65) ∧ a (.wire 18 15) = a (.wire 1046 66) ∧ a (.wire 18 15) = a (.wire 1046 68) ∧ a (.virt 3190) = a (.wire 1046 69) ∧ a (.wire 18 15) = a (.wire 1046 70) ∧ a (.wire 18 15) = a (.wire 1046 72) ∧ a (.virt 3191) = a (.wire 1046 73) ∧ a (.wire 18 15) = a (.wire 1046 74) ∧ a (.wire 18 15) = a (.wire 1046 76) ∧ a (.virt 3192) = a (.wire 1046 77) ∧ a (.wire 18 15) = a (.wire 1046 78) ∧ a (.wire 18 15) = a (.wire 1047 0) ∧ a (.virt 3193) = a (.wire 1047 1) ∧ a (.wire 18 15) = a (.wire 1047 2) ∧ a (.wire 18 15) = a (.wire 1047 4) ∧ a (.virt 3194) = a (.wire 1047 5) ∧ a (.wire 18 15) = a (.wire 1047 6) ∧ a (.wire 18 15) = a (.wire 1047 8) ∧ a (.virt 3195) = a (.wire 1047 9) ∧ a (.wire 18 15) = a (.wire 1047 10) ∧ a (.wire 18 15) = a (.wire 1047 12) ∧ a (.virt 3196) = a (.wire 1047 13) ∧ a (.wire 18 15) = a (.wire 1047 14) ∧ a (.wire 18 15) = a (.wire 1047 16) ∧ a (.virt 3197) = a (.wire 1047 17) ∧ a (.wire 18 15) = a (.wire 1047 18) ∧ a (.wire 18 15) = a (.wire 1047 20) ∧ a (.virt 3198) = a (.wire 1047 21) ∧ a (.wire 18 15) = a (.wire 1047 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2021, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2021, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2022 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 18 15) = a (.wire 1047 24) ∧ a (.virt 3199) = a (.wire 1047 25) ∧ a (.wire 18 15) = a (.wire 1047 26) ∧ a (.wire 18 15) = a (.wire 1047 28) ∧ a (.virt 3200) = a (.wire 1047 29) ∧ a (.wire 18 15) = a (.wire 1047 30) ∧ a (.wire 18 15) = a (.wire 1047 32) ∧ a (.virt 3201) = a (.wire 1047 33) ∧ a (.wire 18 15) = a (.wire 1047 34) ∧ a (.wire 18 51) = a (.wire 1047 36) ∧ a (.virt 3370) = a (.wire 1047 37) ∧ a (.wire 18 51) = a (.wire 1047 38) ∧ a (.wire 18 51) = a (.wire 1047 40) ∧ a (.virt 3371) = a (.wire 1047 41) ∧ a (.wire 18 51) = a (.wire 1047 42) ∧ a (.wire 18 51) = a (.wire 1047 44) ∧ a (.virt 3372) = a (.wire 1047 45) ∧ a (.wire 18 51) = a (.wire 1047 46) ∧ a (.wire 18 51) = a (.wire 1047 48) ∧ a (.virt 3373) = a (.wire 1047 49) ∧ a (.wire 18 51) = a (.wire 1047 50) ∧ a (.wire 18 51) = a (.wire 1047 52) ∧ a (.virt 3374) = a (.wire 1047 53) ∧ a (.wire 18 51) = a (.wire 1047 54) ∧ a (.wire 18 51) = a (.wire 1047 56) ∧ a (.virt 3375) = a (.wire 1047 57) ∧ a (.wire 18 51) = a (.wire 1047 58) ∧ a (.wire 18 51) = a (.wire 1047 60) ∧ a (.virt 3376) = a (.wire 1047 61) ∧ a (.wire 18 51) = a (.wire 1047 62) ∧ a (.wire 18 51) = a (.wire 1047 64) ∧ a (.virt 3377) = a (.wire 1047 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2022, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2022, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2023 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 18 51) = a (.wire 1047 66) ∧ a (.wire 18 51) = a (.wire 1047 68) ∧ a (.virt 3378) = a (.wire 1047 69) ∧ a (.wire 18 51) = a (.wire 1047 70) ∧ a (.wire 18 51) = a (.wire 1047 72) ∧ a (.virt 3379) = a (.wire 1047 73) ∧ a (.wire 18 51) = a (.wire 1047 74) ∧ a (.wire 18 51) = a (.wire 1047 76) ∧ a (.virt 3380) = a (.wire 1047 77) ∧ a (.wire 18 51) = a (.wire 1047 78) ∧ a (.wire 18 51) = a (.wire 1048 0) ∧ a (.virt 3381) = a (.wire 1048 1) ∧ a (.wire 18 51) = a (.wire 1048 2) ∧ a (.wire 18 51) = a (.wire 1048 4) ∧ a (.virt 3382) = a (.wire 1048 5) ∧ a (.wire 18 51) = a (.wire 1048 6) ∧ a (.wire 18 51) = a (.wire 1048 8) ∧ a (.virt 3383) = a (.wire 1048 9) ∧ a (.wire 18 51) = a (.wire 1048 10) ∧ a (.wire 18 51) = a (.wire 1048 12) ∧ a (.virt 3384) = a (.wire 1048 13) ∧ a (.wire 18 51) = a (.wire 1048 14) ∧ a (.wire 18 51) = a (.wire 1048 16) ∧ a (.virt 3385) = a (.wire 1048 17) ∧ a (.wire 18 51) = a (.wire 1048 18) ∧ a (.wire 18 51) = a (.wire 1048 20) ∧ a (.virt 3386) = a (.wire 1048 21) ∧ a (.wire 18 51) = a (.wire 1048 22) ∧ a (.wire 18 51) = a (.wire 1048 24) ∧ a (.virt 3387) = a (.wire 1048 25) ∧ a (.wire 18 51) = a (.wire 1048 26) ∧ a (.wire 18 51) = a (.wire 1048 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2023, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2023, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2024 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 3388) = a (.wire 1048 29) ∧ a (.wire 18 51) = a (.wire 1048 30) ∧ a (.wire 18 51) = a (.wire 1048 32) ∧ a (.virt 3389) = a (.wire 1048 33) ∧ a (.wire 18 51) = a (.wire 1048 34) ∧ a (.wire 18 51) = a (.wire 1048 36) ∧ a (.virt 3390) = a (.wire 1048 37) ∧ a (.wire 18 51) = a (.wire 1048 38) ∧ a (.wire 18 51) = a (.wire 1048 40) ∧ a (.virt 3391) = a (.wire 1048 41) ∧ a (.wire 18 51) = a (.wire 1048 42) ∧ a (.wire 18 51) = a (.wire 1048 44) ∧ a (.virt 3392) = a (.wire 1048 45) ∧ a (.wire 18 51) = a (.wire 1048 46) ∧ a (.wire 18 51) = a (.wire 1048 48) ∧ a (.virt 3393) = a (.wire 1048 49) ∧ a (.wire 18 51) = a (.wire 1048 50) ∧ a (.wire 18 51) = a (.wire 1048 52) ∧ a (.virt 3394) = a (.wire 1048 53) ∧ a (.wire 18 51) = a (.wire 1048 54) ∧ a (.wire 18 51) = a (.wire 1048 56) ∧ a (.virt 3395) = a (.wire 1048 57) ∧ a (.wire 18 51) = a (.wire 1048 58) ∧ a (.wire 18 51) = a (.wire 1048 60) ∧ a (.virt 3396) = a (.wire 1048 61) ∧ a (.wire 18 51) = a (.wire 1048 62) ∧ a (.wire 18 51) = a (.wire 1048 64) ∧ a (.virt 3397) = a (.wire 1048 65) ∧ a (.wire 18 51) = a (.wire 1048 66) ∧ a (.wire 18 51) = a (.wire 1048 68) ∧ a (.virt 3398) = a (.wire 1048 69) ∧ a (.wire 18 51) = a (.wire 1048 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2024, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2024, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2025 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 18 51) = a (.wire 1048 72) ∧ a (.virt 3399) = a (.wire 1048 73) ∧ a (.wire 18 51) = a (.wire 1048 74) ∧ a (.wire 18 51) = a (.wire 1048 76) ∧ a (.virt 3400) = a (.wire 1048 77) ∧ a (.wire 18 51) = a (.wire 1048 78) ∧ a (.wire 18 51) = a (.wire 1049 0) ∧ a (.virt 3401) = a (.wire 1049 1) ∧ a (.wire 18 51) = a (.wire 1049 2) ∧ a (.wire 20 7) = a (.wire 1049 4) ∧ a (.virt 3570) = a (.wire 1049 5) ∧ a (.wire 20 7) = a (.wire 1049 6) ∧ a (.wire 20 7) = a (.wire 1049 8) ∧ a (.virt 3571) = a (.wire 1049 9) ∧ a (.wire 20 7) = a (.wire 1049 10) ∧ a (.wire 20 7) = a (.wire 1049 12) ∧ a (.virt 3572) = a (.wire 1049 13) ∧ a (.wire 20 7) = a (.wire 1049 14) ∧ a (.wire 20 7) = a (.wire 1049 16) ∧ a (.virt 3573) = a (.wire 1049 17) ∧ a (.wire 20 7) = a (.wire 1049 18) ∧ a (.wire 20 7) = a (.wire 1049 20) ∧ a (.virt 3574) = a (.wire 1049 21) ∧ a (.wire 20 7) = a (.wire 1049 22) ∧ a (.wire 20 7) = a (.wire 1049 24) ∧ a (.virt 3575) = a (.wire 1049 25) ∧ a (.wire 20 7) = a (.wire 1049 26) ∧ a (.wire 20 7) = a (.wire 1049 28) ∧ a (.virt 3576) = a (.wire 1049 29) ∧ a (.wire 20 7) = a (.wire 1049 30) ∧ a (.wire 20 7) = a (.wire 1049 32) ∧ a (.virt 3577) = a (.wire 1049 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2025, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2025, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2026 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 20 7) = a (.wire 1049 34) ∧ a (.wire 20 7) = a (.wire 1049 36) ∧ a (.virt 3578) = a (.wire 1049 37) ∧ a (.wire 20 7) = a (.wire 1049 38) ∧ a (.wire 20 7) = a (.wire 1049 40) ∧ a (.virt 3579) = a (.wire 1049 41) ∧ a (.wire 20 7) = a (.wire 1049 42) ∧ a (.wire 20 7) = a (.wire 1049 44) ∧ a (.virt 3580) = a (.wire 1049 45) ∧ a (.wire 20 7) = a (.wire 1049 46) ∧ a (.wire 20 7) = a (.wire 1049 48) ∧ a (.virt 3581) = a (.wire 1049 49) ∧ a (.wire 20 7) = a (.wire 1049 50) ∧ a (.wire 20 7) = a (.wire 1049 52) ∧ a (.virt 3582) = a (.wire 1049 53) ∧ a (.wire 20 7) = a (.wire 1049 54) ∧ a (.wire 20 7) = a (.wire 1049 56) ∧ a (.virt 3583) = a (.wire 1049 57) ∧ a (.wire 20 7) = a (.wire 1049 58) ∧ a (.wire 20 7) = a (.wire 1049 60) ∧ a (.virt 3584) = a (.wire 1049 61) ∧ a (.wire 20 7) = a (.wire 1049 62) ∧ a (.wire 20 7) = a (.wire 1049 64) ∧ a (.virt 3585) = a (.wire 1049 65) ∧ a (.wire 20 7) = a (.wire 1049 66) ∧ a (.wire 20 7) = a (.wire 1049 68) ∧ a (.virt 3586) = a (.wire 1049 69) ∧ a (.wire 20 7) = a (.wire 1049 70) ∧ a (.wire 20 7) = a (.wire 1049 72) ∧ a (.virt 3587) = a (.wire 1049 73) ∧ a (.wire 20 7) = a (.wire 1049 74) ∧ a (.wire 20 7) = a (.wire 1049 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2026, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2026, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2027 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 3588) = a (.wire 1049 77) ∧ a (.wire 20 7) = a (.wire 1049 78) ∧ a (.wire 20 7) = a (.wire 1050 0) ∧ a (.virt 3589) = a (.wire 1050 1) ∧ a (.wire 20 7) = a (.wire 1050 2) ∧ a (.wire 20 7) = a (.wire 1050 4) ∧ a (.virt 3590) = a (.wire 1050 5) ∧ a (.wire 20 7) = a (.wire 1050 6) ∧ a (.wire 20 7) = a (.wire 1050 8) ∧ a (.virt 3591) = a (.wire 1050 9) ∧ a (.wire 20 7) = a (.wire 1050 10) ∧ a (.wire 20 7) = a (.wire 1050 12) ∧ a (.virt 3592) = a (.wire 1050 13) ∧ a (.wire 20 7) = a (.wire 1050 14) ∧ a (.wire 20 7) = a (.wire 1050 16) ∧ a (.virt 3593) = a (.wire 1050 17) ∧ a (.wire 20 7) = a (.wire 1050 18) ∧ a (.wire 20 7) = a (.wire 1050 20) ∧ a (.virt 3594) = a (.wire 1050 21) ∧ a (.wire 20 7) = a (.wire 1050 22) ∧ a (.wire 20 7) = a (.wire 1050 24) ∧ a (.virt 3595) = a (.wire 1050 25) ∧ a (.wire 20 7) = a (.wire 1050 26) ∧ a (.wire 20 7) = a (.wire 1050 28) ∧ a (.virt 3596) = a (.wire 1050 29) ∧ a (.wire 20 7) = a (.wire 1050 30) ∧ a (.wire 20 7) = a (.wire 1050 32) ∧ a (.virt 3597) = a (.wire 1050 33) ∧ a (.wire 20 7) = a (.wire 1050 34) ∧ a (.wire 20 7) = a (.wire 1050 36) ∧ a (.virt 3598) = a (.wire 1050 37) ∧ a (.wire 20 7) = a (.wire 1050 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2027, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2027, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2028 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 20 7) = a (.wire 1050 40) ∧ a (.virt 3599) = a (.wire 1050 41) ∧ a (.wire 20 7) = a (.wire 1050 42) ∧ a (.wire 20 7) = a (.wire 1050 44) ∧ a (.virt 3600) = a (.wire 1050 45) ∧ a (.wire 20 7) = a (.wire 1050 46) ∧ a (.wire 20 7) = a (.wire 1050 48) ∧ a (.virt 3601) = a (.wire 1050 49) ∧ a (.wire 20 7) = a (.wire 1050 50) ∧ a (.wire 20 43) = a (.wire 1050 52) ∧ a (.virt 3770) = a (.wire 1050 53) ∧ a (.wire 20 43) = a (.wire 1050 54) ∧ a (.wire 20 43) = a (.wire 1050 56) ∧ a (.virt 3771) = a (.wire 1050 57) ∧ a (.wire 20 43) = a (.wire 1050 58) ∧ a (.wire 20 43) = a (.wire 1050 60) ∧ a (.virt 3772) = a (.wire 1050 61) ∧ a (.wire 20 43) = a (.wire 1050 62) ∧ a (.wire 20 43) = a (.wire 1050 64) ∧ a (.virt 3773) = a (.wire 1050 65) ∧ a (.wire 20 43) = a (.wire 1050 66) ∧ a (.wire 20 43) = a (.wire 1050 68) ∧ a (.virt 3774) = a (.wire 1050 69) ∧ a (.wire 20 43) = a (.wire 1050 70) ∧ a (.wire 20 43) = a (.wire 1050 72) ∧ a (.virt 3775) = a (.wire 1050 73) ∧ a (.wire 20 43) = a (.wire 1050 74) ∧ a (.wire 20 43) = a (.wire 1050 76) ∧ a (.virt 3776) = a (.wire 1050 77) ∧ a (.wire 20 43) = a (.wire 1050 78) ∧ a (.wire 20 43) = a (.wire 1051 0) ∧ a (.virt 3777) = a (.wire 1051 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2028, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2028, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2029 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 20 43) = a (.wire 1051 2) ∧ a (.wire 20 43) = a (.wire 1051 4) ∧ a (.virt 3778) = a (.wire 1051 5) ∧ a (.wire 20 43) = a (.wire 1051 6) ∧ a (.wire 20 43) = a (.wire 1051 8) ∧ a (.virt 3779) = a (.wire 1051 9) ∧ a (.wire 20 43) = a (.wire 1051 10) ∧ a (.wire 20 43) = a (.wire 1051 12) ∧ a (.virt 3780) = a (.wire 1051 13) ∧ a (.wire 20 43) = a (.wire 1051 14) ∧ a (.wire 20 43) = a (.wire 1051 16) ∧ a (.virt 3781) = a (.wire 1051 17) ∧ a (.wire 20 43) = a (.wire 1051 18) ∧ a (.wire 20 43) = a (.wire 1051 20) ∧ a (.virt 3782) = a (.wire 1051 21) ∧ a (.wire 20 43) = a (.wire 1051 22) ∧ a (.wire 20 43) = a (.wire 1051 24) ∧ a (.virt 3783) = a (.wire 1051 25) ∧ a (.wire 20 43) = a (.wire 1051 26) ∧ a (.wire 20 43) = a (.wire 1051 28) ∧ a (.virt 3784) = a (.wire 1051 29) ∧ a (.wire 20 43) = a (.wire 1051 30) ∧ a (.wire 20 43) = a (.wire 1051 32) ∧ a (.virt 3785) = a (.wire 1051 33) ∧ a (.wire 20 43) = a (.wire 1051 34) ∧ a (.wire 20 43) = a (.wire 1051 36) ∧ a (.virt 3786) = a (.wire 1051 37) ∧ a (.wire 20 43) = a (.wire 1051 38) ∧ a (.wire 20 43) = a (.wire 1051 40) ∧ a (.virt 3787) = a (.wire 1051 41) ∧ a (.wire 20 43) = a (.wire 1051 42) ∧ a (.wire 20 43) = a (.wire 1051 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2029, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2029, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2030 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 3788) = a (.wire 1051 45) ∧ a (.wire 20 43) = a (.wire 1051 46) ∧ a (.wire 20 43) = a (.wire 1051 48) ∧ a (.virt 3789) = a (.wire 1051 49) ∧ a (.wire 20 43) = a (.wire 1051 50) ∧ a (.wire 20 43) = a (.wire 1051 52) ∧ a (.virt 3790) = a (.wire 1051 53) ∧ a (.wire 20 43) = a (.wire 1051 54) ∧ a (.wire 20 43) = a (.wire 1051 56) ∧ a (.virt 3791) = a (.wire 1051 57) ∧ a (.wire 20 43) = a (.wire 1051 58) ∧ a (.wire 20 43) = a (.wire 1051 60) ∧ a (.virt 3792) = a (.wire 1051 61) ∧ a (.wire 20 43) = a (.wire 1051 62) ∧ a (.wire 20 43) = a (.wire 1051 64) ∧ a (.virt 3793) = a (.wire 1051 65) ∧ a (.wire 20 43) = a (.wire 1051 66) ∧ a (.wire 20 43) = a (.wire 1051 68) ∧ a (.virt 3794) = a (.wire 1051 69) ∧ a (.wire 20 43) = a (.wire 1051 70) ∧ a (.wire 20 43) = a (.wire 1051 72) ∧ a (.virt 3795) = a (.wire 1051 73) ∧ a (.wire 20 43) = a (.wire 1051 74) ∧ a (.wire 20 43) = a (.wire 1051 76) ∧ a (.virt 3796) = a (.wire 1051 77) ∧ a (.wire 20 43) = a (.wire 1051 78) ∧ a (.wire 20 43) = a (.wire 1052 0) ∧ a (.virt 3797) = a (.wire 1052 1) ∧ a (.wire 20 43) = a (.wire 1052 2) ∧ a (.wire 20 43) = a (.wire 1052 4) ∧ a (.virt 3798) = a (.wire 1052 5) ∧ a (.wire 20 43) = a (.wire 1052 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2030, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2030, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2031 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 20 43) = a (.wire 1052 8) ∧ a (.virt 3799) = a (.wire 1052 9) ∧ a (.wire 20 43) = a (.wire 1052 10) ∧ a (.wire 20 43) = a (.wire 1052 12) ∧ a (.virt 3800) = a (.wire 1052 13) ∧ a (.wire 20 43) = a (.wire 1052 14) ∧ a (.wire 20 43) = a (.wire 1052 16) ∧ a (.virt 3801) = a (.wire 1052 17) ∧ a (.wire 20 43) = a (.wire 1052 18) ∧ a (.wire 20 79) = a (.wire 1052 20) ∧ a (.virt 3970) = a (.wire 1052 21) ∧ a (.wire 20 79) = a (.wire 1052 22) ∧ a (.wire 20 79) = a (.wire 1052 24) ∧ a (.virt 3971) = a (.wire 1052 25) ∧ a (.wire 20 79) = a (.wire 1052 26) ∧ a (.wire 20 79) = a (.wire 1052 28) ∧ a (.virt 3972) = a (.wire 1052 29) ∧ a (.wire 20 79) = a (.wire 1052 30) ∧ a (.wire 20 79) = a (.wire 1052 32) ∧ a (.virt 3973) = a (.wire 1052 33) ∧ a (.wire 20 79) = a (.wire 1052 34) ∧ a (.wire 20 79) = a (.wire 1052 36) ∧ a (.virt 3974) = a (.wire 1052 37) ∧ a (.wire 20 79) = a (.wire 1052 38) ∧ a (.wire 20 79) = a (.wire 1052 40) ∧ a (.virt 3975) = a (.wire 1052 41) ∧ a (.wire 20 79) = a (.wire 1052 42) ∧ a (.wire 20 79) = a (.wire 1052 44) ∧ a (.virt 3976) = a (.wire 1052 45) ∧ a (.wire 20 79) = a (.wire 1052 46) ∧ a (.wire 20 79) = a (.wire 1052 48) ∧ a (.virt 3977) = a (.wire 1052 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2031, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2031, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2032 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 20 79) = a (.wire 1052 50) ∧ a (.wire 20 79) = a (.wire 1052 52) ∧ a (.virt 3978) = a (.wire 1052 53) ∧ a (.wire 20 79) = a (.wire 1052 54) ∧ a (.wire 20 79) = a (.wire 1052 56) ∧ a (.virt 3979) = a (.wire 1052 57) ∧ a (.wire 20 79) = a (.wire 1052 58) ∧ a (.wire 20 79) = a (.wire 1052 60) ∧ a (.virt 3980) = a (.wire 1052 61) ∧ a (.wire 20 79) = a (.wire 1052 62) ∧ a (.wire 20 79) = a (.wire 1052 64) ∧ a (.virt 3981) = a (.wire 1052 65) ∧ a (.wire 20 79) = a (.wire 1052 66) ∧ a (.wire 20 79) = a (.wire 1052 68) ∧ a (.virt 3982) = a (.wire 1052 69) ∧ a (.wire 20 79) = a (.wire 1052 70) ∧ a (.wire 20 79) = a (.wire 1052 72) ∧ a (.virt 3983) = a (.wire 1052 73) ∧ a (.wire 20 79) = a (.wire 1052 74) ∧ a (.wire 20 79) = a (.wire 1052 76) ∧ a (.virt 3984) = a (.wire 1052 77) ∧ a (.wire 20 79) = a (.wire 1052 78) ∧ a (.wire 20 79) = a (.wire 1053 0) ∧ a (.virt 3985) = a (.wire 1053 1) ∧ a (.wire 20 79) = a (.wire 1053 2) ∧ a (.wire 20 79) = a (.wire 1053 4) ∧ a (.virt 3986) = a (.wire 1053 5) ∧ a (.wire 20 79) = a (.wire 1053 6) ∧ a (.wire 20 79) = a (.wire 1053 8) ∧ a (.virt 3987) = a (.wire 1053 9) ∧ a (.wire 20 79) = a (.wire 1053 10) ∧ a (.wire 20 79) = a (.wire 1053 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2032, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2032, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2033 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 3988) = a (.wire 1053 13) ∧ a (.wire 20 79) = a (.wire 1053 14) ∧ a (.wire 20 79) = a (.wire 1053 16) ∧ a (.virt 3989) = a (.wire 1053 17) ∧ a (.wire 20 79) = a (.wire 1053 18) ∧ a (.wire 20 79) = a (.wire 1053 20) ∧ a (.virt 3990) = a (.wire 1053 21) ∧ a (.wire 20 79) = a (.wire 1053 22) ∧ a (.wire 20 79) = a (.wire 1053 24) ∧ a (.virt 3991) = a (.wire 1053 25) ∧ a (.wire 20 79) = a (.wire 1053 26) ∧ a (.wire 20 79) = a (.wire 1053 28) ∧ a (.virt 3992) = a (.wire 1053 29) ∧ a (.wire 20 79) = a (.wire 1053 30) ∧ a (.wire 20 79) = a (.wire 1053 32) ∧ a (.virt 3993) = a (.wire 1053 33) ∧ a (.wire 20 79) = a (.wire 1053 34) ∧ a (.wire 20 79) = a (.wire 1053 36) ∧ a (.virt 3994) = a (.wire 1053 37) ∧ a (.wire 20 79) = a (.wire 1053 38) ∧ a (.wire 20 79) = a (.wire 1053 40) ∧ a (.virt 3995) = a (.wire 1053 41) ∧ a (.wire 20 79) = a (.wire 1053 42) ∧ a (.wire 20 79) = a (.wire 1053 44) ∧ a (.virt 3996) = a (.wire 1053 45) ∧ a (.wire 20 79) = a (.wire 1053 46) ∧ a (.wire 20 79) = a (.wire 1053 48) ∧ a (.virt 3997) = a (.wire 1053 49) ∧ a (.wire 20 79) = a (.wire 1053 50) ∧ a (.wire 20 79) = a (.wire 1053 52) ∧ a (.virt 3998) = a (.wire 1053 53) ∧ a (.wire 20 79) = a (.wire 1053 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2033, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2033, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2034 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 20 79) = a (.wire 1053 56) ∧ a (.virt 3999) = a (.wire 1053 57) ∧ a (.wire 20 79) = a (.wire 1053 58) ∧ a (.wire 20 79) = a (.wire 1053 60) ∧ a (.virt 4000) = a (.wire 1053 61) ∧ a (.wire 20 79) = a (.wire 1053 62) ∧ a (.wire 20 79) = a (.wire 1053 64) ∧ a (.virt 4001) = a (.wire 1053 65) ∧ a (.wire 20 79) = a (.wire 1053 66) ∧ a (.wire 22 35) = a (.wire 1053 68) ∧ a (.virt 4170) = a (.wire 1053 69) ∧ a (.wire 22 35) = a (.wire 1053 70) ∧ a (.wire 22 35) = a (.wire 1053 72) ∧ a (.virt 4171) = a (.wire 1053 73) ∧ a (.wire 22 35) = a (.wire 1053 74) ∧ a (.wire 22 35) = a (.wire 1053 76) ∧ a (.virt 4172) = a (.wire 1053 77) ∧ a (.wire 22 35) = a (.wire 1053 78) ∧ a (.wire 22 35) = a (.wire 1054 0) ∧ a (.virt 4173) = a (.wire 1054 1) ∧ a (.wire 22 35) = a (.wire 1054 2) ∧ a (.wire 22 35) = a (.wire 1054 4) ∧ a (.virt 4174) = a (.wire 1054 5) ∧ a (.wire 22 35) = a (.wire 1054 6) ∧ a (.wire 22 35) = a (.wire 1054 8) ∧ a (.virt 4175) = a (.wire 1054 9) ∧ a (.wire 22 35) = a (.wire 1054 10) ∧ a (.wire 22 35) = a (.wire 1054 12) ∧ a (.virt 4176) = a (.wire 1054 13) ∧ a (.wire 22 35) = a (.wire 1054 14) ∧ a (.wire 22 35) = a (.wire 1054 16) ∧ a (.virt 4177) = a (.wire 1054 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2034, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2034, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2035 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 22 35) = a (.wire 1054 18) ∧ a (.wire 22 35) = a (.wire 1054 20) ∧ a (.virt 4178) = a (.wire 1054 21) ∧ a (.wire 22 35) = a (.wire 1054 22) ∧ a (.wire 22 35) = a (.wire 1054 24) ∧ a (.virt 4179) = a (.wire 1054 25) ∧ a (.wire 22 35) = a (.wire 1054 26) ∧ a (.wire 22 35) = a (.wire 1054 28) ∧ a (.virt 4180) = a (.wire 1054 29) ∧ a (.wire 22 35) = a (.wire 1054 30) ∧ a (.wire 22 35) = a (.wire 1054 32) ∧ a (.virt 4181) = a (.wire 1054 33) ∧ a (.wire 22 35) = a (.wire 1054 34) ∧ a (.wire 22 35) = a (.wire 1054 36) ∧ a (.virt 4182) = a (.wire 1054 37) ∧ a (.wire 22 35) = a (.wire 1054 38) ∧ a (.wire 22 35) = a (.wire 1054 40) ∧ a (.virt 4183) = a (.wire 1054 41) ∧ a (.wire 22 35) = a (.wire 1054 42) ∧ a (.wire 22 35) = a (.wire 1054 44) ∧ a (.virt 4184) = a (.wire 1054 45) ∧ a (.wire 22 35) = a (.wire 1054 46) ∧ a (.wire 22 35) = a (.wire 1054 48) ∧ a (.virt 4185) = a (.wire 1054 49) ∧ a (.wire 22 35) = a (.wire 1054 50) ∧ a (.wire 22 35) = a (.wire 1054 52) ∧ a (.virt 4186) = a (.wire 1054 53) ∧ a (.wire 22 35) = a (.wire 1054 54) ∧ a (.wire 22 35) = a (.wire 1054 56) ∧ a (.virt 4187) = a (.wire 1054 57) ∧ a (.wire 22 35) = a (.wire 1054 58) ∧ a (.wire 22 35) = a (.wire 1054 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2035, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2035, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2036 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 4188) = a (.wire 1054 61) ∧ a (.wire 22 35) = a (.wire 1054 62) ∧ a (.wire 22 35) = a (.wire 1054 64) ∧ a (.virt 4189) = a (.wire 1054 65) ∧ a (.wire 22 35) = a (.wire 1054 66) ∧ a (.wire 22 35) = a (.wire 1054 68) ∧ a (.virt 4190) = a (.wire 1054 69) ∧ a (.wire 22 35) = a (.wire 1054 70) ∧ a (.wire 22 35) = a (.wire 1054 72) ∧ a (.virt 4191) = a (.wire 1054 73) ∧ a (.wire 22 35) = a (.wire 1054 74) ∧ a (.wire 22 35) = a (.wire 1054 76) ∧ a (.virt 4192) = a (.wire 1054 77) ∧ a (.wire 22 35) = a (.wire 1054 78) ∧ a (.wire 22 35) = a (.wire 1055 0) ∧ a (.virt 4193) = a (.wire 1055 1) ∧ a (.wire 22 35) = a (.wire 1055 2) ∧ a (.wire 22 35) = a (.wire 1055 4) ∧ a (.virt 4194) = a (.wire 1055 5) ∧ a (.wire 22 35) = a (.wire 1055 6) ∧ a (.wire 22 35) = a (.wire 1055 8) ∧ a (.virt 4195) = a (.wire 1055 9) ∧ a (.wire 22 35) = a (.wire 1055 10) ∧ a (.wire 22 35) = a (.wire 1055 12) ∧ a (.virt 4196) = a (.wire 1055 13) ∧ a (.wire 22 35) = a (.wire 1055 14) ∧ a (.wire 22 35) = a (.wire 1055 16) ∧ a (.virt 4197) = a (.wire 1055 17) ∧ a (.wire 22 35) = a (.wire 1055 18) ∧ a (.wire 22 35) = a (.wire 1055 20) ∧ a (.virt 4198) = a (.wire 1055 21) ∧ a (.wire 22 35) = a (.wire 1055 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2036, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2036, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2037 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 22 35) = a (.wire 1055 24) ∧ a (.virt 4199) = a (.wire 1055 25) ∧ a (.wire 22 35) = a (.wire 1055 26) ∧ a (.wire 22 35) = a (.wire 1055 28) ∧ a (.virt 4200) = a (.wire 1055 29) ∧ a (.wire 22 35) = a (.wire 1055 30) ∧ a (.wire 22 35) = a (.wire 1055 32) ∧ a (.virt 4201) = a (.wire 1055 33) ∧ a (.wire 22 35) = a (.wire 1055 34) ∧ a (.wire 22 71) = a (.wire 1055 36) ∧ a (.virt 4370) = a (.wire 1055 37) ∧ a (.wire 22 71) = a (.wire 1055 38) ∧ a (.wire 22 71) = a (.wire 1055 40) ∧ a (.virt 4371) = a (.wire 1055 41) ∧ a (.wire 22 71) = a (.wire 1055 42) ∧ a (.wire 22 71) = a (.wire 1055 44) ∧ a (.virt 4372) = a (.wire 1055 45) ∧ a (.wire 22 71) = a (.wire 1055 46) ∧ a (.wire 22 71) = a (.wire 1055 48) ∧ a (.virt 4373) = a (.wire 1055 49) ∧ a (.wire 22 71) = a (.wire 1055 50) ∧ a (.wire 22 71) = a (.wire 1055 52) ∧ a (.virt 4374) = a (.wire 1055 53) ∧ a (.wire 22 71) = a (.wire 1055 54) ∧ a (.wire 22 71) = a (.wire 1055 56) ∧ a (.virt 4375) = a (.wire 1055 57) ∧ a (.wire 22 71) = a (.wire 1055 58) ∧ a (.wire 22 71) = a (.wire 1055 60) ∧ a (.virt 4376) = a (.wire 1055 61) ∧ a (.wire 22 71) = a (.wire 1055 62) ∧ a (.wire 22 71) = a (.wire 1055 64) ∧ a (.virt 4377) = a (.wire 1055 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2037, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2037, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2038 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 22 71) = a (.wire 1055 66) ∧ a (.wire 22 71) = a (.wire 1055 68) ∧ a (.virt 4378) = a (.wire 1055 69) ∧ a (.wire 22 71) = a (.wire 1055 70) ∧ a (.wire 22 71) = a (.wire 1055 72) ∧ a (.virt 4379) = a (.wire 1055 73) ∧ a (.wire 22 71) = a (.wire 1055 74) ∧ a (.wire 22 71) = a (.wire 1055 76) ∧ a (.virt 4380) = a (.wire 1055 77) ∧ a (.wire 22 71) = a (.wire 1055 78) ∧ a (.wire 22 71) = a (.wire 1056 0) ∧ a (.virt 4381) = a (.wire 1056 1) ∧ a (.wire 22 71) = a (.wire 1056 2) ∧ a (.wire 22 71) = a (.wire 1056 4) ∧ a (.virt 4382) = a (.wire 1056 5) ∧ a (.wire 22 71) = a (.wire 1056 6) ∧ a (.wire 22 71) = a (.wire 1056 8) ∧ a (.virt 4383) = a (.wire 1056 9) ∧ a (.wire 22 71) = a (.wire 1056 10) ∧ a (.wire 22 71) = a (.wire 1056 12) ∧ a (.virt 4384) = a (.wire 1056 13) ∧ a (.wire 22 71) = a (.wire 1056 14) ∧ a (.wire 22 71) = a (.wire 1056 16) ∧ a (.virt 4385) = a (.wire 1056 17) ∧ a (.wire 22 71) = a (.wire 1056 18) ∧ a (.wire 22 71) = a (.wire 1056 20) ∧ a (.virt 4386) = a (.wire 1056 21) ∧ a (.wire 22 71) = a (.wire 1056 22) ∧ a (.wire 22 71) = a (.wire 1056 24) ∧ a (.virt 4387) = a (.wire 1056 25) ∧ a (.wire 22 71) = a (.wire 1056 26) ∧ a (.wire 22 71) = a (.wire 1056 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2038, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2038, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2039 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 4388) = a (.wire 1056 29) ∧ a (.wire 22 71) = a (.wire 1056 30) ∧ a (.wire 22 71) = a (.wire 1056 32) ∧ a (.virt 4389) = a (.wire 1056 33) ∧ a (.wire 22 71) = a (.wire 1056 34) ∧ a (.wire 22 71) = a (.wire 1056 36) ∧ a (.virt 4390) = a (.wire 1056 37) ∧ a (.wire 22 71) = a (.wire 1056 38) ∧ a (.wire 22 71) = a (.wire 1056 40) ∧ a (.virt 4391) = a (.wire 1056 41) ∧ a (.wire 22 71) = a (.wire 1056 42) ∧ a (.wire 22 71) = a (.wire 1056 44) ∧ a (.virt 4392) = a (.wire 1056 45) ∧ a (.wire 22 71) = a (.wire 1056 46) ∧ a (.wire 22 71) = a (.wire 1056 48) ∧ a (.virt 4393) = a (.wire 1056 49) ∧ a (.wire 22 71) = a (.wire 1056 50) ∧ a (.wire 22 71) = a (.wire 1056 52) ∧ a (.virt 4394) = a (.wire 1056 53) ∧ a (.wire 22 71) = a (.wire 1056 54) ∧ a (.wire 22 71) = a (.wire 1056 56) ∧ a (.virt 4395) = a (.wire 1056 57) ∧ a (.wire 22 71) = a (.wire 1056 58) ∧ a (.wire 22 71) = a (.wire 1056 60) ∧ a (.virt 4396) = a (.wire 1056 61) ∧ a (.wire 22 71) = a (.wire 1056 62) ∧ a (.wire 22 71) = a (.wire 1056 64) ∧ a (.virt 4397) = a (.wire 1056 65) ∧ a (.wire 22 71) = a (.wire 1056 66) ∧ a (.wire 22 71) = a (.wire 1056 68) ∧ a (.virt 4398) = a (.wire 1056 69) ∧ a (.wire 22 71) = a (.wire 1056 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2039, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2039, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2040 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 22 71) = a (.wire 1056 72) ∧ a (.virt 4399) = a (.wire 1056 73) ∧ a (.wire 22 71) = a (.wire 1056 74) ∧ a (.wire 22 71) = a (.wire 1056 76) ∧ a (.virt 4400) = a (.wire 1056 77) ∧ a (.wire 22 71) = a (.wire 1056 78) ∧ a (.wire 22 71) = a (.wire 1057 0) ∧ a (.virt 4401) = a (.wire 1057 1) ∧ a (.wire 22 71) = a (.wire 1057 2) ∧ a (.wire 24 27) = a (.wire 1057 4) ∧ a (.virt 4570) = a (.wire 1057 5) ∧ a (.wire 24 27) = a (.wire 1057 6) ∧ a (.wire 24 27) = a (.wire 1057 8) ∧ a (.virt 4571) = a (.wire 1057 9) ∧ a (.wire 24 27) = a (.wire 1057 10) ∧ a (.wire 24 27) = a (.wire 1057 12) ∧ a (.virt 4572) = a (.wire 1057 13) ∧ a (.wire 24 27) = a (.wire 1057 14) ∧ a (.wire 24 27) = a (.wire 1057 16) ∧ a (.virt 4573) = a (.wire 1057 17) ∧ a (.wire 24 27) = a (.wire 1057 18) ∧ a (.wire 24 27) = a (.wire 1057 20) ∧ a (.virt 4574) = a (.wire 1057 21) ∧ a (.wire 24 27) = a (.wire 1057 22) ∧ a (.wire 24 27) = a (.wire 1057 24) ∧ a (.virt 4575) = a (.wire 1057 25) ∧ a (.wire 24 27) = a (.wire 1057 26) ∧ a (.wire 24 27) = a (.wire 1057 28) ∧ a (.virt 4576) = a (.wire 1057 29) ∧ a (.wire 24 27) = a (.wire 1057 30) ∧ a (.wire 24 27) = a (.wire 1057 32) ∧ a (.virt 4577) = a (.wire 1057 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2040, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2040, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2041 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 24 27) = a (.wire 1057 34) ∧ a (.wire 24 27) = a (.wire 1057 36) ∧ a (.virt 4578) = a (.wire 1057 37) ∧ a (.wire 24 27) = a (.wire 1057 38) ∧ a (.wire 24 27) = a (.wire 1057 40) ∧ a (.virt 4579) = a (.wire 1057 41) ∧ a (.wire 24 27) = a (.wire 1057 42) ∧ a (.wire 24 27) = a (.wire 1057 44) ∧ a (.virt 4580) = a (.wire 1057 45) ∧ a (.wire 24 27) = a (.wire 1057 46) ∧ a (.wire 24 27) = a (.wire 1057 48) ∧ a (.virt 4581) = a (.wire 1057 49) ∧ a (.wire 24 27) = a (.wire 1057 50) ∧ a (.wire 24 27) = a (.wire 1057 52) ∧ a (.virt 4582) = a (.wire 1057 53) ∧ a (.wire 24 27) = a (.wire 1057 54) ∧ a (.wire 24 27) = a (.wire 1057 56) ∧ a (.virt 4583) = a (.wire 1057 57) ∧ a (.wire 24 27) = a (.wire 1057 58) ∧ a (.wire 24 27) = a (.wire 1057 60) ∧ a (.virt 4584) = a (.wire 1057 61) ∧ a (.wire 24 27) = a (.wire 1057 62) ∧ a (.wire 24 27) = a (.wire 1057 64) ∧ a (.virt 4585) = a (.wire 1057 65) ∧ a (.wire 24 27) = a (.wire 1057 66) ∧ a (.wire 24 27) = a (.wire 1057 68) ∧ a (.virt 4586) = a (.wire 1057 69) ∧ a (.wire 24 27) = a (.wire 1057 70) ∧ a (.wire 24 27) = a (.wire 1057 72) ∧ a (.virt 4587) = a (.wire 1057 73) ∧ a (.wire 24 27) = a (.wire 1057 74) ∧ a (.wire 24 27) = a (.wire 1057 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2041, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2041, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2042 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 4588) = a (.wire 1057 77) ∧ a (.wire 24 27) = a (.wire 1057 78) ∧ a (.wire 24 27) = a (.wire 1058 0) ∧ a (.virt 4589) = a (.wire 1058 1) ∧ a (.wire 24 27) = a (.wire 1058 2) ∧ a (.wire 24 27) = a (.wire 1058 4) ∧ a (.virt 4590) = a (.wire 1058 5) ∧ a (.wire 24 27) = a (.wire 1058 6) ∧ a (.wire 24 27) = a (.wire 1058 8) ∧ a (.virt 4591) = a (.wire 1058 9) ∧ a (.wire 24 27) = a (.wire 1058 10) ∧ a (.wire 24 27) = a (.wire 1058 12) ∧ a (.virt 4592) = a (.wire 1058 13) ∧ a (.wire 24 27) = a (.wire 1058 14) ∧ a (.wire 24 27) = a (.wire 1058 16) ∧ a (.virt 4593) = a (.wire 1058 17) ∧ a (.wire 24 27) = a (.wire 1058 18) ∧ a (.wire 24 27) = a (.wire 1058 20) ∧ a (.virt 4594) = a (.wire 1058 21) ∧ a (.wire 24 27) = a (.wire 1058 22) ∧ a (.wire 24 27) = a (.wire 1058 24) ∧ a (.virt 4595) = a (.wire 1058 25) ∧ a (.wire 24 27) = a (.wire 1058 26) ∧ a (.wire 24 27) = a (.wire 1058 28) ∧ a (.virt 4596) = a (.wire 1058 29) ∧ a (.wire 24 27) = a (.wire 1058 30) ∧ a (.wire 24 27) = a (.wire 1058 32) ∧ a (.virt 4597) = a (.wire 1058 33) ∧ a (.wire 24 27) = a (.wire 1058 34) ∧ a (.wire 24 27) = a (.wire 1058 36) ∧ a (.virt 4598) = a (.wire 1058 37) ∧ a (.wire 24 27) = a (.wire 1058 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2042, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2042, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2043 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 24 27) = a (.wire 1058 40) ∧ a (.virt 4599) = a (.wire 1058 41) ∧ a (.wire 24 27) = a (.wire 1058 42) ∧ a (.wire 24 27) = a (.wire 1058 44) ∧ a (.virt 4600) = a (.wire 1058 45) ∧ a (.wire 24 27) = a (.wire 1058 46) ∧ a (.wire 24 27) = a (.wire 1058 48) ∧ a (.virt 4601) = a (.wire 1058 49) ∧ a (.wire 24 27) = a (.wire 1058 50) ∧ a (.wire 24 63) = a (.wire 1058 52) ∧ a (.virt 4770) = a (.wire 1058 53) ∧ a (.wire 24 63) = a (.wire 1058 54) ∧ a (.wire 24 63) = a (.wire 1058 56) ∧ a (.virt 4771) = a (.wire 1058 57) ∧ a (.wire 24 63) = a (.wire 1058 58) ∧ a (.wire 24 63) = a (.wire 1058 60) ∧ a (.virt 4772) = a (.wire 1058 61) ∧ a (.wire 24 63) = a (.wire 1058 62) ∧ a (.wire 24 63) = a (.wire 1058 64) ∧ a (.virt 4773) = a (.wire 1058 65) ∧ a (.wire 24 63) = a (.wire 1058 66) ∧ a (.wire 24 63) = a (.wire 1058 68) ∧ a (.virt 4774) = a (.wire 1058 69) ∧ a (.wire 24 63) = a (.wire 1058 70) ∧ a (.wire 24 63) = a (.wire 1058 72) ∧ a (.virt 4775) = a (.wire 1058 73) ∧ a (.wire 24 63) = a (.wire 1058 74) ∧ a (.wire 24 63) = a (.wire 1058 76) ∧ a (.virt 4776) = a (.wire 1058 77) ∧ a (.wire 24 63) = a (.wire 1058 78) ∧ a (.wire 24 63) = a (.wire 1059 0) ∧ a (.virt 4777) = a (.wire 1059 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2043, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2043, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2044 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 24 63) = a (.wire 1059 2) ∧ a (.wire 24 63) = a (.wire 1059 4) ∧ a (.virt 4778) = a (.wire 1059 5) ∧ a (.wire 24 63) = a (.wire 1059 6) ∧ a (.wire 24 63) = a (.wire 1059 8) ∧ a (.virt 4779) = a (.wire 1059 9) ∧ a (.wire 24 63) = a (.wire 1059 10) ∧ a (.wire 24 63) = a (.wire 1059 12) ∧ a (.virt 4780) = a (.wire 1059 13) ∧ a (.wire 24 63) = a (.wire 1059 14) ∧ a (.wire 24 63) = a (.wire 1059 16) ∧ a (.virt 4781) = a (.wire 1059 17) ∧ a (.wire 24 63) = a (.wire 1059 18) ∧ a (.wire 24 63) = a (.wire 1059 20) ∧ a (.virt 4782) = a (.wire 1059 21) ∧ a (.wire 24 63) = a (.wire 1059 22) ∧ a (.wire 24 63) = a (.wire 1059 24) ∧ a (.virt 4783) = a (.wire 1059 25) ∧ a (.wire 24 63) = a (.wire 1059 26) ∧ a (.wire 24 63) = a (.wire 1059 28) ∧ a (.virt 4784) = a (.wire 1059 29) ∧ a (.wire 24 63) = a (.wire 1059 30) ∧ a (.wire 24 63) = a (.wire 1059 32) ∧ a (.virt 4785) = a (.wire 1059 33) ∧ a (.wire 24 63) = a (.wire 1059 34) ∧ a (.wire 24 63) = a (.wire 1059 36) ∧ a (.virt 4786) = a (.wire 1059 37) ∧ a (.wire 24 63) = a (.wire 1059 38) ∧ a (.wire 24 63) = a (.wire 1059 40) ∧ a (.virt 4787) = a (.wire 1059 41) ∧ a (.wire 24 63) = a (.wire 1059 42) ∧ a (.wire 24 63) = a (.wire 1059 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2044, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2044, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2045 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 4788) = a (.wire 1059 45) ∧ a (.wire 24 63) = a (.wire 1059 46) ∧ a (.wire 24 63) = a (.wire 1059 48) ∧ a (.virt 4789) = a (.wire 1059 49) ∧ a (.wire 24 63) = a (.wire 1059 50) ∧ a (.wire 24 63) = a (.wire 1059 52) ∧ a (.virt 4790) = a (.wire 1059 53) ∧ a (.wire 24 63) = a (.wire 1059 54) ∧ a (.wire 24 63) = a (.wire 1059 56) ∧ a (.virt 4791) = a (.wire 1059 57) ∧ a (.wire 24 63) = a (.wire 1059 58) ∧ a (.wire 24 63) = a (.wire 1059 60) ∧ a (.virt 4792) = a (.wire 1059 61) ∧ a (.wire 24 63) = a (.wire 1059 62) ∧ a (.wire 24 63) = a (.wire 1059 64) ∧ a (.virt 4793) = a (.wire 1059 65) ∧ a (.wire 24 63) = a (.wire 1059 66) ∧ a (.wire 24 63) = a (.wire 1059 68) ∧ a (.virt 4794) = a (.wire 1059 69) ∧ a (.wire 24 63) = a (.wire 1059 70) ∧ a (.wire 24 63) = a (.wire 1059 72) ∧ a (.virt 4795) = a (.wire 1059 73) ∧ a (.wire 24 63) = a (.wire 1059 74) ∧ a (.wire 24 63) = a (.wire 1059 76) ∧ a (.virt 4796) = a (.wire 1059 77) ∧ a (.wire 24 63) = a (.wire 1059 78) ∧ a (.wire 24 63) = a (.wire 1060 0) ∧ a (.virt 4797) = a (.wire 1060 1) ∧ a (.wire 24 63) = a (.wire 1060 2) ∧ a (.wire 24 63) = a (.wire 1060 4) ∧ a (.virt 4798) = a (.wire 1060 5) ∧ a (.wire 24 63) = a (.wire 1060 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2045, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2045, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2046 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 24 63) = a (.wire 1060 8) ∧ a (.virt 4799) = a (.wire 1060 9) ∧ a (.wire 24 63) = a (.wire 1060 10) ∧ a (.wire 24 63) = a (.wire 1060 12) ∧ a (.virt 4800) = a (.wire 1060 13) ∧ a (.wire 24 63) = a (.wire 1060 14) ∧ a (.wire 24 63) = a (.wire 1060 16) ∧ a (.virt 4801) = a (.wire 1060 17) ∧ a (.wire 24 63) = a (.wire 1060 18) ∧ a (.wire 27 19) = a (.wire 1060 20) ∧ a (.virt 4970) = a (.wire 1060 21) ∧ a (.wire 27 19) = a (.wire 1060 22) ∧ a (.wire 27 19) = a (.wire 1060 24) ∧ a (.virt 4971) = a (.wire 1060 25) ∧ a (.wire 27 19) = a (.wire 1060 26) ∧ a (.wire 27 19) = a (.wire 1060 28) ∧ a (.virt 4972) = a (.wire 1060 29) ∧ a (.wire 27 19) = a (.wire 1060 30) ∧ a (.wire 27 19) = a (.wire 1060 32) ∧ a (.virt 4973) = a (.wire 1060 33) ∧ a (.wire 27 19) = a (.wire 1060 34) ∧ a (.wire 27 19) = a (.wire 1060 36) ∧ a (.virt 4974) = a (.wire 1060 37) ∧ a (.wire 27 19) = a (.wire 1060 38) ∧ a (.wire 27 19) = a (.wire 1060 40) ∧ a (.virt 4975) = a (.wire 1060 41) ∧ a (.wire 27 19) = a (.wire 1060 42) ∧ a (.wire 27 19) = a (.wire 1060 44) ∧ a (.virt 4976) = a (.wire 1060 45) ∧ a (.wire 27 19) = a (.wire 1060 46) ∧ a (.wire 27 19) = a (.wire 1060 48) ∧ a (.virt 4977) = a (.wire 1060 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2046, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2046, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2047 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 27 19) = a (.wire 1060 50) ∧ a (.wire 27 19) = a (.wire 1060 52) ∧ a (.virt 4978) = a (.wire 1060 53) ∧ a (.wire 27 19) = a (.wire 1060 54) ∧ a (.wire 27 19) = a (.wire 1060 56) ∧ a (.virt 4979) = a (.wire 1060 57) ∧ a (.wire 27 19) = a (.wire 1060 58) ∧ a (.wire 27 19) = a (.wire 1060 60) ∧ a (.virt 4980) = a (.wire 1060 61) ∧ a (.wire 27 19) = a (.wire 1060 62) ∧ a (.wire 27 19) = a (.wire 1060 64) ∧ a (.virt 4981) = a (.wire 1060 65) ∧ a (.wire 27 19) = a (.wire 1060 66) ∧ a (.wire 27 19) = a (.wire 1060 68) ∧ a (.virt 4982) = a (.wire 1060 69) ∧ a (.wire 27 19) = a (.wire 1060 70) ∧ a (.wire 27 19) = a (.wire 1060 72) ∧ a (.virt 4983) = a (.wire 1060 73) ∧ a (.wire 27 19) = a (.wire 1060 74) ∧ a (.wire 27 19) = a (.wire 1060 76) ∧ a (.virt 4984) = a (.wire 1060 77) ∧ a (.wire 27 19) = a (.wire 1060 78) ∧ a (.wire 27 19) = a (.wire 1061 0) ∧ a (.virt 4985) = a (.wire 1061 1) ∧ a (.wire 27 19) = a (.wire 1061 2) ∧ a (.wire 27 19) = a (.wire 1061 4) ∧ a (.virt 4986) = a (.wire 1061 5) ∧ a (.wire 27 19) = a (.wire 1061 6) ∧ a (.wire 27 19) = a (.wire 1061 8) ∧ a (.virt 4987) = a (.wire 1061 9) ∧ a (.wire 27 19) = a (.wire 1061 10) ∧ a (.wire 27 19) = a (.wire 1061 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2047, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2047, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2048 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 4988) = a (.wire 1061 13) ∧ a (.wire 27 19) = a (.wire 1061 14) ∧ a (.wire 27 19) = a (.wire 1061 16) ∧ a (.virt 4989) = a (.wire 1061 17) ∧ a (.wire 27 19) = a (.wire 1061 18) ∧ a (.wire 27 19) = a (.wire 1061 20) ∧ a (.virt 4990) = a (.wire 1061 21) ∧ a (.wire 27 19) = a (.wire 1061 22) ∧ a (.wire 27 19) = a (.wire 1061 24) ∧ a (.virt 4991) = a (.wire 1061 25) ∧ a (.wire 27 19) = a (.wire 1061 26) ∧ a (.wire 27 19) = a (.wire 1061 28) ∧ a (.virt 4992) = a (.wire 1061 29) ∧ a (.wire 27 19) = a (.wire 1061 30) ∧ a (.wire 27 19) = a (.wire 1061 32) ∧ a (.virt 4993) = a (.wire 1061 33) ∧ a (.wire 27 19) = a (.wire 1061 34) ∧ a (.wire 27 19) = a (.wire 1061 36) ∧ a (.virt 4994) = a (.wire 1061 37) ∧ a (.wire 27 19) = a (.wire 1061 38) ∧ a (.wire 27 19) = a (.wire 1061 40) ∧ a (.virt 4995) = a (.wire 1061 41) ∧ a (.wire 27 19) = a (.wire 1061 42) ∧ a (.wire 27 19) = a (.wire 1061 44) ∧ a (.virt 4996) = a (.wire 1061 45) ∧ a (.wire 27 19) = a (.wire 1061 46) ∧ a (.wire 27 19) = a (.wire 1061 48) ∧ a (.virt 4997) = a (.wire 1061 49) ∧ a (.wire 27 19) = a (.wire 1061 50) ∧ a (.wire 27 19) = a (.wire 1061 52) ∧ a (.virt 4998) = a (.wire 1061 53) ∧ a (.wire 27 19) = a (.wire 1061 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2048, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2048, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2049 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 27 19) = a (.wire 1061 56) ∧ a (.virt 4999) = a (.wire 1061 57) ∧ a (.wire 27 19) = a (.wire 1061 58) ∧ a (.wire 27 19) = a (.wire 1061 60) ∧ a (.virt 5000) = a (.wire 1061 61) ∧ a (.wire 27 19) = a (.wire 1061 62) ∧ a (.wire 27 19) = a (.wire 1061 64) ∧ a (.virt 5001) = a (.wire 1061 65) ∧ a (.wire 27 19) = a (.wire 1061 66) ∧ a (.wire 27 55) = a (.wire 1061 68) ∧ a (.virt 5170) = a (.wire 1061 69) ∧ a (.wire 27 55) = a (.wire 1061 70) ∧ a (.wire 27 55) = a (.wire 1061 72) ∧ a (.virt 5171) = a (.wire 1061 73) ∧ a (.wire 27 55) = a (.wire 1061 74) ∧ a (.wire 27 55) = a (.wire 1061 76) ∧ a (.virt 5172) = a (.wire 1061 77) ∧ a (.wire 27 55) = a (.wire 1061 78) ∧ a (.wire 27 55) = a (.wire 1062 0) ∧ a (.virt 5173) = a (.wire 1062 1) ∧ a (.wire 27 55) = a (.wire 1062 2) ∧ a (.wire 27 55) = a (.wire 1062 4) ∧ a (.virt 5174) = a (.wire 1062 5) ∧ a (.wire 27 55) = a (.wire 1062 6) ∧ a (.wire 27 55) = a (.wire 1062 8) ∧ a (.virt 5175) = a (.wire 1062 9) ∧ a (.wire 27 55) = a (.wire 1062 10) ∧ a (.wire 27 55) = a (.wire 1062 12) ∧ a (.virt 5176) = a (.wire 1062 13) ∧ a (.wire 27 55) = a (.wire 1062 14) ∧ a (.wire 27 55) = a (.wire 1062 16) ∧ a (.virt 5177) = a (.wire 1062 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2049, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2049, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2050 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 27 55) = a (.wire 1062 18) ∧ a (.wire 27 55) = a (.wire 1062 20) ∧ a (.virt 5178) = a (.wire 1062 21) ∧ a (.wire 27 55) = a (.wire 1062 22) ∧ a (.wire 27 55) = a (.wire 1062 24) ∧ a (.virt 5179) = a (.wire 1062 25) ∧ a (.wire 27 55) = a (.wire 1062 26) ∧ a (.wire 27 55) = a (.wire 1062 28) ∧ a (.virt 5180) = a (.wire 1062 29) ∧ a (.wire 27 55) = a (.wire 1062 30) ∧ a (.wire 27 55) = a (.wire 1062 32) ∧ a (.virt 5181) = a (.wire 1062 33) ∧ a (.wire 27 55) = a (.wire 1062 34) ∧ a (.wire 27 55) = a (.wire 1062 36) ∧ a (.virt 5182) = a (.wire 1062 37) ∧ a (.wire 27 55) = a (.wire 1062 38) ∧ a (.wire 27 55) = a (.wire 1062 40) ∧ a (.virt 5183) = a (.wire 1062 41) ∧ a (.wire 27 55) = a (.wire 1062 42) ∧ a (.wire 27 55) = a (.wire 1062 44) ∧ a (.virt 5184) = a (.wire 1062 45) ∧ a (.wire 27 55) = a (.wire 1062 46) ∧ a (.wire 27 55) = a (.wire 1062 48) ∧ a (.virt 5185) = a (.wire 1062 49) ∧ a (.wire 27 55) = a (.wire 1062 50) ∧ a (.wire 27 55) = a (.wire 1062 52) ∧ a (.virt 5186) = a (.wire 1062 53) ∧ a (.wire 27 55) = a (.wire 1062 54) ∧ a (.wire 27 55) = a (.wire 1062 56) ∧ a (.virt 5187) = a (.wire 1062 57) ∧ a (.wire 27 55) = a (.wire 1062 58) ∧ a (.wire 27 55) = a (.wire 1062 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2050, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2050, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2051 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 5188) = a (.wire 1062 61) ∧ a (.wire 27 55) = a (.wire 1062 62) ∧ a (.wire 27 55) = a (.wire 1062 64) ∧ a (.virt 5189) = a (.wire 1062 65) ∧ a (.wire 27 55) = a (.wire 1062 66) ∧ a (.wire 27 55) = a (.wire 1062 68) ∧ a (.virt 5190) = a (.wire 1062 69) ∧ a (.wire 27 55) = a (.wire 1062 70) ∧ a (.wire 27 55) = a (.wire 1062 72) ∧ a (.virt 5191) = a (.wire 1062 73) ∧ a (.wire 27 55) = a (.wire 1062 74) ∧ a (.wire 27 55) = a (.wire 1062 76) ∧ a (.virt 5192) = a (.wire 1062 77) ∧ a (.wire 27 55) = a (.wire 1062 78) ∧ a (.wire 27 55) = a (.wire 1063 0) ∧ a (.virt 5193) = a (.wire 1063 1) ∧ a (.wire 27 55) = a (.wire 1063 2) ∧ a (.wire 27 55) = a (.wire 1063 4) ∧ a (.virt 5194) = a (.wire 1063 5) ∧ a (.wire 27 55) = a (.wire 1063 6) ∧ a (.wire 27 55) = a (.wire 1063 8) ∧ a (.virt 5195) = a (.wire 1063 9) ∧ a (.wire 27 55) = a (.wire 1063 10) ∧ a (.wire 27 55) = a (.wire 1063 12) ∧ a (.virt 5196) = a (.wire 1063 13) ∧ a (.wire 27 55) = a (.wire 1063 14) ∧ a (.wire 27 55) = a (.wire 1063 16) ∧ a (.virt 5197) = a (.wire 1063 17) ∧ a (.wire 27 55) = a (.wire 1063 18) ∧ a (.wire 27 55) = a (.wire 1063 20) ∧ a (.virt 5198) = a (.wire 1063 21) ∧ a (.wire 27 55) = a (.wire 1063 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2051, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2051, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2052 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 27 55) = a (.wire 1063 24) ∧ a (.virt 5199) = a (.wire 1063 25) ∧ a (.wire 27 55) = a (.wire 1063 26) ∧ a (.wire 27 55) = a (.wire 1063 28) ∧ a (.virt 5200) = a (.wire 1063 29) ∧ a (.wire 27 55) = a (.wire 1063 30) ∧ a (.wire 27 55) = a (.wire 1063 32) ∧ a (.virt 5201) = a (.wire 1063 33) ∧ a (.wire 27 55) = a (.wire 1063 34) ∧ a (.wire 29 11) = a (.wire 1063 36) ∧ a (.virt 5370) = a (.wire 1063 37) ∧ a (.wire 29 11) = a (.wire 1063 38) ∧ a (.wire 29 11) = a (.wire 1063 40) ∧ a (.virt 5371) = a (.wire 1063 41) ∧ a (.wire 29 11) = a (.wire 1063 42) ∧ a (.wire 29 11) = a (.wire 1063 44) ∧ a (.virt 5372) = a (.wire 1063 45) ∧ a (.wire 29 11) = a (.wire 1063 46) ∧ a (.wire 29 11) = a (.wire 1063 48) ∧ a (.virt 5373) = a (.wire 1063 49) ∧ a (.wire 29 11) = a (.wire 1063 50) ∧ a (.wire 29 11) = a (.wire 1063 52) ∧ a (.virt 5374) = a (.wire 1063 53) ∧ a (.wire 29 11) = a (.wire 1063 54) ∧ a (.wire 29 11) = a (.wire 1063 56) ∧ a (.virt 5375) = a (.wire 1063 57) ∧ a (.wire 29 11) = a (.wire 1063 58) ∧ a (.wire 29 11) = a (.wire 1063 60) ∧ a (.virt 5376) = a (.wire 1063 61) ∧ a (.wire 29 11) = a (.wire 1063 62) ∧ a (.wire 29 11) = a (.wire 1063 64) ∧ a (.virt 5377) = a (.wire 1063 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2052, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2052, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2053 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 29 11) = a (.wire 1063 66) ∧ a (.wire 29 11) = a (.wire 1063 68) ∧ a (.virt 5378) = a (.wire 1063 69) ∧ a (.wire 29 11) = a (.wire 1063 70) ∧ a (.wire 29 11) = a (.wire 1063 72) ∧ a (.virt 5379) = a (.wire 1063 73) ∧ a (.wire 29 11) = a (.wire 1063 74) ∧ a (.wire 29 11) = a (.wire 1063 76) ∧ a (.virt 5380) = a (.wire 1063 77) ∧ a (.wire 29 11) = a (.wire 1063 78) ∧ a (.wire 29 11) = a (.wire 1064 0) ∧ a (.virt 5381) = a (.wire 1064 1) ∧ a (.wire 29 11) = a (.wire 1064 2) ∧ a (.wire 29 11) = a (.wire 1064 4) ∧ a (.virt 5382) = a (.wire 1064 5) ∧ a (.wire 29 11) = a (.wire 1064 6) ∧ a (.wire 29 11) = a (.wire 1064 8) ∧ a (.virt 5383) = a (.wire 1064 9) ∧ a (.wire 29 11) = a (.wire 1064 10) ∧ a (.wire 29 11) = a (.wire 1064 12) ∧ a (.virt 5384) = a (.wire 1064 13) ∧ a (.wire 29 11) = a (.wire 1064 14) ∧ a (.wire 29 11) = a (.wire 1064 16) ∧ a (.virt 5385) = a (.wire 1064 17) ∧ a (.wire 29 11) = a (.wire 1064 18) ∧ a (.wire 29 11) = a (.wire 1064 20) ∧ a (.virt 5386) = a (.wire 1064 21) ∧ a (.wire 29 11) = a (.wire 1064 22) ∧ a (.wire 29 11) = a (.wire 1064 24) ∧ a (.virt 5387) = a (.wire 1064 25) ∧ a (.wire 29 11) = a (.wire 1064 26) ∧ a (.wire 29 11) = a (.wire 1064 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2053, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2053, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2054 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 5388) = a (.wire 1064 29) ∧ a (.wire 29 11) = a (.wire 1064 30) ∧ a (.wire 29 11) = a (.wire 1064 32) ∧ a (.virt 5389) = a (.wire 1064 33) ∧ a (.wire 29 11) = a (.wire 1064 34) ∧ a (.wire 29 11) = a (.wire 1064 36) ∧ a (.virt 5390) = a (.wire 1064 37) ∧ a (.wire 29 11) = a (.wire 1064 38) ∧ a (.wire 29 11) = a (.wire 1064 40) ∧ a (.virt 5391) = a (.wire 1064 41) ∧ a (.wire 29 11) = a (.wire 1064 42) ∧ a (.wire 29 11) = a (.wire 1064 44) ∧ a (.virt 5392) = a (.wire 1064 45) ∧ a (.wire 29 11) = a (.wire 1064 46) ∧ a (.wire 29 11) = a (.wire 1064 48) ∧ a (.virt 5393) = a (.wire 1064 49) ∧ a (.wire 29 11) = a (.wire 1064 50) ∧ a (.wire 29 11) = a (.wire 1064 52) ∧ a (.virt 5394) = a (.wire 1064 53) ∧ a (.wire 29 11) = a (.wire 1064 54) ∧ a (.wire 29 11) = a (.wire 1064 56) ∧ a (.virt 5395) = a (.wire 1064 57) ∧ a (.wire 29 11) = a (.wire 1064 58) ∧ a (.wire 29 11) = a (.wire 1064 60) ∧ a (.virt 5396) = a (.wire 1064 61) ∧ a (.wire 29 11) = a (.wire 1064 62) ∧ a (.wire 29 11) = a (.wire 1064 64) ∧ a (.virt 5397) = a (.wire 1064 65) ∧ a (.wire 29 11) = a (.wire 1064 66) ∧ a (.wire 29 11) = a (.wire 1064 68) ∧ a (.virt 5398) = a (.wire 1064 69) ∧ a (.wire 29 11) = a (.wire 1064 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2054, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2054, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2055 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 29 11) = a (.wire 1064 72) ∧ a (.virt 5399) = a (.wire 1064 73) ∧ a (.wire 29 11) = a (.wire 1064 74) ∧ a (.wire 29 11) = a (.wire 1064 76) ∧ a (.virt 5400) = a (.wire 1064 77) ∧ a (.wire 29 11) = a (.wire 1064 78) ∧ a (.wire 29 11) = a (.wire 1065 0) ∧ a (.virt 5401) = a (.wire 1065 1) ∧ a (.wire 29 11) = a (.wire 1065 2) ∧ a (.wire 29 47) = a (.wire 1065 4) ∧ a (.virt 5570) = a (.wire 1065 5) ∧ a (.wire 29 47) = a (.wire 1065 6) ∧ a (.wire 29 47) = a (.wire 1065 8) ∧ a (.virt 5571) = a (.wire 1065 9) ∧ a (.wire 29 47) = a (.wire 1065 10) ∧ a (.wire 29 47) = a (.wire 1065 12) ∧ a (.virt 5572) = a (.wire 1065 13) ∧ a (.wire 29 47) = a (.wire 1065 14) ∧ a (.wire 29 47) = a (.wire 1065 16) ∧ a (.virt 5573) = a (.wire 1065 17) ∧ a (.wire 29 47) = a (.wire 1065 18) ∧ a (.wire 29 47) = a (.wire 1065 20) ∧ a (.virt 5574) = a (.wire 1065 21) ∧ a (.wire 29 47) = a (.wire 1065 22) ∧ a (.wire 29 47) = a (.wire 1065 24) ∧ a (.virt 5575) = a (.wire 1065 25) ∧ a (.wire 29 47) = a (.wire 1065 26) ∧ a (.wire 29 47) = a (.wire 1065 28) ∧ a (.virt 5576) = a (.wire 1065 29) ∧ a (.wire 29 47) = a (.wire 1065 30) ∧ a (.wire 29 47) = a (.wire 1065 32) ∧ a (.virt 5577) = a (.wire 1065 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2055, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2055, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2056 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 29 47) = a (.wire 1065 34) ∧ a (.wire 29 47) = a (.wire 1065 36) ∧ a (.virt 5578) = a (.wire 1065 37) ∧ a (.wire 29 47) = a (.wire 1065 38) ∧ a (.wire 29 47) = a (.wire 1065 40) ∧ a (.virt 5579) = a (.wire 1065 41) ∧ a (.wire 29 47) = a (.wire 1065 42) ∧ a (.wire 29 47) = a (.wire 1065 44) ∧ a (.virt 5580) = a (.wire 1065 45) ∧ a (.wire 29 47) = a (.wire 1065 46) ∧ a (.wire 29 47) = a (.wire 1065 48) ∧ a (.virt 5581) = a (.wire 1065 49) ∧ a (.wire 29 47) = a (.wire 1065 50) ∧ a (.wire 29 47) = a (.wire 1065 52) ∧ a (.virt 5582) = a (.wire 1065 53) ∧ a (.wire 29 47) = a (.wire 1065 54) ∧ a (.wire 29 47) = a (.wire 1065 56) ∧ a (.virt 5583) = a (.wire 1065 57) ∧ a (.wire 29 47) = a (.wire 1065 58) ∧ a (.wire 29 47) = a (.wire 1065 60) ∧ a (.virt 5584) = a (.wire 1065 61) ∧ a (.wire 29 47) = a (.wire 1065 62) ∧ a (.wire 29 47) = a (.wire 1065 64) ∧ a (.virt 5585) = a (.wire 1065 65) ∧ a (.wire 29 47) = a (.wire 1065 66) ∧ a (.wire 29 47) = a (.wire 1065 68) ∧ a (.virt 5586) = a (.wire 1065 69) ∧ a (.wire 29 47) = a (.wire 1065 70) ∧ a (.wire 29 47) = a (.wire 1065 72) ∧ a (.virt 5587) = a (.wire 1065 73) ∧ a (.wire 29 47) = a (.wire 1065 74) ∧ a (.wire 29 47) = a (.wire 1065 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2056, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2056, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2057 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 5588) = a (.wire 1065 77) ∧ a (.wire 29 47) = a (.wire 1065 78) ∧ a (.wire 29 47) = a (.wire 1066 0) ∧ a (.virt 5589) = a (.wire 1066 1) ∧ a (.wire 29 47) = a (.wire 1066 2) ∧ a (.wire 29 47) = a (.wire 1066 4) ∧ a (.virt 5590) = a (.wire 1066 5) ∧ a (.wire 29 47) = a (.wire 1066 6) ∧ a (.wire 29 47) = a (.wire 1066 8) ∧ a (.virt 5591) = a (.wire 1066 9) ∧ a (.wire 29 47) = a (.wire 1066 10) ∧ a (.wire 29 47) = a (.wire 1066 12) ∧ a (.virt 5592) = a (.wire 1066 13) ∧ a (.wire 29 47) = a (.wire 1066 14) ∧ a (.wire 29 47) = a (.wire 1066 16) ∧ a (.virt 5593) = a (.wire 1066 17) ∧ a (.wire 29 47) = a (.wire 1066 18) ∧ a (.wire 29 47) = a (.wire 1066 20) ∧ a (.virt 5594) = a (.wire 1066 21) ∧ a (.wire 29 47) = a (.wire 1066 22) ∧ a (.wire 29 47) = a (.wire 1066 24) ∧ a (.virt 5595) = a (.wire 1066 25) ∧ a (.wire 29 47) = a (.wire 1066 26) ∧ a (.wire 29 47) = a (.wire 1066 28) ∧ a (.virt 5596) = a (.wire 1066 29) ∧ a (.wire 29 47) = a (.wire 1066 30) ∧ a (.wire 29 47) = a (.wire 1066 32) ∧ a (.virt 5597) = a (.wire 1066 33) ∧ a (.wire 29 47) = a (.wire 1066 34) ∧ a (.wire 29 47) = a (.wire 1066 36) ∧ a (.virt 5598) = a (.wire 1066 37) ∧ a (.wire 29 47) = a (.wire 1066 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2057, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2057, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2058 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 29 47) = a (.wire 1066 40) ∧ a (.virt 5599) = a (.wire 1066 41) ∧ a (.wire 29 47) = a (.wire 1066 42) ∧ a (.wire 29 47) = a (.wire 1066 44) ∧ a (.virt 5600) = a (.wire 1066 45) ∧ a (.wire 29 47) = a (.wire 1066 46) ∧ a (.wire 29 47) = a (.wire 1066 48) ∧ a (.virt 5601) = a (.wire 1066 49) ∧ a (.wire 29 47) = a (.wire 1066 50) ∧ a (.wire 31 3) = a (.wire 1066 52) ∧ a (.virt 5770) = a (.wire 1066 53) ∧ a (.wire 31 3) = a (.wire 1066 54) ∧ a (.wire 31 3) = a (.wire 1066 56) ∧ a (.virt 5771) = a (.wire 1066 57) ∧ a (.wire 31 3) = a (.wire 1066 58) ∧ a (.wire 31 3) = a (.wire 1066 60) ∧ a (.virt 5772) = a (.wire 1066 61) ∧ a (.wire 31 3) = a (.wire 1066 62) ∧ a (.wire 31 3) = a (.wire 1066 64) ∧ a (.virt 5773) = a (.wire 1066 65) ∧ a (.wire 31 3) = a (.wire 1066 66) ∧ a (.wire 31 3) = a (.wire 1066 68) ∧ a (.virt 5774) = a (.wire 1066 69) ∧ a (.wire 31 3) = a (.wire 1066 70) ∧ a (.wire 31 3) = a (.wire 1066 72) ∧ a (.virt 5775) = a (.wire 1066 73) ∧ a (.wire 31 3) = a (.wire 1066 74) ∧ a (.wire 31 3) = a (.wire 1066 76) ∧ a (.virt 5776) = a (.wire 1066 77) ∧ a (.wire 31 3) = a (.wire 1066 78) ∧ a (.wire 31 3) = a (.wire 1067 0) ∧ a (.virt 5777) = a (.wire 1067 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2058, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2058, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2059 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 31 3) = a (.wire 1067 2) ∧ a (.wire 31 3) = a (.wire 1067 4) ∧ a (.virt 5778) = a (.wire 1067 5) ∧ a (.wire 31 3) = a (.wire 1067 6) ∧ a (.wire 31 3) = a (.wire 1067 8) ∧ a (.virt 5779) = a (.wire 1067 9) ∧ a (.wire 31 3) = a (.wire 1067 10) ∧ a (.wire 31 3) = a (.wire 1067 12) ∧ a (.virt 5780) = a (.wire 1067 13) ∧ a (.wire 31 3) = a (.wire 1067 14) ∧ a (.wire 31 3) = a (.wire 1067 16) ∧ a (.virt 5781) = a (.wire 1067 17) ∧ a (.wire 31 3) = a (.wire 1067 18) ∧ a (.wire 31 3) = a (.wire 1067 20) ∧ a (.virt 5782) = a (.wire 1067 21) ∧ a (.wire 31 3) = a (.wire 1067 22) ∧ a (.wire 31 3) = a (.wire 1067 24) ∧ a (.virt 5783) = a (.wire 1067 25) ∧ a (.wire 31 3) = a (.wire 1067 26) ∧ a (.wire 31 3) = a (.wire 1067 28) ∧ a (.virt 5784) = a (.wire 1067 29) ∧ a (.wire 31 3) = a (.wire 1067 30) ∧ a (.wire 31 3) = a (.wire 1067 32) ∧ a (.virt 5785) = a (.wire 1067 33) ∧ a (.wire 31 3) = a (.wire 1067 34) ∧ a (.wire 31 3) = a (.wire 1067 36) ∧ a (.virt 5786) = a (.wire 1067 37) ∧ a (.wire 31 3) = a (.wire 1067 38) ∧ a (.wire 31 3) = a (.wire 1067 40) ∧ a (.virt 5787) = a (.wire 1067 41) ∧ a (.wire 31 3) = a (.wire 1067 42) ∧ a (.wire 31 3) = a (.wire 1067 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2059, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2059, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2060 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 5788) = a (.wire 1067 45) ∧ a (.wire 31 3) = a (.wire 1067 46) ∧ a (.wire 31 3) = a (.wire 1067 48) ∧ a (.virt 5789) = a (.wire 1067 49) ∧ a (.wire 31 3) = a (.wire 1067 50) ∧ a (.wire 31 3) = a (.wire 1067 52) ∧ a (.virt 5790) = a (.wire 1067 53) ∧ a (.wire 31 3) = a (.wire 1067 54) ∧ a (.wire 31 3) = a (.wire 1067 56) ∧ a (.virt 5791) = a (.wire 1067 57) ∧ a (.wire 31 3) = a (.wire 1067 58) ∧ a (.wire 31 3) = a (.wire 1067 60) ∧ a (.virt 5792) = a (.wire 1067 61) ∧ a (.wire 31 3) = a (.wire 1067 62) ∧ a (.wire 31 3) = a (.wire 1067 64) ∧ a (.virt 5793) = a (.wire 1067 65) ∧ a (.wire 31 3) = a (.wire 1067 66) ∧ a (.wire 31 3) = a (.wire 1067 68) ∧ a (.virt 5794) = a (.wire 1067 69) ∧ a (.wire 31 3) = a (.wire 1067 70) ∧ a (.wire 31 3) = a (.wire 1067 72) ∧ a (.virt 5795) = a (.wire 1067 73) ∧ a (.wire 31 3) = a (.wire 1067 74) ∧ a (.wire 31 3) = a (.wire 1067 76) ∧ a (.virt 5796) = a (.wire 1067 77) ∧ a (.wire 31 3) = a (.wire 1067 78) ∧ a (.wire 31 3) = a (.wire 1068 0) ∧ a (.virt 5797) = a (.wire 1068 1) ∧ a (.wire 31 3) = a (.wire 1068 2) ∧ a (.wire 31 3) = a (.wire 1068 4) ∧ a (.virt 5798) = a (.wire 1068 5) ∧ a (.wire 31 3) = a (.wire 1068 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2060, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2060, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2061 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 31 3) = a (.wire 1068 8) ∧ a (.virt 5799) = a (.wire 1068 9) ∧ a (.wire 31 3) = a (.wire 1068 10) ∧ a (.wire 31 3) = a (.wire 1068 12) ∧ a (.virt 5800) = a (.wire 1068 13) ∧ a (.wire 31 3) = a (.wire 1068 14) ∧ a (.wire 31 3) = a (.wire 1068 16) ∧ a (.virt 5801) = a (.wire 1068 17) ∧ a (.wire 31 3) = a (.wire 1068 18) ∧ a (.wire 31 39) = a (.wire 1068 20) ∧ a (.virt 5970) = a (.wire 1068 21) ∧ a (.wire 31 39) = a (.wire 1068 22) ∧ a (.wire 31 39) = a (.wire 1068 24) ∧ a (.virt 5971) = a (.wire 1068 25) ∧ a (.wire 31 39) = a (.wire 1068 26) ∧ a (.wire 31 39) = a (.wire 1068 28) ∧ a (.virt 5972) = a (.wire 1068 29) ∧ a (.wire 31 39) = a (.wire 1068 30) ∧ a (.wire 31 39) = a (.wire 1068 32) ∧ a (.virt 5973) = a (.wire 1068 33) ∧ a (.wire 31 39) = a (.wire 1068 34) ∧ a (.wire 31 39) = a (.wire 1068 36) ∧ a (.virt 5974) = a (.wire 1068 37) ∧ a (.wire 31 39) = a (.wire 1068 38) ∧ a (.wire 31 39) = a (.wire 1068 40) ∧ a (.virt 5975) = a (.wire 1068 41) ∧ a (.wire 31 39) = a (.wire 1068 42) ∧ a (.wire 31 39) = a (.wire 1068 44) ∧ a (.virt 5976) = a (.wire 1068 45) ∧ a (.wire 31 39) = a (.wire 1068 46) ∧ a (.wire 31 39) = a (.wire 1068 48) ∧ a (.virt 5977) = a (.wire 1068 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2061, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2061, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2062 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 31 39) = a (.wire 1068 50) ∧ a (.wire 31 39) = a (.wire 1068 52) ∧ a (.virt 5978) = a (.wire 1068 53) ∧ a (.wire 31 39) = a (.wire 1068 54) ∧ a (.wire 31 39) = a (.wire 1068 56) ∧ a (.virt 5979) = a (.wire 1068 57) ∧ a (.wire 31 39) = a (.wire 1068 58) ∧ a (.wire 31 39) = a (.wire 1068 60) ∧ a (.virt 5980) = a (.wire 1068 61) ∧ a (.wire 31 39) = a (.wire 1068 62) ∧ a (.wire 31 39) = a (.wire 1068 64) ∧ a (.virt 5981) = a (.wire 1068 65) ∧ a (.wire 31 39) = a (.wire 1068 66) ∧ a (.wire 31 39) = a (.wire 1068 68) ∧ a (.virt 5982) = a (.wire 1068 69) ∧ a (.wire 31 39) = a (.wire 1068 70) ∧ a (.wire 31 39) = a (.wire 1068 72) ∧ a (.virt 5983) = a (.wire 1068 73) ∧ a (.wire 31 39) = a (.wire 1068 74) ∧ a (.wire 31 39) = a (.wire 1068 76) ∧ a (.virt 5984) = a (.wire 1068 77) ∧ a (.wire 31 39) = a (.wire 1068 78) ∧ a (.wire 31 39) = a (.wire 1069 0) ∧ a (.virt 5985) = a (.wire 1069 1) ∧ a (.wire 31 39) = a (.wire 1069 2) ∧ a (.wire 31 39) = a (.wire 1069 4) ∧ a (.virt 5986) = a (.wire 1069 5) ∧ a (.wire 31 39) = a (.wire 1069 6) ∧ a (.wire 31 39) = a (.wire 1069 8) ∧ a (.virt 5987) = a (.wire 1069 9) ∧ a (.wire 31 39) = a (.wire 1069 10) ∧ a (.wire 31 39) = a (.wire 1069 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2062, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2062, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2063 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 5988) = a (.wire 1069 13) ∧ a (.wire 31 39) = a (.wire 1069 14) ∧ a (.wire 31 39) = a (.wire 1069 16) ∧ a (.virt 5989) = a (.wire 1069 17) ∧ a (.wire 31 39) = a (.wire 1069 18) ∧ a (.wire 31 39) = a (.wire 1069 20) ∧ a (.virt 5990) = a (.wire 1069 21) ∧ a (.wire 31 39) = a (.wire 1069 22) ∧ a (.wire 31 39) = a (.wire 1069 24) ∧ a (.virt 5991) = a (.wire 1069 25) ∧ a (.wire 31 39) = a (.wire 1069 26) ∧ a (.wire 31 39) = a (.wire 1069 28) ∧ a (.virt 5992) = a (.wire 1069 29) ∧ a (.wire 31 39) = a (.wire 1069 30) ∧ a (.wire 31 39) = a (.wire 1069 32) ∧ a (.virt 5993) = a (.wire 1069 33) ∧ a (.wire 31 39) = a (.wire 1069 34) ∧ a (.wire 31 39) = a (.wire 1069 36) ∧ a (.virt 5994) = a (.wire 1069 37) ∧ a (.wire 31 39) = a (.wire 1069 38) ∧ a (.wire 31 39) = a (.wire 1069 40) ∧ a (.virt 5995) = a (.wire 1069 41) ∧ a (.wire 31 39) = a (.wire 1069 42) ∧ a (.wire 31 39) = a (.wire 1069 44) ∧ a (.virt 5996) = a (.wire 1069 45) ∧ a (.wire 31 39) = a (.wire 1069 46) ∧ a (.wire 31 39) = a (.wire 1069 48) ∧ a (.virt 5997) = a (.wire 1069 49) ∧ a (.wire 31 39) = a (.wire 1069 50) ∧ a (.wire 31 39) = a (.wire 1069 52) ∧ a (.virt 5998) = a (.wire 1069 53) ∧ a (.wire 31 39) = a (.wire 1069 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2063, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2063, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2064 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 31 39) = a (.wire 1069 56) ∧ a (.virt 5999) = a (.wire 1069 57) ∧ a (.wire 31 39) = a (.wire 1069 58) ∧ a (.wire 31 39) = a (.wire 1069 60) ∧ a (.virt 6000) = a (.wire 1069 61) ∧ a (.wire 31 39) = a (.wire 1069 62) ∧ a (.wire 31 39) = a (.wire 1069 64) ∧ a (.virt 6001) = a (.wire 1069 65) ∧ a (.wire 31 39) = a (.wire 1069 66) ∧ a (.wire 31 75) = a (.wire 1069 68) ∧ a (.virt 6170) = a (.wire 1069 69) ∧ a (.wire 31 75) = a (.wire 1069 70) ∧ a (.wire 31 75) = a (.wire 1069 72) ∧ a (.virt 6171) = a (.wire 1069 73) ∧ a (.wire 31 75) = a (.wire 1069 74) ∧ a (.wire 31 75) = a (.wire 1069 76) ∧ a (.virt 6172) = a (.wire 1069 77) ∧ a (.wire 31 75) = a (.wire 1069 78) ∧ a (.wire 31 75) = a (.wire 1070 0) ∧ a (.virt 6173) = a (.wire 1070 1) ∧ a (.wire 31 75) = a (.wire 1070 2) ∧ a (.wire 31 75) = a (.wire 1070 4) ∧ a (.virt 6174) = a (.wire 1070 5) ∧ a (.wire 31 75) = a (.wire 1070 6) ∧ a (.wire 31 75) = a (.wire 1070 8) ∧ a (.virt 6175) = a (.wire 1070 9) ∧ a (.wire 31 75) = a (.wire 1070 10) ∧ a (.wire 31 75) = a (.wire 1070 12) ∧ a (.virt 6176) = a (.wire 1070 13) ∧ a (.wire 31 75) = a (.wire 1070 14) ∧ a (.wire 31 75) = a (.wire 1070 16) ∧ a (.virt 6177) = a (.wire 1070 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2064, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2064, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2065 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 31 75) = a (.wire 1070 18) ∧ a (.wire 31 75) = a (.wire 1070 20) ∧ a (.virt 6178) = a (.wire 1070 21) ∧ a (.wire 31 75) = a (.wire 1070 22) ∧ a (.wire 31 75) = a (.wire 1070 24) ∧ a (.virt 6179) = a (.wire 1070 25) ∧ a (.wire 31 75) = a (.wire 1070 26) ∧ a (.wire 31 75) = a (.wire 1070 28) ∧ a (.virt 6180) = a (.wire 1070 29) ∧ a (.wire 31 75) = a (.wire 1070 30) ∧ a (.wire 31 75) = a (.wire 1070 32) ∧ a (.virt 6181) = a (.wire 1070 33) ∧ a (.wire 31 75) = a (.wire 1070 34) ∧ a (.wire 31 75) = a (.wire 1070 36) ∧ a (.virt 6182) = a (.wire 1070 37) ∧ a (.wire 31 75) = a (.wire 1070 38) ∧ a (.wire 31 75) = a (.wire 1070 40) ∧ a (.virt 6183) = a (.wire 1070 41) ∧ a (.wire 31 75) = a (.wire 1070 42) ∧ a (.wire 31 75) = a (.wire 1070 44) ∧ a (.virt 6184) = a (.wire 1070 45) ∧ a (.wire 31 75) = a (.wire 1070 46) ∧ a (.wire 31 75) = a (.wire 1070 48) ∧ a (.virt 6185) = a (.wire 1070 49) ∧ a (.wire 31 75) = a (.wire 1070 50) ∧ a (.wire 31 75) = a (.wire 1070 52) ∧ a (.virt 6186) = a (.wire 1070 53) ∧ a (.wire 31 75) = a (.wire 1070 54) ∧ a (.wire 31 75) = a (.wire 1070 56) ∧ a (.virt 6187) = a (.wire 1070 57) ∧ a (.wire 31 75) = a (.wire 1070 58) ∧ a (.wire 31 75) = a (.wire 1070 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2065, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2065, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2066 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 6188) = a (.wire 1070 61) ∧ a (.wire 31 75) = a (.wire 1070 62) ∧ a (.wire 31 75) = a (.wire 1070 64) ∧ a (.virt 6189) = a (.wire 1070 65) ∧ a (.wire 31 75) = a (.wire 1070 66) ∧ a (.wire 31 75) = a (.wire 1070 68) ∧ a (.virt 6190) = a (.wire 1070 69) ∧ a (.wire 31 75) = a (.wire 1070 70) ∧ a (.wire 31 75) = a (.wire 1070 72) ∧ a (.virt 6191) = a (.wire 1070 73) ∧ a (.wire 31 75) = a (.wire 1070 74) ∧ a (.wire 31 75) = a (.wire 1070 76) ∧ a (.virt 6192) = a (.wire 1070 77) ∧ a (.wire 31 75) = a (.wire 1070 78) ∧ a (.wire 31 75) = a (.wire 1071 0) ∧ a (.virt 6193) = a (.wire 1071 1) ∧ a (.wire 31 75) = a (.wire 1071 2) ∧ a (.wire 31 75) = a (.wire 1071 4) ∧ a (.virt 6194) = a (.wire 1071 5) ∧ a (.wire 31 75) = a (.wire 1071 6) ∧ a (.wire 31 75) = a (.wire 1071 8) ∧ a (.virt 6195) = a (.wire 1071 9) ∧ a (.wire 31 75) = a (.wire 1071 10) ∧ a (.wire 31 75) = a (.wire 1071 12) ∧ a (.virt 6196) = a (.wire 1071 13) ∧ a (.wire 31 75) = a (.wire 1071 14) ∧ a (.wire 31 75) = a (.wire 1071 16) ∧ a (.virt 6197) = a (.wire 1071 17) ∧ a (.wire 31 75) = a (.wire 1071 18) ∧ a (.wire 31 75) = a (.wire 1071 20) ∧ a (.virt 6198) = a (.wire 1071 21) ∧ a (.wire 31 75) = a (.wire 1071 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2066, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2066, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2067 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 31 75) = a (.wire 1071 24) ∧ a (.virt 6199) = a (.wire 1071 25) ∧ a (.wire 31 75) = a (.wire 1071 26) ∧ a (.wire 31 75) = a (.wire 1071 28) ∧ a (.virt 6200) = a (.wire 1071 29) ∧ a (.wire 31 75) = a (.wire 1071 30) ∧ a (.wire 31 75) = a (.wire 1071 32) ∧ a (.virt 6201) = a (.wire 1071 33) ∧ a (.wire 31 75) = a (.wire 1071 34) ∧ a (.wire 33 31) = a (.wire 1071 36) ∧ a (.virt 6370) = a (.wire 1071 37) ∧ a (.wire 33 31) = a (.wire 1071 38) ∧ a (.wire 33 31) = a (.wire 1071 40) ∧ a (.virt 6371) = a (.wire 1071 41) ∧ a (.wire 33 31) = a (.wire 1071 42) ∧ a (.wire 33 31) = a (.wire 1071 44) ∧ a (.virt 6372) = a (.wire 1071 45) ∧ a (.wire 33 31) = a (.wire 1071 46) ∧ a (.wire 33 31) = a (.wire 1071 48) ∧ a (.virt 6373) = a (.wire 1071 49) ∧ a (.wire 33 31) = a (.wire 1071 50) ∧ a (.wire 33 31) = a (.wire 1071 52) ∧ a (.virt 6374) = a (.wire 1071 53) ∧ a (.wire 33 31) = a (.wire 1071 54) ∧ a (.wire 33 31) = a (.wire 1071 56) ∧ a (.virt 6375) = a (.wire 1071 57) ∧ a (.wire 33 31) = a (.wire 1071 58) ∧ a (.wire 33 31) = a (.wire 1071 60) ∧ a (.virt 6376) = a (.wire 1071 61) ∧ a (.wire 33 31) = a (.wire 1071 62) ∧ a (.wire 33 31) = a (.wire 1071 64) ∧ a (.virt 6377) = a (.wire 1071 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2067, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2067, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2068 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 33 31) = a (.wire 1071 66) ∧ a (.wire 33 31) = a (.wire 1071 68) ∧ a (.virt 6378) = a (.wire 1071 69) ∧ a (.wire 33 31) = a (.wire 1071 70) ∧ a (.wire 33 31) = a (.wire 1071 72) ∧ a (.virt 6379) = a (.wire 1071 73) ∧ a (.wire 33 31) = a (.wire 1071 74) ∧ a (.wire 33 31) = a (.wire 1071 76) ∧ a (.virt 6380) = a (.wire 1071 77) ∧ a (.wire 33 31) = a (.wire 1071 78) ∧ a (.wire 33 31) = a (.wire 1072 0) ∧ a (.virt 6381) = a (.wire 1072 1) ∧ a (.wire 33 31) = a (.wire 1072 2) ∧ a (.wire 33 31) = a (.wire 1072 4) ∧ a (.virt 6382) = a (.wire 1072 5) ∧ a (.wire 33 31) = a (.wire 1072 6) ∧ a (.wire 33 31) = a (.wire 1072 8) ∧ a (.virt 6383) = a (.wire 1072 9) ∧ a (.wire 33 31) = a (.wire 1072 10) ∧ a (.wire 33 31) = a (.wire 1072 12) ∧ a (.virt 6384) = a (.wire 1072 13) ∧ a (.wire 33 31) = a (.wire 1072 14) ∧ a (.wire 33 31) = a (.wire 1072 16) ∧ a (.virt 6385) = a (.wire 1072 17) ∧ a (.wire 33 31) = a (.wire 1072 18) ∧ a (.wire 33 31) = a (.wire 1072 20) ∧ a (.virt 6386) = a (.wire 1072 21) ∧ a (.wire 33 31) = a (.wire 1072 22) ∧ a (.wire 33 31) = a (.wire 1072 24) ∧ a (.virt 6387) = a (.wire 1072 25) ∧ a (.wire 33 31) = a (.wire 1072 26) ∧ a (.wire 33 31) = a (.wire 1072 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2068, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2068, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2069 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 6388) = a (.wire 1072 29) ∧ a (.wire 33 31) = a (.wire 1072 30) ∧ a (.wire 33 31) = a (.wire 1072 32) ∧ a (.virt 6389) = a (.wire 1072 33) ∧ a (.wire 33 31) = a (.wire 1072 34) ∧ a (.wire 33 31) = a (.wire 1072 36) ∧ a (.virt 6390) = a (.wire 1072 37) ∧ a (.wire 33 31) = a (.wire 1072 38) ∧ a (.wire 33 31) = a (.wire 1072 40) ∧ a (.virt 6391) = a (.wire 1072 41) ∧ a (.wire 33 31) = a (.wire 1072 42) ∧ a (.wire 33 31) = a (.wire 1072 44) ∧ a (.virt 6392) = a (.wire 1072 45) ∧ a (.wire 33 31) = a (.wire 1072 46) ∧ a (.wire 33 31) = a (.wire 1072 48) ∧ a (.virt 6393) = a (.wire 1072 49) ∧ a (.wire 33 31) = a (.wire 1072 50) ∧ a (.wire 33 31) = a (.wire 1072 52) ∧ a (.virt 6394) = a (.wire 1072 53) ∧ a (.wire 33 31) = a (.wire 1072 54) ∧ a (.wire 33 31) = a (.wire 1072 56) ∧ a (.virt 6395) = a (.wire 1072 57) ∧ a (.wire 33 31) = a (.wire 1072 58) ∧ a (.wire 33 31) = a (.wire 1072 60) ∧ a (.virt 6396) = a (.wire 1072 61) ∧ a (.wire 33 31) = a (.wire 1072 62) ∧ a (.wire 33 31) = a (.wire 1072 64) ∧ a (.virt 6397) = a (.wire 1072 65) ∧ a (.wire 33 31) = a (.wire 1072 66) ∧ a (.wire 33 31) = a (.wire 1072 68) ∧ a (.virt 6398) = a (.wire 1072 69) ∧ a (.wire 33 31) = a (.wire 1072 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2069, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2069, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2070 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 33 31) = a (.wire 1072 72) ∧ a (.virt 6399) = a (.wire 1072 73) ∧ a (.wire 33 31) = a (.wire 1072 74) ∧ a (.wire 33 31) = a (.wire 1072 76) ∧ a (.virt 6400) = a (.wire 1072 77) ∧ a (.wire 33 31) = a (.wire 1072 78) ∧ a (.wire 33 31) = a (.wire 1073 0) ∧ a (.virt 6401) = a (.wire 1073 1) ∧ a (.wire 33 31) = a (.wire 1073 2) ∧ a (.wire 33 67) = a (.wire 1073 4) ∧ a (.virt 6570) = a (.wire 1073 5) ∧ a (.wire 33 67) = a (.wire 1073 6) ∧ a (.wire 33 67) = a (.wire 1073 8) ∧ a (.virt 6571) = a (.wire 1073 9) ∧ a (.wire 33 67) = a (.wire 1073 10) ∧ a (.wire 33 67) = a (.wire 1073 12) ∧ a (.virt 6572) = a (.wire 1073 13) ∧ a (.wire 33 67) = a (.wire 1073 14) ∧ a (.wire 33 67) = a (.wire 1073 16) ∧ a (.virt 6573) = a (.wire 1073 17) ∧ a (.wire 33 67) = a (.wire 1073 18) ∧ a (.wire 33 67) = a (.wire 1073 20) ∧ a (.virt 6574) = a (.wire 1073 21) ∧ a (.wire 33 67) = a (.wire 1073 22) ∧ a (.wire 33 67) = a (.wire 1073 24) ∧ a (.virt 6575) = a (.wire 1073 25) ∧ a (.wire 33 67) = a (.wire 1073 26) ∧ a (.wire 33 67) = a (.wire 1073 28) ∧ a (.virt 6576) = a (.wire 1073 29) ∧ a (.wire 33 67) = a (.wire 1073 30) ∧ a (.wire 33 67) = a (.wire 1073 32) ∧ a (.virt 6577) = a (.wire 1073 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2070, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2070, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2071 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 33 67) = a (.wire 1073 34) ∧ a (.wire 33 67) = a (.wire 1073 36) ∧ a (.virt 6578) = a (.wire 1073 37) ∧ a (.wire 33 67) = a (.wire 1073 38) ∧ a (.wire 33 67) = a (.wire 1073 40) ∧ a (.virt 6579) = a (.wire 1073 41) ∧ a (.wire 33 67) = a (.wire 1073 42) ∧ a (.wire 33 67) = a (.wire 1073 44) ∧ a (.virt 6580) = a (.wire 1073 45) ∧ a (.wire 33 67) = a (.wire 1073 46) ∧ a (.wire 33 67) = a (.wire 1073 48) ∧ a (.virt 6581) = a (.wire 1073 49) ∧ a (.wire 33 67) = a (.wire 1073 50) ∧ a (.wire 33 67) = a (.wire 1073 52) ∧ a (.virt 6582) = a (.wire 1073 53) ∧ a (.wire 33 67) = a (.wire 1073 54) ∧ a (.wire 33 67) = a (.wire 1073 56) ∧ a (.virt 6583) = a (.wire 1073 57) ∧ a (.wire 33 67) = a (.wire 1073 58) ∧ a (.wire 33 67) = a (.wire 1073 60) ∧ a (.virt 6584) = a (.wire 1073 61) ∧ a (.wire 33 67) = a (.wire 1073 62) ∧ a (.wire 33 67) = a (.wire 1073 64) ∧ a (.virt 6585) = a (.wire 1073 65) ∧ a (.wire 33 67) = a (.wire 1073 66) ∧ a (.wire 33 67) = a (.wire 1073 68) ∧ a (.virt 6586) = a (.wire 1073 69) ∧ a (.wire 33 67) = a (.wire 1073 70) ∧ a (.wire 33 67) = a (.wire 1073 72) ∧ a (.virt 6587) = a (.wire 1073 73) ∧ a (.wire 33 67) = a (.wire 1073 74) ∧ a (.wire 33 67) = a (.wire 1073 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2071, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2071, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2072 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 6588) = a (.wire 1073 77) ∧ a (.wire 33 67) = a (.wire 1073 78) ∧ a (.wire 33 67) = a (.wire 1074 0) ∧ a (.virt 6589) = a (.wire 1074 1) ∧ a (.wire 33 67) = a (.wire 1074 2) ∧ a (.wire 33 67) = a (.wire 1074 4) ∧ a (.virt 6590) = a (.wire 1074 5) ∧ a (.wire 33 67) = a (.wire 1074 6) ∧ a (.wire 33 67) = a (.wire 1074 8) ∧ a (.virt 6591) = a (.wire 1074 9) ∧ a (.wire 33 67) = a (.wire 1074 10) ∧ a (.wire 33 67) = a (.wire 1074 12) ∧ a (.virt 6592) = a (.wire 1074 13) ∧ a (.wire 33 67) = a (.wire 1074 14) ∧ a (.wire 33 67) = a (.wire 1074 16) ∧ a (.virt 6593) = a (.wire 1074 17) ∧ a (.wire 33 67) = a (.wire 1074 18) ∧ a (.wire 33 67) = a (.wire 1074 20) ∧ a (.virt 6594) = a (.wire 1074 21) ∧ a (.wire 33 67) = a (.wire 1074 22) ∧ a (.wire 33 67) = a (.wire 1074 24) ∧ a (.virt 6595) = a (.wire 1074 25) ∧ a (.wire 33 67) = a (.wire 1074 26) ∧ a (.wire 33 67) = a (.wire 1074 28) ∧ a (.virt 6596) = a (.wire 1074 29) ∧ a (.wire 33 67) = a (.wire 1074 30) ∧ a (.wire 33 67) = a (.wire 1074 32) ∧ a (.virt 6597) = a (.wire 1074 33) ∧ a (.wire 33 67) = a (.wire 1074 34) ∧ a (.wire 33 67) = a (.wire 1074 36) ∧ a (.virt 6598) = a (.wire 1074 37) ∧ a (.wire 33 67) = a (.wire 1074 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2072, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2072, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2073 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 33 67) = a (.wire 1074 40) ∧ a (.virt 6599) = a (.wire 1074 41) ∧ a (.wire 33 67) = a (.wire 1074 42) ∧ a (.wire 33 67) = a (.wire 1074 44) ∧ a (.virt 6600) = a (.wire 1074 45) ∧ a (.wire 33 67) = a (.wire 1074 46) ∧ a (.wire 33 67) = a (.wire 1074 48) ∧ a (.virt 6601) = a (.wire 1074 49) ∧ a (.wire 33 67) = a (.wire 1074 50) ∧ a (.wire 36 23) = a (.wire 1074 52) ∧ a (.virt 6770) = a (.wire 1074 53) ∧ a (.wire 36 23) = a (.wire 1074 54) ∧ a (.wire 36 23) = a (.wire 1074 56) ∧ a (.virt 6771) = a (.wire 1074 57) ∧ a (.wire 36 23) = a (.wire 1074 58) ∧ a (.wire 36 23) = a (.wire 1074 60) ∧ a (.virt 6772) = a (.wire 1074 61) ∧ a (.wire 36 23) = a (.wire 1074 62) ∧ a (.wire 36 23) = a (.wire 1074 64) ∧ a (.virt 6773) = a (.wire 1074 65) ∧ a (.wire 36 23) = a (.wire 1074 66) ∧ a (.wire 36 23) = a (.wire 1074 68) ∧ a (.virt 6774) = a (.wire 1074 69) ∧ a (.wire 36 23) = a (.wire 1074 70) ∧ a (.wire 36 23) = a (.wire 1074 72) ∧ a (.virt 6775) = a (.wire 1074 73) ∧ a (.wire 36 23) = a (.wire 1074 74) ∧ a (.wire 36 23) = a (.wire 1074 76) ∧ a (.virt 6776) = a (.wire 1074 77) ∧ a (.wire 36 23) = a (.wire 1074 78) ∧ a (.wire 36 23) = a (.wire 1075 0) ∧ a (.virt 6777) = a (.wire 1075 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2073, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2073, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2074 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 36 23) = a (.wire 1075 2) ∧ a (.wire 36 23) = a (.wire 1075 4) ∧ a (.virt 6778) = a (.wire 1075 5) ∧ a (.wire 36 23) = a (.wire 1075 6) ∧ a (.wire 36 23) = a (.wire 1075 8) ∧ a (.virt 6779) = a (.wire 1075 9) ∧ a (.wire 36 23) = a (.wire 1075 10) ∧ a (.wire 36 23) = a (.wire 1075 12) ∧ a (.virt 6780) = a (.wire 1075 13) ∧ a (.wire 36 23) = a (.wire 1075 14) ∧ a (.wire 36 23) = a (.wire 1075 16) ∧ a (.virt 6781) = a (.wire 1075 17) ∧ a (.wire 36 23) = a (.wire 1075 18) ∧ a (.wire 36 23) = a (.wire 1075 20) ∧ a (.virt 6782) = a (.wire 1075 21) ∧ a (.wire 36 23) = a (.wire 1075 22) ∧ a (.wire 36 23) = a (.wire 1075 24) ∧ a (.virt 6783) = a (.wire 1075 25) ∧ a (.wire 36 23) = a (.wire 1075 26) ∧ a (.wire 36 23) = a (.wire 1075 28) ∧ a (.virt 6784) = a (.wire 1075 29) ∧ a (.wire 36 23) = a (.wire 1075 30) ∧ a (.wire 36 23) = a (.wire 1075 32) ∧ a (.virt 6785) = a (.wire 1075 33) ∧ a (.wire 36 23) = a (.wire 1075 34) ∧ a (.wire 36 23) = a (.wire 1075 36) ∧ a (.virt 6786) = a (.wire 1075 37) ∧ a (.wire 36 23) = a (.wire 1075 38) ∧ a (.wire 36 23) = a (.wire 1075 40) ∧ a (.virt 6787) = a (.wire 1075 41) ∧ a (.wire 36 23) = a (.wire 1075 42) ∧ a (.wire 36 23) = a (.wire 1075 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2074, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2074, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2075 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 6788) = a (.wire 1075 45) ∧ a (.wire 36 23) = a (.wire 1075 46) ∧ a (.wire 36 23) = a (.wire 1075 48) ∧ a (.virt 6789) = a (.wire 1075 49) ∧ a (.wire 36 23) = a (.wire 1075 50) ∧ a (.wire 36 23) = a (.wire 1075 52) ∧ a (.virt 6790) = a (.wire 1075 53) ∧ a (.wire 36 23) = a (.wire 1075 54) ∧ a (.wire 36 23) = a (.wire 1075 56) ∧ a (.virt 6791) = a (.wire 1075 57) ∧ a (.wire 36 23) = a (.wire 1075 58) ∧ a (.wire 36 23) = a (.wire 1075 60) ∧ a (.virt 6792) = a (.wire 1075 61) ∧ a (.wire 36 23) = a (.wire 1075 62) ∧ a (.wire 36 23) = a (.wire 1075 64) ∧ a (.virt 6793) = a (.wire 1075 65) ∧ a (.wire 36 23) = a (.wire 1075 66) ∧ a (.wire 36 23) = a (.wire 1075 68) ∧ a (.virt 6794) = a (.wire 1075 69) ∧ a (.wire 36 23) = a (.wire 1075 70) ∧ a (.wire 36 23) = a (.wire 1075 72) ∧ a (.virt 6795) = a (.wire 1075 73) ∧ a (.wire 36 23) = a (.wire 1075 74) ∧ a (.wire 36 23) = a (.wire 1075 76) ∧ a (.virt 6796) = a (.wire 1075 77) ∧ a (.wire 36 23) = a (.wire 1075 78) ∧ a (.wire 36 23) = a (.wire 1076 0) ∧ a (.virt 6797) = a (.wire 1076 1) ∧ a (.wire 36 23) = a (.wire 1076 2) ∧ a (.wire 36 23) = a (.wire 1076 4) ∧ a (.virt 6798) = a (.wire 1076 5) ∧ a (.wire 36 23) = a (.wire 1076 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2075, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2075, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2076 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 36 23) = a (.wire 1076 8) ∧ a (.virt 6799) = a (.wire 1076 9) ∧ a (.wire 36 23) = a (.wire 1076 10) ∧ a (.wire 36 23) = a (.wire 1076 12) ∧ a (.virt 6800) = a (.wire 1076 13) ∧ a (.wire 36 23) = a (.wire 1076 14) ∧ a (.wire 36 23) = a (.wire 1076 16) ∧ a (.virt 6801) = a (.wire 1076 17) ∧ a (.wire 36 23) = a (.wire 1076 18) ∧ a (.wire 36 59) = a (.wire 1076 20) ∧ a (.virt 6970) = a (.wire 1076 21) ∧ a (.wire 36 59) = a (.wire 1076 22) ∧ a (.wire 36 59) = a (.wire 1076 24) ∧ a (.virt 6971) = a (.wire 1076 25) ∧ a (.wire 36 59) = a (.wire 1076 26) ∧ a (.wire 36 59) = a (.wire 1076 28) ∧ a (.virt 6972) = a (.wire 1076 29) ∧ a (.wire 36 59) = a (.wire 1076 30) ∧ a (.wire 36 59) = a (.wire 1076 32) ∧ a (.virt 6973) = a (.wire 1076 33) ∧ a (.wire 36 59) = a (.wire 1076 34) ∧ a (.wire 36 59) = a (.wire 1076 36) ∧ a (.virt 6974) = a (.wire 1076 37) ∧ a (.wire 36 59) = a (.wire 1076 38) ∧ a (.wire 36 59) = a (.wire 1076 40) ∧ a (.virt 6975) = a (.wire 1076 41) ∧ a (.wire 36 59) = a (.wire 1076 42) ∧ a (.wire 36 59) = a (.wire 1076 44) ∧ a (.virt 6976) = a (.wire 1076 45) ∧ a (.wire 36 59) = a (.wire 1076 46) ∧ a (.wire 36 59) = a (.wire 1076 48) ∧ a (.virt 6977) = a (.wire 1076 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2076, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2076, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2077 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 36 59) = a (.wire 1076 50) ∧ a (.wire 36 59) = a (.wire 1076 52) ∧ a (.virt 6978) = a (.wire 1076 53) ∧ a (.wire 36 59) = a (.wire 1076 54) ∧ a (.wire 36 59) = a (.wire 1076 56) ∧ a (.virt 6979) = a (.wire 1076 57) ∧ a (.wire 36 59) = a (.wire 1076 58) ∧ a (.wire 36 59) = a (.wire 1076 60) ∧ a (.virt 6980) = a (.wire 1076 61) ∧ a (.wire 36 59) = a (.wire 1076 62) ∧ a (.wire 36 59) = a (.wire 1076 64) ∧ a (.virt 6981) = a (.wire 1076 65) ∧ a (.wire 36 59) = a (.wire 1076 66) ∧ a (.wire 36 59) = a (.wire 1076 68) ∧ a (.virt 6982) = a (.wire 1076 69) ∧ a (.wire 36 59) = a (.wire 1076 70) ∧ a (.wire 36 59) = a (.wire 1076 72) ∧ a (.virt 6983) = a (.wire 1076 73) ∧ a (.wire 36 59) = a (.wire 1076 74) ∧ a (.wire 36 59) = a (.wire 1076 76) ∧ a (.virt 6984) = a (.wire 1076 77) ∧ a (.wire 36 59) = a (.wire 1076 78) ∧ a (.wire 36 59) = a (.wire 1077 0) ∧ a (.virt 6985) = a (.wire 1077 1) ∧ a (.wire 36 59) = a (.wire 1077 2) ∧ a (.wire 36 59) = a (.wire 1077 4) ∧ a (.virt 6986) = a (.wire 1077 5) ∧ a (.wire 36 59) = a (.wire 1077 6) ∧ a (.wire 36 59) = a (.wire 1077 8) ∧ a (.virt 6987) = a (.wire 1077 9) ∧ a (.wire 36 59) = a (.wire 1077 10) ∧ a (.wire 36 59) = a (.wire 1077 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2077, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2077, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2078 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 6988) = a (.wire 1077 13) ∧ a (.wire 36 59) = a (.wire 1077 14) ∧ a (.wire 36 59) = a (.wire 1077 16) ∧ a (.virt 6989) = a (.wire 1077 17) ∧ a (.wire 36 59) = a (.wire 1077 18) ∧ a (.wire 36 59) = a (.wire 1077 20) ∧ a (.virt 6990) = a (.wire 1077 21) ∧ a (.wire 36 59) = a (.wire 1077 22) ∧ a (.wire 36 59) = a (.wire 1077 24) ∧ a (.virt 6991) = a (.wire 1077 25) ∧ a (.wire 36 59) = a (.wire 1077 26) ∧ a (.wire 36 59) = a (.wire 1077 28) ∧ a (.virt 6992) = a (.wire 1077 29) ∧ a (.wire 36 59) = a (.wire 1077 30) ∧ a (.wire 36 59) = a (.wire 1077 32) ∧ a (.virt 6993) = a (.wire 1077 33) ∧ a (.wire 36 59) = a (.wire 1077 34) ∧ a (.wire 36 59) = a (.wire 1077 36) ∧ a (.virt 6994) = a (.wire 1077 37) ∧ a (.wire 36 59) = a (.wire 1077 38) ∧ a (.wire 36 59) = a (.wire 1077 40) ∧ a (.virt 6995) = a (.wire 1077 41) ∧ a (.wire 36 59) = a (.wire 1077 42) ∧ a (.wire 36 59) = a (.wire 1077 44) ∧ a (.virt 6996) = a (.wire 1077 45) ∧ a (.wire 36 59) = a (.wire 1077 46) ∧ a (.wire 36 59) = a (.wire 1077 48) ∧ a (.virt 6997) = a (.wire 1077 49) ∧ a (.wire 36 59) = a (.wire 1077 50) ∧ a (.wire 36 59) = a (.wire 1077 52) ∧ a (.virt 6998) = a (.wire 1077 53) ∧ a (.wire 36 59) = a (.wire 1077 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2078, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2078, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2079 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 36 59) = a (.wire 1077 56) ∧ a (.virt 6999) = a (.wire 1077 57) ∧ a (.wire 36 59) = a (.wire 1077 58) ∧ a (.wire 36 59) = a (.wire 1077 60) ∧ a (.virt 7000) = a (.wire 1077 61) ∧ a (.wire 36 59) = a (.wire 1077 62) ∧ a (.wire 36 59) = a (.wire 1077 64) ∧ a (.virt 7001) = a (.wire 1077 65) ∧ a (.wire 36 59) = a (.wire 1077 66) ∧ a (.wire 38 15) = a (.wire 1077 68) ∧ a (.virt 7170) = a (.wire 1077 69) ∧ a (.wire 38 15) = a (.wire 1077 70) ∧ a (.wire 38 15) = a (.wire 1077 72) ∧ a (.virt 7171) = a (.wire 1077 73) ∧ a (.wire 38 15) = a (.wire 1077 74) ∧ a (.wire 38 15) = a (.wire 1077 76) ∧ a (.virt 7172) = a (.wire 1077 77) ∧ a (.wire 38 15) = a (.wire 1077 78) ∧ a (.wire 38 15) = a (.wire 1078 0) ∧ a (.virt 7173) = a (.wire 1078 1) ∧ a (.wire 38 15) = a (.wire 1078 2) ∧ a (.wire 38 15) = a (.wire 1078 4) ∧ a (.virt 7174) = a (.wire 1078 5) ∧ a (.wire 38 15) = a (.wire 1078 6) ∧ a (.wire 38 15) = a (.wire 1078 8) ∧ a (.virt 7175) = a (.wire 1078 9) ∧ a (.wire 38 15) = a (.wire 1078 10) ∧ a (.wire 38 15) = a (.wire 1078 12) ∧ a (.virt 7176) = a (.wire 1078 13) ∧ a (.wire 38 15) = a (.wire 1078 14) ∧ a (.wire 38 15) = a (.wire 1078 16) ∧ a (.virt 7177) = a (.wire 1078 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2079, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2079, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2080 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 38 15) = a (.wire 1078 18) ∧ a (.wire 38 15) = a (.wire 1078 20) ∧ a (.virt 7178) = a (.wire 1078 21) ∧ a (.wire 38 15) = a (.wire 1078 22) ∧ a (.wire 38 15) = a (.wire 1078 24) ∧ a (.virt 7179) = a (.wire 1078 25) ∧ a (.wire 38 15) = a (.wire 1078 26) ∧ a (.wire 38 15) = a (.wire 1078 28) ∧ a (.virt 7180) = a (.wire 1078 29) ∧ a (.wire 38 15) = a (.wire 1078 30) ∧ a (.wire 38 15) = a (.wire 1078 32) ∧ a (.virt 7181) = a (.wire 1078 33) ∧ a (.wire 38 15) = a (.wire 1078 34) ∧ a (.wire 38 15) = a (.wire 1078 36) ∧ a (.virt 7182) = a (.wire 1078 37) ∧ a (.wire 38 15) = a (.wire 1078 38) ∧ a (.wire 38 15) = a (.wire 1078 40) ∧ a (.virt 7183) = a (.wire 1078 41) ∧ a (.wire 38 15) = a (.wire 1078 42) ∧ a (.wire 38 15) = a (.wire 1078 44) ∧ a (.virt 7184) = a (.wire 1078 45) ∧ a (.wire 38 15) = a (.wire 1078 46) ∧ a (.wire 38 15) = a (.wire 1078 48) ∧ a (.virt 7185) = a (.wire 1078 49) ∧ a (.wire 38 15) = a (.wire 1078 50) ∧ a (.wire 38 15) = a (.wire 1078 52) ∧ a (.virt 7186) = a (.wire 1078 53) ∧ a (.wire 38 15) = a (.wire 1078 54) ∧ a (.wire 38 15) = a (.wire 1078 56) ∧ a (.virt 7187) = a (.wire 1078 57) ∧ a (.wire 38 15) = a (.wire 1078 58) ∧ a (.wire 38 15) = a (.wire 1078 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2080, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2080, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2081 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 7188) = a (.wire 1078 61) ∧ a (.wire 38 15) = a (.wire 1078 62) ∧ a (.wire 38 15) = a (.wire 1078 64) ∧ a (.virt 7189) = a (.wire 1078 65) ∧ a (.wire 38 15) = a (.wire 1078 66) ∧ a (.wire 38 15) = a (.wire 1078 68) ∧ a (.virt 7190) = a (.wire 1078 69) ∧ a (.wire 38 15) = a (.wire 1078 70) ∧ a (.wire 38 15) = a (.wire 1078 72) ∧ a (.virt 7191) = a (.wire 1078 73) ∧ a (.wire 38 15) = a (.wire 1078 74) ∧ a (.wire 38 15) = a (.wire 1078 76) ∧ a (.virt 7192) = a (.wire 1078 77) ∧ a (.wire 38 15) = a (.wire 1078 78) ∧ a (.wire 38 15) = a (.wire 1079 0) ∧ a (.virt 7193) = a (.wire 1079 1) ∧ a (.wire 38 15) = a (.wire 1079 2) ∧ a (.wire 38 15) = a (.wire 1079 4) ∧ a (.virt 7194) = a (.wire 1079 5) ∧ a (.wire 38 15) = a (.wire 1079 6) ∧ a (.wire 38 15) = a (.wire 1079 8) ∧ a (.virt 7195) = a (.wire 1079 9) ∧ a (.wire 38 15) = a (.wire 1079 10) ∧ a (.wire 38 15) = a (.wire 1079 12) ∧ a (.virt 7196) = a (.wire 1079 13) ∧ a (.wire 38 15) = a (.wire 1079 14) ∧ a (.wire 38 15) = a (.wire 1079 16) ∧ a (.virt 7197) = a (.wire 1079 17) ∧ a (.wire 38 15) = a (.wire 1079 18) ∧ a (.wire 38 15) = a (.wire 1079 20) ∧ a (.virt 7198) = a (.wire 1079 21) ∧ a (.wire 38 15) = a (.wire 1079 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2081, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2081, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2082 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 38 15) = a (.wire 1079 24) ∧ a (.virt 7199) = a (.wire 1079 25) ∧ a (.wire 38 15) = a (.wire 1079 26) ∧ a (.wire 38 15) = a (.wire 1079 28) ∧ a (.virt 7200) = a (.wire 1079 29) ∧ a (.wire 38 15) = a (.wire 1079 30) ∧ a (.wire 38 15) = a (.wire 1079 32) ∧ a (.virt 7201) = a (.wire 1079 33) ∧ a (.wire 38 15) = a (.wire 1079 34) ∧ a (.wire 38 51) = a (.wire 1079 36) ∧ a (.virt 7370) = a (.wire 1079 37) ∧ a (.wire 38 51) = a (.wire 1079 38) ∧ a (.wire 38 51) = a (.wire 1079 40) ∧ a (.virt 7371) = a (.wire 1079 41) ∧ a (.wire 38 51) = a (.wire 1079 42) ∧ a (.wire 38 51) = a (.wire 1079 44) ∧ a (.virt 7372) = a (.wire 1079 45) ∧ a (.wire 38 51) = a (.wire 1079 46) ∧ a (.wire 38 51) = a (.wire 1079 48) ∧ a (.virt 7373) = a (.wire 1079 49) ∧ a (.wire 38 51) = a (.wire 1079 50) ∧ a (.wire 38 51) = a (.wire 1079 52) ∧ a (.virt 7374) = a (.wire 1079 53) ∧ a (.wire 38 51) = a (.wire 1079 54) ∧ a (.wire 38 51) = a (.wire 1079 56) ∧ a (.virt 7375) = a (.wire 1079 57) ∧ a (.wire 38 51) = a (.wire 1079 58) ∧ a (.wire 38 51) = a (.wire 1079 60) ∧ a (.virt 7376) = a (.wire 1079 61) ∧ a (.wire 38 51) = a (.wire 1079 62) ∧ a (.wire 38 51) = a (.wire 1079 64) ∧ a (.virt 7377) = a (.wire 1079 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2082, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2082, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2083 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 38 51) = a (.wire 1079 66) ∧ a (.wire 38 51) = a (.wire 1079 68) ∧ a (.virt 7378) = a (.wire 1079 69) ∧ a (.wire 38 51) = a (.wire 1079 70) ∧ a (.wire 38 51) = a (.wire 1079 72) ∧ a (.virt 7379) = a (.wire 1079 73) ∧ a (.wire 38 51) = a (.wire 1079 74) ∧ a (.wire 38 51) = a (.wire 1079 76) ∧ a (.virt 7380) = a (.wire 1079 77) ∧ a (.wire 38 51) = a (.wire 1079 78) ∧ a (.wire 38 51) = a (.wire 1080 0) ∧ a (.virt 7381) = a (.wire 1080 1) ∧ a (.wire 38 51) = a (.wire 1080 2) ∧ a (.wire 38 51) = a (.wire 1080 4) ∧ a (.virt 7382) = a (.wire 1080 5) ∧ a (.wire 38 51) = a (.wire 1080 6) ∧ a (.wire 38 51) = a (.wire 1080 8) ∧ a (.virt 7383) = a (.wire 1080 9) ∧ a (.wire 38 51) = a (.wire 1080 10) ∧ a (.wire 38 51) = a (.wire 1080 12) ∧ a (.virt 7384) = a (.wire 1080 13) ∧ a (.wire 38 51) = a (.wire 1080 14) ∧ a (.wire 38 51) = a (.wire 1080 16) ∧ a (.virt 7385) = a (.wire 1080 17) ∧ a (.wire 38 51) = a (.wire 1080 18) ∧ a (.wire 38 51) = a (.wire 1080 20) ∧ a (.virt 7386) = a (.wire 1080 21) ∧ a (.wire 38 51) = a (.wire 1080 22) ∧ a (.wire 38 51) = a (.wire 1080 24) ∧ a (.virt 7387) = a (.wire 1080 25) ∧ a (.wire 38 51) = a (.wire 1080 26) ∧ a (.wire 38 51) = a (.wire 1080 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2083, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2083, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2084 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 7388) = a (.wire 1080 29) ∧ a (.wire 38 51) = a (.wire 1080 30) ∧ a (.wire 38 51) = a (.wire 1080 32) ∧ a (.virt 7389) = a (.wire 1080 33) ∧ a (.wire 38 51) = a (.wire 1080 34) ∧ a (.wire 38 51) = a (.wire 1080 36) ∧ a (.virt 7390) = a (.wire 1080 37) ∧ a (.wire 38 51) = a (.wire 1080 38) ∧ a (.wire 38 51) = a (.wire 1080 40) ∧ a (.virt 7391) = a (.wire 1080 41) ∧ a (.wire 38 51) = a (.wire 1080 42) ∧ a (.wire 38 51) = a (.wire 1080 44) ∧ a (.virt 7392) = a (.wire 1080 45) ∧ a (.wire 38 51) = a (.wire 1080 46) ∧ a (.wire 38 51) = a (.wire 1080 48) ∧ a (.virt 7393) = a (.wire 1080 49) ∧ a (.wire 38 51) = a (.wire 1080 50) ∧ a (.wire 38 51) = a (.wire 1080 52) ∧ a (.virt 7394) = a (.wire 1080 53) ∧ a (.wire 38 51) = a (.wire 1080 54) ∧ a (.wire 38 51) = a (.wire 1080 56) ∧ a (.virt 7395) = a (.wire 1080 57) ∧ a (.wire 38 51) = a (.wire 1080 58) ∧ a (.wire 38 51) = a (.wire 1080 60) ∧ a (.virt 7396) = a (.wire 1080 61) ∧ a (.wire 38 51) = a (.wire 1080 62) ∧ a (.wire 38 51) = a (.wire 1080 64) ∧ a (.virt 7397) = a (.wire 1080 65) ∧ a (.wire 38 51) = a (.wire 1080 66) ∧ a (.wire 38 51) = a (.wire 1080 68) ∧ a (.virt 7398) = a (.wire 1080 69) ∧ a (.wire 38 51) = a (.wire 1080 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2084, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2084, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2085 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 38 51) = a (.wire 1080 72) ∧ a (.virt 7399) = a (.wire 1080 73) ∧ a (.wire 38 51) = a (.wire 1080 74) ∧ a (.wire 38 51) = a (.wire 1080 76) ∧ a (.virt 7400) = a (.wire 1080 77) ∧ a (.wire 38 51) = a (.wire 1080 78) ∧ a (.wire 38 51) = a (.wire 1081 0) ∧ a (.virt 7401) = a (.wire 1081 1) ∧ a (.wire 38 51) = a (.wire 1081 2) ∧ a (.wire 40 7) = a (.wire 1081 4) ∧ a (.virt 7570) = a (.wire 1081 5) ∧ a (.wire 40 7) = a (.wire 1081 6) ∧ a (.wire 40 7) = a (.wire 1081 8) ∧ a (.virt 7571) = a (.wire 1081 9) ∧ a (.wire 40 7) = a (.wire 1081 10) ∧ a (.wire 40 7) = a (.wire 1081 12) ∧ a (.virt 7572) = a (.wire 1081 13) ∧ a (.wire 40 7) = a (.wire 1081 14) ∧ a (.wire 40 7) = a (.wire 1081 16) ∧ a (.virt 7573) = a (.wire 1081 17) ∧ a (.wire 40 7) = a (.wire 1081 18) ∧ a (.wire 40 7) = a (.wire 1081 20) ∧ a (.virt 7574) = a (.wire 1081 21) ∧ a (.wire 40 7) = a (.wire 1081 22) ∧ a (.wire 40 7) = a (.wire 1081 24) ∧ a (.virt 7575) = a (.wire 1081 25) ∧ a (.wire 40 7) = a (.wire 1081 26) ∧ a (.wire 40 7) = a (.wire 1081 28) ∧ a (.virt 7576) = a (.wire 1081 29) ∧ a (.wire 40 7) = a (.wire 1081 30) ∧ a (.wire 40 7) = a (.wire 1081 32) ∧ a (.virt 7577) = a (.wire 1081 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2085, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2085, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2086 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 40 7) = a (.wire 1081 34) ∧ a (.wire 40 7) = a (.wire 1081 36) ∧ a (.virt 7578) = a (.wire 1081 37) ∧ a (.wire 40 7) = a (.wire 1081 38) ∧ a (.wire 40 7) = a (.wire 1081 40) ∧ a (.virt 7579) = a (.wire 1081 41) ∧ a (.wire 40 7) = a (.wire 1081 42) ∧ a (.wire 40 7) = a (.wire 1081 44) ∧ a (.virt 7580) = a (.wire 1081 45) ∧ a (.wire 40 7) = a (.wire 1081 46) ∧ a (.wire 40 7) = a (.wire 1081 48) ∧ a (.virt 7581) = a (.wire 1081 49) ∧ a (.wire 40 7) = a (.wire 1081 50) ∧ a (.wire 40 7) = a (.wire 1081 52) ∧ a (.virt 7582) = a (.wire 1081 53) ∧ a (.wire 40 7) = a (.wire 1081 54) ∧ a (.wire 40 7) = a (.wire 1081 56) ∧ a (.virt 7583) = a (.wire 1081 57) ∧ a (.wire 40 7) = a (.wire 1081 58) ∧ a (.wire 40 7) = a (.wire 1081 60) ∧ a (.virt 7584) = a (.wire 1081 61) ∧ a (.wire 40 7) = a (.wire 1081 62) ∧ a (.wire 40 7) = a (.wire 1081 64) ∧ a (.virt 7585) = a (.wire 1081 65) ∧ a (.wire 40 7) = a (.wire 1081 66) ∧ a (.wire 40 7) = a (.wire 1081 68) ∧ a (.virt 7586) = a (.wire 1081 69) ∧ a (.wire 40 7) = a (.wire 1081 70) ∧ a (.wire 40 7) = a (.wire 1081 72) ∧ a (.virt 7587) = a (.wire 1081 73) ∧ a (.wire 40 7) = a (.wire 1081 74) ∧ a (.wire 40 7) = a (.wire 1081 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2086, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2086, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2087 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 7588) = a (.wire 1081 77) ∧ a (.wire 40 7) = a (.wire 1081 78) ∧ a (.wire 40 7) = a (.wire 1082 0) ∧ a (.virt 7589) = a (.wire 1082 1) ∧ a (.wire 40 7) = a (.wire 1082 2) ∧ a (.wire 40 7) = a (.wire 1082 4) ∧ a (.virt 7590) = a (.wire 1082 5) ∧ a (.wire 40 7) = a (.wire 1082 6) ∧ a (.wire 40 7) = a (.wire 1082 8) ∧ a (.virt 7591) = a (.wire 1082 9) ∧ a (.wire 40 7) = a (.wire 1082 10) ∧ a (.wire 40 7) = a (.wire 1082 12) ∧ a (.virt 7592) = a (.wire 1082 13) ∧ a (.wire 40 7) = a (.wire 1082 14) ∧ a (.wire 40 7) = a (.wire 1082 16) ∧ a (.virt 7593) = a (.wire 1082 17) ∧ a (.wire 40 7) = a (.wire 1082 18) ∧ a (.wire 40 7) = a (.wire 1082 20) ∧ a (.virt 7594) = a (.wire 1082 21) ∧ a (.wire 40 7) = a (.wire 1082 22) ∧ a (.wire 40 7) = a (.wire 1082 24) ∧ a (.virt 7595) = a (.wire 1082 25) ∧ a (.wire 40 7) = a (.wire 1082 26) ∧ a (.wire 40 7) = a (.wire 1082 28) ∧ a (.virt 7596) = a (.wire 1082 29) ∧ a (.wire 40 7) = a (.wire 1082 30) ∧ a (.wire 40 7) = a (.wire 1082 32) ∧ a (.virt 7597) = a (.wire 1082 33) ∧ a (.wire 40 7) = a (.wire 1082 34) ∧ a (.wire 40 7) = a (.wire 1082 36) ∧ a (.virt 7598) = a (.wire 1082 37) ∧ a (.wire 40 7) = a (.wire 1082 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2087, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2087, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2088 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 40 7) = a (.wire 1082 40) ∧ a (.virt 7599) = a (.wire 1082 41) ∧ a (.wire 40 7) = a (.wire 1082 42) ∧ a (.wire 40 7) = a (.wire 1082 44) ∧ a (.virt 7600) = a (.wire 1082 45) ∧ a (.wire 40 7) = a (.wire 1082 46) ∧ a (.wire 40 7) = a (.wire 1082 48) ∧ a (.virt 7601) = a (.wire 1082 49) ∧ a (.wire 40 7) = a (.wire 1082 50) ∧ a (.wire 40 43) = a (.wire 1082 52) ∧ a (.virt 7770) = a (.wire 1082 53) ∧ a (.wire 40 43) = a (.wire 1082 54) ∧ a (.wire 40 43) = a (.wire 1082 56) ∧ a (.virt 7771) = a (.wire 1082 57) ∧ a (.wire 40 43) = a (.wire 1082 58) ∧ a (.wire 40 43) = a (.wire 1082 60) ∧ a (.virt 7772) = a (.wire 1082 61) ∧ a (.wire 40 43) = a (.wire 1082 62) ∧ a (.wire 40 43) = a (.wire 1082 64) ∧ a (.virt 7773) = a (.wire 1082 65) ∧ a (.wire 40 43) = a (.wire 1082 66) ∧ a (.wire 40 43) = a (.wire 1082 68) ∧ a (.virt 7774) = a (.wire 1082 69) ∧ a (.wire 40 43) = a (.wire 1082 70) ∧ a (.wire 40 43) = a (.wire 1082 72) ∧ a (.virt 7775) = a (.wire 1082 73) ∧ a (.wire 40 43) = a (.wire 1082 74) ∧ a (.wire 40 43) = a (.wire 1082 76) ∧ a (.virt 7776) = a (.wire 1082 77) ∧ a (.wire 40 43) = a (.wire 1082 78) ∧ a (.wire 40 43) = a (.wire 1083 0) ∧ a (.virt 7777) = a (.wire 1083 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2088, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2088, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2089 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 40 43) = a (.wire 1083 2) ∧ a (.wire 40 43) = a (.wire 1083 4) ∧ a (.virt 7778) = a (.wire 1083 5) ∧ a (.wire 40 43) = a (.wire 1083 6) ∧ a (.wire 40 43) = a (.wire 1083 8) ∧ a (.virt 7779) = a (.wire 1083 9) ∧ a (.wire 40 43) = a (.wire 1083 10) ∧ a (.wire 40 43) = a (.wire 1083 12) ∧ a (.virt 7780) = a (.wire 1083 13) ∧ a (.wire 40 43) = a (.wire 1083 14) ∧ a (.wire 40 43) = a (.wire 1083 16) ∧ a (.virt 7781) = a (.wire 1083 17) ∧ a (.wire 40 43) = a (.wire 1083 18) ∧ a (.wire 40 43) = a (.wire 1083 20) ∧ a (.virt 7782) = a (.wire 1083 21) ∧ a (.wire 40 43) = a (.wire 1083 22) ∧ a (.wire 40 43) = a (.wire 1083 24) ∧ a (.virt 7783) = a (.wire 1083 25) ∧ a (.wire 40 43) = a (.wire 1083 26) ∧ a (.wire 40 43) = a (.wire 1083 28) ∧ a (.virt 7784) = a (.wire 1083 29) ∧ a (.wire 40 43) = a (.wire 1083 30) ∧ a (.wire 40 43) = a (.wire 1083 32) ∧ a (.virt 7785) = a (.wire 1083 33) ∧ a (.wire 40 43) = a (.wire 1083 34) ∧ a (.wire 40 43) = a (.wire 1083 36) ∧ a (.virt 7786) = a (.wire 1083 37) ∧ a (.wire 40 43) = a (.wire 1083 38) ∧ a (.wire 40 43) = a (.wire 1083 40) ∧ a (.virt 7787) = a (.wire 1083 41) ∧ a (.wire 40 43) = a (.wire 1083 42) ∧ a (.wire 40 43) = a (.wire 1083 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2089, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2089, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2090 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 7788) = a (.wire 1083 45) ∧ a (.wire 40 43) = a (.wire 1083 46) ∧ a (.wire 40 43) = a (.wire 1083 48) ∧ a (.virt 7789) = a (.wire 1083 49) ∧ a (.wire 40 43) = a (.wire 1083 50) ∧ a (.wire 40 43) = a (.wire 1083 52) ∧ a (.virt 7790) = a (.wire 1083 53) ∧ a (.wire 40 43) = a (.wire 1083 54) ∧ a (.wire 40 43) = a (.wire 1083 56) ∧ a (.virt 7791) = a (.wire 1083 57) ∧ a (.wire 40 43) = a (.wire 1083 58) ∧ a (.wire 40 43) = a (.wire 1083 60) ∧ a (.virt 7792) = a (.wire 1083 61) ∧ a (.wire 40 43) = a (.wire 1083 62) ∧ a (.wire 40 43) = a (.wire 1083 64) ∧ a (.virt 7793) = a (.wire 1083 65) ∧ a (.wire 40 43) = a (.wire 1083 66) ∧ a (.wire 40 43) = a (.wire 1083 68) ∧ a (.virt 7794) = a (.wire 1083 69) ∧ a (.wire 40 43) = a (.wire 1083 70) ∧ a (.wire 40 43) = a (.wire 1083 72) ∧ a (.virt 7795) = a (.wire 1083 73) ∧ a (.wire 40 43) = a (.wire 1083 74) ∧ a (.wire 40 43) = a (.wire 1083 76) ∧ a (.virt 7796) = a (.wire 1083 77) ∧ a (.wire 40 43) = a (.wire 1083 78) ∧ a (.wire 40 43) = a (.wire 1084 0) ∧ a (.virt 7797) = a (.wire 1084 1) ∧ a (.wire 40 43) = a (.wire 1084 2) ∧ a (.wire 40 43) = a (.wire 1084 4) ∧ a (.virt 7798) = a (.wire 1084 5) ∧ a (.wire 40 43) = a (.wire 1084 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2090, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2090, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2091 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 40 43) = a (.wire 1084 8) ∧ a (.virt 7799) = a (.wire 1084 9) ∧ a (.wire 40 43) = a (.wire 1084 10) ∧ a (.wire 40 43) = a (.wire 1084 12) ∧ a (.virt 7800) = a (.wire 1084 13) ∧ a (.wire 40 43) = a (.wire 1084 14) ∧ a (.wire 40 43) = a (.wire 1084 16) ∧ a (.virt 7801) = a (.wire 1084 17) ∧ a (.wire 40 43) = a (.wire 1084 18) ∧ a (.wire 40 79) = a (.wire 1084 20) ∧ a (.virt 7970) = a (.wire 1084 21) ∧ a (.wire 40 79) = a (.wire 1084 22) ∧ a (.wire 40 79) = a (.wire 1084 24) ∧ a (.virt 7971) = a (.wire 1084 25) ∧ a (.wire 40 79) = a (.wire 1084 26) ∧ a (.wire 40 79) = a (.wire 1084 28) ∧ a (.virt 7972) = a (.wire 1084 29) ∧ a (.wire 40 79) = a (.wire 1084 30) ∧ a (.wire 40 79) = a (.wire 1084 32) ∧ a (.virt 7973) = a (.wire 1084 33) ∧ a (.wire 40 79) = a (.wire 1084 34) ∧ a (.wire 40 79) = a (.wire 1084 36) ∧ a (.virt 7974) = a (.wire 1084 37) ∧ a (.wire 40 79) = a (.wire 1084 38) ∧ a (.wire 40 79) = a (.wire 1084 40) ∧ a (.virt 7975) = a (.wire 1084 41) ∧ a (.wire 40 79) = a (.wire 1084 42) ∧ a (.wire 40 79) = a (.wire 1084 44) ∧ a (.virt 7976) = a (.wire 1084 45) ∧ a (.wire 40 79) = a (.wire 1084 46) ∧ a (.wire 40 79) = a (.wire 1084 48) ∧ a (.virt 7977) = a (.wire 1084 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2091, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2091, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2092 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 40 79) = a (.wire 1084 50) ∧ a (.wire 40 79) = a (.wire 1084 52) ∧ a (.virt 7978) = a (.wire 1084 53) ∧ a (.wire 40 79) = a (.wire 1084 54) ∧ a (.wire 40 79) = a (.wire 1084 56) ∧ a (.virt 7979) = a (.wire 1084 57) ∧ a (.wire 40 79) = a (.wire 1084 58) ∧ a (.wire 40 79) = a (.wire 1084 60) ∧ a (.virt 7980) = a (.wire 1084 61) ∧ a (.wire 40 79) = a (.wire 1084 62) ∧ a (.wire 40 79) = a (.wire 1084 64) ∧ a (.virt 7981) = a (.wire 1084 65) ∧ a (.wire 40 79) = a (.wire 1084 66) ∧ a (.wire 40 79) = a (.wire 1084 68) ∧ a (.virt 7982) = a (.wire 1084 69) ∧ a (.wire 40 79) = a (.wire 1084 70) ∧ a (.wire 40 79) = a (.wire 1084 72) ∧ a (.virt 7983) = a (.wire 1084 73) ∧ a (.wire 40 79) = a (.wire 1084 74) ∧ a (.wire 40 79) = a (.wire 1084 76) ∧ a (.virt 7984) = a (.wire 1084 77) ∧ a (.wire 40 79) = a (.wire 1084 78) ∧ a (.wire 40 79) = a (.wire 1085 0) ∧ a (.virt 7985) = a (.wire 1085 1) ∧ a (.wire 40 79) = a (.wire 1085 2) ∧ a (.wire 40 79) = a (.wire 1085 4) ∧ a (.virt 7986) = a (.wire 1085 5) ∧ a (.wire 40 79) = a (.wire 1085 6) ∧ a (.wire 40 79) = a (.wire 1085 8) ∧ a (.virt 7987) = a (.wire 1085 9) ∧ a (.wire 40 79) = a (.wire 1085 10) ∧ a (.wire 40 79) = a (.wire 1085 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2092, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2092, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2093 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 7988) = a (.wire 1085 13) ∧ a (.wire 40 79) = a (.wire 1085 14) ∧ a (.wire 40 79) = a (.wire 1085 16) ∧ a (.virt 7989) = a (.wire 1085 17) ∧ a (.wire 40 79) = a (.wire 1085 18) ∧ a (.wire 40 79) = a (.wire 1085 20) ∧ a (.virt 7990) = a (.wire 1085 21) ∧ a (.wire 40 79) = a (.wire 1085 22) ∧ a (.wire 40 79) = a (.wire 1085 24) ∧ a (.virt 7991) = a (.wire 1085 25) ∧ a (.wire 40 79) = a (.wire 1085 26) ∧ a (.wire 40 79) = a (.wire 1085 28) ∧ a (.virt 7992) = a (.wire 1085 29) ∧ a (.wire 40 79) = a (.wire 1085 30) ∧ a (.wire 40 79) = a (.wire 1085 32) ∧ a (.virt 7993) = a (.wire 1085 33) ∧ a (.wire 40 79) = a (.wire 1085 34) ∧ a (.wire 40 79) = a (.wire 1085 36) ∧ a (.virt 7994) = a (.wire 1085 37) ∧ a (.wire 40 79) = a (.wire 1085 38) ∧ a (.wire 40 79) = a (.wire 1085 40) ∧ a (.virt 7995) = a (.wire 1085 41) ∧ a (.wire 40 79) = a (.wire 1085 42) ∧ a (.wire 40 79) = a (.wire 1085 44) ∧ a (.virt 7996) = a (.wire 1085 45) ∧ a (.wire 40 79) = a (.wire 1085 46) ∧ a (.wire 40 79) = a (.wire 1085 48) ∧ a (.virt 7997) = a (.wire 1085 49) ∧ a (.wire 40 79) = a (.wire 1085 50) ∧ a (.wire 40 79) = a (.wire 1085 52) ∧ a (.virt 7998) = a (.wire 1085 53) ∧ a (.wire 40 79) = a (.wire 1085 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2093, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2093, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2094 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 40 79) = a (.wire 1085 56) ∧ a (.virt 7999) = a (.wire 1085 57) ∧ a (.wire 40 79) = a (.wire 1085 58) ∧ a (.wire 40 79) = a (.wire 1085 60) ∧ a (.virt 8000) = a (.wire 1085 61) ∧ a (.wire 40 79) = a (.wire 1085 62) ∧ a (.wire 40 79) = a (.wire 1085 64) ∧ a (.virt 8001) = a (.wire 1085 65) ∧ a (.wire 40 79) = a (.wire 1085 66) ∧ a (.wire 42 35) = a (.wire 1085 68) ∧ a (.virt 8170) = a (.wire 1085 69) ∧ a (.wire 42 35) = a (.wire 1085 70) ∧ a (.wire 42 35) = a (.wire 1085 72) ∧ a (.virt 8171) = a (.wire 1085 73) ∧ a (.wire 42 35) = a (.wire 1085 74) ∧ a (.wire 42 35) = a (.wire 1085 76) ∧ a (.virt 8172) = a (.wire 1085 77) ∧ a (.wire 42 35) = a (.wire 1085 78) ∧ a (.wire 42 35) = a (.wire 1086 0) ∧ a (.virt 8173) = a (.wire 1086 1) ∧ a (.wire 42 35) = a (.wire 1086 2) ∧ a (.wire 42 35) = a (.wire 1086 4) ∧ a (.virt 8174) = a (.wire 1086 5) ∧ a (.wire 42 35) = a (.wire 1086 6) ∧ a (.wire 42 35) = a (.wire 1086 8) ∧ a (.virt 8175) = a (.wire 1086 9) ∧ a (.wire 42 35) = a (.wire 1086 10) ∧ a (.wire 42 35) = a (.wire 1086 12) ∧ a (.virt 8176) = a (.wire 1086 13) ∧ a (.wire 42 35) = a (.wire 1086 14) ∧ a (.wire 42 35) = a (.wire 1086 16) ∧ a (.virt 8177) = a (.wire 1086 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2094, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2094, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2095 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 42 35) = a (.wire 1086 18) ∧ a (.wire 42 35) = a (.wire 1086 20) ∧ a (.virt 8178) = a (.wire 1086 21) ∧ a (.wire 42 35) = a (.wire 1086 22) ∧ a (.wire 42 35) = a (.wire 1086 24) ∧ a (.virt 8179) = a (.wire 1086 25) ∧ a (.wire 42 35) = a (.wire 1086 26) ∧ a (.wire 42 35) = a (.wire 1086 28) ∧ a (.virt 8180) = a (.wire 1086 29) ∧ a (.wire 42 35) = a (.wire 1086 30) ∧ a (.wire 42 35) = a (.wire 1086 32) ∧ a (.virt 8181) = a (.wire 1086 33) ∧ a (.wire 42 35) = a (.wire 1086 34) ∧ a (.wire 42 35) = a (.wire 1086 36) ∧ a (.virt 8182) = a (.wire 1086 37) ∧ a (.wire 42 35) = a (.wire 1086 38) ∧ a (.wire 42 35) = a (.wire 1086 40) ∧ a (.virt 8183) = a (.wire 1086 41) ∧ a (.wire 42 35) = a (.wire 1086 42) ∧ a (.wire 42 35) = a (.wire 1086 44) ∧ a (.virt 8184) = a (.wire 1086 45) ∧ a (.wire 42 35) = a (.wire 1086 46) ∧ a (.wire 42 35) = a (.wire 1086 48) ∧ a (.virt 8185) = a (.wire 1086 49) ∧ a (.wire 42 35) = a (.wire 1086 50) ∧ a (.wire 42 35) = a (.wire 1086 52) ∧ a (.virt 8186) = a (.wire 1086 53) ∧ a (.wire 42 35) = a (.wire 1086 54) ∧ a (.wire 42 35) = a (.wire 1086 56) ∧ a (.virt 8187) = a (.wire 1086 57) ∧ a (.wire 42 35) = a (.wire 1086 58) ∧ a (.wire 42 35) = a (.wire 1086 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2095, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2095, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2096 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 8188) = a (.wire 1086 61) ∧ a (.wire 42 35) = a (.wire 1086 62) ∧ a (.wire 42 35) = a (.wire 1086 64) ∧ a (.virt 8189) = a (.wire 1086 65) ∧ a (.wire 42 35) = a (.wire 1086 66) ∧ a (.wire 42 35) = a (.wire 1086 68) ∧ a (.virt 8190) = a (.wire 1086 69) ∧ a (.wire 42 35) = a (.wire 1086 70) ∧ a (.wire 42 35) = a (.wire 1086 72) ∧ a (.virt 8191) = a (.wire 1086 73) ∧ a (.wire 42 35) = a (.wire 1086 74) ∧ a (.wire 42 35) = a (.wire 1086 76) ∧ a (.virt 8192) = a (.wire 1086 77) ∧ a (.wire 42 35) = a (.wire 1086 78) ∧ a (.wire 42 35) = a (.wire 1087 0) ∧ a (.virt 8193) = a (.wire 1087 1) ∧ a (.wire 42 35) = a (.wire 1087 2) ∧ a (.wire 42 35) = a (.wire 1087 4) ∧ a (.virt 8194) = a (.wire 1087 5) ∧ a (.wire 42 35) = a (.wire 1087 6) ∧ a (.wire 42 35) = a (.wire 1087 8) ∧ a (.virt 8195) = a (.wire 1087 9) ∧ a (.wire 42 35) = a (.wire 1087 10) ∧ a (.wire 42 35) = a (.wire 1087 12) ∧ a (.virt 8196) = a (.wire 1087 13) ∧ a (.wire 42 35) = a (.wire 1087 14) ∧ a (.wire 42 35) = a (.wire 1087 16) ∧ a (.virt 8197) = a (.wire 1087 17) ∧ a (.wire 42 35) = a (.wire 1087 18) ∧ a (.wire 42 35) = a (.wire 1087 20) ∧ a (.virt 8198) = a (.wire 1087 21) ∧ a (.wire 42 35) = a (.wire 1087 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2096, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2096, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2097 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 42 35) = a (.wire 1087 24) ∧ a (.virt 8199) = a (.wire 1087 25) ∧ a (.wire 42 35) = a (.wire 1087 26) ∧ a (.wire 42 35) = a (.wire 1087 28) ∧ a (.virt 8200) = a (.wire 1087 29) ∧ a (.wire 42 35) = a (.wire 1087 30) ∧ a (.wire 42 35) = a (.wire 1087 32) ∧ a (.virt 8201) = a (.wire 1087 33) ∧ a (.wire 42 35) = a (.wire 1087 34) ∧ a (.wire 42 71) = a (.wire 1087 36) ∧ a (.virt 8370) = a (.wire 1087 37) ∧ a (.wire 42 71) = a (.wire 1087 38) ∧ a (.wire 42 71) = a (.wire 1087 40) ∧ a (.virt 8371) = a (.wire 1087 41) ∧ a (.wire 42 71) = a (.wire 1087 42) ∧ a (.wire 42 71) = a (.wire 1087 44) ∧ a (.virt 8372) = a (.wire 1087 45) ∧ a (.wire 42 71) = a (.wire 1087 46) ∧ a (.wire 42 71) = a (.wire 1087 48) ∧ a (.virt 8373) = a (.wire 1087 49) ∧ a (.wire 42 71) = a (.wire 1087 50) ∧ a (.wire 42 71) = a (.wire 1087 52) ∧ a (.virt 8374) = a (.wire 1087 53) ∧ a (.wire 42 71) = a (.wire 1087 54) ∧ a (.wire 42 71) = a (.wire 1087 56) ∧ a (.virt 8375) = a (.wire 1087 57) ∧ a (.wire 42 71) = a (.wire 1087 58) ∧ a (.wire 42 71) = a (.wire 1087 60) ∧ a (.virt 8376) = a (.wire 1087 61) ∧ a (.wire 42 71) = a (.wire 1087 62) ∧ a (.wire 42 71) = a (.wire 1087 64) ∧ a (.virt 8377) = a (.wire 1087 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2097, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2097, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2098 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 42 71) = a (.wire 1087 66) ∧ a (.wire 42 71) = a (.wire 1087 68) ∧ a (.virt 8378) = a (.wire 1087 69) ∧ a (.wire 42 71) = a (.wire 1087 70) ∧ a (.wire 42 71) = a (.wire 1087 72) ∧ a (.virt 8379) = a (.wire 1087 73) ∧ a (.wire 42 71) = a (.wire 1087 74) ∧ a (.wire 42 71) = a (.wire 1087 76) ∧ a (.virt 8380) = a (.wire 1087 77) ∧ a (.wire 42 71) = a (.wire 1087 78) ∧ a (.wire 42 71) = a (.wire 1088 0) ∧ a (.virt 8381) = a (.wire 1088 1) ∧ a (.wire 42 71) = a (.wire 1088 2) ∧ a (.wire 42 71) = a (.wire 1088 4) ∧ a (.virt 8382) = a (.wire 1088 5) ∧ a (.wire 42 71) = a (.wire 1088 6) ∧ a (.wire 42 71) = a (.wire 1088 8) ∧ a (.virt 8383) = a (.wire 1088 9) ∧ a (.wire 42 71) = a (.wire 1088 10) ∧ a (.wire 42 71) = a (.wire 1088 12) ∧ a (.virt 8384) = a (.wire 1088 13) ∧ a (.wire 42 71) = a (.wire 1088 14) ∧ a (.wire 42 71) = a (.wire 1088 16) ∧ a (.virt 8385) = a (.wire 1088 17) ∧ a (.wire 42 71) = a (.wire 1088 18) ∧ a (.wire 42 71) = a (.wire 1088 20) ∧ a (.virt 8386) = a (.wire 1088 21) ∧ a (.wire 42 71) = a (.wire 1088 22) ∧ a (.wire 42 71) = a (.wire 1088 24) ∧ a (.virt 8387) = a (.wire 1088 25) ∧ a (.wire 42 71) = a (.wire 1088 26) ∧ a (.wire 42 71) = a (.wire 1088 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2098, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2098, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2099 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 8388) = a (.wire 1088 29) ∧ a (.wire 42 71) = a (.wire 1088 30) ∧ a (.wire 42 71) = a (.wire 1088 32) ∧ a (.virt 8389) = a (.wire 1088 33) ∧ a (.wire 42 71) = a (.wire 1088 34) ∧ a (.wire 42 71) = a (.wire 1088 36) ∧ a (.virt 8390) = a (.wire 1088 37) ∧ a (.wire 42 71) = a (.wire 1088 38) ∧ a (.wire 42 71) = a (.wire 1088 40) ∧ a (.virt 8391) = a (.wire 1088 41) ∧ a (.wire 42 71) = a (.wire 1088 42) ∧ a (.wire 42 71) = a (.wire 1088 44) ∧ a (.virt 8392) = a (.wire 1088 45) ∧ a (.wire 42 71) = a (.wire 1088 46) ∧ a (.wire 42 71) = a (.wire 1088 48) ∧ a (.virt 8393) = a (.wire 1088 49) ∧ a (.wire 42 71) = a (.wire 1088 50) ∧ a (.wire 42 71) = a (.wire 1088 52) ∧ a (.virt 8394) = a (.wire 1088 53) ∧ a (.wire 42 71) = a (.wire 1088 54) ∧ a (.wire 42 71) = a (.wire 1088 56) ∧ a (.virt 8395) = a (.wire 1088 57) ∧ a (.wire 42 71) = a (.wire 1088 58) ∧ a (.wire 42 71) = a (.wire 1088 60) ∧ a (.virt 8396) = a (.wire 1088 61) ∧ a (.wire 42 71) = a (.wire 1088 62) ∧ a (.wire 42 71) = a (.wire 1088 64) ∧ a (.virt 8397) = a (.wire 1088 65) ∧ a (.wire 42 71) = a (.wire 1088 66) ∧ a (.wire 42 71) = a (.wire 1088 68) ∧ a (.virt 8398) = a (.wire 1088 69) ∧ a (.wire 42 71) = a (.wire 1088 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2099, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2099, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2100 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 42 71) = a (.wire 1088 72) ∧ a (.virt 8399) = a (.wire 1088 73) ∧ a (.wire 42 71) = a (.wire 1088 74) ∧ a (.wire 42 71) = a (.wire 1088 76) ∧ a (.virt 8400) = a (.wire 1088 77) ∧ a (.wire 42 71) = a (.wire 1088 78) ∧ a (.wire 42 71) = a (.wire 1089 0) ∧ a (.virt 8401) = a (.wire 1089 1) ∧ a (.wire 42 71) = a (.wire 1089 2) ∧ a (.wire 44 27) = a (.wire 1089 4) ∧ a (.virt 8570) = a (.wire 1089 5) ∧ a (.wire 44 27) = a (.wire 1089 6) ∧ a (.wire 44 27) = a (.wire 1089 8) ∧ a (.virt 8571) = a (.wire 1089 9) ∧ a (.wire 44 27) = a (.wire 1089 10) ∧ a (.wire 44 27) = a (.wire 1089 12) ∧ a (.virt 8572) = a (.wire 1089 13) ∧ a (.wire 44 27) = a (.wire 1089 14) ∧ a (.wire 44 27) = a (.wire 1089 16) ∧ a (.virt 8573) = a (.wire 1089 17) ∧ a (.wire 44 27) = a (.wire 1089 18) ∧ a (.wire 44 27) = a (.wire 1089 20) ∧ a (.virt 8574) = a (.wire 1089 21) ∧ a (.wire 44 27) = a (.wire 1089 22) ∧ a (.wire 44 27) = a (.wire 1089 24) ∧ a (.virt 8575) = a (.wire 1089 25) ∧ a (.wire 44 27) = a (.wire 1089 26) ∧ a (.wire 44 27) = a (.wire 1089 28) ∧ a (.virt 8576) = a (.wire 1089 29) ∧ a (.wire 44 27) = a (.wire 1089 30) ∧ a (.wire 44 27) = a (.wire 1089 32) ∧ a (.virt 8577) = a (.wire 1089 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2100, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2100, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2101 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 44 27) = a (.wire 1089 34) ∧ a (.wire 44 27) = a (.wire 1089 36) ∧ a (.virt 8578) = a (.wire 1089 37) ∧ a (.wire 44 27) = a (.wire 1089 38) ∧ a (.wire 44 27) = a (.wire 1089 40) ∧ a (.virt 8579) = a (.wire 1089 41) ∧ a (.wire 44 27) = a (.wire 1089 42) ∧ a (.wire 44 27) = a (.wire 1089 44) ∧ a (.virt 8580) = a (.wire 1089 45) ∧ a (.wire 44 27) = a (.wire 1089 46) ∧ a (.wire 44 27) = a (.wire 1089 48) ∧ a (.virt 8581) = a (.wire 1089 49) ∧ a (.wire 44 27) = a (.wire 1089 50) ∧ a (.wire 44 27) = a (.wire 1089 52) ∧ a (.virt 8582) = a (.wire 1089 53) ∧ a (.wire 44 27) = a (.wire 1089 54) ∧ a (.wire 44 27) = a (.wire 1089 56) ∧ a (.virt 8583) = a (.wire 1089 57) ∧ a (.wire 44 27) = a (.wire 1089 58) ∧ a (.wire 44 27) = a (.wire 1089 60) ∧ a (.virt 8584) = a (.wire 1089 61) ∧ a (.wire 44 27) = a (.wire 1089 62) ∧ a (.wire 44 27) = a (.wire 1089 64) ∧ a (.virt 8585) = a (.wire 1089 65) ∧ a (.wire 44 27) = a (.wire 1089 66) ∧ a (.wire 44 27) = a (.wire 1089 68) ∧ a (.virt 8586) = a (.wire 1089 69) ∧ a (.wire 44 27) = a (.wire 1089 70) ∧ a (.wire 44 27) = a (.wire 1089 72) ∧ a (.virt 8587) = a (.wire 1089 73) ∧ a (.wire 44 27) = a (.wire 1089 74) ∧ a (.wire 44 27) = a (.wire 1089 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2101, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2101, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2102 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 8588) = a (.wire 1089 77) ∧ a (.wire 44 27) = a (.wire 1089 78) ∧ a (.wire 44 27) = a (.wire 1090 0) ∧ a (.virt 8589) = a (.wire 1090 1) ∧ a (.wire 44 27) = a (.wire 1090 2) ∧ a (.wire 44 27) = a (.wire 1090 4) ∧ a (.virt 8590) = a (.wire 1090 5) ∧ a (.wire 44 27) = a (.wire 1090 6) ∧ a (.wire 44 27) = a (.wire 1090 8) ∧ a (.virt 8591) = a (.wire 1090 9) ∧ a (.wire 44 27) = a (.wire 1090 10) ∧ a (.wire 44 27) = a (.wire 1090 12) ∧ a (.virt 8592) = a (.wire 1090 13) ∧ a (.wire 44 27) = a (.wire 1090 14) ∧ a (.wire 44 27) = a (.wire 1090 16) ∧ a (.virt 8593) = a (.wire 1090 17) ∧ a (.wire 44 27) = a (.wire 1090 18) ∧ a (.wire 44 27) = a (.wire 1090 20) ∧ a (.virt 8594) = a (.wire 1090 21) ∧ a (.wire 44 27) = a (.wire 1090 22) ∧ a (.wire 44 27) = a (.wire 1090 24) ∧ a (.virt 8595) = a (.wire 1090 25) ∧ a (.wire 44 27) = a (.wire 1090 26) ∧ a (.wire 44 27) = a (.wire 1090 28) ∧ a (.virt 8596) = a (.wire 1090 29) ∧ a (.wire 44 27) = a (.wire 1090 30) ∧ a (.wire 44 27) = a (.wire 1090 32) ∧ a (.virt 8597) = a (.wire 1090 33) ∧ a (.wire 44 27) = a (.wire 1090 34) ∧ a (.wire 44 27) = a (.wire 1090 36) ∧ a (.virt 8598) = a (.wire 1090 37) ∧ a (.wire 44 27) = a (.wire 1090 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2102, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2102, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2103 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 44 27) = a (.wire 1090 40) ∧ a (.virt 8599) = a (.wire 1090 41) ∧ a (.wire 44 27) = a (.wire 1090 42) ∧ a (.wire 44 27) = a (.wire 1090 44) ∧ a (.virt 8600) = a (.wire 1090 45) ∧ a (.wire 44 27) = a (.wire 1090 46) ∧ a (.wire 44 27) = a (.wire 1090 48) ∧ a (.virt 8601) = a (.wire 1090 49) ∧ a (.wire 44 27) = a (.wire 1090 50) ∧ a (.wire 44 63) = a (.wire 1090 52) ∧ a (.virt 8770) = a (.wire 1090 53) ∧ a (.wire 44 63) = a (.wire 1090 54) ∧ a (.wire 44 63) = a (.wire 1090 56) ∧ a (.virt 8771) = a (.wire 1090 57) ∧ a (.wire 44 63) = a (.wire 1090 58) ∧ a (.wire 44 63) = a (.wire 1090 60) ∧ a (.virt 8772) = a (.wire 1090 61) ∧ a (.wire 44 63) = a (.wire 1090 62) ∧ a (.wire 44 63) = a (.wire 1090 64) ∧ a (.virt 8773) = a (.wire 1090 65) ∧ a (.wire 44 63) = a (.wire 1090 66) ∧ a (.wire 44 63) = a (.wire 1090 68) ∧ a (.virt 8774) = a (.wire 1090 69) ∧ a (.wire 44 63) = a (.wire 1090 70) ∧ a (.wire 44 63) = a (.wire 1090 72) ∧ a (.virt 8775) = a (.wire 1090 73) ∧ a (.wire 44 63) = a (.wire 1090 74) ∧ a (.wire 44 63) = a (.wire 1090 76) ∧ a (.virt 8776) = a (.wire 1090 77) ∧ a (.wire 44 63) = a (.wire 1090 78) ∧ a (.wire 44 63) = a (.wire 1091 0) ∧ a (.virt 8777) = a (.wire 1091 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2103, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2103, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2104 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 44 63) = a (.wire 1091 2) ∧ a (.wire 44 63) = a (.wire 1091 4) ∧ a (.virt 8778) = a (.wire 1091 5) ∧ a (.wire 44 63) = a (.wire 1091 6) ∧ a (.wire 44 63) = a (.wire 1091 8) ∧ a (.virt 8779) = a (.wire 1091 9) ∧ a (.wire 44 63) = a (.wire 1091 10) ∧ a (.wire 44 63) = a (.wire 1091 12) ∧ a (.virt 8780) = a (.wire 1091 13) ∧ a (.wire 44 63) = a (.wire 1091 14) ∧ a (.wire 44 63) = a (.wire 1091 16) ∧ a (.virt 8781) = a (.wire 1091 17) ∧ a (.wire 44 63) = a (.wire 1091 18) ∧ a (.wire 44 63) = a (.wire 1091 20) ∧ a (.virt 8782) = a (.wire 1091 21) ∧ a (.wire 44 63) = a (.wire 1091 22) ∧ a (.wire 44 63) = a (.wire 1091 24) ∧ a (.virt 8783) = a (.wire 1091 25) ∧ a (.wire 44 63) = a (.wire 1091 26) ∧ a (.wire 44 63) = a (.wire 1091 28) ∧ a (.virt 8784) = a (.wire 1091 29) ∧ a (.wire 44 63) = a (.wire 1091 30) ∧ a (.wire 44 63) = a (.wire 1091 32) ∧ a (.virt 8785) = a (.wire 1091 33) ∧ a (.wire 44 63) = a (.wire 1091 34) ∧ a (.wire 44 63) = a (.wire 1091 36) ∧ a (.virt 8786) = a (.wire 1091 37) ∧ a (.wire 44 63) = a (.wire 1091 38) ∧ a (.wire 44 63) = a (.wire 1091 40) ∧ a (.virt 8787) = a (.wire 1091 41) ∧ a (.wire 44 63) = a (.wire 1091 42) ∧ a (.wire 44 63) = a (.wire 1091 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2104, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2104, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2105 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 8788) = a (.wire 1091 45) ∧ a (.wire 44 63) = a (.wire 1091 46) ∧ a (.wire 44 63) = a (.wire 1091 48) ∧ a (.virt 8789) = a (.wire 1091 49) ∧ a (.wire 44 63) = a (.wire 1091 50) ∧ a (.wire 44 63) = a (.wire 1091 52) ∧ a (.virt 8790) = a (.wire 1091 53) ∧ a (.wire 44 63) = a (.wire 1091 54) ∧ a (.wire 44 63) = a (.wire 1091 56) ∧ a (.virt 8791) = a (.wire 1091 57) ∧ a (.wire 44 63) = a (.wire 1091 58) ∧ a (.wire 44 63) = a (.wire 1091 60) ∧ a (.virt 8792) = a (.wire 1091 61) ∧ a (.wire 44 63) = a (.wire 1091 62) ∧ a (.wire 44 63) = a (.wire 1091 64) ∧ a (.virt 8793) = a (.wire 1091 65) ∧ a (.wire 44 63) = a (.wire 1091 66) ∧ a (.wire 44 63) = a (.wire 1091 68) ∧ a (.virt 8794) = a (.wire 1091 69) ∧ a (.wire 44 63) = a (.wire 1091 70) ∧ a (.wire 44 63) = a (.wire 1091 72) ∧ a (.virt 8795) = a (.wire 1091 73) ∧ a (.wire 44 63) = a (.wire 1091 74) ∧ a (.wire 44 63) = a (.wire 1091 76) ∧ a (.virt 8796) = a (.wire 1091 77) ∧ a (.wire 44 63) = a (.wire 1091 78) ∧ a (.wire 44 63) = a (.wire 1092 0) ∧ a (.virt 8797) = a (.wire 1092 1) ∧ a (.wire 44 63) = a (.wire 1092 2) ∧ a (.wire 44 63) = a (.wire 1092 4) ∧ a (.virt 8798) = a (.wire 1092 5) ∧ a (.wire 44 63) = a (.wire 1092 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2105, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2105, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2106 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 44 63) = a (.wire 1092 8) ∧ a (.virt 8799) = a (.wire 1092 9) ∧ a (.wire 44 63) = a (.wire 1092 10) ∧ a (.wire 44 63) = a (.wire 1092 12) ∧ a (.virt 8800) = a (.wire 1092 13) ∧ a (.wire 44 63) = a (.wire 1092 14) ∧ a (.wire 44 63) = a (.wire 1092 16) ∧ a (.virt 8801) = a (.wire 1092 17) ∧ a (.wire 44 63) = a (.wire 1092 18) ∧ a (.wire 47 19) = a (.wire 1092 20) ∧ a (.virt 8970) = a (.wire 1092 21) ∧ a (.wire 47 19) = a (.wire 1092 22) ∧ a (.wire 47 19) = a (.wire 1092 24) ∧ a (.virt 8971) = a (.wire 1092 25) ∧ a (.wire 47 19) = a (.wire 1092 26) ∧ a (.wire 47 19) = a (.wire 1092 28) ∧ a (.virt 8972) = a (.wire 1092 29) ∧ a (.wire 47 19) = a (.wire 1092 30) ∧ a (.wire 47 19) = a (.wire 1092 32) ∧ a (.virt 8973) = a (.wire 1092 33) ∧ a (.wire 47 19) = a (.wire 1092 34) ∧ a (.wire 47 19) = a (.wire 1092 36) ∧ a (.virt 8974) = a (.wire 1092 37) ∧ a (.wire 47 19) = a (.wire 1092 38) ∧ a (.wire 47 19) = a (.wire 1092 40) ∧ a (.virt 8975) = a (.wire 1092 41) ∧ a (.wire 47 19) = a (.wire 1092 42) ∧ a (.wire 47 19) = a (.wire 1092 44) ∧ a (.virt 8976) = a (.wire 1092 45) ∧ a (.wire 47 19) = a (.wire 1092 46) ∧ a (.wire 47 19) = a (.wire 1092 48) ∧ a (.virt 8977) = a (.wire 1092 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2106, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2106, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2107 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 47 19) = a (.wire 1092 50) ∧ a (.wire 47 19) = a (.wire 1092 52) ∧ a (.virt 8978) = a (.wire 1092 53) ∧ a (.wire 47 19) = a (.wire 1092 54) ∧ a (.wire 47 19) = a (.wire 1092 56) ∧ a (.virt 8979) = a (.wire 1092 57) ∧ a (.wire 47 19) = a (.wire 1092 58) ∧ a (.wire 47 19) = a (.wire 1092 60) ∧ a (.virt 8980) = a (.wire 1092 61) ∧ a (.wire 47 19) = a (.wire 1092 62) ∧ a (.wire 47 19) = a (.wire 1092 64) ∧ a (.virt 8981) = a (.wire 1092 65) ∧ a (.wire 47 19) = a (.wire 1092 66) ∧ a (.wire 47 19) = a (.wire 1092 68) ∧ a (.virt 8982) = a (.wire 1092 69) ∧ a (.wire 47 19) = a (.wire 1092 70) ∧ a (.wire 47 19) = a (.wire 1092 72) ∧ a (.virt 8983) = a (.wire 1092 73) ∧ a (.wire 47 19) = a (.wire 1092 74) ∧ a (.wire 47 19) = a (.wire 1092 76) ∧ a (.virt 8984) = a (.wire 1092 77) ∧ a (.wire 47 19) = a (.wire 1092 78) ∧ a (.wire 47 19) = a (.wire 1093 0) ∧ a (.virt 8985) = a (.wire 1093 1) ∧ a (.wire 47 19) = a (.wire 1093 2) ∧ a (.wire 47 19) = a (.wire 1093 4) ∧ a (.virt 8986) = a (.wire 1093 5) ∧ a (.wire 47 19) = a (.wire 1093 6) ∧ a (.wire 47 19) = a (.wire 1093 8) ∧ a (.virt 8987) = a (.wire 1093 9) ∧ a (.wire 47 19) = a (.wire 1093 10) ∧ a (.wire 47 19) = a (.wire 1093 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2107, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2107, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2108 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 8988) = a (.wire 1093 13) ∧ a (.wire 47 19) = a (.wire 1093 14) ∧ a (.wire 47 19) = a (.wire 1093 16) ∧ a (.virt 8989) = a (.wire 1093 17) ∧ a (.wire 47 19) = a (.wire 1093 18) ∧ a (.wire 47 19) = a (.wire 1093 20) ∧ a (.virt 8990) = a (.wire 1093 21) ∧ a (.wire 47 19) = a (.wire 1093 22) ∧ a (.wire 47 19) = a (.wire 1093 24) ∧ a (.virt 8991) = a (.wire 1093 25) ∧ a (.wire 47 19) = a (.wire 1093 26) ∧ a (.wire 47 19) = a (.wire 1093 28) ∧ a (.virt 8992) = a (.wire 1093 29) ∧ a (.wire 47 19) = a (.wire 1093 30) ∧ a (.wire 47 19) = a (.wire 1093 32) ∧ a (.virt 8993) = a (.wire 1093 33) ∧ a (.wire 47 19) = a (.wire 1093 34) ∧ a (.wire 47 19) = a (.wire 1093 36) ∧ a (.virt 8994) = a (.wire 1093 37) ∧ a (.wire 47 19) = a (.wire 1093 38) ∧ a (.wire 47 19) = a (.wire 1093 40) ∧ a (.virt 8995) = a (.wire 1093 41) ∧ a (.wire 47 19) = a (.wire 1093 42) ∧ a (.wire 47 19) = a (.wire 1093 44) ∧ a (.virt 8996) = a (.wire 1093 45) ∧ a (.wire 47 19) = a (.wire 1093 46) ∧ a (.wire 47 19) = a (.wire 1093 48) ∧ a (.virt 8997) = a (.wire 1093 49) ∧ a (.wire 47 19) = a (.wire 1093 50) ∧ a (.wire 47 19) = a (.wire 1093 52) ∧ a (.virt 8998) = a (.wire 1093 53) ∧ a (.wire 47 19) = a (.wire 1093 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2108, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2108, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2109 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 47 19) = a (.wire 1093 56) ∧ a (.virt 8999) = a (.wire 1093 57) ∧ a (.wire 47 19) = a (.wire 1093 58) ∧ a (.wire 47 19) = a (.wire 1093 60) ∧ a (.virt 9000) = a (.wire 1093 61) ∧ a (.wire 47 19) = a (.wire 1093 62) ∧ a (.wire 47 19) = a (.wire 1093 64) ∧ a (.virt 9001) = a (.wire 1093 65) ∧ a (.wire 47 19) = a (.wire 1093 66) ∧ a (.wire 47 55) = a (.wire 1093 68) ∧ a (.virt 9170) = a (.wire 1093 69) ∧ a (.wire 47 55) = a (.wire 1093 70) ∧ a (.wire 47 55) = a (.wire 1093 72) ∧ a (.virt 9171) = a (.wire 1093 73) ∧ a (.wire 47 55) = a (.wire 1093 74) ∧ a (.wire 47 55) = a (.wire 1093 76) ∧ a (.virt 9172) = a (.wire 1093 77) ∧ a (.wire 47 55) = a (.wire 1093 78) ∧ a (.wire 47 55) = a (.wire 1094 0) ∧ a (.virt 9173) = a (.wire 1094 1) ∧ a (.wire 47 55) = a (.wire 1094 2) ∧ a (.wire 47 55) = a (.wire 1094 4) ∧ a (.virt 9174) = a (.wire 1094 5) ∧ a (.wire 47 55) = a (.wire 1094 6) ∧ a (.wire 47 55) = a (.wire 1094 8) ∧ a (.virt 9175) = a (.wire 1094 9) ∧ a (.wire 47 55) = a (.wire 1094 10) ∧ a (.wire 47 55) = a (.wire 1094 12) ∧ a (.virt 9176) = a (.wire 1094 13) ∧ a (.wire 47 55) = a (.wire 1094 14) ∧ a (.wire 47 55) = a (.wire 1094 16) ∧ a (.virt 9177) = a (.wire 1094 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2109, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2109, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2110 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 47 55) = a (.wire 1094 18) ∧ a (.wire 47 55) = a (.wire 1094 20) ∧ a (.virt 9178) = a (.wire 1094 21) ∧ a (.wire 47 55) = a (.wire 1094 22) ∧ a (.wire 47 55) = a (.wire 1094 24) ∧ a (.virt 9179) = a (.wire 1094 25) ∧ a (.wire 47 55) = a (.wire 1094 26) ∧ a (.wire 47 55) = a (.wire 1094 28) ∧ a (.virt 9180) = a (.wire 1094 29) ∧ a (.wire 47 55) = a (.wire 1094 30) ∧ a (.wire 47 55) = a (.wire 1094 32) ∧ a (.virt 9181) = a (.wire 1094 33) ∧ a (.wire 47 55) = a (.wire 1094 34) ∧ a (.wire 47 55) = a (.wire 1094 36) ∧ a (.virt 9182) = a (.wire 1094 37) ∧ a (.wire 47 55) = a (.wire 1094 38) ∧ a (.wire 47 55) = a (.wire 1094 40) ∧ a (.virt 9183) = a (.wire 1094 41) ∧ a (.wire 47 55) = a (.wire 1094 42) ∧ a (.wire 47 55) = a (.wire 1094 44) ∧ a (.virt 9184) = a (.wire 1094 45) ∧ a (.wire 47 55) = a (.wire 1094 46) ∧ a (.wire 47 55) = a (.wire 1094 48) ∧ a (.virt 9185) = a (.wire 1094 49) ∧ a (.wire 47 55) = a (.wire 1094 50) ∧ a (.wire 47 55) = a (.wire 1094 52) ∧ a (.virt 9186) = a (.wire 1094 53) ∧ a (.wire 47 55) = a (.wire 1094 54) ∧ a (.wire 47 55) = a (.wire 1094 56) ∧ a (.virt 9187) = a (.wire 1094 57) ∧ a (.wire 47 55) = a (.wire 1094 58) ∧ a (.wire 47 55) = a (.wire 1094 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2110, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2110, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2111 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 9188) = a (.wire 1094 61) ∧ a (.wire 47 55) = a (.wire 1094 62) ∧ a (.wire 47 55) = a (.wire 1094 64) ∧ a (.virt 9189) = a (.wire 1094 65) ∧ a (.wire 47 55) = a (.wire 1094 66) ∧ a (.wire 47 55) = a (.wire 1094 68) ∧ a (.virt 9190) = a (.wire 1094 69) ∧ a (.wire 47 55) = a (.wire 1094 70) ∧ a (.wire 47 55) = a (.wire 1094 72) ∧ a (.virt 9191) = a (.wire 1094 73) ∧ a (.wire 47 55) = a (.wire 1094 74) ∧ a (.wire 47 55) = a (.wire 1094 76) ∧ a (.virt 9192) = a (.wire 1094 77) ∧ a (.wire 47 55) = a (.wire 1094 78) ∧ a (.wire 47 55) = a (.wire 1095 0) ∧ a (.virt 9193) = a (.wire 1095 1) ∧ a (.wire 47 55) = a (.wire 1095 2) ∧ a (.wire 47 55) = a (.wire 1095 4) ∧ a (.virt 9194) = a (.wire 1095 5) ∧ a (.wire 47 55) = a (.wire 1095 6) ∧ a (.wire 47 55) = a (.wire 1095 8) ∧ a (.virt 9195) = a (.wire 1095 9) ∧ a (.wire 47 55) = a (.wire 1095 10) ∧ a (.wire 47 55) = a (.wire 1095 12) ∧ a (.virt 9196) = a (.wire 1095 13) ∧ a (.wire 47 55) = a (.wire 1095 14) ∧ a (.wire 47 55) = a (.wire 1095 16) ∧ a (.virt 9197) = a (.wire 1095 17) ∧ a (.wire 47 55) = a (.wire 1095 18) ∧ a (.wire 47 55) = a (.wire 1095 20) ∧ a (.virt 9198) = a (.wire 1095 21) ∧ a (.wire 47 55) = a (.wire 1095 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2111, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2111, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2112 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 47 55) = a (.wire 1095 24) ∧ a (.virt 9199) = a (.wire 1095 25) ∧ a (.wire 47 55) = a (.wire 1095 26) ∧ a (.wire 47 55) = a (.wire 1095 28) ∧ a (.virt 9200) = a (.wire 1095 29) ∧ a (.wire 47 55) = a (.wire 1095 30) ∧ a (.wire 47 55) = a (.wire 1095 32) ∧ a (.virt 9201) = a (.wire 1095 33) ∧ a (.wire 47 55) = a (.wire 1095 34) ∧ a (.wire 49 11) = a (.wire 1095 36) ∧ a (.virt 9370) = a (.wire 1095 37) ∧ a (.wire 49 11) = a (.wire 1095 38) ∧ a (.wire 49 11) = a (.wire 1095 40) ∧ a (.virt 9371) = a (.wire 1095 41) ∧ a (.wire 49 11) = a (.wire 1095 42) ∧ a (.wire 49 11) = a (.wire 1095 44) ∧ a (.virt 9372) = a (.wire 1095 45) ∧ a (.wire 49 11) = a (.wire 1095 46) ∧ a (.wire 49 11) = a (.wire 1095 48) ∧ a (.virt 9373) = a (.wire 1095 49) ∧ a (.wire 49 11) = a (.wire 1095 50) ∧ a (.wire 49 11) = a (.wire 1095 52) ∧ a (.virt 9374) = a (.wire 1095 53) ∧ a (.wire 49 11) = a (.wire 1095 54) ∧ a (.wire 49 11) = a (.wire 1095 56) ∧ a (.virt 9375) = a (.wire 1095 57) ∧ a (.wire 49 11) = a (.wire 1095 58) ∧ a (.wire 49 11) = a (.wire 1095 60) ∧ a (.virt 9376) = a (.wire 1095 61) ∧ a (.wire 49 11) = a (.wire 1095 62) ∧ a (.wire 49 11) = a (.wire 1095 64) ∧ a (.virt 9377) = a (.wire 1095 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2112, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2112, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2113 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 49 11) = a (.wire 1095 66) ∧ a (.wire 49 11) = a (.wire 1095 68) ∧ a (.virt 9378) = a (.wire 1095 69) ∧ a (.wire 49 11) = a (.wire 1095 70) ∧ a (.wire 49 11) = a (.wire 1095 72) ∧ a (.virt 9379) = a (.wire 1095 73) ∧ a (.wire 49 11) = a (.wire 1095 74) ∧ a (.wire 49 11) = a (.wire 1095 76) ∧ a (.virt 9380) = a (.wire 1095 77) ∧ a (.wire 49 11) = a (.wire 1095 78) ∧ a (.wire 49 11) = a (.wire 1096 0) ∧ a (.virt 9381) = a (.wire 1096 1) ∧ a (.wire 49 11) = a (.wire 1096 2) ∧ a (.wire 49 11) = a (.wire 1096 4) ∧ a (.virt 9382) = a (.wire 1096 5) ∧ a (.wire 49 11) = a (.wire 1096 6) ∧ a (.wire 49 11) = a (.wire 1096 8) ∧ a (.virt 9383) = a (.wire 1096 9) ∧ a (.wire 49 11) = a (.wire 1096 10) ∧ a (.wire 49 11) = a (.wire 1096 12) ∧ a (.virt 9384) = a (.wire 1096 13) ∧ a (.wire 49 11) = a (.wire 1096 14) ∧ a (.wire 49 11) = a (.wire 1096 16) ∧ a (.virt 9385) = a (.wire 1096 17) ∧ a (.wire 49 11) = a (.wire 1096 18) ∧ a (.wire 49 11) = a (.wire 1096 20) ∧ a (.virt 9386) = a (.wire 1096 21) ∧ a (.wire 49 11) = a (.wire 1096 22) ∧ a (.wire 49 11) = a (.wire 1096 24) ∧ a (.virt 9387) = a (.wire 1096 25) ∧ a (.wire 49 11) = a (.wire 1096 26) ∧ a (.wire 49 11) = a (.wire 1096 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2113, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2113, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2114 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 9388) = a (.wire 1096 29) ∧ a (.wire 49 11) = a (.wire 1096 30) ∧ a (.wire 49 11) = a (.wire 1096 32) ∧ a (.virt 9389) = a (.wire 1096 33) ∧ a (.wire 49 11) = a (.wire 1096 34) ∧ a (.wire 49 11) = a (.wire 1096 36) ∧ a (.virt 9390) = a (.wire 1096 37) ∧ a (.wire 49 11) = a (.wire 1096 38) ∧ a (.wire 49 11) = a (.wire 1096 40) ∧ a (.virt 9391) = a (.wire 1096 41) ∧ a (.wire 49 11) = a (.wire 1096 42) ∧ a (.wire 49 11) = a (.wire 1096 44) ∧ a (.virt 9392) = a (.wire 1096 45) ∧ a (.wire 49 11) = a (.wire 1096 46) ∧ a (.wire 49 11) = a (.wire 1096 48) ∧ a (.virt 9393) = a (.wire 1096 49) ∧ a (.wire 49 11) = a (.wire 1096 50) ∧ a (.wire 49 11) = a (.wire 1096 52) ∧ a (.virt 9394) = a (.wire 1096 53) ∧ a (.wire 49 11) = a (.wire 1096 54) ∧ a (.wire 49 11) = a (.wire 1096 56) ∧ a (.virt 9395) = a (.wire 1096 57) ∧ a (.wire 49 11) = a (.wire 1096 58) ∧ a (.wire 49 11) = a (.wire 1096 60) ∧ a (.virt 9396) = a (.wire 1096 61) ∧ a (.wire 49 11) = a (.wire 1096 62) ∧ a (.wire 49 11) = a (.wire 1096 64) ∧ a (.virt 9397) = a (.wire 1096 65) ∧ a (.wire 49 11) = a (.wire 1096 66) ∧ a (.wire 49 11) = a (.wire 1096 68) ∧ a (.virt 9398) = a (.wire 1096 69) ∧ a (.wire 49 11) = a (.wire 1096 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2114, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2114, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2115 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 49 11) = a (.wire 1096 72) ∧ a (.virt 9399) = a (.wire 1096 73) ∧ a (.wire 49 11) = a (.wire 1096 74) ∧ a (.wire 49 11) = a (.wire 1096 76) ∧ a (.virt 9400) = a (.wire 1096 77) ∧ a (.wire 49 11) = a (.wire 1096 78) ∧ a (.wire 49 11) = a (.wire 1097 0) ∧ a (.virt 9401) = a (.wire 1097 1) ∧ a (.wire 49 11) = a (.wire 1097 2) ∧ a (.wire 49 47) = a (.wire 1097 4) ∧ a (.virt 9570) = a (.wire 1097 5) ∧ a (.wire 49 47) = a (.wire 1097 6) ∧ a (.wire 49 47) = a (.wire 1097 8) ∧ a (.virt 9571) = a (.wire 1097 9) ∧ a (.wire 49 47) = a (.wire 1097 10) ∧ a (.wire 49 47) = a (.wire 1097 12) ∧ a (.virt 9572) = a (.wire 1097 13) ∧ a (.wire 49 47) = a (.wire 1097 14) ∧ a (.wire 49 47) = a (.wire 1097 16) ∧ a (.virt 9573) = a (.wire 1097 17) ∧ a (.wire 49 47) = a (.wire 1097 18) ∧ a (.wire 49 47) = a (.wire 1097 20) ∧ a (.virt 9574) = a (.wire 1097 21) ∧ a (.wire 49 47) = a (.wire 1097 22) ∧ a (.wire 49 47) = a (.wire 1097 24) ∧ a (.virt 9575) = a (.wire 1097 25) ∧ a (.wire 49 47) = a (.wire 1097 26) ∧ a (.wire 49 47) = a (.wire 1097 28) ∧ a (.virt 9576) = a (.wire 1097 29) ∧ a (.wire 49 47) = a (.wire 1097 30) ∧ a (.wire 49 47) = a (.wire 1097 32) ∧ a (.virt 9577) = a (.wire 1097 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2115, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2115, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2116 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 49 47) = a (.wire 1097 34) ∧ a (.wire 49 47) = a (.wire 1097 36) ∧ a (.virt 9578) = a (.wire 1097 37) ∧ a (.wire 49 47) = a (.wire 1097 38) ∧ a (.wire 49 47) = a (.wire 1097 40) ∧ a (.virt 9579) = a (.wire 1097 41) ∧ a (.wire 49 47) = a (.wire 1097 42) ∧ a (.wire 49 47) = a (.wire 1097 44) ∧ a (.virt 9580) = a (.wire 1097 45) ∧ a (.wire 49 47) = a (.wire 1097 46) ∧ a (.wire 49 47) = a (.wire 1097 48) ∧ a (.virt 9581) = a (.wire 1097 49) ∧ a (.wire 49 47) = a (.wire 1097 50) ∧ a (.wire 49 47) = a (.wire 1097 52) ∧ a (.virt 9582) = a (.wire 1097 53) ∧ a (.wire 49 47) = a (.wire 1097 54) ∧ a (.wire 49 47) = a (.wire 1097 56) ∧ a (.virt 9583) = a (.wire 1097 57) ∧ a (.wire 49 47) = a (.wire 1097 58) ∧ a (.wire 49 47) = a (.wire 1097 60) ∧ a (.virt 9584) = a (.wire 1097 61) ∧ a (.wire 49 47) = a (.wire 1097 62) ∧ a (.wire 49 47) = a (.wire 1097 64) ∧ a (.virt 9585) = a (.wire 1097 65) ∧ a (.wire 49 47) = a (.wire 1097 66) ∧ a (.wire 49 47) = a (.wire 1097 68) ∧ a (.virt 9586) = a (.wire 1097 69) ∧ a (.wire 49 47) = a (.wire 1097 70) ∧ a (.wire 49 47) = a (.wire 1097 72) ∧ a (.virt 9587) = a (.wire 1097 73) ∧ a (.wire 49 47) = a (.wire 1097 74) ∧ a (.wire 49 47) = a (.wire 1097 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2116, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2116, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2117 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 9588) = a (.wire 1097 77) ∧ a (.wire 49 47) = a (.wire 1097 78) ∧ a (.wire 49 47) = a (.wire 1098 0) ∧ a (.virt 9589) = a (.wire 1098 1) ∧ a (.wire 49 47) = a (.wire 1098 2) ∧ a (.wire 49 47) = a (.wire 1098 4) ∧ a (.virt 9590) = a (.wire 1098 5) ∧ a (.wire 49 47) = a (.wire 1098 6) ∧ a (.wire 49 47) = a (.wire 1098 8) ∧ a (.virt 9591) = a (.wire 1098 9) ∧ a (.wire 49 47) = a (.wire 1098 10) ∧ a (.wire 49 47) = a (.wire 1098 12) ∧ a (.virt 9592) = a (.wire 1098 13) ∧ a (.wire 49 47) = a (.wire 1098 14) ∧ a (.wire 49 47) = a (.wire 1098 16) ∧ a (.virt 9593) = a (.wire 1098 17) ∧ a (.wire 49 47) = a (.wire 1098 18) ∧ a (.wire 49 47) = a (.wire 1098 20) ∧ a (.virt 9594) = a (.wire 1098 21) ∧ a (.wire 49 47) = a (.wire 1098 22) ∧ a (.wire 49 47) = a (.wire 1098 24) ∧ a (.virt 9595) = a (.wire 1098 25) ∧ a (.wire 49 47) = a (.wire 1098 26) ∧ a (.wire 49 47) = a (.wire 1098 28) ∧ a (.virt 9596) = a (.wire 1098 29) ∧ a (.wire 49 47) = a (.wire 1098 30) ∧ a (.wire 49 47) = a (.wire 1098 32) ∧ a (.virt 9597) = a (.wire 1098 33) ∧ a (.wire 49 47) = a (.wire 1098 34) ∧ a (.wire 49 47) = a (.wire 1098 36) ∧ a (.virt 9598) = a (.wire 1098 37) ∧ a (.wire 49 47) = a (.wire 1098 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2117, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2117, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2118 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 49 47) = a (.wire 1098 40) ∧ a (.virt 9599) = a (.wire 1098 41) ∧ a (.wire 49 47) = a (.wire 1098 42) ∧ a (.wire 49 47) = a (.wire 1098 44) ∧ a (.virt 9600) = a (.wire 1098 45) ∧ a (.wire 49 47) = a (.wire 1098 46) ∧ a (.wire 49 47) = a (.wire 1098 48) ∧ a (.virt 9601) = a (.wire 1098 49) ∧ a (.wire 49 47) = a (.wire 1098 50) ∧ a (.wire 51 3) = a (.wire 1098 52) ∧ a (.virt 9770) = a (.wire 1098 53) ∧ a (.wire 51 3) = a (.wire 1098 54) ∧ a (.wire 51 3) = a (.wire 1098 56) ∧ a (.virt 9771) = a (.wire 1098 57) ∧ a (.wire 51 3) = a (.wire 1098 58) ∧ a (.wire 51 3) = a (.wire 1098 60) ∧ a (.virt 9772) = a (.wire 1098 61) ∧ a (.wire 51 3) = a (.wire 1098 62) ∧ a (.wire 51 3) = a (.wire 1098 64) ∧ a (.virt 9773) = a (.wire 1098 65) ∧ a (.wire 51 3) = a (.wire 1098 66) ∧ a (.wire 51 3) = a (.wire 1098 68) ∧ a (.virt 9774) = a (.wire 1098 69) ∧ a (.wire 51 3) = a (.wire 1098 70) ∧ a (.wire 51 3) = a (.wire 1098 72) ∧ a (.virt 9775) = a (.wire 1098 73) ∧ a (.wire 51 3) = a (.wire 1098 74) ∧ a (.wire 51 3) = a (.wire 1098 76) ∧ a (.virt 9776) = a (.wire 1098 77) ∧ a (.wire 51 3) = a (.wire 1098 78) ∧ a (.wire 51 3) = a (.wire 1099 0) ∧ a (.virt 9777) = a (.wire 1099 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2118, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2118, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2119 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 51 3) = a (.wire 1099 2) ∧ a (.wire 51 3) = a (.wire 1099 4) ∧ a (.virt 9778) = a (.wire 1099 5) ∧ a (.wire 51 3) = a (.wire 1099 6) ∧ a (.wire 51 3) = a (.wire 1099 8) ∧ a (.virt 9779) = a (.wire 1099 9) ∧ a (.wire 51 3) = a (.wire 1099 10) ∧ a (.wire 51 3) = a (.wire 1099 12) ∧ a (.virt 9780) = a (.wire 1099 13) ∧ a (.wire 51 3) = a (.wire 1099 14) ∧ a (.wire 51 3) = a (.wire 1099 16) ∧ a (.virt 9781) = a (.wire 1099 17) ∧ a (.wire 51 3) = a (.wire 1099 18) ∧ a (.wire 51 3) = a (.wire 1099 20) ∧ a (.virt 9782) = a (.wire 1099 21) ∧ a (.wire 51 3) = a (.wire 1099 22) ∧ a (.wire 51 3) = a (.wire 1099 24) ∧ a (.virt 9783) = a (.wire 1099 25) ∧ a (.wire 51 3) = a (.wire 1099 26) ∧ a (.wire 51 3) = a (.wire 1099 28) ∧ a (.virt 9784) = a (.wire 1099 29) ∧ a (.wire 51 3) = a (.wire 1099 30) ∧ a (.wire 51 3) = a (.wire 1099 32) ∧ a (.virt 9785) = a (.wire 1099 33) ∧ a (.wire 51 3) = a (.wire 1099 34) ∧ a (.wire 51 3) = a (.wire 1099 36) ∧ a (.virt 9786) = a (.wire 1099 37) ∧ a (.wire 51 3) = a (.wire 1099 38) ∧ a (.wire 51 3) = a (.wire 1099 40) ∧ a (.virt 9787) = a (.wire 1099 41) ∧ a (.wire 51 3) = a (.wire 1099 42) ∧ a (.wire 51 3) = a (.wire 1099 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2119, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2119, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2120 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 9788) = a (.wire 1099 45) ∧ a (.wire 51 3) = a (.wire 1099 46) ∧ a (.wire 51 3) = a (.wire 1099 48) ∧ a (.virt 9789) = a (.wire 1099 49) ∧ a (.wire 51 3) = a (.wire 1099 50) ∧ a (.wire 51 3) = a (.wire 1099 52) ∧ a (.virt 9790) = a (.wire 1099 53) ∧ a (.wire 51 3) = a (.wire 1099 54) ∧ a (.wire 51 3) = a (.wire 1099 56) ∧ a (.virt 9791) = a (.wire 1099 57) ∧ a (.wire 51 3) = a (.wire 1099 58) ∧ a (.wire 51 3) = a (.wire 1099 60) ∧ a (.virt 9792) = a (.wire 1099 61) ∧ a (.wire 51 3) = a (.wire 1099 62) ∧ a (.wire 51 3) = a (.wire 1099 64) ∧ a (.virt 9793) = a (.wire 1099 65) ∧ a (.wire 51 3) = a (.wire 1099 66) ∧ a (.wire 51 3) = a (.wire 1099 68) ∧ a (.virt 9794) = a (.wire 1099 69) ∧ a (.wire 51 3) = a (.wire 1099 70) ∧ a (.wire 51 3) = a (.wire 1099 72) ∧ a (.virt 9795) = a (.wire 1099 73) ∧ a (.wire 51 3) = a (.wire 1099 74) ∧ a (.wire 51 3) = a (.wire 1099 76) ∧ a (.virt 9796) = a (.wire 1099 77) ∧ a (.wire 51 3) = a (.wire 1099 78) ∧ a (.wire 51 3) = a (.wire 1100 0) ∧ a (.virt 9797) = a (.wire 1100 1) ∧ a (.wire 51 3) = a (.wire 1100 2) ∧ a (.wire 51 3) = a (.wire 1100 4) ∧ a (.virt 9798) = a (.wire 1100 5) ∧ a (.wire 51 3) = a (.wire 1100 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2120, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2120, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2121 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 51 3) = a (.wire 1100 8) ∧ a (.virt 9799) = a (.wire 1100 9) ∧ a (.wire 51 3) = a (.wire 1100 10) ∧ a (.wire 51 3) = a (.wire 1100 12) ∧ a (.virt 9800) = a (.wire 1100 13) ∧ a (.wire 51 3) = a (.wire 1100 14) ∧ a (.wire 51 3) = a (.wire 1100 16) ∧ a (.virt 9801) = a (.wire 1100 17) ∧ a (.wire 51 3) = a (.wire 1100 18) ∧ a (.wire 51 39) = a (.wire 1100 20) ∧ a (.virt 9970) = a (.wire 1100 21) ∧ a (.wire 51 39) = a (.wire 1100 22) ∧ a (.wire 51 39) = a (.wire 1100 24) ∧ a (.virt 9971) = a (.wire 1100 25) ∧ a (.wire 51 39) = a (.wire 1100 26) ∧ a (.wire 51 39) = a (.wire 1100 28) ∧ a (.virt 9972) = a (.wire 1100 29) ∧ a (.wire 51 39) = a (.wire 1100 30) ∧ a (.wire 51 39) = a (.wire 1100 32) ∧ a (.virt 9973) = a (.wire 1100 33) ∧ a (.wire 51 39) = a (.wire 1100 34) ∧ a (.wire 51 39) = a (.wire 1100 36) ∧ a (.virt 9974) = a (.wire 1100 37) ∧ a (.wire 51 39) = a (.wire 1100 38) ∧ a (.wire 51 39) = a (.wire 1100 40) ∧ a (.virt 9975) = a (.wire 1100 41) ∧ a (.wire 51 39) = a (.wire 1100 42) ∧ a (.wire 51 39) = a (.wire 1100 44) ∧ a (.virt 9976) = a (.wire 1100 45) ∧ a (.wire 51 39) = a (.wire 1100 46) ∧ a (.wire 51 39) = a (.wire 1100 48) ∧ a (.virt 9977) = a (.wire 1100 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2121, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2121, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2122 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 51 39) = a (.wire 1100 50) ∧ a (.wire 51 39) = a (.wire 1100 52) ∧ a (.virt 9978) = a (.wire 1100 53) ∧ a (.wire 51 39) = a (.wire 1100 54) ∧ a (.wire 51 39) = a (.wire 1100 56) ∧ a (.virt 9979) = a (.wire 1100 57) ∧ a (.wire 51 39) = a (.wire 1100 58) ∧ a (.wire 51 39) = a (.wire 1100 60) ∧ a (.virt 9980) = a (.wire 1100 61) ∧ a (.wire 51 39) = a (.wire 1100 62) ∧ a (.wire 51 39) = a (.wire 1100 64) ∧ a (.virt 9981) = a (.wire 1100 65) ∧ a (.wire 51 39) = a (.wire 1100 66) ∧ a (.wire 51 39) = a (.wire 1100 68) ∧ a (.virt 9982) = a (.wire 1100 69) ∧ a (.wire 51 39) = a (.wire 1100 70) ∧ a (.wire 51 39) = a (.wire 1100 72) ∧ a (.virt 9983) = a (.wire 1100 73) ∧ a (.wire 51 39) = a (.wire 1100 74) ∧ a (.wire 51 39) = a (.wire 1100 76) ∧ a (.virt 9984) = a (.wire 1100 77) ∧ a (.wire 51 39) = a (.wire 1100 78) ∧ a (.wire 51 39) = a (.wire 1101 0) ∧ a (.virt 9985) = a (.wire 1101 1) ∧ a (.wire 51 39) = a (.wire 1101 2) ∧ a (.wire 51 39) = a (.wire 1101 4) ∧ a (.virt 9986) = a (.wire 1101 5) ∧ a (.wire 51 39) = a (.wire 1101 6) ∧ a (.wire 51 39) = a (.wire 1101 8) ∧ a (.virt 9987) = a (.wire 1101 9) ∧ a (.wire 51 39) = a (.wire 1101 10) ∧ a (.wire 51 39) = a (.wire 1101 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2122, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2122, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2123 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 9988) = a (.wire 1101 13) ∧ a (.wire 51 39) = a (.wire 1101 14) ∧ a (.wire 51 39) = a (.wire 1101 16) ∧ a (.virt 9989) = a (.wire 1101 17) ∧ a (.wire 51 39) = a (.wire 1101 18) ∧ a (.wire 51 39) = a (.wire 1101 20) ∧ a (.virt 9990) = a (.wire 1101 21) ∧ a (.wire 51 39) = a (.wire 1101 22) ∧ a (.wire 51 39) = a (.wire 1101 24) ∧ a (.virt 9991) = a (.wire 1101 25) ∧ a (.wire 51 39) = a (.wire 1101 26) ∧ a (.wire 51 39) = a (.wire 1101 28) ∧ a (.virt 9992) = a (.wire 1101 29) ∧ a (.wire 51 39) = a (.wire 1101 30) ∧ a (.wire 51 39) = a (.wire 1101 32) ∧ a (.virt 9993) = a (.wire 1101 33) ∧ a (.wire 51 39) = a (.wire 1101 34) ∧ a (.wire 51 39) = a (.wire 1101 36) ∧ a (.virt 9994) = a (.wire 1101 37) ∧ a (.wire 51 39) = a (.wire 1101 38) ∧ a (.wire 51 39) = a (.wire 1101 40) ∧ a (.virt 9995) = a (.wire 1101 41) ∧ a (.wire 51 39) = a (.wire 1101 42) ∧ a (.wire 51 39) = a (.wire 1101 44) ∧ a (.virt 9996) = a (.wire 1101 45) ∧ a (.wire 51 39) = a (.wire 1101 46) ∧ a (.wire 51 39) = a (.wire 1101 48) ∧ a (.virt 9997) = a (.wire 1101 49) ∧ a (.wire 51 39) = a (.wire 1101 50) ∧ a (.wire 51 39) = a (.wire 1101 52) ∧ a (.virt 9998) = a (.wire 1101 53) ∧ a (.wire 51 39) = a (.wire 1101 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2123, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2123, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2124 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 51 39) = a (.wire 1101 56) ∧ a (.virt 9999) = a (.wire 1101 57) ∧ a (.wire 51 39) = a (.wire 1101 58) ∧ a (.wire 51 39) = a (.wire 1101 60) ∧ a (.virt 10000) = a (.wire 1101 61) ∧ a (.wire 51 39) = a (.wire 1101 62) ∧ a (.wire 51 39) = a (.wire 1101 64) ∧ a (.virt 10001) = a (.wire 1101 65) ∧ a (.wire 51 39) = a (.wire 1101 66) ∧ a (.wire 51 75) = a (.wire 1101 68) ∧ a (.virt 10170) = a (.wire 1101 69) ∧ a (.wire 51 75) = a (.wire 1101 70) ∧ a (.wire 51 75) = a (.wire 1101 72) ∧ a (.virt 10171) = a (.wire 1101 73) ∧ a (.wire 51 75) = a (.wire 1101 74) ∧ a (.wire 51 75) = a (.wire 1101 76) ∧ a (.virt 10172) = a (.wire 1101 77) ∧ a (.wire 51 75) = a (.wire 1101 78) ∧ a (.wire 51 75) = a (.wire 1102 0) ∧ a (.virt 10173) = a (.wire 1102 1) ∧ a (.wire 51 75) = a (.wire 1102 2) ∧ a (.wire 51 75) = a (.wire 1102 4) ∧ a (.virt 10174) = a (.wire 1102 5) ∧ a (.wire 51 75) = a (.wire 1102 6) ∧ a (.wire 51 75) = a (.wire 1102 8) ∧ a (.virt 10175) = a (.wire 1102 9) ∧ a (.wire 51 75) = a (.wire 1102 10) ∧ a (.wire 51 75) = a (.wire 1102 12) ∧ a (.virt 10176) = a (.wire 1102 13) ∧ a (.wire 51 75) = a (.wire 1102 14) ∧ a (.wire 51 75) = a (.wire 1102 16) ∧ a (.virt 10177) = a (.wire 1102 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2124, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2124, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2125 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 51 75) = a (.wire 1102 18) ∧ a (.wire 51 75) = a (.wire 1102 20) ∧ a (.virt 10178) = a (.wire 1102 21) ∧ a (.wire 51 75) = a (.wire 1102 22) ∧ a (.wire 51 75) = a (.wire 1102 24) ∧ a (.virt 10179) = a (.wire 1102 25) ∧ a (.wire 51 75) = a (.wire 1102 26) ∧ a (.wire 51 75) = a (.wire 1102 28) ∧ a (.virt 10180) = a (.wire 1102 29) ∧ a (.wire 51 75) = a (.wire 1102 30) ∧ a (.wire 51 75) = a (.wire 1102 32) ∧ a (.virt 10181) = a (.wire 1102 33) ∧ a (.wire 51 75) = a (.wire 1102 34) ∧ a (.wire 51 75) = a (.wire 1102 36) ∧ a (.virt 10182) = a (.wire 1102 37) ∧ a (.wire 51 75) = a (.wire 1102 38) ∧ a (.wire 51 75) = a (.wire 1102 40) ∧ a (.virt 10183) = a (.wire 1102 41) ∧ a (.wire 51 75) = a (.wire 1102 42) ∧ a (.wire 51 75) = a (.wire 1102 44) ∧ a (.virt 10184) = a (.wire 1102 45) ∧ a (.wire 51 75) = a (.wire 1102 46) ∧ a (.wire 51 75) = a (.wire 1102 48) ∧ a (.virt 10185) = a (.wire 1102 49) ∧ a (.wire 51 75) = a (.wire 1102 50) ∧ a (.wire 51 75) = a (.wire 1102 52) ∧ a (.virt 10186) = a (.wire 1102 53) ∧ a (.wire 51 75) = a (.wire 1102 54) ∧ a (.wire 51 75) = a (.wire 1102 56) ∧ a (.virt 10187) = a (.wire 1102 57) ∧ a (.wire 51 75) = a (.wire 1102 58) ∧ a (.wire 51 75) = a (.wire 1102 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2125, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2125, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2126 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 10188) = a (.wire 1102 61) ∧ a (.wire 51 75) = a (.wire 1102 62) ∧ a (.wire 51 75) = a (.wire 1102 64) ∧ a (.virt 10189) = a (.wire 1102 65) ∧ a (.wire 51 75) = a (.wire 1102 66) ∧ a (.wire 51 75) = a (.wire 1102 68) ∧ a (.virt 10190) = a (.wire 1102 69) ∧ a (.wire 51 75) = a (.wire 1102 70) ∧ a (.wire 51 75) = a (.wire 1102 72) ∧ a (.virt 10191) = a (.wire 1102 73) ∧ a (.wire 51 75) = a (.wire 1102 74) ∧ a (.wire 51 75) = a (.wire 1102 76) ∧ a (.virt 10192) = a (.wire 1102 77) ∧ a (.wire 51 75) = a (.wire 1102 78) ∧ a (.wire 51 75) = a (.wire 1103 0) ∧ a (.virt 10193) = a (.wire 1103 1) ∧ a (.wire 51 75) = a (.wire 1103 2) ∧ a (.wire 51 75) = a (.wire 1103 4) ∧ a (.virt 10194) = a (.wire 1103 5) ∧ a (.wire 51 75) = a (.wire 1103 6) ∧ a (.wire 51 75) = a (.wire 1103 8) ∧ a (.virt 10195) = a (.wire 1103 9) ∧ a (.wire 51 75) = a (.wire 1103 10) ∧ a (.wire 51 75) = a (.wire 1103 12) ∧ a (.virt 10196) = a (.wire 1103 13) ∧ a (.wire 51 75) = a (.wire 1103 14) ∧ a (.wire 51 75) = a (.wire 1103 16) ∧ a (.virt 10197) = a (.wire 1103 17) ∧ a (.wire 51 75) = a (.wire 1103 18) ∧ a (.wire 51 75) = a (.wire 1103 20) ∧ a (.virt 10198) = a (.wire 1103 21) ∧ a (.wire 51 75) = a (.wire 1103 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2126, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2126, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2127 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 51 75) = a (.wire 1103 24) ∧ a (.virt 10199) = a (.wire 1103 25) ∧ a (.wire 51 75) = a (.wire 1103 26) ∧ a (.wire 51 75) = a (.wire 1103 28) ∧ a (.virt 10200) = a (.wire 1103 29) ∧ a (.wire 51 75) = a (.wire 1103 30) ∧ a (.wire 51 75) = a (.wire 1103 32) ∧ a (.virt 10201) = a (.wire 1103 33) ∧ a (.wire 51 75) = a (.wire 1103 34) ∧ a (.wire 53 31) = a (.wire 1103 36) ∧ a (.virt 10370) = a (.wire 1103 37) ∧ a (.wire 53 31) = a (.wire 1103 38) ∧ a (.wire 53 31) = a (.wire 1103 40) ∧ a (.virt 10371) = a (.wire 1103 41) ∧ a (.wire 53 31) = a (.wire 1103 42) ∧ a (.wire 53 31) = a (.wire 1103 44) ∧ a (.virt 10372) = a (.wire 1103 45) ∧ a (.wire 53 31) = a (.wire 1103 46) ∧ a (.wire 53 31) = a (.wire 1103 48) ∧ a (.virt 10373) = a (.wire 1103 49) ∧ a (.wire 53 31) = a (.wire 1103 50) ∧ a (.wire 53 31) = a (.wire 1103 52) ∧ a (.virt 10374) = a (.wire 1103 53) ∧ a (.wire 53 31) = a (.wire 1103 54) ∧ a (.wire 53 31) = a (.wire 1103 56) ∧ a (.virt 10375) = a (.wire 1103 57) ∧ a (.wire 53 31) = a (.wire 1103 58) ∧ a (.wire 53 31) = a (.wire 1103 60) ∧ a (.virt 10376) = a (.wire 1103 61) ∧ a (.wire 53 31) = a (.wire 1103 62) ∧ a (.wire 53 31) = a (.wire 1103 64) ∧ a (.virt 10377) = a (.wire 1103 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2127, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2127, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2128 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 53 31) = a (.wire 1103 66) ∧ a (.wire 53 31) = a (.wire 1103 68) ∧ a (.virt 10378) = a (.wire 1103 69) ∧ a (.wire 53 31) = a (.wire 1103 70) ∧ a (.wire 53 31) = a (.wire 1103 72) ∧ a (.virt 10379) = a (.wire 1103 73) ∧ a (.wire 53 31) = a (.wire 1103 74) ∧ a (.wire 53 31) = a (.wire 1103 76) ∧ a (.virt 10380) = a (.wire 1103 77) ∧ a (.wire 53 31) = a (.wire 1103 78) ∧ a (.wire 53 31) = a (.wire 1104 0) ∧ a (.virt 10381) = a (.wire 1104 1) ∧ a (.wire 53 31) = a (.wire 1104 2) ∧ a (.wire 53 31) = a (.wire 1104 4) ∧ a (.virt 10382) = a (.wire 1104 5) ∧ a (.wire 53 31) = a (.wire 1104 6) ∧ a (.wire 53 31) = a (.wire 1104 8) ∧ a (.virt 10383) = a (.wire 1104 9) ∧ a (.wire 53 31) = a (.wire 1104 10) ∧ a (.wire 53 31) = a (.wire 1104 12) ∧ a (.virt 10384) = a (.wire 1104 13) ∧ a (.wire 53 31) = a (.wire 1104 14) ∧ a (.wire 53 31) = a (.wire 1104 16) ∧ a (.virt 10385) = a (.wire 1104 17) ∧ a (.wire 53 31) = a (.wire 1104 18) ∧ a (.wire 53 31) = a (.wire 1104 20) ∧ a (.virt 10386) = a (.wire 1104 21) ∧ a (.wire 53 31) = a (.wire 1104 22) ∧ a (.wire 53 31) = a (.wire 1104 24) ∧ a (.virt 10387) = a (.wire 1104 25) ∧ a (.wire 53 31) = a (.wire 1104 26) ∧ a (.wire 53 31) = a (.wire 1104 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2128, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2128, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2129 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 10388) = a (.wire 1104 29) ∧ a (.wire 53 31) = a (.wire 1104 30) ∧ a (.wire 53 31) = a (.wire 1104 32) ∧ a (.virt 10389) = a (.wire 1104 33) ∧ a (.wire 53 31) = a (.wire 1104 34) ∧ a (.wire 53 31) = a (.wire 1104 36) ∧ a (.virt 10390) = a (.wire 1104 37) ∧ a (.wire 53 31) = a (.wire 1104 38) ∧ a (.wire 53 31) = a (.wire 1104 40) ∧ a (.virt 10391) = a (.wire 1104 41) ∧ a (.wire 53 31) = a (.wire 1104 42) ∧ a (.wire 53 31) = a (.wire 1104 44) ∧ a (.virt 10392) = a (.wire 1104 45) ∧ a (.wire 53 31) = a (.wire 1104 46) ∧ a (.wire 53 31) = a (.wire 1104 48) ∧ a (.virt 10393) = a (.wire 1104 49) ∧ a (.wire 53 31) = a (.wire 1104 50) ∧ a (.wire 53 31) = a (.wire 1104 52) ∧ a (.virt 10394) = a (.wire 1104 53) ∧ a (.wire 53 31) = a (.wire 1104 54) ∧ a (.wire 53 31) = a (.wire 1104 56) ∧ a (.virt 10395) = a (.wire 1104 57) ∧ a (.wire 53 31) = a (.wire 1104 58) ∧ a (.wire 53 31) = a (.wire 1104 60) ∧ a (.virt 10396) = a (.wire 1104 61) ∧ a (.wire 53 31) = a (.wire 1104 62) ∧ a (.wire 53 31) = a (.wire 1104 64) ∧ a (.virt 10397) = a (.wire 1104 65) ∧ a (.wire 53 31) = a (.wire 1104 66) ∧ a (.wire 53 31) = a (.wire 1104 68) ∧ a (.virt 10398) = a (.wire 1104 69) ∧ a (.wire 53 31) = a (.wire 1104 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2129, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2129, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2130 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 53 31) = a (.wire 1104 72) ∧ a (.virt 10399) = a (.wire 1104 73) ∧ a (.wire 53 31) = a (.wire 1104 74) ∧ a (.wire 53 31) = a (.wire 1104 76) ∧ a (.virt 10400) = a (.wire 1104 77) ∧ a (.wire 53 31) = a (.wire 1104 78) ∧ a (.wire 53 31) = a (.wire 1105 0) ∧ a (.virt 10401) = a (.wire 1105 1) ∧ a (.wire 53 31) = a (.wire 1105 2) ∧ a (.wire 53 67) = a (.wire 1105 4) ∧ a (.virt 10570) = a (.wire 1105 5) ∧ a (.wire 53 67) = a (.wire 1105 6) ∧ a (.wire 53 67) = a (.wire 1105 8) ∧ a (.virt 10571) = a (.wire 1105 9) ∧ a (.wire 53 67) = a (.wire 1105 10) ∧ a (.wire 53 67) = a (.wire 1105 12) ∧ a (.virt 10572) = a (.wire 1105 13) ∧ a (.wire 53 67) = a (.wire 1105 14) ∧ a (.wire 53 67) = a (.wire 1105 16) ∧ a (.virt 10573) = a (.wire 1105 17) ∧ a (.wire 53 67) = a (.wire 1105 18) ∧ a (.wire 53 67) = a (.wire 1105 20) ∧ a (.virt 10574) = a (.wire 1105 21) ∧ a (.wire 53 67) = a (.wire 1105 22) ∧ a (.wire 53 67) = a (.wire 1105 24) ∧ a (.virt 10575) = a (.wire 1105 25) ∧ a (.wire 53 67) = a (.wire 1105 26) ∧ a (.wire 53 67) = a (.wire 1105 28) ∧ a (.virt 10576) = a (.wire 1105 29) ∧ a (.wire 53 67) = a (.wire 1105 30) ∧ a (.wire 53 67) = a (.wire 1105 32) ∧ a (.virt 10577) = a (.wire 1105 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2130, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2130, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2131 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 53 67) = a (.wire 1105 34) ∧ a (.wire 53 67) = a (.wire 1105 36) ∧ a (.virt 10578) = a (.wire 1105 37) ∧ a (.wire 53 67) = a (.wire 1105 38) ∧ a (.wire 53 67) = a (.wire 1105 40) ∧ a (.virt 10579) = a (.wire 1105 41) ∧ a (.wire 53 67) = a (.wire 1105 42) ∧ a (.wire 53 67) = a (.wire 1105 44) ∧ a (.virt 10580) = a (.wire 1105 45) ∧ a (.wire 53 67) = a (.wire 1105 46) ∧ a (.wire 53 67) = a (.wire 1105 48) ∧ a (.virt 10581) = a (.wire 1105 49) ∧ a (.wire 53 67) = a (.wire 1105 50) ∧ a (.wire 53 67) = a (.wire 1105 52) ∧ a (.virt 10582) = a (.wire 1105 53) ∧ a (.wire 53 67) = a (.wire 1105 54) ∧ a (.wire 53 67) = a (.wire 1105 56) ∧ a (.virt 10583) = a (.wire 1105 57) ∧ a (.wire 53 67) = a (.wire 1105 58) ∧ a (.wire 53 67) = a (.wire 1105 60) ∧ a (.virt 10584) = a (.wire 1105 61) ∧ a (.wire 53 67) = a (.wire 1105 62) ∧ a (.wire 53 67) = a (.wire 1105 64) ∧ a (.virt 10585) = a (.wire 1105 65) ∧ a (.wire 53 67) = a (.wire 1105 66) ∧ a (.wire 53 67) = a (.wire 1105 68) ∧ a (.virt 10586) = a (.wire 1105 69) ∧ a (.wire 53 67) = a (.wire 1105 70) ∧ a (.wire 53 67) = a (.wire 1105 72) ∧ a (.virt 10587) = a (.wire 1105 73) ∧ a (.wire 53 67) = a (.wire 1105 74) ∧ a (.wire 53 67) = a (.wire 1105 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2131, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2131, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2132 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 10588) = a (.wire 1105 77) ∧ a (.wire 53 67) = a (.wire 1105 78) ∧ a (.wire 53 67) = a (.wire 1106 0) ∧ a (.virt 10589) = a (.wire 1106 1) ∧ a (.wire 53 67) = a (.wire 1106 2) ∧ a (.wire 53 67) = a (.wire 1106 4) ∧ a (.virt 10590) = a (.wire 1106 5) ∧ a (.wire 53 67) = a (.wire 1106 6) ∧ a (.wire 53 67) = a (.wire 1106 8) ∧ a (.virt 10591) = a (.wire 1106 9) ∧ a (.wire 53 67) = a (.wire 1106 10) ∧ a (.wire 53 67) = a (.wire 1106 12) ∧ a (.virt 10592) = a (.wire 1106 13) ∧ a (.wire 53 67) = a (.wire 1106 14) ∧ a (.wire 53 67) = a (.wire 1106 16) ∧ a (.virt 10593) = a (.wire 1106 17) ∧ a (.wire 53 67) = a (.wire 1106 18) ∧ a (.wire 53 67) = a (.wire 1106 20) ∧ a (.virt 10594) = a (.wire 1106 21) ∧ a (.wire 53 67) = a (.wire 1106 22) ∧ a (.wire 53 67) = a (.wire 1106 24) ∧ a (.virt 10595) = a (.wire 1106 25) ∧ a (.wire 53 67) = a (.wire 1106 26) ∧ a (.wire 53 67) = a (.wire 1106 28) ∧ a (.virt 10596) = a (.wire 1106 29) ∧ a (.wire 53 67) = a (.wire 1106 30) ∧ a (.wire 53 67) = a (.wire 1106 32) ∧ a (.virt 10597) = a (.wire 1106 33) ∧ a (.wire 53 67) = a (.wire 1106 34) ∧ a (.wire 53 67) = a (.wire 1106 36) ∧ a (.virt 10598) = a (.wire 1106 37) ∧ a (.wire 53 67) = a (.wire 1106 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2132, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2132, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2133 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 53 67) = a (.wire 1106 40) ∧ a (.virt 10599) = a (.wire 1106 41) ∧ a (.wire 53 67) = a (.wire 1106 42) ∧ a (.wire 53 67) = a (.wire 1106 44) ∧ a (.virt 10600) = a (.wire 1106 45) ∧ a (.wire 53 67) = a (.wire 1106 46) ∧ a (.wire 53 67) = a (.wire 1106 48) ∧ a (.virt 10601) = a (.wire 1106 49) ∧ a (.wire 53 67) = a (.wire 1106 50) ∧ a (.wire 56 23) = a (.wire 1106 52) ∧ a (.virt 10770) = a (.wire 1106 53) ∧ a (.wire 56 23) = a (.wire 1106 54) ∧ a (.wire 56 23) = a (.wire 1106 56) ∧ a (.virt 10771) = a (.wire 1106 57) ∧ a (.wire 56 23) = a (.wire 1106 58) ∧ a (.wire 56 23) = a (.wire 1106 60) ∧ a (.virt 10772) = a (.wire 1106 61) ∧ a (.wire 56 23) = a (.wire 1106 62) ∧ a (.wire 56 23) = a (.wire 1106 64) ∧ a (.virt 10773) = a (.wire 1106 65) ∧ a (.wire 56 23) = a (.wire 1106 66) ∧ a (.wire 56 23) = a (.wire 1106 68) ∧ a (.virt 10774) = a (.wire 1106 69) ∧ a (.wire 56 23) = a (.wire 1106 70) ∧ a (.wire 56 23) = a (.wire 1106 72) ∧ a (.virt 10775) = a (.wire 1106 73) ∧ a (.wire 56 23) = a (.wire 1106 74) ∧ a (.wire 56 23) = a (.wire 1106 76) ∧ a (.virt 10776) = a (.wire 1106 77) ∧ a (.wire 56 23) = a (.wire 1106 78) ∧ a (.wire 56 23) = a (.wire 1107 0) ∧ a (.virt 10777) = a (.wire 1107 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2133, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2133, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2134 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 56 23) = a (.wire 1107 2) ∧ a (.wire 56 23) = a (.wire 1107 4) ∧ a (.virt 10778) = a (.wire 1107 5) ∧ a (.wire 56 23) = a (.wire 1107 6) ∧ a (.wire 56 23) = a (.wire 1107 8) ∧ a (.virt 10779) = a (.wire 1107 9) ∧ a (.wire 56 23) = a (.wire 1107 10) ∧ a (.wire 56 23) = a (.wire 1107 12) ∧ a (.virt 10780) = a (.wire 1107 13) ∧ a (.wire 56 23) = a (.wire 1107 14) ∧ a (.wire 56 23) = a (.wire 1107 16) ∧ a (.virt 10781) = a (.wire 1107 17) ∧ a (.wire 56 23) = a (.wire 1107 18) ∧ a (.wire 56 23) = a (.wire 1107 20) ∧ a (.virt 10782) = a (.wire 1107 21) ∧ a (.wire 56 23) = a (.wire 1107 22) ∧ a (.wire 56 23) = a (.wire 1107 24) ∧ a (.virt 10783) = a (.wire 1107 25) ∧ a (.wire 56 23) = a (.wire 1107 26) ∧ a (.wire 56 23) = a (.wire 1107 28) ∧ a (.virt 10784) = a (.wire 1107 29) ∧ a (.wire 56 23) = a (.wire 1107 30) ∧ a (.wire 56 23) = a (.wire 1107 32) ∧ a (.virt 10785) = a (.wire 1107 33) ∧ a (.wire 56 23) = a (.wire 1107 34) ∧ a (.wire 56 23) = a (.wire 1107 36) ∧ a (.virt 10786) = a (.wire 1107 37) ∧ a (.wire 56 23) = a (.wire 1107 38) ∧ a (.wire 56 23) = a (.wire 1107 40) ∧ a (.virt 10787) = a (.wire 1107 41) ∧ a (.wire 56 23) = a (.wire 1107 42) ∧ a (.wire 56 23) = a (.wire 1107 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2134, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2134, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2135 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 10788) = a (.wire 1107 45) ∧ a (.wire 56 23) = a (.wire 1107 46) ∧ a (.wire 56 23) = a (.wire 1107 48) ∧ a (.virt 10789) = a (.wire 1107 49) ∧ a (.wire 56 23) = a (.wire 1107 50) ∧ a (.wire 56 23) = a (.wire 1107 52) ∧ a (.virt 10790) = a (.wire 1107 53) ∧ a (.wire 56 23) = a (.wire 1107 54) ∧ a (.wire 56 23) = a (.wire 1107 56) ∧ a (.virt 10791) = a (.wire 1107 57) ∧ a (.wire 56 23) = a (.wire 1107 58) ∧ a (.wire 56 23) = a (.wire 1107 60) ∧ a (.virt 10792) = a (.wire 1107 61) ∧ a (.wire 56 23) = a (.wire 1107 62) ∧ a (.wire 56 23) = a (.wire 1107 64) ∧ a (.virt 10793) = a (.wire 1107 65) ∧ a (.wire 56 23) = a (.wire 1107 66) ∧ a (.wire 56 23) = a (.wire 1107 68) ∧ a (.virt 10794) = a (.wire 1107 69) ∧ a (.wire 56 23) = a (.wire 1107 70) ∧ a (.wire 56 23) = a (.wire 1107 72) ∧ a (.virt 10795) = a (.wire 1107 73) ∧ a (.wire 56 23) = a (.wire 1107 74) ∧ a (.wire 56 23) = a (.wire 1107 76) ∧ a (.virt 10796) = a (.wire 1107 77) ∧ a (.wire 56 23) = a (.wire 1107 78) ∧ a (.wire 56 23) = a (.wire 1108 0) ∧ a (.virt 10797) = a (.wire 1108 1) ∧ a (.wire 56 23) = a (.wire 1108 2) ∧ a (.wire 56 23) = a (.wire 1108 4) ∧ a (.virt 10798) = a (.wire 1108 5) ∧ a (.wire 56 23) = a (.wire 1108 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2135, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2135, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2136 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 56 23) = a (.wire 1108 8) ∧ a (.virt 10799) = a (.wire 1108 9) ∧ a (.wire 56 23) = a (.wire 1108 10) ∧ a (.wire 56 23) = a (.wire 1108 12) ∧ a (.virt 10800) = a (.wire 1108 13) ∧ a (.wire 56 23) = a (.wire 1108 14) ∧ a (.wire 56 23) = a (.wire 1108 16) ∧ a (.virt 10801) = a (.wire 1108 17) ∧ a (.wire 56 23) = a (.wire 1108 18) ∧ a (.wire 56 59) = a (.wire 1108 20) ∧ a (.virt 10970) = a (.wire 1108 21) ∧ a (.wire 56 59) = a (.wire 1108 22) ∧ a (.wire 56 59) = a (.wire 1108 24) ∧ a (.virt 10971) = a (.wire 1108 25) ∧ a (.wire 56 59) = a (.wire 1108 26) ∧ a (.wire 56 59) = a (.wire 1108 28) ∧ a (.virt 10972) = a (.wire 1108 29) ∧ a (.wire 56 59) = a (.wire 1108 30) ∧ a (.wire 56 59) = a (.wire 1108 32) ∧ a (.virt 10973) = a (.wire 1108 33) ∧ a (.wire 56 59) = a (.wire 1108 34) ∧ a (.wire 56 59) = a (.wire 1108 36) ∧ a (.virt 10974) = a (.wire 1108 37) ∧ a (.wire 56 59) = a (.wire 1108 38) ∧ a (.wire 56 59) = a (.wire 1108 40) ∧ a (.virt 10975) = a (.wire 1108 41) ∧ a (.wire 56 59) = a (.wire 1108 42) ∧ a (.wire 56 59) = a (.wire 1108 44) ∧ a (.virt 10976) = a (.wire 1108 45) ∧ a (.wire 56 59) = a (.wire 1108 46) ∧ a (.wire 56 59) = a (.wire 1108 48) ∧ a (.virt 10977) = a (.wire 1108 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2136, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2136, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2137 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 56 59) = a (.wire 1108 50) ∧ a (.wire 56 59) = a (.wire 1108 52) ∧ a (.virt 10978) = a (.wire 1108 53) ∧ a (.wire 56 59) = a (.wire 1108 54) ∧ a (.wire 56 59) = a (.wire 1108 56) ∧ a (.virt 10979) = a (.wire 1108 57) ∧ a (.wire 56 59) = a (.wire 1108 58) ∧ a (.wire 56 59) = a (.wire 1108 60) ∧ a (.virt 10980) = a (.wire 1108 61) ∧ a (.wire 56 59) = a (.wire 1108 62) ∧ a (.wire 56 59) = a (.wire 1108 64) ∧ a (.virt 10981) = a (.wire 1108 65) ∧ a (.wire 56 59) = a (.wire 1108 66) ∧ a (.wire 56 59) = a (.wire 1108 68) ∧ a (.virt 10982) = a (.wire 1108 69) ∧ a (.wire 56 59) = a (.wire 1108 70) ∧ a (.wire 56 59) = a (.wire 1108 72) ∧ a (.virt 10983) = a (.wire 1108 73) ∧ a (.wire 56 59) = a (.wire 1108 74) ∧ a (.wire 56 59) = a (.wire 1108 76) ∧ a (.virt 10984) = a (.wire 1108 77) ∧ a (.wire 56 59) = a (.wire 1108 78) ∧ a (.wire 56 59) = a (.wire 1109 0) ∧ a (.virt 10985) = a (.wire 1109 1) ∧ a (.wire 56 59) = a (.wire 1109 2) ∧ a (.wire 56 59) = a (.wire 1109 4) ∧ a (.virt 10986) = a (.wire 1109 5) ∧ a (.wire 56 59) = a (.wire 1109 6) ∧ a (.wire 56 59) = a (.wire 1109 8) ∧ a (.virt 10987) = a (.wire 1109 9) ∧ a (.wire 56 59) = a (.wire 1109 10) ∧ a (.wire 56 59) = a (.wire 1109 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2137, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2137, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2138 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 10988) = a (.wire 1109 13) ∧ a (.wire 56 59) = a (.wire 1109 14) ∧ a (.wire 56 59) = a (.wire 1109 16) ∧ a (.virt 10989) = a (.wire 1109 17) ∧ a (.wire 56 59) = a (.wire 1109 18) ∧ a (.wire 56 59) = a (.wire 1109 20) ∧ a (.virt 10990) = a (.wire 1109 21) ∧ a (.wire 56 59) = a (.wire 1109 22) ∧ a (.wire 56 59) = a (.wire 1109 24) ∧ a (.virt 10991) = a (.wire 1109 25) ∧ a (.wire 56 59) = a (.wire 1109 26) ∧ a (.wire 56 59) = a (.wire 1109 28) ∧ a (.virt 10992) = a (.wire 1109 29) ∧ a (.wire 56 59) = a (.wire 1109 30) ∧ a (.wire 56 59) = a (.wire 1109 32) ∧ a (.virt 10993) = a (.wire 1109 33) ∧ a (.wire 56 59) = a (.wire 1109 34) ∧ a (.wire 56 59) = a (.wire 1109 36) ∧ a (.virt 10994) = a (.wire 1109 37) ∧ a (.wire 56 59) = a (.wire 1109 38) ∧ a (.wire 56 59) = a (.wire 1109 40) ∧ a (.virt 10995) = a (.wire 1109 41) ∧ a (.wire 56 59) = a (.wire 1109 42) ∧ a (.wire 56 59) = a (.wire 1109 44) ∧ a (.virt 10996) = a (.wire 1109 45) ∧ a (.wire 56 59) = a (.wire 1109 46) ∧ a (.wire 56 59) = a (.wire 1109 48) ∧ a (.virt 10997) = a (.wire 1109 49) ∧ a (.wire 56 59) = a (.wire 1109 50) ∧ a (.wire 56 59) = a (.wire 1109 52) ∧ a (.virt 10998) = a (.wire 1109 53) ∧ a (.wire 56 59) = a (.wire 1109 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2138, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2138, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2139 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 56 59) = a (.wire 1109 56) ∧ a (.virt 10999) = a (.wire 1109 57) ∧ a (.wire 56 59) = a (.wire 1109 58) ∧ a (.wire 56 59) = a (.wire 1109 60) ∧ a (.virt 11000) = a (.wire 1109 61) ∧ a (.wire 56 59) = a (.wire 1109 62) ∧ a (.wire 56 59) = a (.wire 1109 64) ∧ a (.virt 11001) = a (.wire 1109 65) ∧ a (.wire 56 59) = a (.wire 1109 66) ∧ a (.wire 58 15) = a (.wire 1109 68) ∧ a (.virt 11170) = a (.wire 1109 69) ∧ a (.wire 58 15) = a (.wire 1109 70) ∧ a (.wire 58 15) = a (.wire 1109 72) ∧ a (.virt 11171) = a (.wire 1109 73) ∧ a (.wire 58 15) = a (.wire 1109 74) ∧ a (.wire 58 15) = a (.wire 1109 76) ∧ a (.virt 11172) = a (.wire 1109 77) ∧ a (.wire 58 15) = a (.wire 1109 78) ∧ a (.wire 58 15) = a (.wire 1110 0) ∧ a (.virt 11173) = a (.wire 1110 1) ∧ a (.wire 58 15) = a (.wire 1110 2) ∧ a (.wire 58 15) = a (.wire 1110 4) ∧ a (.virt 11174) = a (.wire 1110 5) ∧ a (.wire 58 15) = a (.wire 1110 6) ∧ a (.wire 58 15) = a (.wire 1110 8) ∧ a (.virt 11175) = a (.wire 1110 9) ∧ a (.wire 58 15) = a (.wire 1110 10) ∧ a (.wire 58 15) = a (.wire 1110 12) ∧ a (.virt 11176) = a (.wire 1110 13) ∧ a (.wire 58 15) = a (.wire 1110 14) ∧ a (.wire 58 15) = a (.wire 1110 16) ∧ a (.virt 11177) = a (.wire 1110 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2139, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2139, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2140 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 58 15) = a (.wire 1110 18) ∧ a (.wire 58 15) = a (.wire 1110 20) ∧ a (.virt 11178) = a (.wire 1110 21) ∧ a (.wire 58 15) = a (.wire 1110 22) ∧ a (.wire 58 15) = a (.wire 1110 24) ∧ a (.virt 11179) = a (.wire 1110 25) ∧ a (.wire 58 15) = a (.wire 1110 26) ∧ a (.wire 58 15) = a (.wire 1110 28) ∧ a (.virt 11180) = a (.wire 1110 29) ∧ a (.wire 58 15) = a (.wire 1110 30) ∧ a (.wire 58 15) = a (.wire 1110 32) ∧ a (.virt 11181) = a (.wire 1110 33) ∧ a (.wire 58 15) = a (.wire 1110 34) ∧ a (.wire 58 15) = a (.wire 1110 36) ∧ a (.virt 11182) = a (.wire 1110 37) ∧ a (.wire 58 15) = a (.wire 1110 38) ∧ a (.wire 58 15) = a (.wire 1110 40) ∧ a (.virt 11183) = a (.wire 1110 41) ∧ a (.wire 58 15) = a (.wire 1110 42) ∧ a (.wire 58 15) = a (.wire 1110 44) ∧ a (.virt 11184) = a (.wire 1110 45) ∧ a (.wire 58 15) = a (.wire 1110 46) ∧ a (.wire 58 15) = a (.wire 1110 48) ∧ a (.virt 11185) = a (.wire 1110 49) ∧ a (.wire 58 15) = a (.wire 1110 50) ∧ a (.wire 58 15) = a (.wire 1110 52) ∧ a (.virt 11186) = a (.wire 1110 53) ∧ a (.wire 58 15) = a (.wire 1110 54) ∧ a (.wire 58 15) = a (.wire 1110 56) ∧ a (.virt 11187) = a (.wire 1110 57) ∧ a (.wire 58 15) = a (.wire 1110 58) ∧ a (.wire 58 15) = a (.wire 1110 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2140, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2140, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2141 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 11188) = a (.wire 1110 61) ∧ a (.wire 58 15) = a (.wire 1110 62) ∧ a (.wire 58 15) = a (.wire 1110 64) ∧ a (.virt 11189) = a (.wire 1110 65) ∧ a (.wire 58 15) = a (.wire 1110 66) ∧ a (.wire 58 15) = a (.wire 1110 68) ∧ a (.virt 11190) = a (.wire 1110 69) ∧ a (.wire 58 15) = a (.wire 1110 70) ∧ a (.wire 58 15) = a (.wire 1110 72) ∧ a (.virt 11191) = a (.wire 1110 73) ∧ a (.wire 58 15) = a (.wire 1110 74) ∧ a (.wire 58 15) = a (.wire 1110 76) ∧ a (.virt 11192) = a (.wire 1110 77) ∧ a (.wire 58 15) = a (.wire 1110 78) ∧ a (.wire 58 15) = a (.wire 1111 0) ∧ a (.virt 11193) = a (.wire 1111 1) ∧ a (.wire 58 15) = a (.wire 1111 2) ∧ a (.wire 58 15) = a (.wire 1111 4) ∧ a (.virt 11194) = a (.wire 1111 5) ∧ a (.wire 58 15) = a (.wire 1111 6) ∧ a (.wire 58 15) = a (.wire 1111 8) ∧ a (.virt 11195) = a (.wire 1111 9) ∧ a (.wire 58 15) = a (.wire 1111 10) ∧ a (.wire 58 15) = a (.wire 1111 12) ∧ a (.virt 11196) = a (.wire 1111 13) ∧ a (.wire 58 15) = a (.wire 1111 14) ∧ a (.wire 58 15) = a (.wire 1111 16) ∧ a (.virt 11197) = a (.wire 1111 17) ∧ a (.wire 58 15) = a (.wire 1111 18) ∧ a (.wire 58 15) = a (.wire 1111 20) ∧ a (.virt 11198) = a (.wire 1111 21) ∧ a (.wire 58 15) = a (.wire 1111 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2141, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2141, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2142 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 58 15) = a (.wire 1111 24) ∧ a (.virt 11199) = a (.wire 1111 25) ∧ a (.wire 58 15) = a (.wire 1111 26) ∧ a (.wire 58 15) = a (.wire 1111 28) ∧ a (.virt 11200) = a (.wire 1111 29) ∧ a (.wire 58 15) = a (.wire 1111 30) ∧ a (.wire 58 15) = a (.wire 1111 32) ∧ a (.virt 11201) = a (.wire 1111 33) ∧ a (.wire 58 15) = a (.wire 1111 34) ∧ a (.wire 58 51) = a (.wire 1111 36) ∧ a (.virt 11370) = a (.wire 1111 37) ∧ a (.wire 58 51) = a (.wire 1111 38) ∧ a (.wire 58 51) = a (.wire 1111 40) ∧ a (.virt 11371) = a (.wire 1111 41) ∧ a (.wire 58 51) = a (.wire 1111 42) ∧ a (.wire 58 51) = a (.wire 1111 44) ∧ a (.virt 11372) = a (.wire 1111 45) ∧ a (.wire 58 51) = a (.wire 1111 46) ∧ a (.wire 58 51) = a (.wire 1111 48) ∧ a (.virt 11373) = a (.wire 1111 49) ∧ a (.wire 58 51) = a (.wire 1111 50) ∧ a (.wire 58 51) = a (.wire 1111 52) ∧ a (.virt 11374) = a (.wire 1111 53) ∧ a (.wire 58 51) = a (.wire 1111 54) ∧ a (.wire 58 51) = a (.wire 1111 56) ∧ a (.virt 11375) = a (.wire 1111 57) ∧ a (.wire 58 51) = a (.wire 1111 58) ∧ a (.wire 58 51) = a (.wire 1111 60) ∧ a (.virt 11376) = a (.wire 1111 61) ∧ a (.wire 58 51) = a (.wire 1111 62) ∧ a (.wire 58 51) = a (.wire 1111 64) ∧ a (.virt 11377) = a (.wire 1111 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2142, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2142, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2143 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 58 51) = a (.wire 1111 66) ∧ a (.wire 58 51) = a (.wire 1111 68) ∧ a (.virt 11378) = a (.wire 1111 69) ∧ a (.wire 58 51) = a (.wire 1111 70) ∧ a (.wire 58 51) = a (.wire 1111 72) ∧ a (.virt 11379) = a (.wire 1111 73) ∧ a (.wire 58 51) = a (.wire 1111 74) ∧ a (.wire 58 51) = a (.wire 1111 76) ∧ a (.virt 11380) = a (.wire 1111 77) ∧ a (.wire 58 51) = a (.wire 1111 78) ∧ a (.wire 58 51) = a (.wire 1112 0) ∧ a (.virt 11381) = a (.wire 1112 1) ∧ a (.wire 58 51) = a (.wire 1112 2) ∧ a (.wire 58 51) = a (.wire 1112 4) ∧ a (.virt 11382) = a (.wire 1112 5) ∧ a (.wire 58 51) = a (.wire 1112 6) ∧ a (.wire 58 51) = a (.wire 1112 8) ∧ a (.virt 11383) = a (.wire 1112 9) ∧ a (.wire 58 51) = a (.wire 1112 10) ∧ a (.wire 58 51) = a (.wire 1112 12) ∧ a (.virt 11384) = a (.wire 1112 13) ∧ a (.wire 58 51) = a (.wire 1112 14) ∧ a (.wire 58 51) = a (.wire 1112 16) ∧ a (.virt 11385) = a (.wire 1112 17) ∧ a (.wire 58 51) = a (.wire 1112 18) ∧ a (.wire 58 51) = a (.wire 1112 20) ∧ a (.virt 11386) = a (.wire 1112 21) ∧ a (.wire 58 51) = a (.wire 1112 22) ∧ a (.wire 58 51) = a (.wire 1112 24) ∧ a (.virt 11387) = a (.wire 1112 25) ∧ a (.wire 58 51) = a (.wire 1112 26) ∧ a (.wire 58 51) = a (.wire 1112 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2143, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2143, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2144 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 11388) = a (.wire 1112 29) ∧ a (.wire 58 51) = a (.wire 1112 30) ∧ a (.wire 58 51) = a (.wire 1112 32) ∧ a (.virt 11389) = a (.wire 1112 33) ∧ a (.wire 58 51) = a (.wire 1112 34) ∧ a (.wire 58 51) = a (.wire 1112 36) ∧ a (.virt 11390) = a (.wire 1112 37) ∧ a (.wire 58 51) = a (.wire 1112 38) ∧ a (.wire 58 51) = a (.wire 1112 40) ∧ a (.virt 11391) = a (.wire 1112 41) ∧ a (.wire 58 51) = a (.wire 1112 42) ∧ a (.wire 58 51) = a (.wire 1112 44) ∧ a (.virt 11392) = a (.wire 1112 45) ∧ a (.wire 58 51) = a (.wire 1112 46) ∧ a (.wire 58 51) = a (.wire 1112 48) ∧ a (.virt 11393) = a (.wire 1112 49) ∧ a (.wire 58 51) = a (.wire 1112 50) ∧ a (.wire 58 51) = a (.wire 1112 52) ∧ a (.virt 11394) = a (.wire 1112 53) ∧ a (.wire 58 51) = a (.wire 1112 54) ∧ a (.wire 58 51) = a (.wire 1112 56) ∧ a (.virt 11395) = a (.wire 1112 57) ∧ a (.wire 58 51) = a (.wire 1112 58) ∧ a (.wire 58 51) = a (.wire 1112 60) ∧ a (.virt 11396) = a (.wire 1112 61) ∧ a (.wire 58 51) = a (.wire 1112 62) ∧ a (.wire 58 51) = a (.wire 1112 64) ∧ a (.virt 11397) = a (.wire 1112 65) ∧ a (.wire 58 51) = a (.wire 1112 66) ∧ a (.wire 58 51) = a (.wire 1112 68) ∧ a (.virt 11398) = a (.wire 1112 69) ∧ a (.wire 58 51) = a (.wire 1112 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2144, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2144, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2145 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 58 51) = a (.wire 1112 72) ∧ a (.virt 11399) = a (.wire 1112 73) ∧ a (.wire 58 51) = a (.wire 1112 74) ∧ a (.wire 58 51) = a (.wire 1112 76) ∧ a (.virt 11400) = a (.wire 1112 77) ∧ a (.wire 58 51) = a (.wire 1112 78) ∧ a (.wire 58 51) = a (.wire 1113 0) ∧ a (.virt 11401) = a (.wire 1113 1) ∧ a (.wire 58 51) = a (.wire 1113 2) ∧ a (.wire 60 7) = a (.wire 1113 4) ∧ a (.virt 11570) = a (.wire 1113 5) ∧ a (.wire 60 7) = a (.wire 1113 6) ∧ a (.wire 60 7) = a (.wire 1113 8) ∧ a (.virt 11571) = a (.wire 1113 9) ∧ a (.wire 60 7) = a (.wire 1113 10) ∧ a (.wire 60 7) = a (.wire 1113 12) ∧ a (.virt 11572) = a (.wire 1113 13) ∧ a (.wire 60 7) = a (.wire 1113 14) ∧ a (.wire 60 7) = a (.wire 1113 16) ∧ a (.virt 11573) = a (.wire 1113 17) ∧ a (.wire 60 7) = a (.wire 1113 18) ∧ a (.wire 60 7) = a (.wire 1113 20) ∧ a (.virt 11574) = a (.wire 1113 21) ∧ a (.wire 60 7) = a (.wire 1113 22) ∧ a (.wire 60 7) = a (.wire 1113 24) ∧ a (.virt 11575) = a (.wire 1113 25) ∧ a (.wire 60 7) = a (.wire 1113 26) ∧ a (.wire 60 7) = a (.wire 1113 28) ∧ a (.virt 11576) = a (.wire 1113 29) ∧ a (.wire 60 7) = a (.wire 1113 30) ∧ a (.wire 60 7) = a (.wire 1113 32) ∧ a (.virt 11577) = a (.wire 1113 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2145, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2145, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2146 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 60 7) = a (.wire 1113 34) ∧ a (.wire 60 7) = a (.wire 1113 36) ∧ a (.virt 11578) = a (.wire 1113 37) ∧ a (.wire 60 7) = a (.wire 1113 38) ∧ a (.wire 60 7) = a (.wire 1113 40) ∧ a (.virt 11579) = a (.wire 1113 41) ∧ a (.wire 60 7) = a (.wire 1113 42) ∧ a (.wire 60 7) = a (.wire 1113 44) ∧ a (.virt 11580) = a (.wire 1113 45) ∧ a (.wire 60 7) = a (.wire 1113 46) ∧ a (.wire 60 7) = a (.wire 1113 48) ∧ a (.virt 11581) = a (.wire 1113 49) ∧ a (.wire 60 7) = a (.wire 1113 50) ∧ a (.wire 60 7) = a (.wire 1113 52) ∧ a (.virt 11582) = a (.wire 1113 53) ∧ a (.wire 60 7) = a (.wire 1113 54) ∧ a (.wire 60 7) = a (.wire 1113 56) ∧ a (.virt 11583) = a (.wire 1113 57) ∧ a (.wire 60 7) = a (.wire 1113 58) ∧ a (.wire 60 7) = a (.wire 1113 60) ∧ a (.virt 11584) = a (.wire 1113 61) ∧ a (.wire 60 7) = a (.wire 1113 62) ∧ a (.wire 60 7) = a (.wire 1113 64) ∧ a (.virt 11585) = a (.wire 1113 65) ∧ a (.wire 60 7) = a (.wire 1113 66) ∧ a (.wire 60 7) = a (.wire 1113 68) ∧ a (.virt 11586) = a (.wire 1113 69) ∧ a (.wire 60 7) = a (.wire 1113 70) ∧ a (.wire 60 7) = a (.wire 1113 72) ∧ a (.virt 11587) = a (.wire 1113 73) ∧ a (.wire 60 7) = a (.wire 1113 74) ∧ a (.wire 60 7) = a (.wire 1113 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2146, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2146, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2147 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 11588) = a (.wire 1113 77) ∧ a (.wire 60 7) = a (.wire 1113 78) ∧ a (.wire 60 7) = a (.wire 1114 0) ∧ a (.virt 11589) = a (.wire 1114 1) ∧ a (.wire 60 7) = a (.wire 1114 2) ∧ a (.wire 60 7) = a (.wire 1114 4) ∧ a (.virt 11590) = a (.wire 1114 5) ∧ a (.wire 60 7) = a (.wire 1114 6) ∧ a (.wire 60 7) = a (.wire 1114 8) ∧ a (.virt 11591) = a (.wire 1114 9) ∧ a (.wire 60 7) = a (.wire 1114 10) ∧ a (.wire 60 7) = a (.wire 1114 12) ∧ a (.virt 11592) = a (.wire 1114 13) ∧ a (.wire 60 7) = a (.wire 1114 14) ∧ a (.wire 60 7) = a (.wire 1114 16) ∧ a (.virt 11593) = a (.wire 1114 17) ∧ a (.wire 60 7) = a (.wire 1114 18) ∧ a (.wire 60 7) = a (.wire 1114 20) ∧ a (.virt 11594) = a (.wire 1114 21) ∧ a (.wire 60 7) = a (.wire 1114 22) ∧ a (.wire 60 7) = a (.wire 1114 24) ∧ a (.virt 11595) = a (.wire 1114 25) ∧ a (.wire 60 7) = a (.wire 1114 26) ∧ a (.wire 60 7) = a (.wire 1114 28) ∧ a (.virt 11596) = a (.wire 1114 29) ∧ a (.wire 60 7) = a (.wire 1114 30) ∧ a (.wire 60 7) = a (.wire 1114 32) ∧ a (.virt 11597) = a (.wire 1114 33) ∧ a (.wire 60 7) = a (.wire 1114 34) ∧ a (.wire 60 7) = a (.wire 1114 36) ∧ a (.virt 11598) = a (.wire 1114 37) ∧ a (.wire 60 7) = a (.wire 1114 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2147, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2147, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2148 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 60 7) = a (.wire 1114 40) ∧ a (.virt 11599) = a (.wire 1114 41) ∧ a (.wire 60 7) = a (.wire 1114 42) ∧ a (.wire 60 7) = a (.wire 1114 44) ∧ a (.virt 11600) = a (.wire 1114 45) ∧ a (.wire 60 7) = a (.wire 1114 46) ∧ a (.wire 60 7) = a (.wire 1114 48) ∧ a (.virt 11601) = a (.wire 1114 49) ∧ a (.wire 60 7) = a (.wire 1114 50) ∧ a (.wire 60 43) = a (.wire 1114 52) ∧ a (.virt 11770) = a (.wire 1114 53) ∧ a (.wire 60 43) = a (.wire 1114 54) ∧ a (.wire 60 43) = a (.wire 1114 56) ∧ a (.virt 11771) = a (.wire 1114 57) ∧ a (.wire 60 43) = a (.wire 1114 58) ∧ a (.wire 60 43) = a (.wire 1114 60) ∧ a (.virt 11772) = a (.wire 1114 61) ∧ a (.wire 60 43) = a (.wire 1114 62) ∧ a (.wire 60 43) = a (.wire 1114 64) ∧ a (.virt 11773) = a (.wire 1114 65) ∧ a (.wire 60 43) = a (.wire 1114 66) ∧ a (.wire 60 43) = a (.wire 1114 68) ∧ a (.virt 11774) = a (.wire 1114 69) ∧ a (.wire 60 43) = a (.wire 1114 70) ∧ a (.wire 60 43) = a (.wire 1114 72) ∧ a (.virt 11775) = a (.wire 1114 73) ∧ a (.wire 60 43) = a (.wire 1114 74) ∧ a (.wire 60 43) = a (.wire 1114 76) ∧ a (.virt 11776) = a (.wire 1114 77) ∧ a (.wire 60 43) = a (.wire 1114 78) ∧ a (.wire 60 43) = a (.wire 1115 0) ∧ a (.virt 11777) = a (.wire 1115 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2148, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2148, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2149 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 60 43) = a (.wire 1115 2) ∧ a (.wire 60 43) = a (.wire 1115 4) ∧ a (.virt 11778) = a (.wire 1115 5) ∧ a (.wire 60 43) = a (.wire 1115 6) ∧ a (.wire 60 43) = a (.wire 1115 8) ∧ a (.virt 11779) = a (.wire 1115 9) ∧ a (.wire 60 43) = a (.wire 1115 10) ∧ a (.wire 60 43) = a (.wire 1115 12) ∧ a (.virt 11780) = a (.wire 1115 13) ∧ a (.wire 60 43) = a (.wire 1115 14) ∧ a (.wire 60 43) = a (.wire 1115 16) ∧ a (.virt 11781) = a (.wire 1115 17) ∧ a (.wire 60 43) = a (.wire 1115 18) ∧ a (.wire 60 43) = a (.wire 1115 20) ∧ a (.virt 11782) = a (.wire 1115 21) ∧ a (.wire 60 43) = a (.wire 1115 22) ∧ a (.wire 60 43) = a (.wire 1115 24) ∧ a (.virt 11783) = a (.wire 1115 25) ∧ a (.wire 60 43) = a (.wire 1115 26) ∧ a (.wire 60 43) = a (.wire 1115 28) ∧ a (.virt 11784) = a (.wire 1115 29) ∧ a (.wire 60 43) = a (.wire 1115 30) ∧ a (.wire 60 43) = a (.wire 1115 32) ∧ a (.virt 11785) = a (.wire 1115 33) ∧ a (.wire 60 43) = a (.wire 1115 34) ∧ a (.wire 60 43) = a (.wire 1115 36) ∧ a (.virt 11786) = a (.wire 1115 37) ∧ a (.wire 60 43) = a (.wire 1115 38) ∧ a (.wire 60 43) = a (.wire 1115 40) ∧ a (.virt 11787) = a (.wire 1115 41) ∧ a (.wire 60 43) = a (.wire 1115 42) ∧ a (.wire 60 43) = a (.wire 1115 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2149, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2149, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2150 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 11788) = a (.wire 1115 45) ∧ a (.wire 60 43) = a (.wire 1115 46) ∧ a (.wire 60 43) = a (.wire 1115 48) ∧ a (.virt 11789) = a (.wire 1115 49) ∧ a (.wire 60 43) = a (.wire 1115 50) ∧ a (.wire 60 43) = a (.wire 1115 52) ∧ a (.virt 11790) = a (.wire 1115 53) ∧ a (.wire 60 43) = a (.wire 1115 54) ∧ a (.wire 60 43) = a (.wire 1115 56) ∧ a (.virt 11791) = a (.wire 1115 57) ∧ a (.wire 60 43) = a (.wire 1115 58) ∧ a (.wire 60 43) = a (.wire 1115 60) ∧ a (.virt 11792) = a (.wire 1115 61) ∧ a (.wire 60 43) = a (.wire 1115 62) ∧ a (.wire 60 43) = a (.wire 1115 64) ∧ a (.virt 11793) = a (.wire 1115 65) ∧ a (.wire 60 43) = a (.wire 1115 66) ∧ a (.wire 60 43) = a (.wire 1115 68) ∧ a (.virt 11794) = a (.wire 1115 69) ∧ a (.wire 60 43) = a (.wire 1115 70) ∧ a (.wire 60 43) = a (.wire 1115 72) ∧ a (.virt 11795) = a (.wire 1115 73) ∧ a (.wire 60 43) = a (.wire 1115 74) ∧ a (.wire 60 43) = a (.wire 1115 76) ∧ a (.virt 11796) = a (.wire 1115 77) ∧ a (.wire 60 43) = a (.wire 1115 78) ∧ a (.wire 60 43) = a (.wire 1116 0) ∧ a (.virt 11797) = a (.wire 1116 1) ∧ a (.wire 60 43) = a (.wire 1116 2) ∧ a (.wire 60 43) = a (.wire 1116 4) ∧ a (.virt 11798) = a (.wire 1116 5) ∧ a (.wire 60 43) = a (.wire 1116 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2150, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2150, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2151 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 60 43) = a (.wire 1116 8) ∧ a (.virt 11799) = a (.wire 1116 9) ∧ a (.wire 60 43) = a (.wire 1116 10) ∧ a (.wire 60 43) = a (.wire 1116 12) ∧ a (.virt 11800) = a (.wire 1116 13) ∧ a (.wire 60 43) = a (.wire 1116 14) ∧ a (.wire 60 43) = a (.wire 1116 16) ∧ a (.virt 11801) = a (.wire 1116 17) ∧ a (.wire 60 43) = a (.wire 1116 18) ∧ a (.wire 60 79) = a (.wire 1116 20) ∧ a (.virt 11970) = a (.wire 1116 21) ∧ a (.wire 60 79) = a (.wire 1116 22) ∧ a (.wire 60 79) = a (.wire 1116 24) ∧ a (.virt 11971) = a (.wire 1116 25) ∧ a (.wire 60 79) = a (.wire 1116 26) ∧ a (.wire 60 79) = a (.wire 1116 28) ∧ a (.virt 11972) = a (.wire 1116 29) ∧ a (.wire 60 79) = a (.wire 1116 30) ∧ a (.wire 60 79) = a (.wire 1116 32) ∧ a (.virt 11973) = a (.wire 1116 33) ∧ a (.wire 60 79) = a (.wire 1116 34) ∧ a (.wire 60 79) = a (.wire 1116 36) ∧ a (.virt 11974) = a (.wire 1116 37) ∧ a (.wire 60 79) = a (.wire 1116 38) ∧ a (.wire 60 79) = a (.wire 1116 40) ∧ a (.virt 11975) = a (.wire 1116 41) ∧ a (.wire 60 79) = a (.wire 1116 42) ∧ a (.wire 60 79) = a (.wire 1116 44) ∧ a (.virt 11976) = a (.wire 1116 45) ∧ a (.wire 60 79) = a (.wire 1116 46) ∧ a (.wire 60 79) = a (.wire 1116 48) ∧ a (.virt 11977) = a (.wire 1116 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2151, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2151, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2152 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 60 79) = a (.wire 1116 50) ∧ a (.wire 60 79) = a (.wire 1116 52) ∧ a (.virt 11978) = a (.wire 1116 53) ∧ a (.wire 60 79) = a (.wire 1116 54) ∧ a (.wire 60 79) = a (.wire 1116 56) ∧ a (.virt 11979) = a (.wire 1116 57) ∧ a (.wire 60 79) = a (.wire 1116 58) ∧ a (.wire 60 79) = a (.wire 1116 60) ∧ a (.virt 11980) = a (.wire 1116 61) ∧ a (.wire 60 79) = a (.wire 1116 62) ∧ a (.wire 60 79) = a (.wire 1116 64) ∧ a (.virt 11981) = a (.wire 1116 65) ∧ a (.wire 60 79) = a (.wire 1116 66) ∧ a (.wire 60 79) = a (.wire 1116 68) ∧ a (.virt 11982) = a (.wire 1116 69) ∧ a (.wire 60 79) = a (.wire 1116 70) ∧ a (.wire 60 79) = a (.wire 1116 72) ∧ a (.virt 11983) = a (.wire 1116 73) ∧ a (.wire 60 79) = a (.wire 1116 74) ∧ a (.wire 60 79) = a (.wire 1116 76) ∧ a (.virt 11984) = a (.wire 1116 77) ∧ a (.wire 60 79) = a (.wire 1116 78) ∧ a (.wire 60 79) = a (.wire 1117 0) ∧ a (.virt 11985) = a (.wire 1117 1) ∧ a (.wire 60 79) = a (.wire 1117 2) ∧ a (.wire 60 79) = a (.wire 1117 4) ∧ a (.virt 11986) = a (.wire 1117 5) ∧ a (.wire 60 79) = a (.wire 1117 6) ∧ a (.wire 60 79) = a (.wire 1117 8) ∧ a (.virt 11987) = a (.wire 1117 9) ∧ a (.wire 60 79) = a (.wire 1117 10) ∧ a (.wire 60 79) = a (.wire 1117 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2152, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2152, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2153 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 11988) = a (.wire 1117 13) ∧ a (.wire 60 79) = a (.wire 1117 14) ∧ a (.wire 60 79) = a (.wire 1117 16) ∧ a (.virt 11989) = a (.wire 1117 17) ∧ a (.wire 60 79) = a (.wire 1117 18) ∧ a (.wire 60 79) = a (.wire 1117 20) ∧ a (.virt 11990) = a (.wire 1117 21) ∧ a (.wire 60 79) = a (.wire 1117 22) ∧ a (.wire 60 79) = a (.wire 1117 24) ∧ a (.virt 11991) = a (.wire 1117 25) ∧ a (.wire 60 79) = a (.wire 1117 26) ∧ a (.wire 60 79) = a (.wire 1117 28) ∧ a (.virt 11992) = a (.wire 1117 29) ∧ a (.wire 60 79) = a (.wire 1117 30) ∧ a (.wire 60 79) = a (.wire 1117 32) ∧ a (.virt 11993) = a (.wire 1117 33) ∧ a (.wire 60 79) = a (.wire 1117 34) ∧ a (.wire 60 79) = a (.wire 1117 36) ∧ a (.virt 11994) = a (.wire 1117 37) ∧ a (.wire 60 79) = a (.wire 1117 38) ∧ a (.wire 60 79) = a (.wire 1117 40) ∧ a (.virt 11995) = a (.wire 1117 41) ∧ a (.wire 60 79) = a (.wire 1117 42) ∧ a (.wire 60 79) = a (.wire 1117 44) ∧ a (.virt 11996) = a (.wire 1117 45) ∧ a (.wire 60 79) = a (.wire 1117 46) ∧ a (.wire 60 79) = a (.wire 1117 48) ∧ a (.virt 11997) = a (.wire 1117 49) ∧ a (.wire 60 79) = a (.wire 1117 50) ∧ a (.wire 60 79) = a (.wire 1117 52) ∧ a (.virt 11998) = a (.wire 1117 53) ∧ a (.wire 60 79) = a (.wire 1117 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2153, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2153, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2154 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 60 79) = a (.wire 1117 56) ∧ a (.virt 11999) = a (.wire 1117 57) ∧ a (.wire 60 79) = a (.wire 1117 58) ∧ a (.wire 60 79) = a (.wire 1117 60) ∧ a (.virt 12000) = a (.wire 1117 61) ∧ a (.wire 60 79) = a (.wire 1117 62) ∧ a (.wire 60 79) = a (.wire 1117 64) ∧ a (.virt 12001) = a (.wire 1117 65) ∧ a (.wire 60 79) = a (.wire 1117 66) ∧ a (.wire 62 35) = a (.wire 1117 68) ∧ a (.virt 12170) = a (.wire 1117 69) ∧ a (.wire 62 35) = a (.wire 1117 70) ∧ a (.wire 62 35) = a (.wire 1117 72) ∧ a (.virt 12171) = a (.wire 1117 73) ∧ a (.wire 62 35) = a (.wire 1117 74) ∧ a (.wire 62 35) = a (.wire 1117 76) ∧ a (.virt 12172) = a (.wire 1117 77) ∧ a (.wire 62 35) = a (.wire 1117 78) ∧ a (.wire 62 35) = a (.wire 1118 0) ∧ a (.virt 12173) = a (.wire 1118 1) ∧ a (.wire 62 35) = a (.wire 1118 2) ∧ a (.wire 62 35) = a (.wire 1118 4) ∧ a (.virt 12174) = a (.wire 1118 5) ∧ a (.wire 62 35) = a (.wire 1118 6) ∧ a (.wire 62 35) = a (.wire 1118 8) ∧ a (.virt 12175) = a (.wire 1118 9) ∧ a (.wire 62 35) = a (.wire 1118 10) ∧ a (.wire 62 35) = a (.wire 1118 12) ∧ a (.virt 12176) = a (.wire 1118 13) ∧ a (.wire 62 35) = a (.wire 1118 14) ∧ a (.wire 62 35) = a (.wire 1118 16) ∧ a (.virt 12177) = a (.wire 1118 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2154, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2154, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2155 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 62 35) = a (.wire 1118 18) ∧ a (.wire 62 35) = a (.wire 1118 20) ∧ a (.virt 12178) = a (.wire 1118 21) ∧ a (.wire 62 35) = a (.wire 1118 22) ∧ a (.wire 62 35) = a (.wire 1118 24) ∧ a (.virt 12179) = a (.wire 1118 25) ∧ a (.wire 62 35) = a (.wire 1118 26) ∧ a (.wire 62 35) = a (.wire 1118 28) ∧ a (.virt 12180) = a (.wire 1118 29) ∧ a (.wire 62 35) = a (.wire 1118 30) ∧ a (.wire 62 35) = a (.wire 1118 32) ∧ a (.virt 12181) = a (.wire 1118 33) ∧ a (.wire 62 35) = a (.wire 1118 34) ∧ a (.wire 62 35) = a (.wire 1118 36) ∧ a (.virt 12182) = a (.wire 1118 37) ∧ a (.wire 62 35) = a (.wire 1118 38) ∧ a (.wire 62 35) = a (.wire 1118 40) ∧ a (.virt 12183) = a (.wire 1118 41) ∧ a (.wire 62 35) = a (.wire 1118 42) ∧ a (.wire 62 35) = a (.wire 1118 44) ∧ a (.virt 12184) = a (.wire 1118 45) ∧ a (.wire 62 35) = a (.wire 1118 46) ∧ a (.wire 62 35) = a (.wire 1118 48) ∧ a (.virt 12185) = a (.wire 1118 49) ∧ a (.wire 62 35) = a (.wire 1118 50) ∧ a (.wire 62 35) = a (.wire 1118 52) ∧ a (.virt 12186) = a (.wire 1118 53) ∧ a (.wire 62 35) = a (.wire 1118 54) ∧ a (.wire 62 35) = a (.wire 1118 56) ∧ a (.virt 12187) = a (.wire 1118 57) ∧ a (.wire 62 35) = a (.wire 1118 58) ∧ a (.wire 62 35) = a (.wire 1118 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2155, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2155, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2156 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 12188) = a (.wire 1118 61) ∧ a (.wire 62 35) = a (.wire 1118 62) ∧ a (.wire 62 35) = a (.wire 1118 64) ∧ a (.virt 12189) = a (.wire 1118 65) ∧ a (.wire 62 35) = a (.wire 1118 66) ∧ a (.wire 62 35) = a (.wire 1118 68) ∧ a (.virt 12190) = a (.wire 1118 69) ∧ a (.wire 62 35) = a (.wire 1118 70) ∧ a (.wire 62 35) = a (.wire 1118 72) ∧ a (.virt 12191) = a (.wire 1118 73) ∧ a (.wire 62 35) = a (.wire 1118 74) ∧ a (.wire 62 35) = a (.wire 1118 76) ∧ a (.virt 12192) = a (.wire 1118 77) ∧ a (.wire 62 35) = a (.wire 1118 78) ∧ a (.wire 62 35) = a (.wire 1119 0) ∧ a (.virt 12193) = a (.wire 1119 1) ∧ a (.wire 62 35) = a (.wire 1119 2) ∧ a (.wire 62 35) = a (.wire 1119 4) ∧ a (.virt 12194) = a (.wire 1119 5) ∧ a (.wire 62 35) = a (.wire 1119 6) ∧ a (.wire 62 35) = a (.wire 1119 8) ∧ a (.virt 12195) = a (.wire 1119 9) ∧ a (.wire 62 35) = a (.wire 1119 10) ∧ a (.wire 62 35) = a (.wire 1119 12) ∧ a (.virt 12196) = a (.wire 1119 13) ∧ a (.wire 62 35) = a (.wire 1119 14) ∧ a (.wire 62 35) = a (.wire 1119 16) ∧ a (.virt 12197) = a (.wire 1119 17) ∧ a (.wire 62 35) = a (.wire 1119 18) ∧ a (.wire 62 35) = a (.wire 1119 20) ∧ a (.virt 12198) = a (.wire 1119 21) ∧ a (.wire 62 35) = a (.wire 1119 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2156, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2156, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2157 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 62 35) = a (.wire 1119 24) ∧ a (.virt 12199) = a (.wire 1119 25) ∧ a (.wire 62 35) = a (.wire 1119 26) ∧ a (.wire 62 35) = a (.wire 1119 28) ∧ a (.virt 12200) = a (.wire 1119 29) ∧ a (.wire 62 35) = a (.wire 1119 30) ∧ a (.wire 62 35) = a (.wire 1119 32) ∧ a (.virt 12201) = a (.wire 1119 33) ∧ a (.wire 62 35) = a (.wire 1119 34) ∧ a (.wire 62 71) = a (.wire 1119 36) ∧ a (.virt 12370) = a (.wire 1119 37) ∧ a (.wire 62 71) = a (.wire 1119 38) ∧ a (.wire 62 71) = a (.wire 1119 40) ∧ a (.virt 12371) = a (.wire 1119 41) ∧ a (.wire 62 71) = a (.wire 1119 42) ∧ a (.wire 62 71) = a (.wire 1119 44) ∧ a (.virt 12372) = a (.wire 1119 45) ∧ a (.wire 62 71) = a (.wire 1119 46) ∧ a (.wire 62 71) = a (.wire 1119 48) ∧ a (.virt 12373) = a (.wire 1119 49) ∧ a (.wire 62 71) = a (.wire 1119 50) ∧ a (.wire 62 71) = a (.wire 1119 52) ∧ a (.virt 12374) = a (.wire 1119 53) ∧ a (.wire 62 71) = a (.wire 1119 54) ∧ a (.wire 62 71) = a (.wire 1119 56) ∧ a (.virt 12375) = a (.wire 1119 57) ∧ a (.wire 62 71) = a (.wire 1119 58) ∧ a (.wire 62 71) = a (.wire 1119 60) ∧ a (.virt 12376) = a (.wire 1119 61) ∧ a (.wire 62 71) = a (.wire 1119 62) ∧ a (.wire 62 71) = a (.wire 1119 64) ∧ a (.virt 12377) = a (.wire 1119 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2157, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2157, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2158 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 62 71) = a (.wire 1119 66) ∧ a (.wire 62 71) = a (.wire 1119 68) ∧ a (.virt 12378) = a (.wire 1119 69) ∧ a (.wire 62 71) = a (.wire 1119 70) ∧ a (.wire 62 71) = a (.wire 1119 72) ∧ a (.virt 12379) = a (.wire 1119 73) ∧ a (.wire 62 71) = a (.wire 1119 74) ∧ a (.wire 62 71) = a (.wire 1119 76) ∧ a (.virt 12380) = a (.wire 1119 77) ∧ a (.wire 62 71) = a (.wire 1119 78) ∧ a (.wire 62 71) = a (.wire 1120 0) ∧ a (.virt 12381) = a (.wire 1120 1) ∧ a (.wire 62 71) = a (.wire 1120 2) ∧ a (.wire 62 71) = a (.wire 1120 4) ∧ a (.virt 12382) = a (.wire 1120 5) ∧ a (.wire 62 71) = a (.wire 1120 6) ∧ a (.wire 62 71) = a (.wire 1120 8) ∧ a (.virt 12383) = a (.wire 1120 9) ∧ a (.wire 62 71) = a (.wire 1120 10) ∧ a (.wire 62 71) = a (.wire 1120 12) ∧ a (.virt 12384) = a (.wire 1120 13) ∧ a (.wire 62 71) = a (.wire 1120 14) ∧ a (.wire 62 71) = a (.wire 1120 16) ∧ a (.virt 12385) = a (.wire 1120 17) ∧ a (.wire 62 71) = a (.wire 1120 18) ∧ a (.wire 62 71) = a (.wire 1120 20) ∧ a (.virt 12386) = a (.wire 1120 21) ∧ a (.wire 62 71) = a (.wire 1120 22) ∧ a (.wire 62 71) = a (.wire 1120 24) ∧ a (.virt 12387) = a (.wire 1120 25) ∧ a (.wire 62 71) = a (.wire 1120 26) ∧ a (.wire 62 71) = a (.wire 1120 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2158, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2158, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2159 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 12388) = a (.wire 1120 29) ∧ a (.wire 62 71) = a (.wire 1120 30) ∧ a (.wire 62 71) = a (.wire 1120 32) ∧ a (.virt 12389) = a (.wire 1120 33) ∧ a (.wire 62 71) = a (.wire 1120 34) ∧ a (.wire 62 71) = a (.wire 1120 36) ∧ a (.virt 12390) = a (.wire 1120 37) ∧ a (.wire 62 71) = a (.wire 1120 38) ∧ a (.wire 62 71) = a (.wire 1120 40) ∧ a (.virt 12391) = a (.wire 1120 41) ∧ a (.wire 62 71) = a (.wire 1120 42) ∧ a (.wire 62 71) = a (.wire 1120 44) ∧ a (.virt 12392) = a (.wire 1120 45) ∧ a (.wire 62 71) = a (.wire 1120 46) ∧ a (.wire 62 71) = a (.wire 1120 48) ∧ a (.virt 12393) = a (.wire 1120 49) ∧ a (.wire 62 71) = a (.wire 1120 50) ∧ a (.wire 62 71) = a (.wire 1120 52) ∧ a (.virt 12394) = a (.wire 1120 53) ∧ a (.wire 62 71) = a (.wire 1120 54) ∧ a (.wire 62 71) = a (.wire 1120 56) ∧ a (.virt 12395) = a (.wire 1120 57) ∧ a (.wire 62 71) = a (.wire 1120 58) ∧ a (.wire 62 71) = a (.wire 1120 60) ∧ a (.virt 12396) = a (.wire 1120 61) ∧ a (.wire 62 71) = a (.wire 1120 62) ∧ a (.wire 62 71) = a (.wire 1120 64) ∧ a (.virt 12397) = a (.wire 1120 65) ∧ a (.wire 62 71) = a (.wire 1120 66) ∧ a (.wire 62 71) = a (.wire 1120 68) ∧ a (.virt 12398) = a (.wire 1120 69) ∧ a (.wire 62 71) = a (.wire 1120 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2159, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2159, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2160 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 62 71) = a (.wire 1120 72) ∧ a (.virt 12399) = a (.wire 1120 73) ∧ a (.wire 62 71) = a (.wire 1120 74) ∧ a (.wire 62 71) = a (.wire 1120 76) ∧ a (.virt 12400) = a (.wire 1120 77) ∧ a (.wire 62 71) = a (.wire 1120 78) ∧ a (.wire 62 71) = a (.wire 1121 0) ∧ a (.virt 12401) = a (.wire 1121 1) ∧ a (.wire 62 71) = a (.wire 1121 2) ∧ a (.wire 64 27) = a (.wire 1121 4) ∧ a (.virt 12570) = a (.wire 1121 5) ∧ a (.wire 64 27) = a (.wire 1121 6) ∧ a (.wire 64 27) = a (.wire 1121 8) ∧ a (.virt 12571) = a (.wire 1121 9) ∧ a (.wire 64 27) = a (.wire 1121 10) ∧ a (.wire 64 27) = a (.wire 1121 12) ∧ a (.virt 12572) = a (.wire 1121 13) ∧ a (.wire 64 27) = a (.wire 1121 14) ∧ a (.wire 64 27) = a (.wire 1121 16) ∧ a (.virt 12573) = a (.wire 1121 17) ∧ a (.wire 64 27) = a (.wire 1121 18) ∧ a (.wire 64 27) = a (.wire 1121 20) ∧ a (.virt 12574) = a (.wire 1121 21) ∧ a (.wire 64 27) = a (.wire 1121 22) ∧ a (.wire 64 27) = a (.wire 1121 24) ∧ a (.virt 12575) = a (.wire 1121 25) ∧ a (.wire 64 27) = a (.wire 1121 26) ∧ a (.wire 64 27) = a (.wire 1121 28) ∧ a (.virt 12576) = a (.wire 1121 29) ∧ a (.wire 64 27) = a (.wire 1121 30) ∧ a (.wire 64 27) = a (.wire 1121 32) ∧ a (.virt 12577) = a (.wire 1121 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2160, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2160, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2161 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 64 27) = a (.wire 1121 34) ∧ a (.wire 64 27) = a (.wire 1121 36) ∧ a (.virt 12578) = a (.wire 1121 37) ∧ a (.wire 64 27) = a (.wire 1121 38) ∧ a (.wire 64 27) = a (.wire 1121 40) ∧ a (.virt 12579) = a (.wire 1121 41) ∧ a (.wire 64 27) = a (.wire 1121 42) ∧ a (.wire 64 27) = a (.wire 1121 44) ∧ a (.virt 12580) = a (.wire 1121 45) ∧ a (.wire 64 27) = a (.wire 1121 46) ∧ a (.wire 64 27) = a (.wire 1121 48) ∧ a (.virt 12581) = a (.wire 1121 49) ∧ a (.wire 64 27) = a (.wire 1121 50) ∧ a (.wire 64 27) = a (.wire 1121 52) ∧ a (.virt 12582) = a (.wire 1121 53) ∧ a (.wire 64 27) = a (.wire 1121 54) ∧ a (.wire 64 27) = a (.wire 1121 56) ∧ a (.virt 12583) = a (.wire 1121 57) ∧ a (.wire 64 27) = a (.wire 1121 58) ∧ a (.wire 64 27) = a (.wire 1121 60) ∧ a (.virt 12584) = a (.wire 1121 61) ∧ a (.wire 64 27) = a (.wire 1121 62) ∧ a (.wire 64 27) = a (.wire 1121 64) ∧ a (.virt 12585) = a (.wire 1121 65) ∧ a (.wire 64 27) = a (.wire 1121 66) ∧ a (.wire 64 27) = a (.wire 1121 68) ∧ a (.virt 12586) = a (.wire 1121 69) ∧ a (.wire 64 27) = a (.wire 1121 70) ∧ a (.wire 64 27) = a (.wire 1121 72) ∧ a (.virt 12587) = a (.wire 1121 73) ∧ a (.wire 64 27) = a (.wire 1121 74) ∧ a (.wire 64 27) = a (.wire 1121 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2161, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2161, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2162 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 12588) = a (.wire 1121 77) ∧ a (.wire 64 27) = a (.wire 1121 78) ∧ a (.wire 64 27) = a (.wire 1122 0) ∧ a (.virt 12589) = a (.wire 1122 1) ∧ a (.wire 64 27) = a (.wire 1122 2) ∧ a (.wire 64 27) = a (.wire 1122 4) ∧ a (.virt 12590) = a (.wire 1122 5) ∧ a (.wire 64 27) = a (.wire 1122 6) ∧ a (.wire 64 27) = a (.wire 1122 8) ∧ a (.virt 12591) = a (.wire 1122 9) ∧ a (.wire 64 27) = a (.wire 1122 10) ∧ a (.wire 64 27) = a (.wire 1122 12) ∧ a (.virt 12592) = a (.wire 1122 13) ∧ a (.wire 64 27) = a (.wire 1122 14) ∧ a (.wire 64 27) = a (.wire 1122 16) ∧ a (.virt 12593) = a (.wire 1122 17) ∧ a (.wire 64 27) = a (.wire 1122 18) ∧ a (.wire 64 27) = a (.wire 1122 20) ∧ a (.virt 12594) = a (.wire 1122 21) ∧ a (.wire 64 27) = a (.wire 1122 22) ∧ a (.wire 64 27) = a (.wire 1122 24) ∧ a (.virt 12595) = a (.wire 1122 25) ∧ a (.wire 64 27) = a (.wire 1122 26) ∧ a (.wire 64 27) = a (.wire 1122 28) ∧ a (.virt 12596) = a (.wire 1122 29) ∧ a (.wire 64 27) = a (.wire 1122 30) ∧ a (.wire 64 27) = a (.wire 1122 32) ∧ a (.virt 12597) = a (.wire 1122 33) ∧ a (.wire 64 27) = a (.wire 1122 34) ∧ a (.wire 64 27) = a (.wire 1122 36) ∧ a (.virt 12598) = a (.wire 1122 37) ∧ a (.wire 64 27) = a (.wire 1122 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2162, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2162, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2163 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 64 27) = a (.wire 1122 40) ∧ a (.virt 12599) = a (.wire 1122 41) ∧ a (.wire 64 27) = a (.wire 1122 42) ∧ a (.wire 64 27) = a (.wire 1122 44) ∧ a (.virt 12600) = a (.wire 1122 45) ∧ a (.wire 64 27) = a (.wire 1122 46) ∧ a (.wire 64 27) = a (.wire 1122 48) ∧ a (.virt 12601) = a (.wire 1122 49) ∧ a (.wire 64 27) = a (.wire 1122 50) ∧ a (.wire 64 63) = a (.wire 1122 52) ∧ a (.virt 12770) = a (.wire 1122 53) ∧ a (.wire 64 63) = a (.wire 1122 54) ∧ a (.wire 64 63) = a (.wire 1122 56) ∧ a (.virt 12771) = a (.wire 1122 57) ∧ a (.wire 64 63) = a (.wire 1122 58) ∧ a (.wire 64 63) = a (.wire 1122 60) ∧ a (.virt 12772) = a (.wire 1122 61) ∧ a (.wire 64 63) = a (.wire 1122 62) ∧ a (.wire 64 63) = a (.wire 1122 64) ∧ a (.virt 12773) = a (.wire 1122 65) ∧ a (.wire 64 63) = a (.wire 1122 66) ∧ a (.wire 64 63) = a (.wire 1122 68) ∧ a (.virt 12774) = a (.wire 1122 69) ∧ a (.wire 64 63) = a (.wire 1122 70) ∧ a (.wire 64 63) = a (.wire 1122 72) ∧ a (.virt 12775) = a (.wire 1122 73) ∧ a (.wire 64 63) = a (.wire 1122 74) ∧ a (.wire 64 63) = a (.wire 1122 76) ∧ a (.virt 12776) = a (.wire 1122 77) ∧ a (.wire 64 63) = a (.wire 1122 78) ∧ a (.wire 64 63) = a (.wire 1123 0) ∧ a (.virt 12777) = a (.wire 1123 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2163, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2163, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2164 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 64 63) = a (.wire 1123 2) ∧ a (.wire 64 63) = a (.wire 1123 4) ∧ a (.virt 12778) = a (.wire 1123 5) ∧ a (.wire 64 63) = a (.wire 1123 6) ∧ a (.wire 64 63) = a (.wire 1123 8) ∧ a (.virt 12779) = a (.wire 1123 9) ∧ a (.wire 64 63) = a (.wire 1123 10) ∧ a (.wire 64 63) = a (.wire 1123 12) ∧ a (.virt 12780) = a (.wire 1123 13) ∧ a (.wire 64 63) = a (.wire 1123 14) ∧ a (.wire 64 63) = a (.wire 1123 16) ∧ a (.virt 12781) = a (.wire 1123 17) ∧ a (.wire 64 63) = a (.wire 1123 18) ∧ a (.wire 64 63) = a (.wire 1123 20) ∧ a (.virt 12782) = a (.wire 1123 21) ∧ a (.wire 64 63) = a (.wire 1123 22) ∧ a (.wire 64 63) = a (.wire 1123 24) ∧ a (.virt 12783) = a (.wire 1123 25) ∧ a (.wire 64 63) = a (.wire 1123 26) ∧ a (.wire 64 63) = a (.wire 1123 28) ∧ a (.virt 12784) = a (.wire 1123 29) ∧ a (.wire 64 63) = a (.wire 1123 30) ∧ a (.wire 64 63) = a (.wire 1123 32) ∧ a (.virt 12785) = a (.wire 1123 33) ∧ a (.wire 64 63) = a (.wire 1123 34) ∧ a (.wire 64 63) = a (.wire 1123 36) ∧ a (.virt 12786) = a (.wire 1123 37) ∧ a (.wire 64 63) = a (.wire 1123 38) ∧ a (.wire 64 63) = a (.wire 1123 40) ∧ a (.virt 12787) = a (.wire 1123 41) ∧ a (.wire 64 63) = a (.wire 1123 42) ∧ a (.wire 64 63) = a (.wire 1123 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2164, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2164, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2165 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 12788) = a (.wire 1123 45) ∧ a (.wire 64 63) = a (.wire 1123 46) ∧ a (.wire 64 63) = a (.wire 1123 48) ∧ a (.virt 12789) = a (.wire 1123 49) ∧ a (.wire 64 63) = a (.wire 1123 50) ∧ a (.wire 64 63) = a (.wire 1123 52) ∧ a (.virt 12790) = a (.wire 1123 53) ∧ a (.wire 64 63) = a (.wire 1123 54) ∧ a (.wire 64 63) = a (.wire 1123 56) ∧ a (.virt 12791) = a (.wire 1123 57) ∧ a (.wire 64 63) = a (.wire 1123 58) ∧ a (.wire 64 63) = a (.wire 1123 60) ∧ a (.virt 12792) = a (.wire 1123 61) ∧ a (.wire 64 63) = a (.wire 1123 62) ∧ a (.wire 64 63) = a (.wire 1123 64) ∧ a (.virt 12793) = a (.wire 1123 65) ∧ a (.wire 64 63) = a (.wire 1123 66) ∧ a (.wire 64 63) = a (.wire 1123 68) ∧ a (.virt 12794) = a (.wire 1123 69) ∧ a (.wire 64 63) = a (.wire 1123 70) ∧ a (.wire 64 63) = a (.wire 1123 72) ∧ a (.virt 12795) = a (.wire 1123 73) ∧ a (.wire 64 63) = a (.wire 1123 74) ∧ a (.wire 64 63) = a (.wire 1123 76) ∧ a (.virt 12796) = a (.wire 1123 77) ∧ a (.wire 64 63) = a (.wire 1123 78) ∧ a (.wire 64 63) = a (.wire 1124 0) ∧ a (.virt 12797) = a (.wire 1124 1) ∧ a (.wire 64 63) = a (.wire 1124 2) ∧ a (.wire 64 63) = a (.wire 1124 4) ∧ a (.virt 12798) = a (.wire 1124 5) ∧ a (.wire 64 63) = a (.wire 1124 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2165, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2165, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2166 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 64 63) = a (.wire 1124 8) ∧ a (.virt 12799) = a (.wire 1124 9) ∧ a (.wire 64 63) = a (.wire 1124 10) ∧ a (.wire 64 63) = a (.wire 1124 12) ∧ a (.virt 12800) = a (.wire 1124 13) ∧ a (.wire 64 63) = a (.wire 1124 14) ∧ a (.wire 64 63) = a (.wire 1124 16) ∧ a (.virt 12801) = a (.wire 1124 17) ∧ a (.wire 64 63) = a (.wire 1124 18) ∧ a (.wire 67 19) = a (.wire 1124 20) ∧ a (.virt 12970) = a (.wire 1124 21) ∧ a (.wire 67 19) = a (.wire 1124 22) ∧ a (.wire 67 19) = a (.wire 1124 24) ∧ a (.virt 12971) = a (.wire 1124 25) ∧ a (.wire 67 19) = a (.wire 1124 26) ∧ a (.wire 67 19) = a (.wire 1124 28) ∧ a (.virt 12972) = a (.wire 1124 29) ∧ a (.wire 67 19) = a (.wire 1124 30) ∧ a (.wire 67 19) = a (.wire 1124 32) ∧ a (.virt 12973) = a (.wire 1124 33) ∧ a (.wire 67 19) = a (.wire 1124 34) ∧ a (.wire 67 19) = a (.wire 1124 36) ∧ a (.virt 12974) = a (.wire 1124 37) ∧ a (.wire 67 19) = a (.wire 1124 38) ∧ a (.wire 67 19) = a (.wire 1124 40) ∧ a (.virt 12975) = a (.wire 1124 41) ∧ a (.wire 67 19) = a (.wire 1124 42) ∧ a (.wire 67 19) = a (.wire 1124 44) ∧ a (.virt 12976) = a (.wire 1124 45) ∧ a (.wire 67 19) = a (.wire 1124 46) ∧ a (.wire 67 19) = a (.wire 1124 48) ∧ a (.virt 12977) = a (.wire 1124 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2166, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2166, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2167 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 67 19) = a (.wire 1124 50) ∧ a (.wire 67 19) = a (.wire 1124 52) ∧ a (.virt 12978) = a (.wire 1124 53) ∧ a (.wire 67 19) = a (.wire 1124 54) ∧ a (.wire 67 19) = a (.wire 1124 56) ∧ a (.virt 12979) = a (.wire 1124 57) ∧ a (.wire 67 19) = a (.wire 1124 58) ∧ a (.wire 67 19) = a (.wire 1124 60) ∧ a (.virt 12980) = a (.wire 1124 61) ∧ a (.wire 67 19) = a (.wire 1124 62) ∧ a (.wire 67 19) = a (.wire 1124 64) ∧ a (.virt 12981) = a (.wire 1124 65) ∧ a (.wire 67 19) = a (.wire 1124 66) ∧ a (.wire 67 19) = a (.wire 1124 68) ∧ a (.virt 12982) = a (.wire 1124 69) ∧ a (.wire 67 19) = a (.wire 1124 70) ∧ a (.wire 67 19) = a (.wire 1124 72) ∧ a (.virt 12983) = a (.wire 1124 73) ∧ a (.wire 67 19) = a (.wire 1124 74) ∧ a (.wire 67 19) = a (.wire 1124 76) ∧ a (.virt 12984) = a (.wire 1124 77) ∧ a (.wire 67 19) = a (.wire 1124 78) ∧ a (.wire 67 19) = a (.wire 1125 0) ∧ a (.virt 12985) = a (.wire 1125 1) ∧ a (.wire 67 19) = a (.wire 1125 2) ∧ a (.wire 67 19) = a (.wire 1125 4) ∧ a (.virt 12986) = a (.wire 1125 5) ∧ a (.wire 67 19) = a (.wire 1125 6) ∧ a (.wire 67 19) = a (.wire 1125 8) ∧ a (.virt 12987) = a (.wire 1125 9) ∧ a (.wire 67 19) = a (.wire 1125 10) ∧ a (.wire 67 19) = a (.wire 1125 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2167, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2167, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2168 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 12988) = a (.wire 1125 13) ∧ a (.wire 67 19) = a (.wire 1125 14) ∧ a (.wire 67 19) = a (.wire 1125 16) ∧ a (.virt 12989) = a (.wire 1125 17) ∧ a (.wire 67 19) = a (.wire 1125 18) ∧ a (.wire 67 19) = a (.wire 1125 20) ∧ a (.virt 12990) = a (.wire 1125 21) ∧ a (.wire 67 19) = a (.wire 1125 22) ∧ a (.wire 67 19) = a (.wire 1125 24) ∧ a (.virt 12991) = a (.wire 1125 25) ∧ a (.wire 67 19) = a (.wire 1125 26) ∧ a (.wire 67 19) = a (.wire 1125 28) ∧ a (.virt 12992) = a (.wire 1125 29) ∧ a (.wire 67 19) = a (.wire 1125 30) ∧ a (.wire 67 19) = a (.wire 1125 32) ∧ a (.virt 12993) = a (.wire 1125 33) ∧ a (.wire 67 19) = a (.wire 1125 34) ∧ a (.wire 67 19) = a (.wire 1125 36) ∧ a (.virt 12994) = a (.wire 1125 37) ∧ a (.wire 67 19) = a (.wire 1125 38) ∧ a (.wire 67 19) = a (.wire 1125 40) ∧ a (.virt 12995) = a (.wire 1125 41) ∧ a (.wire 67 19) = a (.wire 1125 42) ∧ a (.wire 67 19) = a (.wire 1125 44) ∧ a (.virt 12996) = a (.wire 1125 45) ∧ a (.wire 67 19) = a (.wire 1125 46) ∧ a (.wire 67 19) = a (.wire 1125 48) ∧ a (.virt 12997) = a (.wire 1125 49) ∧ a (.wire 67 19) = a (.wire 1125 50) ∧ a (.wire 67 19) = a (.wire 1125 52) ∧ a (.virt 12998) = a (.wire 1125 53) ∧ a (.wire 67 19) = a (.wire 1125 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2168, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2168, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2169 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 67 19) = a (.wire 1125 56) ∧ a (.virt 12999) = a (.wire 1125 57) ∧ a (.wire 67 19) = a (.wire 1125 58) ∧ a (.wire 67 19) = a (.wire 1125 60) ∧ a (.virt 13000) = a (.wire 1125 61) ∧ a (.wire 67 19) = a (.wire 1125 62) ∧ a (.wire 67 19) = a (.wire 1125 64) ∧ a (.virt 13001) = a (.wire 1125 65) ∧ a (.wire 67 19) = a (.wire 1125 66) ∧ a (.wire 67 55) = a (.wire 1125 68) ∧ a (.virt 13170) = a (.wire 1125 69) ∧ a (.wire 67 55) = a (.wire 1125 70) ∧ a (.wire 67 55) = a (.wire 1125 72) ∧ a (.virt 13171) = a (.wire 1125 73) ∧ a (.wire 67 55) = a (.wire 1125 74) ∧ a (.wire 67 55) = a (.wire 1125 76) ∧ a (.virt 13172) = a (.wire 1125 77) ∧ a (.wire 67 55) = a (.wire 1125 78) ∧ a (.wire 67 55) = a (.wire 1126 0) ∧ a (.virt 13173) = a (.wire 1126 1) ∧ a (.wire 67 55) = a (.wire 1126 2) ∧ a (.wire 67 55) = a (.wire 1126 4) ∧ a (.virt 13174) = a (.wire 1126 5) ∧ a (.wire 67 55) = a (.wire 1126 6) ∧ a (.wire 67 55) = a (.wire 1126 8) ∧ a (.virt 13175) = a (.wire 1126 9) ∧ a (.wire 67 55) = a (.wire 1126 10) ∧ a (.wire 67 55) = a (.wire 1126 12) ∧ a (.virt 13176) = a (.wire 1126 13) ∧ a (.wire 67 55) = a (.wire 1126 14) ∧ a (.wire 67 55) = a (.wire 1126 16) ∧ a (.virt 13177) = a (.wire 1126 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2169, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2169, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2170 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 67 55) = a (.wire 1126 18) ∧ a (.wire 67 55) = a (.wire 1126 20) ∧ a (.virt 13178) = a (.wire 1126 21) ∧ a (.wire 67 55) = a (.wire 1126 22) ∧ a (.wire 67 55) = a (.wire 1126 24) ∧ a (.virt 13179) = a (.wire 1126 25) ∧ a (.wire 67 55) = a (.wire 1126 26) ∧ a (.wire 67 55) = a (.wire 1126 28) ∧ a (.virt 13180) = a (.wire 1126 29) ∧ a (.wire 67 55) = a (.wire 1126 30) ∧ a (.wire 67 55) = a (.wire 1126 32) ∧ a (.virt 13181) = a (.wire 1126 33) ∧ a (.wire 67 55) = a (.wire 1126 34) ∧ a (.wire 67 55) = a (.wire 1126 36) ∧ a (.virt 13182) = a (.wire 1126 37) ∧ a (.wire 67 55) = a (.wire 1126 38) ∧ a (.wire 67 55) = a (.wire 1126 40) ∧ a (.virt 13183) = a (.wire 1126 41) ∧ a (.wire 67 55) = a (.wire 1126 42) ∧ a (.wire 67 55) = a (.wire 1126 44) ∧ a (.virt 13184) = a (.wire 1126 45) ∧ a (.wire 67 55) = a (.wire 1126 46) ∧ a (.wire 67 55) = a (.wire 1126 48) ∧ a (.virt 13185) = a (.wire 1126 49) ∧ a (.wire 67 55) = a (.wire 1126 50) ∧ a (.wire 67 55) = a (.wire 1126 52) ∧ a (.virt 13186) = a (.wire 1126 53) ∧ a (.wire 67 55) = a (.wire 1126 54) ∧ a (.wire 67 55) = a (.wire 1126 56) ∧ a (.virt 13187) = a (.wire 1126 57) ∧ a (.wire 67 55) = a (.wire 1126 58) ∧ a (.wire 67 55) = a (.wire 1126 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2170, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2170, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2171 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 13188) = a (.wire 1126 61) ∧ a (.wire 67 55) = a (.wire 1126 62) ∧ a (.wire 67 55) = a (.wire 1126 64) ∧ a (.virt 13189) = a (.wire 1126 65) ∧ a (.wire 67 55) = a (.wire 1126 66) ∧ a (.wire 67 55) = a (.wire 1126 68) ∧ a (.virt 13190) = a (.wire 1126 69) ∧ a (.wire 67 55) = a (.wire 1126 70) ∧ a (.wire 67 55) = a (.wire 1126 72) ∧ a (.virt 13191) = a (.wire 1126 73) ∧ a (.wire 67 55) = a (.wire 1126 74) ∧ a (.wire 67 55) = a (.wire 1126 76) ∧ a (.virt 13192) = a (.wire 1126 77) ∧ a (.wire 67 55) = a (.wire 1126 78) ∧ a (.wire 67 55) = a (.wire 1127 0) ∧ a (.virt 13193) = a (.wire 1127 1) ∧ a (.wire 67 55) = a (.wire 1127 2) ∧ a (.wire 67 55) = a (.wire 1127 4) ∧ a (.virt 13194) = a (.wire 1127 5) ∧ a (.wire 67 55) = a (.wire 1127 6) ∧ a (.wire 67 55) = a (.wire 1127 8) ∧ a (.virt 13195) = a (.wire 1127 9) ∧ a (.wire 67 55) = a (.wire 1127 10) ∧ a (.wire 67 55) = a (.wire 1127 12) ∧ a (.virt 13196) = a (.wire 1127 13) ∧ a (.wire 67 55) = a (.wire 1127 14) ∧ a (.wire 67 55) = a (.wire 1127 16) ∧ a (.virt 13197) = a (.wire 1127 17) ∧ a (.wire 67 55) = a (.wire 1127 18) ∧ a (.wire 67 55) = a (.wire 1127 20) ∧ a (.virt 13198) = a (.wire 1127 21) ∧ a (.wire 67 55) = a (.wire 1127 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2171, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2171, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2172 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 67 55) = a (.wire 1127 24) ∧ a (.virt 13199) = a (.wire 1127 25) ∧ a (.wire 67 55) = a (.wire 1127 26) ∧ a (.wire 67 55) = a (.wire 1127 28) ∧ a (.virt 13200) = a (.wire 1127 29) ∧ a (.wire 67 55) = a (.wire 1127 30) ∧ a (.wire 67 55) = a (.wire 1127 32) ∧ a (.virt 13201) = a (.wire 1127 33) ∧ a (.wire 67 55) = a (.wire 1127 34) ∧ a (.wire 69 11) = a (.wire 1127 36) ∧ a (.virt 13370) = a (.wire 1127 37) ∧ a (.wire 69 11) = a (.wire 1127 38) ∧ a (.wire 69 11) = a (.wire 1127 40) ∧ a (.virt 13371) = a (.wire 1127 41) ∧ a (.wire 69 11) = a (.wire 1127 42) ∧ a (.wire 69 11) = a (.wire 1127 44) ∧ a (.virt 13372) = a (.wire 1127 45) ∧ a (.wire 69 11) = a (.wire 1127 46) ∧ a (.wire 69 11) = a (.wire 1127 48) ∧ a (.virt 13373) = a (.wire 1127 49) ∧ a (.wire 69 11) = a (.wire 1127 50) ∧ a (.wire 69 11) = a (.wire 1127 52) ∧ a (.virt 13374) = a (.wire 1127 53) ∧ a (.wire 69 11) = a (.wire 1127 54) ∧ a (.wire 69 11) = a (.wire 1127 56) ∧ a (.virt 13375) = a (.wire 1127 57) ∧ a (.wire 69 11) = a (.wire 1127 58) ∧ a (.wire 69 11) = a (.wire 1127 60) ∧ a (.virt 13376) = a (.wire 1127 61) ∧ a (.wire 69 11) = a (.wire 1127 62) ∧ a (.wire 69 11) = a (.wire 1127 64) ∧ a (.virt 13377) = a (.wire 1127 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2172, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2172, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2173 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 69 11) = a (.wire 1127 66) ∧ a (.wire 69 11) = a (.wire 1127 68) ∧ a (.virt 13378) = a (.wire 1127 69) ∧ a (.wire 69 11) = a (.wire 1127 70) ∧ a (.wire 69 11) = a (.wire 1127 72) ∧ a (.virt 13379) = a (.wire 1127 73) ∧ a (.wire 69 11) = a (.wire 1127 74) ∧ a (.wire 69 11) = a (.wire 1127 76) ∧ a (.virt 13380) = a (.wire 1127 77) ∧ a (.wire 69 11) = a (.wire 1127 78) ∧ a (.wire 69 11) = a (.wire 1128 0) ∧ a (.virt 13381) = a (.wire 1128 1) ∧ a (.wire 69 11) = a (.wire 1128 2) ∧ a (.wire 69 11) = a (.wire 1128 4) ∧ a (.virt 13382) = a (.wire 1128 5) ∧ a (.wire 69 11) = a (.wire 1128 6) ∧ a (.wire 69 11) = a (.wire 1128 8) ∧ a (.virt 13383) = a (.wire 1128 9) ∧ a (.wire 69 11) = a (.wire 1128 10) ∧ a (.wire 69 11) = a (.wire 1128 12) ∧ a (.virt 13384) = a (.wire 1128 13) ∧ a (.wire 69 11) = a (.wire 1128 14) ∧ a (.wire 69 11) = a (.wire 1128 16) ∧ a (.virt 13385) = a (.wire 1128 17) ∧ a (.wire 69 11) = a (.wire 1128 18) ∧ a (.wire 69 11) = a (.wire 1128 20) ∧ a (.virt 13386) = a (.wire 1128 21) ∧ a (.wire 69 11) = a (.wire 1128 22) ∧ a (.wire 69 11) = a (.wire 1128 24) ∧ a (.virt 13387) = a (.wire 1128 25) ∧ a (.wire 69 11) = a (.wire 1128 26) ∧ a (.wire 69 11) = a (.wire 1128 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2173, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2173, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2174 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 13388) = a (.wire 1128 29) ∧ a (.wire 69 11) = a (.wire 1128 30) ∧ a (.wire 69 11) = a (.wire 1128 32) ∧ a (.virt 13389) = a (.wire 1128 33) ∧ a (.wire 69 11) = a (.wire 1128 34) ∧ a (.wire 69 11) = a (.wire 1128 36) ∧ a (.virt 13390) = a (.wire 1128 37) ∧ a (.wire 69 11) = a (.wire 1128 38) ∧ a (.wire 69 11) = a (.wire 1128 40) ∧ a (.virt 13391) = a (.wire 1128 41) ∧ a (.wire 69 11) = a (.wire 1128 42) ∧ a (.wire 69 11) = a (.wire 1128 44) ∧ a (.virt 13392) = a (.wire 1128 45) ∧ a (.wire 69 11) = a (.wire 1128 46) ∧ a (.wire 69 11) = a (.wire 1128 48) ∧ a (.virt 13393) = a (.wire 1128 49) ∧ a (.wire 69 11) = a (.wire 1128 50) ∧ a (.wire 69 11) = a (.wire 1128 52) ∧ a (.virt 13394) = a (.wire 1128 53) ∧ a (.wire 69 11) = a (.wire 1128 54) ∧ a (.wire 69 11) = a (.wire 1128 56) ∧ a (.virt 13395) = a (.wire 1128 57) ∧ a (.wire 69 11) = a (.wire 1128 58) ∧ a (.wire 69 11) = a (.wire 1128 60) ∧ a (.virt 13396) = a (.wire 1128 61) ∧ a (.wire 69 11) = a (.wire 1128 62) ∧ a (.wire 69 11) = a (.wire 1128 64) ∧ a (.virt 13397) = a (.wire 1128 65) ∧ a (.wire 69 11) = a (.wire 1128 66) ∧ a (.wire 69 11) = a (.wire 1128 68) ∧ a (.virt 13398) = a (.wire 1128 69) ∧ a (.wire 69 11) = a (.wire 1128 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2174, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2174, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2175 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 69 11) = a (.wire 1128 72) ∧ a (.virt 13399) = a (.wire 1128 73) ∧ a (.wire 69 11) = a (.wire 1128 74) ∧ a (.wire 69 11) = a (.wire 1128 76) ∧ a (.virt 13400) = a (.wire 1128 77) ∧ a (.wire 69 11) = a (.wire 1128 78) ∧ a (.wire 69 11) = a (.wire 1129 0) ∧ a (.virt 13401) = a (.wire 1129 1) ∧ a (.wire 69 11) = a (.wire 1129 2) ∧ a (.wire 69 47) = a (.wire 1129 4) ∧ a (.virt 13570) = a (.wire 1129 5) ∧ a (.wire 69 47) = a (.wire 1129 6) ∧ a (.wire 69 47) = a (.wire 1129 8) ∧ a (.virt 13571) = a (.wire 1129 9) ∧ a (.wire 69 47) = a (.wire 1129 10) ∧ a (.wire 69 47) = a (.wire 1129 12) ∧ a (.virt 13572) = a (.wire 1129 13) ∧ a (.wire 69 47) = a (.wire 1129 14) ∧ a (.wire 69 47) = a (.wire 1129 16) ∧ a (.virt 13573) = a (.wire 1129 17) ∧ a (.wire 69 47) = a (.wire 1129 18) ∧ a (.wire 69 47) = a (.wire 1129 20) ∧ a (.virt 13574) = a (.wire 1129 21) ∧ a (.wire 69 47) = a (.wire 1129 22) ∧ a (.wire 69 47) = a (.wire 1129 24) ∧ a (.virt 13575) = a (.wire 1129 25) ∧ a (.wire 69 47) = a (.wire 1129 26) ∧ a (.wire 69 47) = a (.wire 1129 28) ∧ a (.virt 13576) = a (.wire 1129 29) ∧ a (.wire 69 47) = a (.wire 1129 30) ∧ a (.wire 69 47) = a (.wire 1129 32) ∧ a (.virt 13577) = a (.wire 1129 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2175, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2175, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2176 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 69 47) = a (.wire 1129 34) ∧ a (.wire 69 47) = a (.wire 1129 36) ∧ a (.virt 13578) = a (.wire 1129 37) ∧ a (.wire 69 47) = a (.wire 1129 38) ∧ a (.wire 69 47) = a (.wire 1129 40) ∧ a (.virt 13579) = a (.wire 1129 41) ∧ a (.wire 69 47) = a (.wire 1129 42) ∧ a (.wire 69 47) = a (.wire 1129 44) ∧ a (.virt 13580) = a (.wire 1129 45) ∧ a (.wire 69 47) = a (.wire 1129 46) ∧ a (.wire 69 47) = a (.wire 1129 48) ∧ a (.virt 13581) = a (.wire 1129 49) ∧ a (.wire 69 47) = a (.wire 1129 50) ∧ a (.wire 69 47) = a (.wire 1129 52) ∧ a (.virt 13582) = a (.wire 1129 53) ∧ a (.wire 69 47) = a (.wire 1129 54) ∧ a (.wire 69 47) = a (.wire 1129 56) ∧ a (.virt 13583) = a (.wire 1129 57) ∧ a (.wire 69 47) = a (.wire 1129 58) ∧ a (.wire 69 47) = a (.wire 1129 60) ∧ a (.virt 13584) = a (.wire 1129 61) ∧ a (.wire 69 47) = a (.wire 1129 62) ∧ a (.wire 69 47) = a (.wire 1129 64) ∧ a (.virt 13585) = a (.wire 1129 65) ∧ a (.wire 69 47) = a (.wire 1129 66) ∧ a (.wire 69 47) = a (.wire 1129 68) ∧ a (.virt 13586) = a (.wire 1129 69) ∧ a (.wire 69 47) = a (.wire 1129 70) ∧ a (.wire 69 47) = a (.wire 1129 72) ∧ a (.virt 13587) = a (.wire 1129 73) ∧ a (.wire 69 47) = a (.wire 1129 74) ∧ a (.wire 69 47) = a (.wire 1129 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2176, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2176, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2177 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 13588) = a (.wire 1129 77) ∧ a (.wire 69 47) = a (.wire 1129 78) ∧ a (.wire 69 47) = a (.wire 1130 0) ∧ a (.virt 13589) = a (.wire 1130 1) ∧ a (.wire 69 47) = a (.wire 1130 2) ∧ a (.wire 69 47) = a (.wire 1130 4) ∧ a (.virt 13590) = a (.wire 1130 5) ∧ a (.wire 69 47) = a (.wire 1130 6) ∧ a (.wire 69 47) = a (.wire 1130 8) ∧ a (.virt 13591) = a (.wire 1130 9) ∧ a (.wire 69 47) = a (.wire 1130 10) ∧ a (.wire 69 47) = a (.wire 1130 12) ∧ a (.virt 13592) = a (.wire 1130 13) ∧ a (.wire 69 47) = a (.wire 1130 14) ∧ a (.wire 69 47) = a (.wire 1130 16) ∧ a (.virt 13593) = a (.wire 1130 17) ∧ a (.wire 69 47) = a (.wire 1130 18) ∧ a (.wire 69 47) = a (.wire 1130 20) ∧ a (.virt 13594) = a (.wire 1130 21) ∧ a (.wire 69 47) = a (.wire 1130 22) ∧ a (.wire 69 47) = a (.wire 1130 24) ∧ a (.virt 13595) = a (.wire 1130 25) ∧ a (.wire 69 47) = a (.wire 1130 26) ∧ a (.wire 69 47) = a (.wire 1130 28) ∧ a (.virt 13596) = a (.wire 1130 29) ∧ a (.wire 69 47) = a (.wire 1130 30) ∧ a (.wire 69 47) = a (.wire 1130 32) ∧ a (.virt 13597) = a (.wire 1130 33) ∧ a (.wire 69 47) = a (.wire 1130 34) ∧ a (.wire 69 47) = a (.wire 1130 36) ∧ a (.virt 13598) = a (.wire 1130 37) ∧ a (.wire 69 47) = a (.wire 1130 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2177, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2177, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2178 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 69 47) = a (.wire 1130 40) ∧ a (.virt 13599) = a (.wire 1130 41) ∧ a (.wire 69 47) = a (.wire 1130 42) ∧ a (.wire 69 47) = a (.wire 1130 44) ∧ a (.virt 13600) = a (.wire 1130 45) ∧ a (.wire 69 47) = a (.wire 1130 46) ∧ a (.wire 69 47) = a (.wire 1130 48) ∧ a (.virt 13601) = a (.wire 1130 49) ∧ a (.wire 69 47) = a (.wire 1130 50) ∧ a (.wire 71 3) = a (.wire 1130 52) ∧ a (.virt 13770) = a (.wire 1130 53) ∧ a (.wire 71 3) = a (.wire 1130 54) ∧ a (.wire 71 3) = a (.wire 1130 56) ∧ a (.virt 13771) = a (.wire 1130 57) ∧ a (.wire 71 3) = a (.wire 1130 58) ∧ a (.wire 71 3) = a (.wire 1130 60) ∧ a (.virt 13772) = a (.wire 1130 61) ∧ a (.wire 71 3) = a (.wire 1130 62) ∧ a (.wire 71 3) = a (.wire 1130 64) ∧ a (.virt 13773) = a (.wire 1130 65) ∧ a (.wire 71 3) = a (.wire 1130 66) ∧ a (.wire 71 3) = a (.wire 1130 68) ∧ a (.virt 13774) = a (.wire 1130 69) ∧ a (.wire 71 3) = a (.wire 1130 70) ∧ a (.wire 71 3) = a (.wire 1130 72) ∧ a (.virt 13775) = a (.wire 1130 73) ∧ a (.wire 71 3) = a (.wire 1130 74) ∧ a (.wire 71 3) = a (.wire 1130 76) ∧ a (.virt 13776) = a (.wire 1130 77) ∧ a (.wire 71 3) = a (.wire 1130 78) ∧ a (.wire 71 3) = a (.wire 1131 0) ∧ a (.virt 13777) = a (.wire 1131 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2178, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2178, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2179 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 71 3) = a (.wire 1131 2) ∧ a (.wire 71 3) = a (.wire 1131 4) ∧ a (.virt 13778) = a (.wire 1131 5) ∧ a (.wire 71 3) = a (.wire 1131 6) ∧ a (.wire 71 3) = a (.wire 1131 8) ∧ a (.virt 13779) = a (.wire 1131 9) ∧ a (.wire 71 3) = a (.wire 1131 10) ∧ a (.wire 71 3) = a (.wire 1131 12) ∧ a (.virt 13780) = a (.wire 1131 13) ∧ a (.wire 71 3) = a (.wire 1131 14) ∧ a (.wire 71 3) = a (.wire 1131 16) ∧ a (.virt 13781) = a (.wire 1131 17) ∧ a (.wire 71 3) = a (.wire 1131 18) ∧ a (.wire 71 3) = a (.wire 1131 20) ∧ a (.virt 13782) = a (.wire 1131 21) ∧ a (.wire 71 3) = a (.wire 1131 22) ∧ a (.wire 71 3) = a (.wire 1131 24) ∧ a (.virt 13783) = a (.wire 1131 25) ∧ a (.wire 71 3) = a (.wire 1131 26) ∧ a (.wire 71 3) = a (.wire 1131 28) ∧ a (.virt 13784) = a (.wire 1131 29) ∧ a (.wire 71 3) = a (.wire 1131 30) ∧ a (.wire 71 3) = a (.wire 1131 32) ∧ a (.virt 13785) = a (.wire 1131 33) ∧ a (.wire 71 3) = a (.wire 1131 34) ∧ a (.wire 71 3) = a (.wire 1131 36) ∧ a (.virt 13786) = a (.wire 1131 37) ∧ a (.wire 71 3) = a (.wire 1131 38) ∧ a (.wire 71 3) = a (.wire 1131 40) ∧ a (.virt 13787) = a (.wire 1131 41) ∧ a (.wire 71 3) = a (.wire 1131 42) ∧ a (.wire 71 3) = a (.wire 1131 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2179, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2179, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2180 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 13788) = a (.wire 1131 45) ∧ a (.wire 71 3) = a (.wire 1131 46) ∧ a (.wire 71 3) = a (.wire 1131 48) ∧ a (.virt 13789) = a (.wire 1131 49) ∧ a (.wire 71 3) = a (.wire 1131 50) ∧ a (.wire 71 3) = a (.wire 1131 52) ∧ a (.virt 13790) = a (.wire 1131 53) ∧ a (.wire 71 3) = a (.wire 1131 54) ∧ a (.wire 71 3) = a (.wire 1131 56) ∧ a (.virt 13791) = a (.wire 1131 57) ∧ a (.wire 71 3) = a (.wire 1131 58) ∧ a (.wire 71 3) = a (.wire 1131 60) ∧ a (.virt 13792) = a (.wire 1131 61) ∧ a (.wire 71 3) = a (.wire 1131 62) ∧ a (.wire 71 3) = a (.wire 1131 64) ∧ a (.virt 13793) = a (.wire 1131 65) ∧ a (.wire 71 3) = a (.wire 1131 66) ∧ a (.wire 71 3) = a (.wire 1131 68) ∧ a (.virt 13794) = a (.wire 1131 69) ∧ a (.wire 71 3) = a (.wire 1131 70) ∧ a (.wire 71 3) = a (.wire 1131 72) ∧ a (.virt 13795) = a (.wire 1131 73) ∧ a (.wire 71 3) = a (.wire 1131 74) ∧ a (.wire 71 3) = a (.wire 1131 76) ∧ a (.virt 13796) = a (.wire 1131 77) ∧ a (.wire 71 3) = a (.wire 1131 78) ∧ a (.wire 71 3) = a (.wire 1132 0) ∧ a (.virt 13797) = a (.wire 1132 1) ∧ a (.wire 71 3) = a (.wire 1132 2) ∧ a (.wire 71 3) = a (.wire 1132 4) ∧ a (.virt 13798) = a (.wire 1132 5) ∧ a (.wire 71 3) = a (.wire 1132 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2180, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2180, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2181 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 71 3) = a (.wire 1132 8) ∧ a (.virt 13799) = a (.wire 1132 9) ∧ a (.wire 71 3) = a (.wire 1132 10) ∧ a (.wire 71 3) = a (.wire 1132 12) ∧ a (.virt 13800) = a (.wire 1132 13) ∧ a (.wire 71 3) = a (.wire 1132 14) ∧ a (.wire 71 3) = a (.wire 1132 16) ∧ a (.virt 13801) = a (.wire 1132 17) ∧ a (.wire 71 3) = a (.wire 1132 18) ∧ a (.wire 71 39) = a (.wire 1132 20) ∧ a (.virt 13970) = a (.wire 1132 21) ∧ a (.wire 71 39) = a (.wire 1132 22) ∧ a (.wire 71 39) = a (.wire 1132 24) ∧ a (.virt 13971) = a (.wire 1132 25) ∧ a (.wire 71 39) = a (.wire 1132 26) ∧ a (.wire 71 39) = a (.wire 1132 28) ∧ a (.virt 13972) = a (.wire 1132 29) ∧ a (.wire 71 39) = a (.wire 1132 30) ∧ a (.wire 71 39) = a (.wire 1132 32) ∧ a (.virt 13973) = a (.wire 1132 33) ∧ a (.wire 71 39) = a (.wire 1132 34) ∧ a (.wire 71 39) = a (.wire 1132 36) ∧ a (.virt 13974) = a (.wire 1132 37) ∧ a (.wire 71 39) = a (.wire 1132 38) ∧ a (.wire 71 39) = a (.wire 1132 40) ∧ a (.virt 13975) = a (.wire 1132 41) ∧ a (.wire 71 39) = a (.wire 1132 42) ∧ a (.wire 71 39) = a (.wire 1132 44) ∧ a (.virt 13976) = a (.wire 1132 45) ∧ a (.wire 71 39) = a (.wire 1132 46) ∧ a (.wire 71 39) = a (.wire 1132 48) ∧ a (.virt 13977) = a (.wire 1132 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2181, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2181, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2182 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 71 39) = a (.wire 1132 50) ∧ a (.wire 71 39) = a (.wire 1132 52) ∧ a (.virt 13978) = a (.wire 1132 53) ∧ a (.wire 71 39) = a (.wire 1132 54) ∧ a (.wire 71 39) = a (.wire 1132 56) ∧ a (.virt 13979) = a (.wire 1132 57) ∧ a (.wire 71 39) = a (.wire 1132 58) ∧ a (.wire 71 39) = a (.wire 1132 60) ∧ a (.virt 13980) = a (.wire 1132 61) ∧ a (.wire 71 39) = a (.wire 1132 62) ∧ a (.wire 71 39) = a (.wire 1132 64) ∧ a (.virt 13981) = a (.wire 1132 65) ∧ a (.wire 71 39) = a (.wire 1132 66) ∧ a (.wire 71 39) = a (.wire 1132 68) ∧ a (.virt 13982) = a (.wire 1132 69) ∧ a (.wire 71 39) = a (.wire 1132 70) ∧ a (.wire 71 39) = a (.wire 1132 72) ∧ a (.virt 13983) = a (.wire 1132 73) ∧ a (.wire 71 39) = a (.wire 1132 74) ∧ a (.wire 71 39) = a (.wire 1132 76) ∧ a (.virt 13984) = a (.wire 1132 77) ∧ a (.wire 71 39) = a (.wire 1132 78) ∧ a (.wire 71 39) = a (.wire 1133 0) ∧ a (.virt 13985) = a (.wire 1133 1) ∧ a (.wire 71 39) = a (.wire 1133 2) ∧ a (.wire 71 39) = a (.wire 1133 4) ∧ a (.virt 13986) = a (.wire 1133 5) ∧ a (.wire 71 39) = a (.wire 1133 6) ∧ a (.wire 71 39) = a (.wire 1133 8) ∧ a (.virt 13987) = a (.wire 1133 9) ∧ a (.wire 71 39) = a (.wire 1133 10) ∧ a (.wire 71 39) = a (.wire 1133 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2182, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2182, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2183 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 13988) = a (.wire 1133 13) ∧ a (.wire 71 39) = a (.wire 1133 14) ∧ a (.wire 71 39) = a (.wire 1133 16) ∧ a (.virt 13989) = a (.wire 1133 17) ∧ a (.wire 71 39) = a (.wire 1133 18) ∧ a (.wire 71 39) = a (.wire 1133 20) ∧ a (.virt 13990) = a (.wire 1133 21) ∧ a (.wire 71 39) = a (.wire 1133 22) ∧ a (.wire 71 39) = a (.wire 1133 24) ∧ a (.virt 13991) = a (.wire 1133 25) ∧ a (.wire 71 39) = a (.wire 1133 26) ∧ a (.wire 71 39) = a (.wire 1133 28) ∧ a (.virt 13992) = a (.wire 1133 29) ∧ a (.wire 71 39) = a (.wire 1133 30) ∧ a (.wire 71 39) = a (.wire 1133 32) ∧ a (.virt 13993) = a (.wire 1133 33) ∧ a (.wire 71 39) = a (.wire 1133 34) ∧ a (.wire 71 39) = a (.wire 1133 36) ∧ a (.virt 13994) = a (.wire 1133 37) ∧ a (.wire 71 39) = a (.wire 1133 38) ∧ a (.wire 71 39) = a (.wire 1133 40) ∧ a (.virt 13995) = a (.wire 1133 41) ∧ a (.wire 71 39) = a (.wire 1133 42) ∧ a (.wire 71 39) = a (.wire 1133 44) ∧ a (.virt 13996) = a (.wire 1133 45) ∧ a (.wire 71 39) = a (.wire 1133 46) ∧ a (.wire 71 39) = a (.wire 1133 48) ∧ a (.virt 13997) = a (.wire 1133 49) ∧ a (.wire 71 39) = a (.wire 1133 50) ∧ a (.wire 71 39) = a (.wire 1133 52) ∧ a (.virt 13998) = a (.wire 1133 53) ∧ a (.wire 71 39) = a (.wire 1133 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2183, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2183, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2184 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 71 39) = a (.wire 1133 56) ∧ a (.virt 13999) = a (.wire 1133 57) ∧ a (.wire 71 39) = a (.wire 1133 58) ∧ a (.wire 71 39) = a (.wire 1133 60) ∧ a (.virt 14000) = a (.wire 1133 61) ∧ a (.wire 71 39) = a (.wire 1133 62) ∧ a (.wire 71 39) = a (.wire 1133 64) ∧ a (.virt 14001) = a (.wire 1133 65) ∧ a (.wire 71 39) = a (.wire 1133 66) ∧ a (.wire 71 75) = a (.wire 1133 68) ∧ a (.virt 14170) = a (.wire 1133 69) ∧ a (.wire 71 75) = a (.wire 1133 70) ∧ a (.wire 71 75) = a (.wire 1133 72) ∧ a (.virt 14171) = a (.wire 1133 73) ∧ a (.wire 71 75) = a (.wire 1133 74) ∧ a (.wire 71 75) = a (.wire 1133 76) ∧ a (.virt 14172) = a (.wire 1133 77) ∧ a (.wire 71 75) = a (.wire 1133 78) ∧ a (.wire 71 75) = a (.wire 1134 0) ∧ a (.virt 14173) = a (.wire 1134 1) ∧ a (.wire 71 75) = a (.wire 1134 2) ∧ a (.wire 71 75) = a (.wire 1134 4) ∧ a (.virt 14174) = a (.wire 1134 5) ∧ a (.wire 71 75) = a (.wire 1134 6) ∧ a (.wire 71 75) = a (.wire 1134 8) ∧ a (.virt 14175) = a (.wire 1134 9) ∧ a (.wire 71 75) = a (.wire 1134 10) ∧ a (.wire 71 75) = a (.wire 1134 12) ∧ a (.virt 14176) = a (.wire 1134 13) ∧ a (.wire 71 75) = a (.wire 1134 14) ∧ a (.wire 71 75) = a (.wire 1134 16) ∧ a (.virt 14177) = a (.wire 1134 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2184, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2184, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2185 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 71 75) = a (.wire 1134 18) ∧ a (.wire 71 75) = a (.wire 1134 20) ∧ a (.virt 14178) = a (.wire 1134 21) ∧ a (.wire 71 75) = a (.wire 1134 22) ∧ a (.wire 71 75) = a (.wire 1134 24) ∧ a (.virt 14179) = a (.wire 1134 25) ∧ a (.wire 71 75) = a (.wire 1134 26) ∧ a (.wire 71 75) = a (.wire 1134 28) ∧ a (.virt 14180) = a (.wire 1134 29) ∧ a (.wire 71 75) = a (.wire 1134 30) ∧ a (.wire 71 75) = a (.wire 1134 32) ∧ a (.virt 14181) = a (.wire 1134 33) ∧ a (.wire 71 75) = a (.wire 1134 34) ∧ a (.wire 71 75) = a (.wire 1134 36) ∧ a (.virt 14182) = a (.wire 1134 37) ∧ a (.wire 71 75) = a (.wire 1134 38) ∧ a (.wire 71 75) = a (.wire 1134 40) ∧ a (.virt 14183) = a (.wire 1134 41) ∧ a (.wire 71 75) = a (.wire 1134 42) ∧ a (.wire 71 75) = a (.wire 1134 44) ∧ a (.virt 14184) = a (.wire 1134 45) ∧ a (.wire 71 75) = a (.wire 1134 46) ∧ a (.wire 71 75) = a (.wire 1134 48) ∧ a (.virt 14185) = a (.wire 1134 49) ∧ a (.wire 71 75) = a (.wire 1134 50) ∧ a (.wire 71 75) = a (.wire 1134 52) ∧ a (.virt 14186) = a (.wire 1134 53) ∧ a (.wire 71 75) = a (.wire 1134 54) ∧ a (.wire 71 75) = a (.wire 1134 56) ∧ a (.virt 14187) = a (.wire 1134 57) ∧ a (.wire 71 75) = a (.wire 1134 58) ∧ a (.wire 71 75) = a (.wire 1134 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2185, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2185, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2186 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 14188) = a (.wire 1134 61) ∧ a (.wire 71 75) = a (.wire 1134 62) ∧ a (.wire 71 75) = a (.wire 1134 64) ∧ a (.virt 14189) = a (.wire 1134 65) ∧ a (.wire 71 75) = a (.wire 1134 66) ∧ a (.wire 71 75) = a (.wire 1134 68) ∧ a (.virt 14190) = a (.wire 1134 69) ∧ a (.wire 71 75) = a (.wire 1134 70) ∧ a (.wire 71 75) = a (.wire 1134 72) ∧ a (.virt 14191) = a (.wire 1134 73) ∧ a (.wire 71 75) = a (.wire 1134 74) ∧ a (.wire 71 75) = a (.wire 1134 76) ∧ a (.virt 14192) = a (.wire 1134 77) ∧ a (.wire 71 75) = a (.wire 1134 78) ∧ a (.wire 71 75) = a (.wire 1135 0) ∧ a (.virt 14193) = a (.wire 1135 1) ∧ a (.wire 71 75) = a (.wire 1135 2) ∧ a (.wire 71 75) = a (.wire 1135 4) ∧ a (.virt 14194) = a (.wire 1135 5) ∧ a (.wire 71 75) = a (.wire 1135 6) ∧ a (.wire 71 75) = a (.wire 1135 8) ∧ a (.virt 14195) = a (.wire 1135 9) ∧ a (.wire 71 75) = a (.wire 1135 10) ∧ a (.wire 71 75) = a (.wire 1135 12) ∧ a (.virt 14196) = a (.wire 1135 13) ∧ a (.wire 71 75) = a (.wire 1135 14) ∧ a (.wire 71 75) = a (.wire 1135 16) ∧ a (.virt 14197) = a (.wire 1135 17) ∧ a (.wire 71 75) = a (.wire 1135 18) ∧ a (.wire 71 75) = a (.wire 1135 20) ∧ a (.virt 14198) = a (.wire 1135 21) ∧ a (.wire 71 75) = a (.wire 1135 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2186, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2186, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2187 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 71 75) = a (.wire 1135 24) ∧ a (.virt 14199) = a (.wire 1135 25) ∧ a (.wire 71 75) = a (.wire 1135 26) ∧ a (.wire 71 75) = a (.wire 1135 28) ∧ a (.virt 14200) = a (.wire 1135 29) ∧ a (.wire 71 75) = a (.wire 1135 30) ∧ a (.wire 71 75) = a (.wire 1135 32) ∧ a (.virt 14201) = a (.wire 1135 33) ∧ a (.wire 71 75) = a (.wire 1135 34) ∧ a (.wire 73 31) = a (.wire 1135 36) ∧ a (.virt 14370) = a (.wire 1135 37) ∧ a (.wire 73 31) = a (.wire 1135 38) ∧ a (.wire 73 31) = a (.wire 1135 40) ∧ a (.virt 14371) = a (.wire 1135 41) ∧ a (.wire 73 31) = a (.wire 1135 42) ∧ a (.wire 73 31) = a (.wire 1135 44) ∧ a (.virt 14372) = a (.wire 1135 45) ∧ a (.wire 73 31) = a (.wire 1135 46) ∧ a (.wire 73 31) = a (.wire 1135 48) ∧ a (.virt 14373) = a (.wire 1135 49) ∧ a (.wire 73 31) = a (.wire 1135 50) ∧ a (.wire 73 31) = a (.wire 1135 52) ∧ a (.virt 14374) = a (.wire 1135 53) ∧ a (.wire 73 31) = a (.wire 1135 54) ∧ a (.wire 73 31) = a (.wire 1135 56) ∧ a (.virt 14375) = a (.wire 1135 57) ∧ a (.wire 73 31) = a (.wire 1135 58) ∧ a (.wire 73 31) = a (.wire 1135 60) ∧ a (.virt 14376) = a (.wire 1135 61) ∧ a (.wire 73 31) = a (.wire 1135 62) ∧ a (.wire 73 31) = a (.wire 1135 64) ∧ a (.virt 14377) = a (.wire 1135 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2187, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2187, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2188 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 73 31) = a (.wire 1135 66) ∧ a (.wire 73 31) = a (.wire 1135 68) ∧ a (.virt 14378) = a (.wire 1135 69) ∧ a (.wire 73 31) = a (.wire 1135 70) ∧ a (.wire 73 31) = a (.wire 1135 72) ∧ a (.virt 14379) = a (.wire 1135 73) ∧ a (.wire 73 31) = a (.wire 1135 74) ∧ a (.wire 73 31) = a (.wire 1135 76) ∧ a (.virt 14380) = a (.wire 1135 77) ∧ a (.wire 73 31) = a (.wire 1135 78) ∧ a (.wire 73 31) = a (.wire 1136 0) ∧ a (.virt 14381) = a (.wire 1136 1) ∧ a (.wire 73 31) = a (.wire 1136 2) ∧ a (.wire 73 31) = a (.wire 1136 4) ∧ a (.virt 14382) = a (.wire 1136 5) ∧ a (.wire 73 31) = a (.wire 1136 6) ∧ a (.wire 73 31) = a (.wire 1136 8) ∧ a (.virt 14383) = a (.wire 1136 9) ∧ a (.wire 73 31) = a (.wire 1136 10) ∧ a (.wire 73 31) = a (.wire 1136 12) ∧ a (.virt 14384) = a (.wire 1136 13) ∧ a (.wire 73 31) = a (.wire 1136 14) ∧ a (.wire 73 31) = a (.wire 1136 16) ∧ a (.virt 14385) = a (.wire 1136 17) ∧ a (.wire 73 31) = a (.wire 1136 18) ∧ a (.wire 73 31) = a (.wire 1136 20) ∧ a (.virt 14386) = a (.wire 1136 21) ∧ a (.wire 73 31) = a (.wire 1136 22) ∧ a (.wire 73 31) = a (.wire 1136 24) ∧ a (.virt 14387) = a (.wire 1136 25) ∧ a (.wire 73 31) = a (.wire 1136 26) ∧ a (.wire 73 31) = a (.wire 1136 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2188, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2188, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2189 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 14388) = a (.wire 1136 29) ∧ a (.wire 73 31) = a (.wire 1136 30) ∧ a (.wire 73 31) = a (.wire 1136 32) ∧ a (.virt 14389) = a (.wire 1136 33) ∧ a (.wire 73 31) = a (.wire 1136 34) ∧ a (.wire 73 31) = a (.wire 1136 36) ∧ a (.virt 14390) = a (.wire 1136 37) ∧ a (.wire 73 31) = a (.wire 1136 38) ∧ a (.wire 73 31) = a (.wire 1136 40) ∧ a (.virt 14391) = a (.wire 1136 41) ∧ a (.wire 73 31) = a (.wire 1136 42) ∧ a (.wire 73 31) = a (.wire 1136 44) ∧ a (.virt 14392) = a (.wire 1136 45) ∧ a (.wire 73 31) = a (.wire 1136 46) ∧ a (.wire 73 31) = a (.wire 1136 48) ∧ a (.virt 14393) = a (.wire 1136 49) ∧ a (.wire 73 31) = a (.wire 1136 50) ∧ a (.wire 73 31) = a (.wire 1136 52) ∧ a (.virt 14394) = a (.wire 1136 53) ∧ a (.wire 73 31) = a (.wire 1136 54) ∧ a (.wire 73 31) = a (.wire 1136 56) ∧ a (.virt 14395) = a (.wire 1136 57) ∧ a (.wire 73 31) = a (.wire 1136 58) ∧ a (.wire 73 31) = a (.wire 1136 60) ∧ a (.virt 14396) = a (.wire 1136 61) ∧ a (.wire 73 31) = a (.wire 1136 62) ∧ a (.wire 73 31) = a (.wire 1136 64) ∧ a (.virt 14397) = a (.wire 1136 65) ∧ a (.wire 73 31) = a (.wire 1136 66) ∧ a (.wire 73 31) = a (.wire 1136 68) ∧ a (.virt 14398) = a (.wire 1136 69) ∧ a (.wire 73 31) = a (.wire 1136 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2189, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2189, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2190 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 73 31) = a (.wire 1136 72) ∧ a (.virt 14399) = a (.wire 1136 73) ∧ a (.wire 73 31) = a (.wire 1136 74) ∧ a (.wire 73 31) = a (.wire 1136 76) ∧ a (.virt 14400) = a (.wire 1136 77) ∧ a (.wire 73 31) = a (.wire 1136 78) ∧ a (.wire 73 31) = a (.wire 1137 0) ∧ a (.virt 14401) = a (.wire 1137 1) ∧ a (.wire 73 31) = a (.wire 1137 2) ∧ a (.wire 73 67) = a (.wire 1137 4) ∧ a (.virt 14570) = a (.wire 1137 5) ∧ a (.wire 73 67) = a (.wire 1137 6) ∧ a (.wire 73 67) = a (.wire 1137 8) ∧ a (.virt 14571) = a (.wire 1137 9) ∧ a (.wire 73 67) = a (.wire 1137 10) ∧ a (.wire 73 67) = a (.wire 1137 12) ∧ a (.virt 14572) = a (.wire 1137 13) ∧ a (.wire 73 67) = a (.wire 1137 14) ∧ a (.wire 73 67) = a (.wire 1137 16) ∧ a (.virt 14573) = a (.wire 1137 17) ∧ a (.wire 73 67) = a (.wire 1137 18) ∧ a (.wire 73 67) = a (.wire 1137 20) ∧ a (.virt 14574) = a (.wire 1137 21) ∧ a (.wire 73 67) = a (.wire 1137 22) ∧ a (.wire 73 67) = a (.wire 1137 24) ∧ a (.virt 14575) = a (.wire 1137 25) ∧ a (.wire 73 67) = a (.wire 1137 26) ∧ a (.wire 73 67) = a (.wire 1137 28) ∧ a (.virt 14576) = a (.wire 1137 29) ∧ a (.wire 73 67) = a (.wire 1137 30) ∧ a (.wire 73 67) = a (.wire 1137 32) ∧ a (.virt 14577) = a (.wire 1137 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2190, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2190, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2191 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 73 67) = a (.wire 1137 34) ∧ a (.wire 73 67) = a (.wire 1137 36) ∧ a (.virt 14578) = a (.wire 1137 37) ∧ a (.wire 73 67) = a (.wire 1137 38) ∧ a (.wire 73 67) = a (.wire 1137 40) ∧ a (.virt 14579) = a (.wire 1137 41) ∧ a (.wire 73 67) = a (.wire 1137 42) ∧ a (.wire 73 67) = a (.wire 1137 44) ∧ a (.virt 14580) = a (.wire 1137 45) ∧ a (.wire 73 67) = a (.wire 1137 46) ∧ a (.wire 73 67) = a (.wire 1137 48) ∧ a (.virt 14581) = a (.wire 1137 49) ∧ a (.wire 73 67) = a (.wire 1137 50) ∧ a (.wire 73 67) = a (.wire 1137 52) ∧ a (.virt 14582) = a (.wire 1137 53) ∧ a (.wire 73 67) = a (.wire 1137 54) ∧ a (.wire 73 67) = a (.wire 1137 56) ∧ a (.virt 14583) = a (.wire 1137 57) ∧ a (.wire 73 67) = a (.wire 1137 58) ∧ a (.wire 73 67) = a (.wire 1137 60) ∧ a (.virt 14584) = a (.wire 1137 61) ∧ a (.wire 73 67) = a (.wire 1137 62) ∧ a (.wire 73 67) = a (.wire 1137 64) ∧ a (.virt 14585) = a (.wire 1137 65) ∧ a (.wire 73 67) = a (.wire 1137 66) ∧ a (.wire 73 67) = a (.wire 1137 68) ∧ a (.virt 14586) = a (.wire 1137 69) ∧ a (.wire 73 67) = a (.wire 1137 70) ∧ a (.wire 73 67) = a (.wire 1137 72) ∧ a (.virt 14587) = a (.wire 1137 73) ∧ a (.wire 73 67) = a (.wire 1137 74) ∧ a (.wire 73 67) = a (.wire 1137 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2191, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2191, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2192 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 14588) = a (.wire 1137 77) ∧ a (.wire 73 67) = a (.wire 1137 78) ∧ a (.wire 73 67) = a (.wire 1138 0) ∧ a (.virt 14589) = a (.wire 1138 1) ∧ a (.wire 73 67) = a (.wire 1138 2) ∧ a (.wire 73 67) = a (.wire 1138 4) ∧ a (.virt 14590) = a (.wire 1138 5) ∧ a (.wire 73 67) = a (.wire 1138 6) ∧ a (.wire 73 67) = a (.wire 1138 8) ∧ a (.virt 14591) = a (.wire 1138 9) ∧ a (.wire 73 67) = a (.wire 1138 10) ∧ a (.wire 73 67) = a (.wire 1138 12) ∧ a (.virt 14592) = a (.wire 1138 13) ∧ a (.wire 73 67) = a (.wire 1138 14) ∧ a (.wire 73 67) = a (.wire 1138 16) ∧ a (.virt 14593) = a (.wire 1138 17) ∧ a (.wire 73 67) = a (.wire 1138 18) ∧ a (.wire 73 67) = a (.wire 1138 20) ∧ a (.virt 14594) = a (.wire 1138 21) ∧ a (.wire 73 67) = a (.wire 1138 22) ∧ a (.wire 73 67) = a (.wire 1138 24) ∧ a (.virt 14595) = a (.wire 1138 25) ∧ a (.wire 73 67) = a (.wire 1138 26) ∧ a (.wire 73 67) = a (.wire 1138 28) ∧ a (.virt 14596) = a (.wire 1138 29) ∧ a (.wire 73 67) = a (.wire 1138 30) ∧ a (.wire 73 67) = a (.wire 1138 32) ∧ a (.virt 14597) = a (.wire 1138 33) ∧ a (.wire 73 67) = a (.wire 1138 34) ∧ a (.wire 73 67) = a (.wire 1138 36) ∧ a (.virt 14598) = a (.wire 1138 37) ∧ a (.wire 73 67) = a (.wire 1138 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2192, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2192, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2193 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 73 67) = a (.wire 1138 40) ∧ a (.virt 14599) = a (.wire 1138 41) ∧ a (.wire 73 67) = a (.wire 1138 42) ∧ a (.wire 73 67) = a (.wire 1138 44) ∧ a (.virt 14600) = a (.wire 1138 45) ∧ a (.wire 73 67) = a (.wire 1138 46) ∧ a (.wire 73 67) = a (.wire 1138 48) ∧ a (.virt 14601) = a (.wire 1138 49) ∧ a (.wire 73 67) = a (.wire 1138 50) ∧ a (.wire 76 23) = a (.wire 1138 52) ∧ a (.virt 14770) = a (.wire 1138 53) ∧ a (.wire 76 23) = a (.wire 1138 54) ∧ a (.wire 76 23) = a (.wire 1138 56) ∧ a (.virt 14771) = a (.wire 1138 57) ∧ a (.wire 76 23) = a (.wire 1138 58) ∧ a (.wire 76 23) = a (.wire 1138 60) ∧ a (.virt 14772) = a (.wire 1138 61) ∧ a (.wire 76 23) = a (.wire 1138 62) ∧ a (.wire 76 23) = a (.wire 1138 64) ∧ a (.virt 14773) = a (.wire 1138 65) ∧ a (.wire 76 23) = a (.wire 1138 66) ∧ a (.wire 76 23) = a (.wire 1138 68) ∧ a (.virt 14774) = a (.wire 1138 69) ∧ a (.wire 76 23) = a (.wire 1138 70) ∧ a (.wire 76 23) = a (.wire 1138 72) ∧ a (.virt 14775) = a (.wire 1138 73) ∧ a (.wire 76 23) = a (.wire 1138 74) ∧ a (.wire 76 23) = a (.wire 1138 76) ∧ a (.virt 14776) = a (.wire 1138 77) ∧ a (.wire 76 23) = a (.wire 1138 78) ∧ a (.wire 76 23) = a (.wire 1139 0) ∧ a (.virt 14777) = a (.wire 1139 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2193, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2193, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2194 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 76 23) = a (.wire 1139 2) ∧ a (.wire 76 23) = a (.wire 1139 4) ∧ a (.virt 14778) = a (.wire 1139 5) ∧ a (.wire 76 23) = a (.wire 1139 6) ∧ a (.wire 76 23) = a (.wire 1139 8) ∧ a (.virt 14779) = a (.wire 1139 9) ∧ a (.wire 76 23) = a (.wire 1139 10) ∧ a (.wire 76 23) = a (.wire 1139 12) ∧ a (.virt 14780) = a (.wire 1139 13) ∧ a (.wire 76 23) = a (.wire 1139 14) ∧ a (.wire 76 23) = a (.wire 1139 16) ∧ a (.virt 14781) = a (.wire 1139 17) ∧ a (.wire 76 23) = a (.wire 1139 18) ∧ a (.wire 76 23) = a (.wire 1139 20) ∧ a (.virt 14782) = a (.wire 1139 21) ∧ a (.wire 76 23) = a (.wire 1139 22) ∧ a (.wire 76 23) = a (.wire 1139 24) ∧ a (.virt 14783) = a (.wire 1139 25) ∧ a (.wire 76 23) = a (.wire 1139 26) ∧ a (.wire 76 23) = a (.wire 1139 28) ∧ a (.virt 14784) = a (.wire 1139 29) ∧ a (.wire 76 23) = a (.wire 1139 30) ∧ a (.wire 76 23) = a (.wire 1139 32) ∧ a (.virt 14785) = a (.wire 1139 33) ∧ a (.wire 76 23) = a (.wire 1139 34) ∧ a (.wire 76 23) = a (.wire 1139 36) ∧ a (.virt 14786) = a (.wire 1139 37) ∧ a (.wire 76 23) = a (.wire 1139 38) ∧ a (.wire 76 23) = a (.wire 1139 40) ∧ a (.virt 14787) = a (.wire 1139 41) ∧ a (.wire 76 23) = a (.wire 1139 42) ∧ a (.wire 76 23) = a (.wire 1139 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2194, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2194, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2195 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 14788) = a (.wire 1139 45) ∧ a (.wire 76 23) = a (.wire 1139 46) ∧ a (.wire 76 23) = a (.wire 1139 48) ∧ a (.virt 14789) = a (.wire 1139 49) ∧ a (.wire 76 23) = a (.wire 1139 50) ∧ a (.wire 76 23) = a (.wire 1139 52) ∧ a (.virt 14790) = a (.wire 1139 53) ∧ a (.wire 76 23) = a (.wire 1139 54) ∧ a (.wire 76 23) = a (.wire 1139 56) ∧ a (.virt 14791) = a (.wire 1139 57) ∧ a (.wire 76 23) = a (.wire 1139 58) ∧ a (.wire 76 23) = a (.wire 1139 60) ∧ a (.virt 14792) = a (.wire 1139 61) ∧ a (.wire 76 23) = a (.wire 1139 62) ∧ a (.wire 76 23) = a (.wire 1139 64) ∧ a (.virt 14793) = a (.wire 1139 65) ∧ a (.wire 76 23) = a (.wire 1139 66) ∧ a (.wire 76 23) = a (.wire 1139 68) ∧ a (.virt 14794) = a (.wire 1139 69) ∧ a (.wire 76 23) = a (.wire 1139 70) ∧ a (.wire 76 23) = a (.wire 1139 72) ∧ a (.virt 14795) = a (.wire 1139 73) ∧ a (.wire 76 23) = a (.wire 1139 74) ∧ a (.wire 76 23) = a (.wire 1139 76) ∧ a (.virt 14796) = a (.wire 1139 77) ∧ a (.wire 76 23) = a (.wire 1139 78) ∧ a (.wire 76 23) = a (.wire 1140 0) ∧ a (.virt 14797) = a (.wire 1140 1) ∧ a (.wire 76 23) = a (.wire 1140 2) ∧ a (.wire 76 23) = a (.wire 1140 4) ∧ a (.virt 14798) = a (.wire 1140 5) ∧ a (.wire 76 23) = a (.wire 1140 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2195, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2195, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2196 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 76 23) = a (.wire 1140 8) ∧ a (.virt 14799) = a (.wire 1140 9) ∧ a (.wire 76 23) = a (.wire 1140 10) ∧ a (.wire 76 23) = a (.wire 1140 12) ∧ a (.virt 14800) = a (.wire 1140 13) ∧ a (.wire 76 23) = a (.wire 1140 14) ∧ a (.wire 76 23) = a (.wire 1140 16) ∧ a (.virt 14801) = a (.wire 1140 17) ∧ a (.wire 76 23) = a (.wire 1140 18) ∧ a (.wire 76 59) = a (.wire 1140 20) ∧ a (.virt 14970) = a (.wire 1140 21) ∧ a (.wire 76 59) = a (.wire 1140 22) ∧ a (.wire 76 59) = a (.wire 1140 24) ∧ a (.virt 14971) = a (.wire 1140 25) ∧ a (.wire 76 59) = a (.wire 1140 26) ∧ a (.wire 76 59) = a (.wire 1140 28) ∧ a (.virt 14972) = a (.wire 1140 29) ∧ a (.wire 76 59) = a (.wire 1140 30) ∧ a (.wire 76 59) = a (.wire 1140 32) ∧ a (.virt 14973) = a (.wire 1140 33) ∧ a (.wire 76 59) = a (.wire 1140 34) ∧ a (.wire 76 59) = a (.wire 1140 36) ∧ a (.virt 14974) = a (.wire 1140 37) ∧ a (.wire 76 59) = a (.wire 1140 38) ∧ a (.wire 76 59) = a (.wire 1140 40) ∧ a (.virt 14975) = a (.wire 1140 41) ∧ a (.wire 76 59) = a (.wire 1140 42) ∧ a (.wire 76 59) = a (.wire 1140 44) ∧ a (.virt 14976) = a (.wire 1140 45) ∧ a (.wire 76 59) = a (.wire 1140 46) ∧ a (.wire 76 59) = a (.wire 1140 48) ∧ a (.virt 14977) = a (.wire 1140 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2196, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2196, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2197 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 76 59) = a (.wire 1140 50) ∧ a (.wire 76 59) = a (.wire 1140 52) ∧ a (.virt 14978) = a (.wire 1140 53) ∧ a (.wire 76 59) = a (.wire 1140 54) ∧ a (.wire 76 59) = a (.wire 1140 56) ∧ a (.virt 14979) = a (.wire 1140 57) ∧ a (.wire 76 59) = a (.wire 1140 58) ∧ a (.wire 76 59) = a (.wire 1140 60) ∧ a (.virt 14980) = a (.wire 1140 61) ∧ a (.wire 76 59) = a (.wire 1140 62) ∧ a (.wire 76 59) = a (.wire 1140 64) ∧ a (.virt 14981) = a (.wire 1140 65) ∧ a (.wire 76 59) = a (.wire 1140 66) ∧ a (.wire 76 59) = a (.wire 1140 68) ∧ a (.virt 14982) = a (.wire 1140 69) ∧ a (.wire 76 59) = a (.wire 1140 70) ∧ a (.wire 76 59) = a (.wire 1140 72) ∧ a (.virt 14983) = a (.wire 1140 73) ∧ a (.wire 76 59) = a (.wire 1140 74) ∧ a (.wire 76 59) = a (.wire 1140 76) ∧ a (.virt 14984) = a (.wire 1140 77) ∧ a (.wire 76 59) = a (.wire 1140 78) ∧ a (.wire 76 59) = a (.wire 1141 0) ∧ a (.virt 14985) = a (.wire 1141 1) ∧ a (.wire 76 59) = a (.wire 1141 2) ∧ a (.wire 76 59) = a (.wire 1141 4) ∧ a (.virt 14986) = a (.wire 1141 5) ∧ a (.wire 76 59) = a (.wire 1141 6) ∧ a (.wire 76 59) = a (.wire 1141 8) ∧ a (.virt 14987) = a (.wire 1141 9) ∧ a (.wire 76 59) = a (.wire 1141 10) ∧ a (.wire 76 59) = a (.wire 1141 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2197, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2197, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2198 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 14988) = a (.wire 1141 13) ∧ a (.wire 76 59) = a (.wire 1141 14) ∧ a (.wire 76 59) = a (.wire 1141 16) ∧ a (.virt 14989) = a (.wire 1141 17) ∧ a (.wire 76 59) = a (.wire 1141 18) ∧ a (.wire 76 59) = a (.wire 1141 20) ∧ a (.virt 14990) = a (.wire 1141 21) ∧ a (.wire 76 59) = a (.wire 1141 22) ∧ a (.wire 76 59) = a (.wire 1141 24) ∧ a (.virt 14991) = a (.wire 1141 25) ∧ a (.wire 76 59) = a (.wire 1141 26) ∧ a (.wire 76 59) = a (.wire 1141 28) ∧ a (.virt 14992) = a (.wire 1141 29) ∧ a (.wire 76 59) = a (.wire 1141 30) ∧ a (.wire 76 59) = a (.wire 1141 32) ∧ a (.virt 14993) = a (.wire 1141 33) ∧ a (.wire 76 59) = a (.wire 1141 34) ∧ a (.wire 76 59) = a (.wire 1141 36) ∧ a (.virt 14994) = a (.wire 1141 37) ∧ a (.wire 76 59) = a (.wire 1141 38) ∧ a (.wire 76 59) = a (.wire 1141 40) ∧ a (.virt 14995) = a (.wire 1141 41) ∧ a (.wire 76 59) = a (.wire 1141 42) ∧ a (.wire 76 59) = a (.wire 1141 44) ∧ a (.virt 14996) = a (.wire 1141 45) ∧ a (.wire 76 59) = a (.wire 1141 46) ∧ a (.wire 76 59) = a (.wire 1141 48) ∧ a (.virt 14997) = a (.wire 1141 49) ∧ a (.wire 76 59) = a (.wire 1141 50) ∧ a (.wire 76 59) = a (.wire 1141 52) ∧ a (.virt 14998) = a (.wire 1141 53) ∧ a (.wire 76 59) = a (.wire 1141 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2198, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2198, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2199 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 76 59) = a (.wire 1141 56) ∧ a (.virt 14999) = a (.wire 1141 57) ∧ a (.wire 76 59) = a (.wire 1141 58) ∧ a (.wire 76 59) = a (.wire 1141 60) ∧ a (.virt 15000) = a (.wire 1141 61) ∧ a (.wire 76 59) = a (.wire 1141 62) ∧ a (.wire 76 59) = a (.wire 1141 64) ∧ a (.virt 15001) = a (.wire 1141 65) ∧ a (.wire 76 59) = a (.wire 1141 66) ∧ a (.wire 78 15) = a (.wire 1141 68) ∧ a (.virt 15170) = a (.wire 1141 69) ∧ a (.wire 78 15) = a (.wire 1141 70) ∧ a (.wire 78 15) = a (.wire 1141 72) ∧ a (.virt 15171) = a (.wire 1141 73) ∧ a (.wire 78 15) = a (.wire 1141 74) ∧ a (.wire 78 15) = a (.wire 1141 76) ∧ a (.virt 15172) = a (.wire 1141 77) ∧ a (.wire 78 15) = a (.wire 1141 78) ∧ a (.wire 78 15) = a (.wire 1142 0) ∧ a (.virt 15173) = a (.wire 1142 1) ∧ a (.wire 78 15) = a (.wire 1142 2) ∧ a (.wire 78 15) = a (.wire 1142 4) ∧ a (.virt 15174) = a (.wire 1142 5) ∧ a (.wire 78 15) = a (.wire 1142 6) ∧ a (.wire 78 15) = a (.wire 1142 8) ∧ a (.virt 15175) = a (.wire 1142 9) ∧ a (.wire 78 15) = a (.wire 1142 10) ∧ a (.wire 78 15) = a (.wire 1142 12) ∧ a (.virt 15176) = a (.wire 1142 13) ∧ a (.wire 78 15) = a (.wire 1142 14) ∧ a (.wire 78 15) = a (.wire 1142 16) ∧ a (.virt 15177) = a (.wire 1142 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2199, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2199, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2200 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 78 15) = a (.wire 1142 18) ∧ a (.wire 78 15) = a (.wire 1142 20) ∧ a (.virt 15178) = a (.wire 1142 21) ∧ a (.wire 78 15) = a (.wire 1142 22) ∧ a (.wire 78 15) = a (.wire 1142 24) ∧ a (.virt 15179) = a (.wire 1142 25) ∧ a (.wire 78 15) = a (.wire 1142 26) ∧ a (.wire 78 15) = a (.wire 1142 28) ∧ a (.virt 15180) = a (.wire 1142 29) ∧ a (.wire 78 15) = a (.wire 1142 30) ∧ a (.wire 78 15) = a (.wire 1142 32) ∧ a (.virt 15181) = a (.wire 1142 33) ∧ a (.wire 78 15) = a (.wire 1142 34) ∧ a (.wire 78 15) = a (.wire 1142 36) ∧ a (.virt 15182) = a (.wire 1142 37) ∧ a (.wire 78 15) = a (.wire 1142 38) ∧ a (.wire 78 15) = a (.wire 1142 40) ∧ a (.virt 15183) = a (.wire 1142 41) ∧ a (.wire 78 15) = a (.wire 1142 42) ∧ a (.wire 78 15) = a (.wire 1142 44) ∧ a (.virt 15184) = a (.wire 1142 45) ∧ a (.wire 78 15) = a (.wire 1142 46) ∧ a (.wire 78 15) = a (.wire 1142 48) ∧ a (.virt 15185) = a (.wire 1142 49) ∧ a (.wire 78 15) = a (.wire 1142 50) ∧ a (.wire 78 15) = a (.wire 1142 52) ∧ a (.virt 15186) = a (.wire 1142 53) ∧ a (.wire 78 15) = a (.wire 1142 54) ∧ a (.wire 78 15) = a (.wire 1142 56) ∧ a (.virt 15187) = a (.wire 1142 57) ∧ a (.wire 78 15) = a (.wire 1142 58) ∧ a (.wire 78 15) = a (.wire 1142 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2200, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2200, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2201 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 15188) = a (.wire 1142 61) ∧ a (.wire 78 15) = a (.wire 1142 62) ∧ a (.wire 78 15) = a (.wire 1142 64) ∧ a (.virt 15189) = a (.wire 1142 65) ∧ a (.wire 78 15) = a (.wire 1142 66) ∧ a (.wire 78 15) = a (.wire 1142 68) ∧ a (.virt 15190) = a (.wire 1142 69) ∧ a (.wire 78 15) = a (.wire 1142 70) ∧ a (.wire 78 15) = a (.wire 1142 72) ∧ a (.virt 15191) = a (.wire 1142 73) ∧ a (.wire 78 15) = a (.wire 1142 74) ∧ a (.wire 78 15) = a (.wire 1142 76) ∧ a (.virt 15192) = a (.wire 1142 77) ∧ a (.wire 78 15) = a (.wire 1142 78) ∧ a (.wire 78 15) = a (.wire 1143 0) ∧ a (.virt 15193) = a (.wire 1143 1) ∧ a (.wire 78 15) = a (.wire 1143 2) ∧ a (.wire 78 15) = a (.wire 1143 4) ∧ a (.virt 15194) = a (.wire 1143 5) ∧ a (.wire 78 15) = a (.wire 1143 6) ∧ a (.wire 78 15) = a (.wire 1143 8) ∧ a (.virt 15195) = a (.wire 1143 9) ∧ a (.wire 78 15) = a (.wire 1143 10) ∧ a (.wire 78 15) = a (.wire 1143 12) ∧ a (.virt 15196) = a (.wire 1143 13) ∧ a (.wire 78 15) = a (.wire 1143 14) ∧ a (.wire 78 15) = a (.wire 1143 16) ∧ a (.virt 15197) = a (.wire 1143 17) ∧ a (.wire 78 15) = a (.wire 1143 18) ∧ a (.wire 78 15) = a (.wire 1143 20) ∧ a (.virt 15198) = a (.wire 1143 21) ∧ a (.wire 78 15) = a (.wire 1143 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2201, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2201, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2202 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 78 15) = a (.wire 1143 24) ∧ a (.virt 15199) = a (.wire 1143 25) ∧ a (.wire 78 15) = a (.wire 1143 26) ∧ a (.wire 78 15) = a (.wire 1143 28) ∧ a (.virt 15200) = a (.wire 1143 29) ∧ a (.wire 78 15) = a (.wire 1143 30) ∧ a (.wire 78 15) = a (.wire 1143 32) ∧ a (.virt 15201) = a (.wire 1143 33) ∧ a (.wire 78 15) = a (.wire 1143 34) ∧ a (.wire 78 51) = a (.wire 1143 36) ∧ a (.virt 15370) = a (.wire 1143 37) ∧ a (.wire 78 51) = a (.wire 1143 38) ∧ a (.wire 78 51) = a (.wire 1143 40) ∧ a (.virt 15371) = a (.wire 1143 41) ∧ a (.wire 78 51) = a (.wire 1143 42) ∧ a (.wire 78 51) = a (.wire 1143 44) ∧ a (.virt 15372) = a (.wire 1143 45) ∧ a (.wire 78 51) = a (.wire 1143 46) ∧ a (.wire 78 51) = a (.wire 1143 48) ∧ a (.virt 15373) = a (.wire 1143 49) ∧ a (.wire 78 51) = a (.wire 1143 50) ∧ a (.wire 78 51) = a (.wire 1143 52) ∧ a (.virt 15374) = a (.wire 1143 53) ∧ a (.wire 78 51) = a (.wire 1143 54) ∧ a (.wire 78 51) = a (.wire 1143 56) ∧ a (.virt 15375) = a (.wire 1143 57) ∧ a (.wire 78 51) = a (.wire 1143 58) ∧ a (.wire 78 51) = a (.wire 1143 60) ∧ a (.virt 15376) = a (.wire 1143 61) ∧ a (.wire 78 51) = a (.wire 1143 62) ∧ a (.wire 78 51) = a (.wire 1143 64) ∧ a (.virt 15377) = a (.wire 1143 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2202, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2202, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2203 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 78 51) = a (.wire 1143 66) ∧ a (.wire 78 51) = a (.wire 1143 68) ∧ a (.virt 15378) = a (.wire 1143 69) ∧ a (.wire 78 51) = a (.wire 1143 70) ∧ a (.wire 78 51) = a (.wire 1143 72) ∧ a (.virt 15379) = a (.wire 1143 73) ∧ a (.wire 78 51) = a (.wire 1143 74) ∧ a (.wire 78 51) = a (.wire 1143 76) ∧ a (.virt 15380) = a (.wire 1143 77) ∧ a (.wire 78 51) = a (.wire 1143 78) ∧ a (.wire 78 51) = a (.wire 1144 0) ∧ a (.virt 15381) = a (.wire 1144 1) ∧ a (.wire 78 51) = a (.wire 1144 2) ∧ a (.wire 78 51) = a (.wire 1144 4) ∧ a (.virt 15382) = a (.wire 1144 5) ∧ a (.wire 78 51) = a (.wire 1144 6) ∧ a (.wire 78 51) = a (.wire 1144 8) ∧ a (.virt 15383) = a (.wire 1144 9) ∧ a (.wire 78 51) = a (.wire 1144 10) ∧ a (.wire 78 51) = a (.wire 1144 12) ∧ a (.virt 15384) = a (.wire 1144 13) ∧ a (.wire 78 51) = a (.wire 1144 14) ∧ a (.wire 78 51) = a (.wire 1144 16) ∧ a (.virt 15385) = a (.wire 1144 17) ∧ a (.wire 78 51) = a (.wire 1144 18) ∧ a (.wire 78 51) = a (.wire 1144 20) ∧ a (.virt 15386) = a (.wire 1144 21) ∧ a (.wire 78 51) = a (.wire 1144 22) ∧ a (.wire 78 51) = a (.wire 1144 24) ∧ a (.virt 15387) = a (.wire 1144 25) ∧ a (.wire 78 51) = a (.wire 1144 26) ∧ a (.wire 78 51) = a (.wire 1144 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2203, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2203, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2204 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 15388) = a (.wire 1144 29) ∧ a (.wire 78 51) = a (.wire 1144 30) ∧ a (.wire 78 51) = a (.wire 1144 32) ∧ a (.virt 15389) = a (.wire 1144 33) ∧ a (.wire 78 51) = a (.wire 1144 34) ∧ a (.wire 78 51) = a (.wire 1144 36) ∧ a (.virt 15390) = a (.wire 1144 37) ∧ a (.wire 78 51) = a (.wire 1144 38) ∧ a (.wire 78 51) = a (.wire 1144 40) ∧ a (.virt 15391) = a (.wire 1144 41) ∧ a (.wire 78 51) = a (.wire 1144 42) ∧ a (.wire 78 51) = a (.wire 1144 44) ∧ a (.virt 15392) = a (.wire 1144 45) ∧ a (.wire 78 51) = a (.wire 1144 46) ∧ a (.wire 78 51) = a (.wire 1144 48) ∧ a (.virt 15393) = a (.wire 1144 49) ∧ a (.wire 78 51) = a (.wire 1144 50) ∧ a (.wire 78 51) = a (.wire 1144 52) ∧ a (.virt 15394) = a (.wire 1144 53) ∧ a (.wire 78 51) = a (.wire 1144 54) ∧ a (.wire 78 51) = a (.wire 1144 56) ∧ a (.virt 15395) = a (.wire 1144 57) ∧ a (.wire 78 51) = a (.wire 1144 58) ∧ a (.wire 78 51) = a (.wire 1144 60) ∧ a (.virt 15396) = a (.wire 1144 61) ∧ a (.wire 78 51) = a (.wire 1144 62) ∧ a (.wire 78 51) = a (.wire 1144 64) ∧ a (.virt 15397) = a (.wire 1144 65) ∧ a (.wire 78 51) = a (.wire 1144 66) ∧ a (.wire 78 51) = a (.wire 1144 68) ∧ a (.virt 15398) = a (.wire 1144 69) ∧ a (.wire 78 51) = a (.wire 1144 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2204, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2204, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2205 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 78 51) = a (.wire 1144 72) ∧ a (.virt 15399) = a (.wire 1144 73) ∧ a (.wire 78 51) = a (.wire 1144 74) ∧ a (.wire 78 51) = a (.wire 1144 76) ∧ a (.virt 15400) = a (.wire 1144 77) ∧ a (.wire 78 51) = a (.wire 1144 78) ∧ a (.wire 78 51) = a (.wire 1145 0) ∧ a (.virt 15401) = a (.wire 1145 1) ∧ a (.wire 78 51) = a (.wire 1145 2) ∧ a (.wire 80 7) = a (.wire 1145 4) ∧ a (.virt 15570) = a (.wire 1145 5) ∧ a (.wire 80 7) = a (.wire 1145 6) ∧ a (.wire 80 7) = a (.wire 1145 8) ∧ a (.virt 15571) = a (.wire 1145 9) ∧ a (.wire 80 7) = a (.wire 1145 10) ∧ a (.wire 80 7) = a (.wire 1145 12) ∧ a (.virt 15572) = a (.wire 1145 13) ∧ a (.wire 80 7) = a (.wire 1145 14) ∧ a (.wire 80 7) = a (.wire 1145 16) ∧ a (.virt 15573) = a (.wire 1145 17) ∧ a (.wire 80 7) = a (.wire 1145 18) ∧ a (.wire 80 7) = a (.wire 1145 20) ∧ a (.virt 15574) = a (.wire 1145 21) ∧ a (.wire 80 7) = a (.wire 1145 22) ∧ a (.wire 80 7) = a (.wire 1145 24) ∧ a (.virt 15575) = a (.wire 1145 25) ∧ a (.wire 80 7) = a (.wire 1145 26) ∧ a (.wire 80 7) = a (.wire 1145 28) ∧ a (.virt 15576) = a (.wire 1145 29) ∧ a (.wire 80 7) = a (.wire 1145 30) ∧ a (.wire 80 7) = a (.wire 1145 32) ∧ a (.virt 15577) = a (.wire 1145 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2205, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2205, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2206 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 80 7) = a (.wire 1145 34) ∧ a (.wire 80 7) = a (.wire 1145 36) ∧ a (.virt 15578) = a (.wire 1145 37) ∧ a (.wire 80 7) = a (.wire 1145 38) ∧ a (.wire 80 7) = a (.wire 1145 40) ∧ a (.virt 15579) = a (.wire 1145 41) ∧ a (.wire 80 7) = a (.wire 1145 42) ∧ a (.wire 80 7) = a (.wire 1145 44) ∧ a (.virt 15580) = a (.wire 1145 45) ∧ a (.wire 80 7) = a (.wire 1145 46) ∧ a (.wire 80 7) = a (.wire 1145 48) ∧ a (.virt 15581) = a (.wire 1145 49) ∧ a (.wire 80 7) = a (.wire 1145 50) ∧ a (.wire 80 7) = a (.wire 1145 52) ∧ a (.virt 15582) = a (.wire 1145 53) ∧ a (.wire 80 7) = a (.wire 1145 54) ∧ a (.wire 80 7) = a (.wire 1145 56) ∧ a (.virt 15583) = a (.wire 1145 57) ∧ a (.wire 80 7) = a (.wire 1145 58) ∧ a (.wire 80 7) = a (.wire 1145 60) ∧ a (.virt 15584) = a (.wire 1145 61) ∧ a (.wire 80 7) = a (.wire 1145 62) ∧ a (.wire 80 7) = a (.wire 1145 64) ∧ a (.virt 15585) = a (.wire 1145 65) ∧ a (.wire 80 7) = a (.wire 1145 66) ∧ a (.wire 80 7) = a (.wire 1145 68) ∧ a (.virt 15586) = a (.wire 1145 69) ∧ a (.wire 80 7) = a (.wire 1145 70) ∧ a (.wire 80 7) = a (.wire 1145 72) ∧ a (.virt 15587) = a (.wire 1145 73) ∧ a (.wire 80 7) = a (.wire 1145 74) ∧ a (.wire 80 7) = a (.wire 1145 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2206, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2206, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2207 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 15588) = a (.wire 1145 77) ∧ a (.wire 80 7) = a (.wire 1145 78) ∧ a (.wire 80 7) = a (.wire 1146 0) ∧ a (.virt 15589) = a (.wire 1146 1) ∧ a (.wire 80 7) = a (.wire 1146 2) ∧ a (.wire 80 7) = a (.wire 1146 4) ∧ a (.virt 15590) = a (.wire 1146 5) ∧ a (.wire 80 7) = a (.wire 1146 6) ∧ a (.wire 80 7) = a (.wire 1146 8) ∧ a (.virt 15591) = a (.wire 1146 9) ∧ a (.wire 80 7) = a (.wire 1146 10) ∧ a (.wire 80 7) = a (.wire 1146 12) ∧ a (.virt 15592) = a (.wire 1146 13) ∧ a (.wire 80 7) = a (.wire 1146 14) ∧ a (.wire 80 7) = a (.wire 1146 16) ∧ a (.virt 15593) = a (.wire 1146 17) ∧ a (.wire 80 7) = a (.wire 1146 18) ∧ a (.wire 80 7) = a (.wire 1146 20) ∧ a (.virt 15594) = a (.wire 1146 21) ∧ a (.wire 80 7) = a (.wire 1146 22) ∧ a (.wire 80 7) = a (.wire 1146 24) ∧ a (.virt 15595) = a (.wire 1146 25) ∧ a (.wire 80 7) = a (.wire 1146 26) ∧ a (.wire 80 7) = a (.wire 1146 28) ∧ a (.virt 15596) = a (.wire 1146 29) ∧ a (.wire 80 7) = a (.wire 1146 30) ∧ a (.wire 80 7) = a (.wire 1146 32) ∧ a (.virt 15597) = a (.wire 1146 33) ∧ a (.wire 80 7) = a (.wire 1146 34) ∧ a (.wire 80 7) = a (.wire 1146 36) ∧ a (.virt 15598) = a (.wire 1146 37) ∧ a (.wire 80 7) = a (.wire 1146 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2207, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2207, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2208 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 80 7) = a (.wire 1146 40) ∧ a (.virt 15599) = a (.wire 1146 41) ∧ a (.wire 80 7) = a (.wire 1146 42) ∧ a (.wire 80 7) = a (.wire 1146 44) ∧ a (.virt 15600) = a (.wire 1146 45) ∧ a (.wire 80 7) = a (.wire 1146 46) ∧ a (.wire 80 7) = a (.wire 1146 48) ∧ a (.virt 15601) = a (.wire 1146 49) ∧ a (.wire 80 7) = a (.wire 1146 50) ∧ a (.wire 80 43) = a (.wire 1146 52) ∧ a (.virt 15770) = a (.wire 1146 53) ∧ a (.wire 80 43) = a (.wire 1146 54) ∧ a (.wire 80 43) = a (.wire 1146 56) ∧ a (.virt 15771) = a (.wire 1146 57) ∧ a (.wire 80 43) = a (.wire 1146 58) ∧ a (.wire 80 43) = a (.wire 1146 60) ∧ a (.virt 15772) = a (.wire 1146 61) ∧ a (.wire 80 43) = a (.wire 1146 62) ∧ a (.wire 80 43) = a (.wire 1146 64) ∧ a (.virt 15773) = a (.wire 1146 65) ∧ a (.wire 80 43) = a (.wire 1146 66) ∧ a (.wire 80 43) = a (.wire 1146 68) ∧ a (.virt 15774) = a (.wire 1146 69) ∧ a (.wire 80 43) = a (.wire 1146 70) ∧ a (.wire 80 43) = a (.wire 1146 72) ∧ a (.virt 15775) = a (.wire 1146 73) ∧ a (.wire 80 43) = a (.wire 1146 74) ∧ a (.wire 80 43) = a (.wire 1146 76) ∧ a (.virt 15776) = a (.wire 1146 77) ∧ a (.wire 80 43) = a (.wire 1146 78) ∧ a (.wire 80 43) = a (.wire 1147 0) ∧ a (.virt 15777) = a (.wire 1147 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2208, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2208, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2209 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 80 43) = a (.wire 1147 2) ∧ a (.wire 80 43) = a (.wire 1147 4) ∧ a (.virt 15778) = a (.wire 1147 5) ∧ a (.wire 80 43) = a (.wire 1147 6) ∧ a (.wire 80 43) = a (.wire 1147 8) ∧ a (.virt 15779) = a (.wire 1147 9) ∧ a (.wire 80 43) = a (.wire 1147 10) ∧ a (.wire 80 43) = a (.wire 1147 12) ∧ a (.virt 15780) = a (.wire 1147 13) ∧ a (.wire 80 43) = a (.wire 1147 14) ∧ a (.wire 80 43) = a (.wire 1147 16) ∧ a (.virt 15781) = a (.wire 1147 17) ∧ a (.wire 80 43) = a (.wire 1147 18) ∧ a (.wire 80 43) = a (.wire 1147 20) ∧ a (.virt 15782) = a (.wire 1147 21) ∧ a (.wire 80 43) = a (.wire 1147 22) ∧ a (.wire 80 43) = a (.wire 1147 24) ∧ a (.virt 15783) = a (.wire 1147 25) ∧ a (.wire 80 43) = a (.wire 1147 26) ∧ a (.wire 80 43) = a (.wire 1147 28) ∧ a (.virt 15784) = a (.wire 1147 29) ∧ a (.wire 80 43) = a (.wire 1147 30) ∧ a (.wire 80 43) = a (.wire 1147 32) ∧ a (.virt 15785) = a (.wire 1147 33) ∧ a (.wire 80 43) = a (.wire 1147 34) ∧ a (.wire 80 43) = a (.wire 1147 36) ∧ a (.virt 15786) = a (.wire 1147 37) ∧ a (.wire 80 43) = a (.wire 1147 38) ∧ a (.wire 80 43) = a (.wire 1147 40) ∧ a (.virt 15787) = a (.wire 1147 41) ∧ a (.wire 80 43) = a (.wire 1147 42) ∧ a (.wire 80 43) = a (.wire 1147 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2209, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2209, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2210 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 15788) = a (.wire 1147 45) ∧ a (.wire 80 43) = a (.wire 1147 46) ∧ a (.wire 80 43) = a (.wire 1147 48) ∧ a (.virt 15789) = a (.wire 1147 49) ∧ a (.wire 80 43) = a (.wire 1147 50) ∧ a (.wire 80 43) = a (.wire 1147 52) ∧ a (.virt 15790) = a (.wire 1147 53) ∧ a (.wire 80 43) = a (.wire 1147 54) ∧ a (.wire 80 43) = a (.wire 1147 56) ∧ a (.virt 15791) = a (.wire 1147 57) ∧ a (.wire 80 43) = a (.wire 1147 58) ∧ a (.wire 80 43) = a (.wire 1147 60) ∧ a (.virt 15792) = a (.wire 1147 61) ∧ a (.wire 80 43) = a (.wire 1147 62) ∧ a (.wire 80 43) = a (.wire 1147 64) ∧ a (.virt 15793) = a (.wire 1147 65) ∧ a (.wire 80 43) = a (.wire 1147 66) ∧ a (.wire 80 43) = a (.wire 1147 68) ∧ a (.virt 15794) = a (.wire 1147 69) ∧ a (.wire 80 43) = a (.wire 1147 70) ∧ a (.wire 80 43) = a (.wire 1147 72) ∧ a (.virt 15795) = a (.wire 1147 73) ∧ a (.wire 80 43) = a (.wire 1147 74) ∧ a (.wire 80 43) = a (.wire 1147 76) ∧ a (.virt 15796) = a (.wire 1147 77) ∧ a (.wire 80 43) = a (.wire 1147 78) ∧ a (.wire 80 43) = a (.wire 1148 0) ∧ a (.virt 15797) = a (.wire 1148 1) ∧ a (.wire 80 43) = a (.wire 1148 2) ∧ a (.wire 80 43) = a (.wire 1148 4) ∧ a (.virt 15798) = a (.wire 1148 5) ∧ a (.wire 80 43) = a (.wire 1148 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2210, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2210, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2211 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 80 43) = a (.wire 1148 8) ∧ a (.virt 15799) = a (.wire 1148 9) ∧ a (.wire 80 43) = a (.wire 1148 10) ∧ a (.wire 80 43) = a (.wire 1148 12) ∧ a (.virt 15800) = a (.wire 1148 13) ∧ a (.wire 80 43) = a (.wire 1148 14) ∧ a (.wire 80 43) = a (.wire 1148 16) ∧ a (.virt 15801) = a (.wire 1148 17) ∧ a (.wire 80 43) = a (.wire 1148 18) ∧ a (.wire 80 79) = a (.wire 1148 20) ∧ a (.virt 15970) = a (.wire 1148 21) ∧ a (.wire 80 79) = a (.wire 1148 22) ∧ a (.wire 80 79) = a (.wire 1148 24) ∧ a (.virt 15971) = a (.wire 1148 25) ∧ a (.wire 80 79) = a (.wire 1148 26) ∧ a (.wire 80 79) = a (.wire 1148 28) ∧ a (.virt 15972) = a (.wire 1148 29) ∧ a (.wire 80 79) = a (.wire 1148 30) ∧ a (.wire 80 79) = a (.wire 1148 32) ∧ a (.virt 15973) = a (.wire 1148 33) ∧ a (.wire 80 79) = a (.wire 1148 34) ∧ a (.wire 80 79) = a (.wire 1148 36) ∧ a (.virt 15974) = a (.wire 1148 37) ∧ a (.wire 80 79) = a (.wire 1148 38) ∧ a (.wire 80 79) = a (.wire 1148 40) ∧ a (.virt 15975) = a (.wire 1148 41) ∧ a (.wire 80 79) = a (.wire 1148 42) ∧ a (.wire 80 79) = a (.wire 1148 44) ∧ a (.virt 15976) = a (.wire 1148 45) ∧ a (.wire 80 79) = a (.wire 1148 46) ∧ a (.wire 80 79) = a (.wire 1148 48) ∧ a (.virt 15977) = a (.wire 1148 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2211, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2211, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2212 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 80 79) = a (.wire 1148 50) ∧ a (.wire 80 79) = a (.wire 1148 52) ∧ a (.virt 15978) = a (.wire 1148 53) ∧ a (.wire 80 79) = a (.wire 1148 54) ∧ a (.wire 80 79) = a (.wire 1148 56) ∧ a (.virt 15979) = a (.wire 1148 57) ∧ a (.wire 80 79) = a (.wire 1148 58) ∧ a (.wire 80 79) = a (.wire 1148 60) ∧ a (.virt 15980) = a (.wire 1148 61) ∧ a (.wire 80 79) = a (.wire 1148 62) ∧ a (.wire 80 79) = a (.wire 1148 64) ∧ a (.virt 15981) = a (.wire 1148 65) ∧ a (.wire 80 79) = a (.wire 1148 66) ∧ a (.wire 80 79) = a (.wire 1148 68) ∧ a (.virt 15982) = a (.wire 1148 69) ∧ a (.wire 80 79) = a (.wire 1148 70) ∧ a (.wire 80 79) = a (.wire 1148 72) ∧ a (.virt 15983) = a (.wire 1148 73) ∧ a (.wire 80 79) = a (.wire 1148 74) ∧ a (.wire 80 79) = a (.wire 1148 76) ∧ a (.virt 15984) = a (.wire 1148 77) ∧ a (.wire 80 79) = a (.wire 1148 78) ∧ a (.wire 80 79) = a (.wire 1149 0) ∧ a (.virt 15985) = a (.wire 1149 1) ∧ a (.wire 80 79) = a (.wire 1149 2) ∧ a (.wire 80 79) = a (.wire 1149 4) ∧ a (.virt 15986) = a (.wire 1149 5) ∧ a (.wire 80 79) = a (.wire 1149 6) ∧ a (.wire 80 79) = a (.wire 1149 8) ∧ a (.virt 15987) = a (.wire 1149 9) ∧ a (.wire 80 79) = a (.wire 1149 10) ∧ a (.wire 80 79) = a (.wire 1149 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2212, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2212, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2213 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 15988) = a (.wire 1149 13) ∧ a (.wire 80 79) = a (.wire 1149 14) ∧ a (.wire 80 79) = a (.wire 1149 16) ∧ a (.virt 15989) = a (.wire 1149 17) ∧ a (.wire 80 79) = a (.wire 1149 18) ∧ a (.wire 80 79) = a (.wire 1149 20) ∧ a (.virt 15990) = a (.wire 1149 21) ∧ a (.wire 80 79) = a (.wire 1149 22) ∧ a (.wire 80 79) = a (.wire 1149 24) ∧ a (.virt 15991) = a (.wire 1149 25) ∧ a (.wire 80 79) = a (.wire 1149 26) ∧ a (.wire 80 79) = a (.wire 1149 28) ∧ a (.virt 15992) = a (.wire 1149 29) ∧ a (.wire 80 79) = a (.wire 1149 30) ∧ a (.wire 80 79) = a (.wire 1149 32) ∧ a (.virt 15993) = a (.wire 1149 33) ∧ a (.wire 80 79) = a (.wire 1149 34) ∧ a (.wire 80 79) = a (.wire 1149 36) ∧ a (.virt 15994) = a (.wire 1149 37) ∧ a (.wire 80 79) = a (.wire 1149 38) ∧ a (.wire 80 79) = a (.wire 1149 40) ∧ a (.virt 15995) = a (.wire 1149 41) ∧ a (.wire 80 79) = a (.wire 1149 42) ∧ a (.wire 80 79) = a (.wire 1149 44) ∧ a (.virt 15996) = a (.wire 1149 45) ∧ a (.wire 80 79) = a (.wire 1149 46) ∧ a (.wire 80 79) = a (.wire 1149 48) ∧ a (.virt 15997) = a (.wire 1149 49) ∧ a (.wire 80 79) = a (.wire 1149 50) ∧ a (.wire 80 79) = a (.wire 1149 52) ∧ a (.virt 15998) = a (.wire 1149 53) ∧ a (.wire 80 79) = a (.wire 1149 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2213, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2213, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2214 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 80 79) = a (.wire 1149 56) ∧ a (.virt 15999) = a (.wire 1149 57) ∧ a (.wire 80 79) = a (.wire 1149 58) ∧ a (.wire 80 79) = a (.wire 1149 60) ∧ a (.virt 16000) = a (.wire 1149 61) ∧ a (.wire 80 79) = a (.wire 1149 62) ∧ a (.wire 80 79) = a (.wire 1149 64) ∧ a (.virt 16001) = a (.wire 1149 65) ∧ a (.wire 80 79) = a (.wire 1149 66) ∧ a (.wire 82 35) = a (.wire 1149 68) ∧ a (.virt 16170) = a (.wire 1149 69) ∧ a (.wire 82 35) = a (.wire 1149 70) ∧ a (.wire 82 35) = a (.wire 1149 72) ∧ a (.virt 16171) = a (.wire 1149 73) ∧ a (.wire 82 35) = a (.wire 1149 74) ∧ a (.wire 82 35) = a (.wire 1149 76) ∧ a (.virt 16172) = a (.wire 1149 77) ∧ a (.wire 82 35) = a (.wire 1149 78) ∧ a (.wire 82 35) = a (.wire 1150 0) ∧ a (.virt 16173) = a (.wire 1150 1) ∧ a (.wire 82 35) = a (.wire 1150 2) ∧ a (.wire 82 35) = a (.wire 1150 4) ∧ a (.virt 16174) = a (.wire 1150 5) ∧ a (.wire 82 35) = a (.wire 1150 6) ∧ a (.wire 82 35) = a (.wire 1150 8) ∧ a (.virt 16175) = a (.wire 1150 9) ∧ a (.wire 82 35) = a (.wire 1150 10) ∧ a (.wire 82 35) = a (.wire 1150 12) ∧ a (.virt 16176) = a (.wire 1150 13) ∧ a (.wire 82 35) = a (.wire 1150 14) ∧ a (.wire 82 35) = a (.wire 1150 16) ∧ a (.virt 16177) = a (.wire 1150 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2214, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2214, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2215 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 82 35) = a (.wire 1150 18) ∧ a (.wire 82 35) = a (.wire 1150 20) ∧ a (.virt 16178) = a (.wire 1150 21) ∧ a (.wire 82 35) = a (.wire 1150 22) ∧ a (.wire 82 35) = a (.wire 1150 24) ∧ a (.virt 16179) = a (.wire 1150 25) ∧ a (.wire 82 35) = a (.wire 1150 26) ∧ a (.wire 82 35) = a (.wire 1150 28) ∧ a (.virt 16180) = a (.wire 1150 29) ∧ a (.wire 82 35) = a (.wire 1150 30) ∧ a (.wire 82 35) = a (.wire 1150 32) ∧ a (.virt 16181) = a (.wire 1150 33) ∧ a (.wire 82 35) = a (.wire 1150 34) ∧ a (.wire 82 35) = a (.wire 1150 36) ∧ a (.virt 16182) = a (.wire 1150 37) ∧ a (.wire 82 35) = a (.wire 1150 38) ∧ a (.wire 82 35) = a (.wire 1150 40) ∧ a (.virt 16183) = a (.wire 1150 41) ∧ a (.wire 82 35) = a (.wire 1150 42) ∧ a (.wire 82 35) = a (.wire 1150 44) ∧ a (.virt 16184) = a (.wire 1150 45) ∧ a (.wire 82 35) = a (.wire 1150 46) ∧ a (.wire 82 35) = a (.wire 1150 48) ∧ a (.virt 16185) = a (.wire 1150 49) ∧ a (.wire 82 35) = a (.wire 1150 50) ∧ a (.wire 82 35) = a (.wire 1150 52) ∧ a (.virt 16186) = a (.wire 1150 53) ∧ a (.wire 82 35) = a (.wire 1150 54) ∧ a (.wire 82 35) = a (.wire 1150 56) ∧ a (.virt 16187) = a (.wire 1150 57) ∧ a (.wire 82 35) = a (.wire 1150 58) ∧ a (.wire 82 35) = a (.wire 1150 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2215, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2215, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2216 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16188) = a (.wire 1150 61) ∧ a (.wire 82 35) = a (.wire 1150 62) ∧ a (.wire 82 35) = a (.wire 1150 64) ∧ a (.virt 16189) = a (.wire 1150 65) ∧ a (.wire 82 35) = a (.wire 1150 66) ∧ a (.wire 82 35) = a (.wire 1150 68) ∧ a (.virt 16190) = a (.wire 1150 69) ∧ a (.wire 82 35) = a (.wire 1150 70) ∧ a (.wire 82 35) = a (.wire 1150 72) ∧ a (.virt 16191) = a (.wire 1150 73) ∧ a (.wire 82 35) = a (.wire 1150 74) ∧ a (.wire 82 35) = a (.wire 1150 76) ∧ a (.virt 16192) = a (.wire 1150 77) ∧ a (.wire 82 35) = a (.wire 1150 78) ∧ a (.wire 82 35) = a (.wire 1151 0) ∧ a (.virt 16193) = a (.wire 1151 1) ∧ a (.wire 82 35) = a (.wire 1151 2) ∧ a (.wire 82 35) = a (.wire 1151 4) ∧ a (.virt 16194) = a (.wire 1151 5) ∧ a (.wire 82 35) = a (.wire 1151 6) ∧ a (.wire 82 35) = a (.wire 1151 8) ∧ a (.virt 16195) = a (.wire 1151 9) ∧ a (.wire 82 35) = a (.wire 1151 10) ∧ a (.wire 82 35) = a (.wire 1151 12) ∧ a (.virt 16196) = a (.wire 1151 13) ∧ a (.wire 82 35) = a (.wire 1151 14) ∧ a (.wire 82 35) = a (.wire 1151 16) ∧ a (.virt 16197) = a (.wire 1151 17) ∧ a (.wire 82 35) = a (.wire 1151 18) ∧ a (.wire 82 35) = a (.wire 1151 20) ∧ a (.virt 16198) = a (.wire 1151 21) ∧ a (.wire 82 35) = a (.wire 1151 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2216, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2216, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2217 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 82 35) = a (.wire 1151 24) ∧ a (.virt 16199) = a (.wire 1151 25) ∧ a (.wire 82 35) = a (.wire 1151 26) ∧ a (.wire 82 35) = a (.wire 1151 28) ∧ a (.virt 16200) = a (.wire 1151 29) ∧ a (.wire 82 35) = a (.wire 1151 30) ∧ a (.wire 82 35) = a (.wire 1151 32) ∧ a (.virt 16201) = a (.wire 1151 33) ∧ a (.wire 82 35) = a (.wire 1151 34) ∧ a (.wire 82 71) = a (.wire 1151 36) ∧ a (.virt 16370) = a (.wire 1151 37) ∧ a (.wire 82 71) = a (.wire 1151 38) ∧ a (.wire 82 71) = a (.wire 1151 40) ∧ a (.virt 16371) = a (.wire 1151 41) ∧ a (.wire 82 71) = a (.wire 1151 42) ∧ a (.wire 82 71) = a (.wire 1151 44) ∧ a (.virt 16372) = a (.wire 1151 45) ∧ a (.wire 82 71) = a (.wire 1151 46) ∧ a (.wire 82 71) = a (.wire 1151 48) ∧ a (.virt 16373) = a (.wire 1151 49) ∧ a (.wire 82 71) = a (.wire 1151 50) ∧ a (.wire 82 71) = a (.wire 1151 52) ∧ a (.virt 16374) = a (.wire 1151 53) ∧ a (.wire 82 71) = a (.wire 1151 54) ∧ a (.wire 82 71) = a (.wire 1151 56) ∧ a (.virt 16375) = a (.wire 1151 57) ∧ a (.wire 82 71) = a (.wire 1151 58) ∧ a (.wire 82 71) = a (.wire 1151 60) ∧ a (.virt 16376) = a (.wire 1151 61) ∧ a (.wire 82 71) = a (.wire 1151 62) ∧ a (.wire 82 71) = a (.wire 1151 64) ∧ a (.virt 16377) = a (.wire 1151 65) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2217, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2217, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2218 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 82 71) = a (.wire 1151 66) ∧ a (.wire 82 71) = a (.wire 1151 68) ∧ a (.virt 16378) = a (.wire 1151 69) ∧ a (.wire 82 71) = a (.wire 1151 70) ∧ a (.wire 82 71) = a (.wire 1151 72) ∧ a (.virt 16379) = a (.wire 1151 73) ∧ a (.wire 82 71) = a (.wire 1151 74) ∧ a (.wire 82 71) = a (.wire 1151 76) ∧ a (.virt 16380) = a (.wire 1151 77) ∧ a (.wire 82 71) = a (.wire 1151 78) ∧ a (.wire 82 71) = a (.wire 1152 0) ∧ a (.virt 16381) = a (.wire 1152 1) ∧ a (.wire 82 71) = a (.wire 1152 2) ∧ a (.wire 82 71) = a (.wire 1152 4) ∧ a (.virt 16382) = a (.wire 1152 5) ∧ a (.wire 82 71) = a (.wire 1152 6) ∧ a (.wire 82 71) = a (.wire 1152 8) ∧ a (.virt 16383) = a (.wire 1152 9) ∧ a (.wire 82 71) = a (.wire 1152 10) ∧ a (.wire 82 71) = a (.wire 1152 12) ∧ a (.virt 16384) = a (.wire 1152 13) ∧ a (.wire 82 71) = a (.wire 1152 14) ∧ a (.wire 82 71) = a (.wire 1152 16) ∧ a (.virt 16385) = a (.wire 1152 17) ∧ a (.wire 82 71) = a (.wire 1152 18) ∧ a (.wire 82 71) = a (.wire 1152 20) ∧ a (.virt 16386) = a (.wire 1152 21) ∧ a (.wire 82 71) = a (.wire 1152 22) ∧ a (.wire 82 71) = a (.wire 1152 24) ∧ a (.virt 16387) = a (.wire 1152 25) ∧ a (.wire 82 71) = a (.wire 1152 26) ∧ a (.wire 82 71) = a (.wire 1152 28) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2218, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2218, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2219 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16388) = a (.wire 1152 29) ∧ a (.wire 82 71) = a (.wire 1152 30) ∧ a (.wire 82 71) = a (.wire 1152 32) ∧ a (.virt 16389) = a (.wire 1152 33) ∧ a (.wire 82 71) = a (.wire 1152 34) ∧ a (.wire 82 71) = a (.wire 1152 36) ∧ a (.virt 16390) = a (.wire 1152 37) ∧ a (.wire 82 71) = a (.wire 1152 38) ∧ a (.wire 82 71) = a (.wire 1152 40) ∧ a (.virt 16391) = a (.wire 1152 41) ∧ a (.wire 82 71) = a (.wire 1152 42) ∧ a (.wire 82 71) = a (.wire 1152 44) ∧ a (.virt 16392) = a (.wire 1152 45) ∧ a (.wire 82 71) = a (.wire 1152 46) ∧ a (.wire 82 71) = a (.wire 1152 48) ∧ a (.virt 16393) = a (.wire 1152 49) ∧ a (.wire 82 71) = a (.wire 1152 50) ∧ a (.wire 82 71) = a (.wire 1152 52) ∧ a (.virt 16394) = a (.wire 1152 53) ∧ a (.wire 82 71) = a (.wire 1152 54) ∧ a (.wire 82 71) = a (.wire 1152 56) ∧ a (.virt 16395) = a (.wire 1152 57) ∧ a (.wire 82 71) = a (.wire 1152 58) ∧ a (.wire 82 71) = a (.wire 1152 60) ∧ a (.virt 16396) = a (.wire 1152 61) ∧ a (.wire 82 71) = a (.wire 1152 62) ∧ a (.wire 82 71) = a (.wire 1152 64) ∧ a (.virt 16397) = a (.wire 1152 65) ∧ a (.wire 82 71) = a (.wire 1152 66) ∧ a (.wire 82 71) = a (.wire 1152 68) ∧ a (.virt 16398) = a (.wire 1152 69) ∧ a (.wire 82 71) = a (.wire 1152 70) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2219, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2219, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2220 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 82 71) = a (.wire 1152 72) ∧ a (.virt 16399) = a (.wire 1152 73) ∧ a (.wire 82 71) = a (.wire 1152 74) ∧ a (.wire 82 71) = a (.wire 1152 76) ∧ a (.virt 16400) = a (.wire 1152 77) ∧ a (.wire 82 71) = a (.wire 1152 78) ∧ a (.wire 82 71) = a (.wire 1153 0) ∧ a (.virt 16401) = a (.wire 1153 1) ∧ a (.wire 82 71) = a (.wire 1153 2) ∧ a (.wire 84 27) = a (.wire 1153 4) ∧ a (.virt 16570) = a (.wire 1153 5) ∧ a (.wire 84 27) = a (.wire 1153 6) ∧ a (.wire 84 27) = a (.wire 1153 8) ∧ a (.virt 16571) = a (.wire 1153 9) ∧ a (.wire 84 27) = a (.wire 1153 10) ∧ a (.wire 84 27) = a (.wire 1153 12) ∧ a (.virt 16572) = a (.wire 1153 13) ∧ a (.wire 84 27) = a (.wire 1153 14) ∧ a (.wire 84 27) = a (.wire 1153 16) ∧ a (.virt 16573) = a (.wire 1153 17) ∧ a (.wire 84 27) = a (.wire 1153 18) ∧ a (.wire 84 27) = a (.wire 1153 20) ∧ a (.virt 16574) = a (.wire 1153 21) ∧ a (.wire 84 27) = a (.wire 1153 22) ∧ a (.wire 84 27) = a (.wire 1153 24) ∧ a (.virt 16575) = a (.wire 1153 25) ∧ a (.wire 84 27) = a (.wire 1153 26) ∧ a (.wire 84 27) = a (.wire 1153 28) ∧ a (.virt 16576) = a (.wire 1153 29) ∧ a (.wire 84 27) = a (.wire 1153 30) ∧ a (.wire 84 27) = a (.wire 1153 32) ∧ a (.virt 16577) = a (.wire 1153 33) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2220, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2220, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2221 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 1153 34) ∧ a (.wire 84 27) = a (.wire 1153 36) ∧ a (.virt 16578) = a (.wire 1153 37) ∧ a (.wire 84 27) = a (.wire 1153 38) ∧ a (.wire 84 27) = a (.wire 1153 40) ∧ a (.virt 16579) = a (.wire 1153 41) ∧ a (.wire 84 27) = a (.wire 1153 42) ∧ a (.wire 84 27) = a (.wire 1153 44) ∧ a (.virt 16580) = a (.wire 1153 45) ∧ a (.wire 84 27) = a (.wire 1153 46) ∧ a (.wire 84 27) = a (.wire 1153 48) ∧ a (.virt 16581) = a (.wire 1153 49) ∧ a (.wire 84 27) = a (.wire 1153 50) ∧ a (.wire 84 27) = a (.wire 1153 52) ∧ a (.virt 16582) = a (.wire 1153 53) ∧ a (.wire 84 27) = a (.wire 1153 54) ∧ a (.wire 84 27) = a (.wire 1153 56) ∧ a (.virt 16583) = a (.wire 1153 57) ∧ a (.wire 84 27) = a (.wire 1153 58) ∧ a (.wire 84 27) = a (.wire 1153 60) ∧ a (.virt 16584) = a (.wire 1153 61) ∧ a (.wire 84 27) = a (.wire 1153 62) ∧ a (.wire 84 27) = a (.wire 1153 64) ∧ a (.virt 16585) = a (.wire 1153 65) ∧ a (.wire 84 27) = a (.wire 1153 66) ∧ a (.wire 84 27) = a (.wire 1153 68) ∧ a (.virt 16586) = a (.wire 1153 69) ∧ a (.wire 84 27) = a (.wire 1153 70) ∧ a (.wire 84 27) = a (.wire 1153 72) ∧ a (.virt 16587) = a (.wire 1153 73) ∧ a (.wire 84 27) = a (.wire 1153 74) ∧ a (.wire 84 27) = a (.wire 1153 76) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2221, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2221, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2222 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16588) = a (.wire 1153 77) ∧ a (.wire 84 27) = a (.wire 1153 78) ∧ a (.wire 84 27) = a (.wire 1154 0) ∧ a (.virt 16589) = a (.wire 1154 1) ∧ a (.wire 84 27) = a (.wire 1154 2) ∧ a (.wire 84 27) = a (.wire 1154 4) ∧ a (.virt 16590) = a (.wire 1154 5) ∧ a (.wire 84 27) = a (.wire 1154 6) ∧ a (.wire 84 27) = a (.wire 1154 8) ∧ a (.virt 16591) = a (.wire 1154 9) ∧ a (.wire 84 27) = a (.wire 1154 10) ∧ a (.wire 84 27) = a (.wire 1154 12) ∧ a (.virt 16592) = a (.wire 1154 13) ∧ a (.wire 84 27) = a (.wire 1154 14) ∧ a (.wire 84 27) = a (.wire 1154 16) ∧ a (.virt 16593) = a (.wire 1154 17) ∧ a (.wire 84 27) = a (.wire 1154 18) ∧ a (.wire 84 27) = a (.wire 1154 20) ∧ a (.virt 16594) = a (.wire 1154 21) ∧ a (.wire 84 27) = a (.wire 1154 22) ∧ a (.wire 84 27) = a (.wire 1154 24) ∧ a (.virt 16595) = a (.wire 1154 25) ∧ a (.wire 84 27) = a (.wire 1154 26) ∧ a (.wire 84 27) = a (.wire 1154 28) ∧ a (.virt 16596) = a (.wire 1154 29) ∧ a (.wire 84 27) = a (.wire 1154 30) ∧ a (.wire 84 27) = a (.wire 1154 32) ∧ a (.virt 16597) = a (.wire 1154 33) ∧ a (.wire 84 27) = a (.wire 1154 34) ∧ a (.wire 84 27) = a (.wire 1154 36) ∧ a (.virt 16598) = a (.wire 1154 37) ∧ a (.wire 84 27) = a (.wire 1154 38) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2222, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2222, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2223 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 27) = a (.wire 1154 40) ∧ a (.virt 16599) = a (.wire 1154 41) ∧ a (.wire 84 27) = a (.wire 1154 42) ∧ a (.wire 84 27) = a (.wire 1154 44) ∧ a (.virt 16600) = a (.wire 1154 45) ∧ a (.wire 84 27) = a (.wire 1154 46) ∧ a (.wire 84 27) = a (.wire 1154 48) ∧ a (.virt 16601) = a (.wire 1154 49) ∧ a (.wire 84 27) = a (.wire 1154 50) ∧ a (.wire 84 63) = a (.wire 1154 52) ∧ a (.virt 16770) = a (.wire 1154 53) ∧ a (.wire 84 63) = a (.wire 1154 54) ∧ a (.wire 84 63) = a (.wire 1154 56) ∧ a (.virt 16771) = a (.wire 1154 57) ∧ a (.wire 84 63) = a (.wire 1154 58) ∧ a (.wire 84 63) = a (.wire 1154 60) ∧ a (.virt 16772) = a (.wire 1154 61) ∧ a (.wire 84 63) = a (.wire 1154 62) ∧ a (.wire 84 63) = a (.wire 1154 64) ∧ a (.virt 16773) = a (.wire 1154 65) ∧ a (.wire 84 63) = a (.wire 1154 66) ∧ a (.wire 84 63) = a (.wire 1154 68) ∧ a (.virt 16774) = a (.wire 1154 69) ∧ a (.wire 84 63) = a (.wire 1154 70) ∧ a (.wire 84 63) = a (.wire 1154 72) ∧ a (.virt 16775) = a (.wire 1154 73) ∧ a (.wire 84 63) = a (.wire 1154 74) ∧ a (.wire 84 63) = a (.wire 1154 76) ∧ a (.virt 16776) = a (.wire 1154 77) ∧ a (.wire 84 63) = a (.wire 1154 78) ∧ a (.wire 84 63) = a (.wire 1155 0) ∧ a (.virt 16777) = a (.wire 1155 1) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2223, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2223, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2224 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 1155 2) ∧ a (.wire 84 63) = a (.wire 1155 4) ∧ a (.virt 16778) = a (.wire 1155 5) ∧ a (.wire 84 63) = a (.wire 1155 6) ∧ a (.wire 84 63) = a (.wire 1155 8) ∧ a (.virt 16779) = a (.wire 1155 9) ∧ a (.wire 84 63) = a (.wire 1155 10) ∧ a (.wire 84 63) = a (.wire 1155 12) ∧ a (.virt 16780) = a (.wire 1155 13) ∧ a (.wire 84 63) = a (.wire 1155 14) ∧ a (.wire 84 63) = a (.wire 1155 16) ∧ a (.virt 16781) = a (.wire 1155 17) ∧ a (.wire 84 63) = a (.wire 1155 18) ∧ a (.wire 84 63) = a (.wire 1155 20) ∧ a (.virt 16782) = a (.wire 1155 21) ∧ a (.wire 84 63) = a (.wire 1155 22) ∧ a (.wire 84 63) = a (.wire 1155 24) ∧ a (.virt 16783) = a (.wire 1155 25) ∧ a (.wire 84 63) = a (.wire 1155 26) ∧ a (.wire 84 63) = a (.wire 1155 28) ∧ a (.virt 16784) = a (.wire 1155 29) ∧ a (.wire 84 63) = a (.wire 1155 30) ∧ a (.wire 84 63) = a (.wire 1155 32) ∧ a (.virt 16785) = a (.wire 1155 33) ∧ a (.wire 84 63) = a (.wire 1155 34) ∧ a (.wire 84 63) = a (.wire 1155 36) ∧ a (.virt 16786) = a (.wire 1155 37) ∧ a (.wire 84 63) = a (.wire 1155 38) ∧ a (.wire 84 63) = a (.wire 1155 40) ∧ a (.virt 16787) = a (.wire 1155 41) ∧ a (.wire 84 63) = a (.wire 1155 42) ∧ a (.wire 84 63) = a (.wire 1155 44) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2224, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2224, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2225 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16788) = a (.wire 1155 45) ∧ a (.wire 84 63) = a (.wire 1155 46) ∧ a (.wire 84 63) = a (.wire 1155 48) ∧ a (.virt 16789) = a (.wire 1155 49) ∧ a (.wire 84 63) = a (.wire 1155 50) ∧ a (.wire 84 63) = a (.wire 1155 52) ∧ a (.virt 16790) = a (.wire 1155 53) ∧ a (.wire 84 63) = a (.wire 1155 54) ∧ a (.wire 84 63) = a (.wire 1155 56) ∧ a (.virt 16791) = a (.wire 1155 57) ∧ a (.wire 84 63) = a (.wire 1155 58) ∧ a (.wire 84 63) = a (.wire 1155 60) ∧ a (.virt 16792) = a (.wire 1155 61) ∧ a (.wire 84 63) = a (.wire 1155 62) ∧ a (.wire 84 63) = a (.wire 1155 64) ∧ a (.virt 16793) = a (.wire 1155 65) ∧ a (.wire 84 63) = a (.wire 1155 66) ∧ a (.wire 84 63) = a (.wire 1155 68) ∧ a (.virt 16794) = a (.wire 1155 69) ∧ a (.wire 84 63) = a (.wire 1155 70) ∧ a (.wire 84 63) = a (.wire 1155 72) ∧ a (.virt 16795) = a (.wire 1155 73) ∧ a (.wire 84 63) = a (.wire 1155 74) ∧ a (.wire 84 63) = a (.wire 1155 76) ∧ a (.virt 16796) = a (.wire 1155 77) ∧ a (.wire 84 63) = a (.wire 1155 78) ∧ a (.wire 84 63) = a (.wire 1156 0) ∧ a (.virt 16797) = a (.wire 1156 1) ∧ a (.wire 84 63) = a (.wire 1156 2) ∧ a (.wire 84 63) = a (.wire 1156 4) ∧ a (.virt 16798) = a (.wire 1156 5) ∧ a (.wire 84 63) = a (.wire 1156 6) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2225, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2225, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2226 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 84 63) = a (.wire 1156 8) ∧ a (.virt 16799) = a (.wire 1156 9) ∧ a (.wire 84 63) = a (.wire 1156 10) ∧ a (.wire 84 63) = a (.wire 1156 12) ∧ a (.virt 16800) = a (.wire 1156 13) ∧ a (.wire 84 63) = a (.wire 1156 14) ∧ a (.wire 84 63) = a (.wire 1156 16) ∧ a (.virt 16801) = a (.wire 1156 17) ∧ a (.wire 84 63) = a (.wire 1156 18) ∧ a (.wire 87 19) = a (.wire 1156 20) ∧ a (.virt 16970) = a (.wire 1156 21) ∧ a (.wire 87 19) = a (.wire 1156 22) ∧ a (.wire 87 19) = a (.wire 1156 24) ∧ a (.virt 16971) = a (.wire 1156 25) ∧ a (.wire 87 19) = a (.wire 1156 26) ∧ a (.wire 87 19) = a (.wire 1156 28) ∧ a (.virt 16972) = a (.wire 1156 29) ∧ a (.wire 87 19) = a (.wire 1156 30) ∧ a (.wire 87 19) = a (.wire 1156 32) ∧ a (.virt 16973) = a (.wire 1156 33) ∧ a (.wire 87 19) = a (.wire 1156 34) ∧ a (.wire 87 19) = a (.wire 1156 36) ∧ a (.virt 16974) = a (.wire 1156 37) ∧ a (.wire 87 19) = a (.wire 1156 38) ∧ a (.wire 87 19) = a (.wire 1156 40) ∧ a (.virt 16975) = a (.wire 1156 41) ∧ a (.wire 87 19) = a (.wire 1156 42) ∧ a (.wire 87 19) = a (.wire 1156 44) ∧ a (.virt 16976) = a (.wire 1156 45) ∧ a (.wire 87 19) = a (.wire 1156 46) ∧ a (.wire 87 19) = a (.wire 1156 48) ∧ a (.virt 16977) = a (.wire 1156 49) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2226, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2226, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2227 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1156 50) ∧ a (.wire 87 19) = a (.wire 1156 52) ∧ a (.virt 16978) = a (.wire 1156 53) ∧ a (.wire 87 19) = a (.wire 1156 54) ∧ a (.wire 87 19) = a (.wire 1156 56) ∧ a (.virt 16979) = a (.wire 1156 57) ∧ a (.wire 87 19) = a (.wire 1156 58) ∧ a (.wire 87 19) = a (.wire 1156 60) ∧ a (.virt 16980) = a (.wire 1156 61) ∧ a (.wire 87 19) = a (.wire 1156 62) ∧ a (.wire 87 19) = a (.wire 1156 64) ∧ a (.virt 16981) = a (.wire 1156 65) ∧ a (.wire 87 19) = a (.wire 1156 66) ∧ a (.wire 87 19) = a (.wire 1156 68) ∧ a (.virt 16982) = a (.wire 1156 69) ∧ a (.wire 87 19) = a (.wire 1156 70) ∧ a (.wire 87 19) = a (.wire 1156 72) ∧ a (.virt 16983) = a (.wire 1156 73) ∧ a (.wire 87 19) = a (.wire 1156 74) ∧ a (.wire 87 19) = a (.wire 1156 76) ∧ a (.virt 16984) = a (.wire 1156 77) ∧ a (.wire 87 19) = a (.wire 1156 78) ∧ a (.wire 87 19) = a (.wire 1157 0) ∧ a (.virt 16985) = a (.wire 1157 1) ∧ a (.wire 87 19) = a (.wire 1157 2) ∧ a (.wire 87 19) = a (.wire 1157 4) ∧ a (.virt 16986) = a (.wire 1157 5) ∧ a (.wire 87 19) = a (.wire 1157 6) ∧ a (.wire 87 19) = a (.wire 1157 8) ∧ a (.virt 16987) = a (.wire 1157 9) ∧ a (.wire 87 19) = a (.wire 1157 10) ∧ a (.wire 87 19) = a (.wire 1157 12) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2227, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2227, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2228 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 16988) = a (.wire 1157 13) ∧ a (.wire 87 19) = a (.wire 1157 14) ∧ a (.wire 87 19) = a (.wire 1157 16) ∧ a (.virt 16989) = a (.wire 1157 17) ∧ a (.wire 87 19) = a (.wire 1157 18) ∧ a (.wire 87 19) = a (.wire 1157 20) ∧ a (.virt 16990) = a (.wire 1157 21) ∧ a (.wire 87 19) = a (.wire 1157 22) ∧ a (.wire 87 19) = a (.wire 1157 24) ∧ a (.virt 16991) = a (.wire 1157 25) ∧ a (.wire 87 19) = a (.wire 1157 26) ∧ a (.wire 87 19) = a (.wire 1157 28) ∧ a (.virt 16992) = a (.wire 1157 29) ∧ a (.wire 87 19) = a (.wire 1157 30) ∧ a (.wire 87 19) = a (.wire 1157 32) ∧ a (.virt 16993) = a (.wire 1157 33) ∧ a (.wire 87 19) = a (.wire 1157 34) ∧ a (.wire 87 19) = a (.wire 1157 36) ∧ a (.virt 16994) = a (.wire 1157 37) ∧ a (.wire 87 19) = a (.wire 1157 38) ∧ a (.wire 87 19) = a (.wire 1157 40) ∧ a (.virt 16995) = a (.wire 1157 41) ∧ a (.wire 87 19) = a (.wire 1157 42) ∧ a (.wire 87 19) = a (.wire 1157 44) ∧ a (.virt 16996) = a (.wire 1157 45) ∧ a (.wire 87 19) = a (.wire 1157 46) ∧ a (.wire 87 19) = a (.wire 1157 48) ∧ a (.virt 16997) = a (.wire 1157 49) ∧ a (.wire 87 19) = a (.wire 1157 50) ∧ a (.wire 87 19) = a (.wire 1157 52) ∧ a (.virt 16998) = a (.wire 1157 53) ∧ a (.wire 87 19) = a (.wire 1157 54) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2228, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2228, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2229 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 19) = a (.wire 1157 56) ∧ a (.virt 16999) = a (.wire 1157 57) ∧ a (.wire 87 19) = a (.wire 1157 58) ∧ a (.wire 87 19) = a (.wire 1157 60) ∧ a (.virt 17000) = a (.wire 1157 61) ∧ a (.wire 87 19) = a (.wire 1157 62) ∧ a (.wire 87 19) = a (.wire 1157 64) ∧ a (.virt 17001) = a (.wire 1157 65) ∧ a (.wire 87 19) = a (.wire 1157 66) ∧ a (.wire 87 55) = a (.wire 1157 68) ∧ a (.virt 17170) = a (.wire 1157 69) ∧ a (.wire 87 55) = a (.wire 1157 70) ∧ a (.wire 87 55) = a (.wire 1157 72) ∧ a (.virt 17171) = a (.wire 1157 73) ∧ a (.wire 87 55) = a (.wire 1157 74) ∧ a (.wire 87 55) = a (.wire 1157 76) ∧ a (.virt 17172) = a (.wire 1157 77) ∧ a (.wire 87 55) = a (.wire 1157 78) ∧ a (.wire 87 55) = a (.wire 1158 0) ∧ a (.virt 17173) = a (.wire 1158 1) ∧ a (.wire 87 55) = a (.wire 1158 2) ∧ a (.wire 87 55) = a (.wire 1158 4) ∧ a (.virt 17174) = a (.wire 1158 5) ∧ a (.wire 87 55) = a (.wire 1158 6) ∧ a (.wire 87 55) = a (.wire 1158 8) ∧ a (.virt 17175) = a (.wire 1158 9) ∧ a (.wire 87 55) = a (.wire 1158 10) ∧ a (.wire 87 55) = a (.wire 1158 12) ∧ a (.virt 17176) = a (.wire 1158 13) ∧ a (.wire 87 55) = a (.wire 1158 14) ∧ a (.wire 87 55) = a (.wire 1158 16) ∧ a (.virt 17177) = a (.wire 1158 17) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2229, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ (List.mem_append_right _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2229, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2230 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1158 18) ∧ a (.wire 87 55) = a (.wire 1158 20) ∧ a (.virt 17178) = a (.wire 1158 21) ∧ a (.wire 87 55) = a (.wire 1158 22) ∧ a (.wire 87 55) = a (.wire 1158 24) ∧ a (.virt 17179) = a (.wire 1158 25) ∧ a (.wire 87 55) = a (.wire 1158 26) ∧ a (.wire 87 55) = a (.wire 1158 28) ∧ a (.virt 17180) = a (.wire 1158 29) ∧ a (.wire 87 55) = a (.wire 1158 30) ∧ a (.wire 87 55) = a (.wire 1158 32) ∧ a (.virt 17181) = a (.wire 1158 33) ∧ a (.wire 87 55) = a (.wire 1158 34) ∧ a (.wire 87 55) = a (.wire 1158 36) ∧ a (.virt 17182) = a (.wire 1158 37) ∧ a (.wire 87 55) = a (.wire 1158 38) ∧ a (.wire 87 55) = a (.wire 1158 40) ∧ a (.virt 17183) = a (.wire 1158 41) ∧ a (.wire 87 55) = a (.wire 1158 42) ∧ a (.wire 87 55) = a (.wire 1158 44) ∧ a (.virt 17184) = a (.wire 1158 45) ∧ a (.wire 87 55) = a (.wire 1158 46) ∧ a (.wire 87 55) = a (.wire 1158 48) ∧ a (.virt 17185) = a (.wire 1158 49) ∧ a (.wire 87 55) = a (.wire 1158 50) ∧ a (.wire 87 55) = a (.wire 1158 52) ∧ a (.virt 17186) = a (.wire 1158 53) ∧ a (.wire 87 55) = a (.wire 1158 54) ∧ a (.wire 87 55) = a (.wire 1158 56) ∧ a (.virt 17187) = a (.wire 1158 57) ∧ a (.wire 87 55) = a (.wire 1158 58) ∧ a (.wire 87 55) = a (.wire 1158 60) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2230, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq)))))))))))
-  simp only [publicBatchWrapper86.copies2230, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2231 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.virt 17188) = a (.wire 1158 61) ∧ a (.wire 87 55) = a (.wire 1158 62) ∧ a (.wire 87 55) = a (.wire 1158 64) ∧ a (.virt 17189) = a (.wire 1158 65) ∧ a (.wire 87 55) = a (.wire 1158 66) ∧ a (.wire 87 55) = a (.wire 1158 68) ∧ a (.virt 17190) = a (.wire 1158 69) ∧ a (.wire 87 55) = a (.wire 1158 70) ∧ a (.wire 87 55) = a (.wire 1158 72) ∧ a (.virt 17191) = a (.wire 1158 73) ∧ a (.wire 87 55) = a (.wire 1158 74) ∧ a (.wire 87 55) = a (.wire 1158 76) ∧ a (.virt 17192) = a (.wire 1158 77) ∧ a (.wire 87 55) = a (.wire 1158 78) ∧ a (.wire 87 55) = a (.wire 1159 0) ∧ a (.virt 17193) = a (.wire 1159 1) ∧ a (.wire 87 55) = a (.wire 1159 2) ∧ a (.wire 87 55) = a (.wire 1159 4) ∧ a (.virt 17194) = a (.wire 1159 5) ∧ a (.wire 87 55) = a (.wire 1159 6) ∧ a (.wire 87 55) = a (.wire 1159 8) ∧ a (.virt 17195) = a (.wire 1159 9) ∧ a (.wire 87 55) = a (.wire 1159 10) ∧ a (.wire 87 55) = a (.wire 1159 12) ∧ a (.virt 17196) = a (.wire 1159 13) ∧ a (.wire 87 55) = a (.wire 1159 14) ∧ a (.wire 87 55) = a (.wire 1159 16) ∧ a (.virt 17197) = a (.wire 1159 17) ∧ a (.wire 87 55) = a (.wire 1159 18) ∧ a (.wire 87 55) = a (.wire 1159 20) ∧ a (.virt 17198) = a (.wire 1159 21) ∧ a (.wire 87 55) = a (.wire 1159 22) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2231, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_left _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2231, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_copies2232 (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
-    a (.wire 87 55) = a (.wire 1159 24) ∧ a (.virt 17199) = a (.wire 1159 25) ∧ a (.wire 87 55) = a (.wire 1159 26) ∧ a (.wire 87 55) = a (.wire 1159 28) ∧ a (.virt 17200) = a (.wire 1159 29) ∧ a (.wire 87 55) = a (.wire 1159 30) ∧ a (.wire 87 55) = a (.wire 1159 32) ∧ a (.virt 17201) = a (.wire 1159 33) ∧ a (.wire 87 55) = a (.wire 1159 34) := by
-  have hc : ∀ q ∈ publicBatchWrapper86.copies2232, a q.1 = a q.2 := fun q hq => h.2.1 q (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ (List.mem_append_right _ hq))))))))))))
-  simp only [publicBatchWrapper86.copies2232, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hc
-  exact hc
-
-theorem publicBatchWrapper86_row0 : (publicBatchWrapper86 p).rows[0]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row1 : (publicBatchWrapper86 p).rows[1]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row2 : (publicBatchWrapper86 p).rows[2]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row3 : (publicBatchWrapper86 p).rows[3]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row4 : (publicBatchWrapper86 p).rows[4]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row5 : (publicBatchWrapper86 p).rows[5]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row6 : (publicBatchWrapper86 p).rows[6]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row7 : (publicBatchWrapper86 p).rows[7]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row8 : (publicBatchWrapper86 p).rows[8]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row9 : (publicBatchWrapper86 p).rows[9]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row10 : (publicBatchWrapper86 p).rows[10]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row11 : (publicBatchWrapper86 p).rows[11]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row12 : (publicBatchWrapper86 p).rows[12]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row13 : (publicBatchWrapper86 p).rows[13]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row14 : (publicBatchWrapper86 p).rows[14]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row15 : (publicBatchWrapper86 p).rows[15]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row16 : (publicBatchWrapper86 p).rows[16]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row17 : (publicBatchWrapper86 p).rows[17]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row18 : (publicBatchWrapper86 p).rows[18]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row19 : (publicBatchWrapper86 p).rows[19]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row20 : (publicBatchWrapper86 p).rows[20]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row21 : (publicBatchWrapper86 p).rows[21]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row22 : (publicBatchWrapper86 p).rows[22]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row23 : (publicBatchWrapper86 p).rows[23]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row24 : (publicBatchWrapper86 p).rows[24]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row25 : (publicBatchWrapper86 p).rows[25]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row26 : (publicBatchWrapper86 p).rows[26]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row27 : (publicBatchWrapper86 p).rows[27]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row28 : (publicBatchWrapper86 p).rows[28]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row29 : (publicBatchWrapper86 p).rows[29]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row30 : (publicBatchWrapper86 p).rows[30]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row31 : (publicBatchWrapper86 p).rows[31]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row32 : (publicBatchWrapper86 p).rows[32]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row33 : (publicBatchWrapper86 p).rows[33]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row34 : (publicBatchWrapper86 p).rows[34]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row35 : (publicBatchWrapper86 p).rows[35]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row36 : (publicBatchWrapper86 p).rows[36]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row37 : (publicBatchWrapper86 p).rows[37]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row38 : (publicBatchWrapper86 p).rows[38]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row39 : (publicBatchWrapper86 p).rows[39]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row40 : (publicBatchWrapper86 p).rows[40]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row41 : (publicBatchWrapper86 p).rows[41]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row42 : (publicBatchWrapper86 p).rows[42]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row43 : (publicBatchWrapper86 p).rows[43]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row44 : (publicBatchWrapper86 p).rows[44]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row45 : (publicBatchWrapper86 p).rows[45]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row46 : (publicBatchWrapper86 p).rows[46]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row47 : (publicBatchWrapper86 p).rows[47]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row48 : (publicBatchWrapper86 p).rows[48]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row49 : (publicBatchWrapper86 p).rows[49]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row50 : (publicBatchWrapper86 p).rows[50]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row51 : (publicBatchWrapper86 p).rows[51]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row52 : (publicBatchWrapper86 p).rows[52]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row53 : (publicBatchWrapper86 p).rows[53]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row54 : (publicBatchWrapper86 p).rows[54]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row55 : (publicBatchWrapper86 p).rows[55]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row56 : (publicBatchWrapper86 p).rows[56]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row57 : (publicBatchWrapper86 p).rows[57]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row58 : (publicBatchWrapper86 p).rows[58]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row59 : (publicBatchWrapper86 p).rows[59]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row60 : (publicBatchWrapper86 p).rows[60]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row61 : (publicBatchWrapper86 p).rows[61]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row62 : (publicBatchWrapper86 p).rows[62]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row63 : (publicBatchWrapper86 p).rows[63]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row64 : (publicBatchWrapper86 p).rows[64]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row65 : (publicBatchWrapper86 p).rows[65]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row66 : (publicBatchWrapper86 p).rows[66]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row67 : (publicBatchWrapper86 p).rows[67]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row68 : (publicBatchWrapper86 p).rows[68]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row69 : (publicBatchWrapper86 p).rows[69]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row70 : (publicBatchWrapper86 p).rows[70]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row71 : (publicBatchWrapper86 p).rows[71]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row72 : (publicBatchWrapper86 p).rows[72]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row73 : (publicBatchWrapper86 p).rows[73]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row74 : (publicBatchWrapper86 p).rows[74]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row75 : (publicBatchWrapper86 p).rows[75]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row76 : (publicBatchWrapper86 p).rows[76]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row77 : (publicBatchWrapper86 p).rows[77]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row78 : (publicBatchWrapper86 p).rows[78]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row79 : (publicBatchWrapper86 p).rows[79]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row80 : (publicBatchWrapper86 p).rows[80]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row81 : (publicBatchWrapper86 p).rows[81]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row82 : (publicBatchWrapper86 p).rows[82]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row83 : (publicBatchWrapper86 p).rows[83]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row84 : (publicBatchWrapper86 p).rows[84]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row85 : (publicBatchWrapper86 p).rows[85]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row86 : (publicBatchWrapper86 p).rows[86]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row87 : (publicBatchWrapper86 p).rows[87]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row88 : (publicBatchWrapper86 p).rows[88]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row89 : (publicBatchWrapper86 p).rows[89]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row90 : (publicBatchWrapper86 p).rows[90]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row91 : (publicBatchWrapper86 p).rows[91]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row92 : (publicBatchWrapper86 p).rows[92]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row93 : (publicBatchWrapper86 p).rows[93]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row94 : (publicBatchWrapper86 p).rows[94]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row95 : (publicBatchWrapper86 p).rows[95]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row96 : (publicBatchWrapper86 p).rows[96]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row97 : (publicBatchWrapper86 p).rows[97]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row98 : (publicBatchWrapper86 p).rows[98]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row99 : (publicBatchWrapper86 p).rows[99]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row100 : (publicBatchWrapper86 p).rows[100]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row101 : (publicBatchWrapper86 p).rows[101]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row102 : (publicBatchWrapper86 p).rows[102]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row103 : (publicBatchWrapper86 p).rows[103]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row104 : (publicBatchWrapper86 p).rows[104]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row105 : (publicBatchWrapper86 p).rows[105]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row106 : (publicBatchWrapper86 p).rows[106]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row107 : (publicBatchWrapper86 p).rows[107]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row108 : (publicBatchWrapper86 p).rows[108]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row109 : (publicBatchWrapper86 p).rows[109]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row110 : (publicBatchWrapper86 p).rows[110]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row111 : (publicBatchWrapper86 p).rows[111]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row112 : (publicBatchWrapper86 p).rows[112]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row113 : (publicBatchWrapper86 p).rows[113]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row114 : (publicBatchWrapper86 p).rows[114]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row115 : (publicBatchWrapper86 p).rows[115]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row116 : (publicBatchWrapper86 p).rows[116]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row117 : (publicBatchWrapper86 p).rows[117]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row118 : (publicBatchWrapper86 p).rows[118]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row119 : (publicBatchWrapper86 p).rows[119]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row120 : (publicBatchWrapper86 p).rows[120]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row121 : (publicBatchWrapper86 p).rows[121]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row122 : (publicBatchWrapper86 p).rows[122]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row123 : (publicBatchWrapper86 p).rows[123]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row124 : (publicBatchWrapper86 p).rows[124]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row125 : (publicBatchWrapper86 p).rows[125]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row126 : (publicBatchWrapper86 p).rows[126]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row127 : (publicBatchWrapper86 p).rows[127]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row128 : (publicBatchWrapper86 p).rows[128]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row129 : (publicBatchWrapper86 p).rows[129]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row130 : (publicBatchWrapper86 p).rows[130]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row131 : (publicBatchWrapper86 p).rows[131]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row132 : (publicBatchWrapper86 p).rows[132]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row133 : (publicBatchWrapper86 p).rows[133]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row134 : (publicBatchWrapper86 p).rows[134]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row135 : (publicBatchWrapper86 p).rows[135]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row136 : (publicBatchWrapper86 p).rows[136]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row137 : (publicBatchWrapper86 p).rows[137]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row138 : (publicBatchWrapper86 p).rows[138]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row139 : (publicBatchWrapper86 p).rows[139]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row140 : (publicBatchWrapper86 p).rows[140]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row141 : (publicBatchWrapper86 p).rows[141]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row142 : (publicBatchWrapper86 p).rows[142]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row143 : (publicBatchWrapper86 p).rows[143]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row144 : (publicBatchWrapper86 p).rows[144]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row145 : (publicBatchWrapper86 p).rows[145]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row146 : (publicBatchWrapper86 p).rows[146]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row147 : (publicBatchWrapper86 p).rows[147]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row148 : (publicBatchWrapper86 p).rows[148]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row149 : (publicBatchWrapper86 p).rows[149]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row150 : (publicBatchWrapper86 p).rows[150]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row151 : (publicBatchWrapper86 p).rows[151]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row152 : (publicBatchWrapper86 p).rows[152]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row153 : (publicBatchWrapper86 p).rows[153]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row154 : (publicBatchWrapper86 p).rows[154]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row155 : (publicBatchWrapper86 p).rows[155]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row156 : (publicBatchWrapper86 p).rows[156]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row157 : (publicBatchWrapper86 p).rows[157]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row158 : (publicBatchWrapper86 p).rows[158]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row159 : (publicBatchWrapper86 p).rows[159]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row160 : (publicBatchWrapper86 p).rows[160]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row161 : (publicBatchWrapper86 p).rows[161]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row162 : (publicBatchWrapper86 p).rows[162]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row163 : (publicBatchWrapper86 p).rows[163]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row164 : (publicBatchWrapper86 p).rows[164]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row165 : (publicBatchWrapper86 p).rows[165]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row166 : (publicBatchWrapper86 p).rows[166]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row167 : (publicBatchWrapper86 p).rows[167]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row168 : (publicBatchWrapper86 p).rows[168]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row169 : (publicBatchWrapper86 p).rows[169]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row170 : (publicBatchWrapper86 p).rows[170]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row171 : (publicBatchWrapper86 p).rows[171]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row172 : (publicBatchWrapper86 p).rows[172]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row173 : (publicBatchWrapper86 p).rows[173]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row174 : (publicBatchWrapper86 p).rows[174]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row175 : (publicBatchWrapper86 p).rows[175]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row176 : (publicBatchWrapper86 p).rows[176]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row177 : (publicBatchWrapper86 p).rows[177]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row178 : (publicBatchWrapper86 p).rows[178]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row179 : (publicBatchWrapper86 p).rows[179]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row180 : (publicBatchWrapper86 p).rows[180]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row181 : (publicBatchWrapper86 p).rows[181]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row182 : (publicBatchWrapper86 p).rows[182]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row183 : (publicBatchWrapper86 p).rows[183]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row184 : (publicBatchWrapper86 p).rows[184]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row185 : (publicBatchWrapper86 p).rows[185]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row186 : (publicBatchWrapper86 p).rows[186]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row187 : (publicBatchWrapper86 p).rows[187]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row188 : (publicBatchWrapper86 p).rows[188]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row189 : (publicBatchWrapper86 p).rows[189]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row190 : (publicBatchWrapper86 p).rows[190]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row191 : (publicBatchWrapper86 p).rows[191]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row192 : (publicBatchWrapper86 p).rows[192]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row193 : (publicBatchWrapper86 p).rows[193]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row194 : (publicBatchWrapper86 p).rows[194]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row195 : (publicBatchWrapper86 p).rows[195]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row196 : (publicBatchWrapper86 p).rows[196]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row197 : (publicBatchWrapper86 p).rows[197]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row198 : (publicBatchWrapper86 p).rows[198]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row199 : (publicBatchWrapper86 p).rows[199]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row200 : (publicBatchWrapper86 p).rows[200]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row201 : (publicBatchWrapper86 p).rows[201]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row202 : (publicBatchWrapper86 p).rows[202]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row203 : (publicBatchWrapper86 p).rows[203]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row204 : (publicBatchWrapper86 p).rows[204]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row205 : (publicBatchWrapper86 p).rows[205]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row206 : (publicBatchWrapper86 p).rows[206]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row207 : (publicBatchWrapper86 p).rows[207]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row208 : (publicBatchWrapper86 p).rows[208]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row209 : (publicBatchWrapper86 p).rows[209]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row210 : (publicBatchWrapper86 p).rows[210]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row211 : (publicBatchWrapper86 p).rows[211]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row212 : (publicBatchWrapper86 p).rows[212]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row213 : (publicBatchWrapper86 p).rows[213]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row214 : (publicBatchWrapper86 p).rows[214]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row215 : (publicBatchWrapper86 p).rows[215]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row216 : (publicBatchWrapper86 p).rows[216]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row217 : (publicBatchWrapper86 p).rows[217]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row218 : (publicBatchWrapper86 p).rows[218]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row219 : (publicBatchWrapper86 p).rows[219]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row220 : (publicBatchWrapper86 p).rows[220]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row221 : (publicBatchWrapper86 p).rows[221]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row222 : (publicBatchWrapper86 p).rows[222]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row223 : (publicBatchWrapper86 p).rows[223]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row224 : (publicBatchWrapper86 p).rows[224]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row225 : (publicBatchWrapper86 p).rows[225]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row226 : (publicBatchWrapper86 p).rows[226]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row227 : (publicBatchWrapper86 p).rows[227]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row228 : (publicBatchWrapper86 p).rows[228]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row229 : (publicBatchWrapper86 p).rows[229]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row230 : (publicBatchWrapper86 p).rows[230]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row231 : (publicBatchWrapper86 p).rows[231]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row232 : (publicBatchWrapper86 p).rows[232]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row233 : (publicBatchWrapper86 p).rows[233]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row234 : (publicBatchWrapper86 p).rows[234]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row235 : (publicBatchWrapper86 p).rows[235]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row236 : (publicBatchWrapper86 p).rows[236]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row237 : (publicBatchWrapper86 p).rows[237]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row238 : (publicBatchWrapper86 p).rows[238]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row239 : (publicBatchWrapper86 p).rows[239]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row240 : (publicBatchWrapper86 p).rows[240]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row241 : (publicBatchWrapper86 p).rows[241]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row242 : (publicBatchWrapper86 p).rows[242]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row243 : (publicBatchWrapper86 p).rows[243]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row244 : (publicBatchWrapper86 p).rows[244]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row245 : (publicBatchWrapper86 p).rows[245]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row246 : (publicBatchWrapper86 p).rows[246]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row247 : (publicBatchWrapper86 p).rows[247]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row248 : (publicBatchWrapper86 p).rows[248]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row249 : (publicBatchWrapper86 p).rows[249]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row250 : (publicBatchWrapper86 p).rows[250]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row251 : (publicBatchWrapper86 p).rows[251]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row252 : (publicBatchWrapper86 p).rows[252]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row253 : (publicBatchWrapper86 p).rows[253]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row254 : (publicBatchWrapper86 p).rows[254]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row255 : (publicBatchWrapper86 p).rows[255]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row256 : (publicBatchWrapper86 p).rows[256]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row257 : (publicBatchWrapper86 p).rows[257]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row258 : (publicBatchWrapper86 p).rows[258]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row259 : (publicBatchWrapper86 p).rows[259]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row260 : (publicBatchWrapper86 p).rows[260]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row261 : (publicBatchWrapper86 p).rows[261]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row262 : (publicBatchWrapper86 p).rows[262]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row263 : (publicBatchWrapper86 p).rows[263]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row264 : (publicBatchWrapper86 p).rows[264]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row265 : (publicBatchWrapper86 p).rows[265]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row266 : (publicBatchWrapper86 p).rows[266]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row267 : (publicBatchWrapper86 p).rows[267]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row268 : (publicBatchWrapper86 p).rows[268]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row269 : (publicBatchWrapper86 p).rows[269]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row270 : (publicBatchWrapper86 p).rows[270]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row271 : (publicBatchWrapper86 p).rows[271]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row272 : (publicBatchWrapper86 p).rows[272]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row273 : (publicBatchWrapper86 p).rows[273]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row274 : (publicBatchWrapper86 p).rows[274]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row275 : (publicBatchWrapper86 p).rows[275]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row276 : (publicBatchWrapper86 p).rows[276]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row277 : (publicBatchWrapper86 p).rows[277]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row278 : (publicBatchWrapper86 p).rows[278]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row279 : (publicBatchWrapper86 p).rows[279]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row280 : (publicBatchWrapper86 p).rows[280]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row281 : (publicBatchWrapper86 p).rows[281]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row282 : (publicBatchWrapper86 p).rows[282]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row283 : (publicBatchWrapper86 p).rows[283]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row284 : (publicBatchWrapper86 p).rows[284]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row285 : (publicBatchWrapper86 p).rows[285]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row286 : (publicBatchWrapper86 p).rows[286]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row287 : (publicBatchWrapper86 p).rows[287]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row288 : (publicBatchWrapper86 p).rows[288]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row289 : (publicBatchWrapper86 p).rows[289]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row290 : (publicBatchWrapper86 p).rows[290]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row291 : (publicBatchWrapper86 p).rows[291]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row292 : (publicBatchWrapper86 p).rows[292]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row293 : (publicBatchWrapper86 p).rows[293]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row294 : (publicBatchWrapper86 p).rows[294]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row295 : (publicBatchWrapper86 p).rows[295]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row296 : (publicBatchWrapper86 p).rows[296]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row297 : (publicBatchWrapper86 p).rows[297]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row298 : (publicBatchWrapper86 p).rows[298]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row299 : (publicBatchWrapper86 p).rows[299]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row300 : (publicBatchWrapper86 p).rows[300]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row301 : (publicBatchWrapper86 p).rows[301]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row302 : (publicBatchWrapper86 p).rows[302]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row303 : (publicBatchWrapper86 p).rows[303]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row304 : (publicBatchWrapper86 p).rows[304]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row305 : (publicBatchWrapper86 p).rows[305]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row306 : (publicBatchWrapper86 p).rows[306]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row307 : (publicBatchWrapper86 p).rows[307]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row308 : (publicBatchWrapper86 p).rows[308]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row309 : (publicBatchWrapper86 p).rows[309]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row310 : (publicBatchWrapper86 p).rows[310]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row311 : (publicBatchWrapper86 p).rows[311]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row312 : (publicBatchWrapper86 p).rows[312]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row313 : (publicBatchWrapper86 p).rows[313]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row314 : (publicBatchWrapper86 p).rows[314]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row315 : (publicBatchWrapper86 p).rows[315]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row316 : (publicBatchWrapper86 p).rows[316]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row317 : (publicBatchWrapper86 p).rows[317]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row318 : (publicBatchWrapper86 p).rows[318]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row319 : (publicBatchWrapper86 p).rows[319]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row320 : (publicBatchWrapper86 p).rows[320]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row321 : (publicBatchWrapper86 p).rows[321]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row322 : (publicBatchWrapper86 p).rows[322]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row323 : (publicBatchWrapper86 p).rows[323]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row324 : (publicBatchWrapper86 p).rows[324]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row325 : (publicBatchWrapper86 p).rows[325]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row326 : (publicBatchWrapper86 p).rows[326]? = some ⟨.arithmetic 20, [1, 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row327 : (publicBatchWrapper86 p).rows[327]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row328 : (publicBatchWrapper86 p).rows[328]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row329 : (publicBatchWrapper86 p).rows[329]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row330 : (publicBatchWrapper86 p).rows[330]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row331 : (publicBatchWrapper86 p).rows[331]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row332 : (publicBatchWrapper86 p).rows[332]? = some ⟨.arithmetic 20, [(-1), 1]⟩ := rfl
-
-theorem publicBatchWrapper86_row333 : (publicBatchWrapper86 p).rows[333]? = some ⟨.arithmetic 20, [1, (-1)]⟩ := rfl
-
-theorem publicBatchWrapper86_row334 : (publicBatchWrapper86 p).rows[334]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row335 : (publicBatchWrapper86 p).rows[335]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row336 : (publicBatchWrapper86 p).rows[336]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row337 : (publicBatchWrapper86 p).rows[337]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row338 : (publicBatchWrapper86 p).rows[338]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row339 : (publicBatchWrapper86 p).rows[339]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row340 : (publicBatchWrapper86 p).rows[340]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row341 : (publicBatchWrapper86 p).rows[341]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row342 : (publicBatchWrapper86 p).rows[342]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row343 : (publicBatchWrapper86 p).rows[343]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row344 : (publicBatchWrapper86 p).rows[344]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row345 : (publicBatchWrapper86 p).rows[345]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row346 : (publicBatchWrapper86 p).rows[346]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row347 : (publicBatchWrapper86 p).rows[347]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row348 : (publicBatchWrapper86 p).rows[348]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row349 : (publicBatchWrapper86 p).rows[349]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row350 : (publicBatchWrapper86 p).rows[350]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row351 : (publicBatchWrapper86 p).rows[351]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row352 : (publicBatchWrapper86 p).rows[352]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row353 : (publicBatchWrapper86 p).rows[353]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row354 : (publicBatchWrapper86 p).rows[354]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row355 : (publicBatchWrapper86 p).rows[355]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row356 : (publicBatchWrapper86 p).rows[356]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row357 : (publicBatchWrapper86 p).rows[357]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row358 : (publicBatchWrapper86 p).rows[358]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row359 : (publicBatchWrapper86 p).rows[359]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row360 : (publicBatchWrapper86 p).rows[360]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row361 : (publicBatchWrapper86 p).rows[361]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row362 : (publicBatchWrapper86 p).rows[362]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row363 : (publicBatchWrapper86 p).rows[363]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row364 : (publicBatchWrapper86 p).rows[364]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row365 : (publicBatchWrapper86 p).rows[365]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row366 : (publicBatchWrapper86 p).rows[366]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row367 : (publicBatchWrapper86 p).rows[367]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row368 : (publicBatchWrapper86 p).rows[368]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row369 : (publicBatchWrapper86 p).rows[369]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row370 : (publicBatchWrapper86 p).rows[370]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row371 : (publicBatchWrapper86 p).rows[371]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row372 : (publicBatchWrapper86 p).rows[372]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row373 : (publicBatchWrapper86 p).rows[373]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row374 : (publicBatchWrapper86 p).rows[374]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row375 : (publicBatchWrapper86 p).rows[375]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row376 : (publicBatchWrapper86 p).rows[376]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row377 : (publicBatchWrapper86 p).rows[377]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row378 : (publicBatchWrapper86 p).rows[378]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row379 : (publicBatchWrapper86 p).rows[379]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row380 : (publicBatchWrapper86 p).rows[380]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row381 : (publicBatchWrapper86 p).rows[381]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row382 : (publicBatchWrapper86 p).rows[382]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row383 : (publicBatchWrapper86 p).rows[383]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row384 : (publicBatchWrapper86 p).rows[384]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row385 : (publicBatchWrapper86 p).rows[385]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row386 : (publicBatchWrapper86 p).rows[386]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row387 : (publicBatchWrapper86 p).rows[387]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row388 : (publicBatchWrapper86 p).rows[388]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row389 : (publicBatchWrapper86 p).rows[389]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row390 : (publicBatchWrapper86 p).rows[390]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row391 : (publicBatchWrapper86 p).rows[391]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row392 : (publicBatchWrapper86 p).rows[392]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row393 : (publicBatchWrapper86 p).rows[393]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row394 : (publicBatchWrapper86 p).rows[394]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row395 : (publicBatchWrapper86 p).rows[395]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row396 : (publicBatchWrapper86 p).rows[396]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row397 : (publicBatchWrapper86 p).rows[397]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row398 : (publicBatchWrapper86 p).rows[398]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row399 : (publicBatchWrapper86 p).rows[399]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row400 : (publicBatchWrapper86 p).rows[400]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row401 : (publicBatchWrapper86 p).rows[401]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row402 : (publicBatchWrapper86 p).rows[402]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row403 : (publicBatchWrapper86 p).rows[403]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row404 : (publicBatchWrapper86 p).rows[404]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row405 : (publicBatchWrapper86 p).rows[405]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row406 : (publicBatchWrapper86 p).rows[406]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row407 : (publicBatchWrapper86 p).rows[407]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row408 : (publicBatchWrapper86 p).rows[408]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row409 : (publicBatchWrapper86 p).rows[409]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row410 : (publicBatchWrapper86 p).rows[410]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row411 : (publicBatchWrapper86 p).rows[411]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row412 : (publicBatchWrapper86 p).rows[412]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row413 : (publicBatchWrapper86 p).rows[413]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row414 : (publicBatchWrapper86 p).rows[414]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row415 : (publicBatchWrapper86 p).rows[415]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row416 : (publicBatchWrapper86 p).rows[416]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row417 : (publicBatchWrapper86 p).rows[417]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row418 : (publicBatchWrapper86 p).rows[418]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row419 : (publicBatchWrapper86 p).rows[419]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row420 : (publicBatchWrapper86 p).rows[420]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row421 : (publicBatchWrapper86 p).rows[421]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row422 : (publicBatchWrapper86 p).rows[422]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row423 : (publicBatchWrapper86 p).rows[423]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row424 : (publicBatchWrapper86 p).rows[424]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row425 : (publicBatchWrapper86 p).rows[425]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row426 : (publicBatchWrapper86 p).rows[426]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row427 : (publicBatchWrapper86 p).rows[427]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row428 : (publicBatchWrapper86 p).rows[428]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row429 : (publicBatchWrapper86 p).rows[429]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row430 : (publicBatchWrapper86 p).rows[430]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row431 : (publicBatchWrapper86 p).rows[431]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row432 : (publicBatchWrapper86 p).rows[432]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row433 : (publicBatchWrapper86 p).rows[433]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row434 : (publicBatchWrapper86 p).rows[434]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row435 : (publicBatchWrapper86 p).rows[435]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row436 : (publicBatchWrapper86 p).rows[436]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row437 : (publicBatchWrapper86 p).rows[437]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row438 : (publicBatchWrapper86 p).rows[438]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row439 : (publicBatchWrapper86 p).rows[439]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row440 : (publicBatchWrapper86 p).rows[440]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row441 : (publicBatchWrapper86 p).rows[441]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row442 : (publicBatchWrapper86 p).rows[442]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row443 : (publicBatchWrapper86 p).rows[443]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row444 : (publicBatchWrapper86 p).rows[444]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row445 : (publicBatchWrapper86 p).rows[445]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row446 : (publicBatchWrapper86 p).rows[446]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row447 : (publicBatchWrapper86 p).rows[447]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row448 : (publicBatchWrapper86 p).rows[448]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row449 : (publicBatchWrapper86 p).rows[449]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row450 : (publicBatchWrapper86 p).rows[450]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row451 : (publicBatchWrapper86 p).rows[451]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row452 : (publicBatchWrapper86 p).rows[452]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row453 : (publicBatchWrapper86 p).rows[453]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row454 : (publicBatchWrapper86 p).rows[454]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row455 : (publicBatchWrapper86 p).rows[455]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row456 : (publicBatchWrapper86 p).rows[456]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row457 : (publicBatchWrapper86 p).rows[457]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row458 : (publicBatchWrapper86 p).rows[458]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row459 : (publicBatchWrapper86 p).rows[459]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row460 : (publicBatchWrapper86 p).rows[460]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row461 : (publicBatchWrapper86 p).rows[461]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row462 : (publicBatchWrapper86 p).rows[462]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row463 : (publicBatchWrapper86 p).rows[463]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row464 : (publicBatchWrapper86 p).rows[464]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row465 : (publicBatchWrapper86 p).rows[465]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row466 : (publicBatchWrapper86 p).rows[466]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row467 : (publicBatchWrapper86 p).rows[467]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row468 : (publicBatchWrapper86 p).rows[468]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row469 : (publicBatchWrapper86 p).rows[469]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row470 : (publicBatchWrapper86 p).rows[470]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row471 : (publicBatchWrapper86 p).rows[471]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row472 : (publicBatchWrapper86 p).rows[472]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row473 : (publicBatchWrapper86 p).rows[473]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row474 : (publicBatchWrapper86 p).rows[474]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row475 : (publicBatchWrapper86 p).rows[475]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row476 : (publicBatchWrapper86 p).rows[476]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row477 : (publicBatchWrapper86 p).rows[477]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row478 : (publicBatchWrapper86 p).rows[478]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row479 : (publicBatchWrapper86 p).rows[479]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row480 : (publicBatchWrapper86 p).rows[480]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row481 : (publicBatchWrapper86 p).rows[481]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row482 : (publicBatchWrapper86 p).rows[482]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row483 : (publicBatchWrapper86 p).rows[483]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row484 : (publicBatchWrapper86 p).rows[484]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row485 : (publicBatchWrapper86 p).rows[485]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row486 : (publicBatchWrapper86 p).rows[486]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row487 : (publicBatchWrapper86 p).rows[487]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row488 : (publicBatchWrapper86 p).rows[488]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row489 : (publicBatchWrapper86 p).rows[489]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row490 : (publicBatchWrapper86 p).rows[490]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row491 : (publicBatchWrapper86 p).rows[491]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row492 : (publicBatchWrapper86 p).rows[492]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row493 : (publicBatchWrapper86 p).rows[493]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row494 : (publicBatchWrapper86 p).rows[494]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row495 : (publicBatchWrapper86 p).rows[495]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row496 : (publicBatchWrapper86 p).rows[496]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row497 : (publicBatchWrapper86 p).rows[497]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row498 : (publicBatchWrapper86 p).rows[498]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row499 : (publicBatchWrapper86 p).rows[499]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row500 : (publicBatchWrapper86 p).rows[500]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row501 : (publicBatchWrapper86 p).rows[501]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row502 : (publicBatchWrapper86 p).rows[502]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row503 : (publicBatchWrapper86 p).rows[503]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row504 : (publicBatchWrapper86 p).rows[504]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row505 : (publicBatchWrapper86 p).rows[505]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row506 : (publicBatchWrapper86 p).rows[506]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row507 : (publicBatchWrapper86 p).rows[507]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row508 : (publicBatchWrapper86 p).rows[508]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row509 : (publicBatchWrapper86 p).rows[509]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row510 : (publicBatchWrapper86 p).rows[510]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
-theorem publicBatchWrapper86_row511 : (publicBatchWrapper86 p).rows[511]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
-
 theorem publicBatchWrapper86_row512 : (publicBatchWrapper86 p).rows[512]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
 
 theorem publicBatchWrapper86_row513 : (publicBatchWrapper86 p).rows[513]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
@@ -3305,5 +361,608 @@ theorem publicBatchWrapper86_row677 : (publicBatchWrapper86 p).rows[677]? = some
 theorem publicBatchWrapper86_row678 : (publicBatchWrapper86 p).rows[678]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
 
 theorem publicBatchWrapper86_row679 : (publicBatchWrapper86 p).rows[679]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row680 : (publicBatchWrapper86 p).rows[680]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row681 : (publicBatchWrapper86 p).rows[681]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row682 : (publicBatchWrapper86 p).rows[682]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row683 : (publicBatchWrapper86 p).rows[683]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row684 : (publicBatchWrapper86 p).rows[684]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row685 : (publicBatchWrapper86 p).rows[685]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row686 : (publicBatchWrapper86 p).rows[686]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row687 : (publicBatchWrapper86 p).rows[687]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row688 : (publicBatchWrapper86 p).rows[688]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row689 : (publicBatchWrapper86 p).rows[689]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row690 : (publicBatchWrapper86 p).rows[690]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row691 : (publicBatchWrapper86 p).rows[691]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row692 : (publicBatchWrapper86 p).rows[692]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row693 : (publicBatchWrapper86 p).rows[693]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row694 : (publicBatchWrapper86 p).rows[694]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row695 : (publicBatchWrapper86 p).rows[695]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row696 : (publicBatchWrapper86 p).rows[696]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row697 : (publicBatchWrapper86 p).rows[697]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row698 : (publicBatchWrapper86 p).rows[698]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row699 : (publicBatchWrapper86 p).rows[699]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row700 : (publicBatchWrapper86 p).rows[700]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row701 : (publicBatchWrapper86 p).rows[701]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row702 : (publicBatchWrapper86 p).rows[702]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row703 : (publicBatchWrapper86 p).rows[703]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row704 : (publicBatchWrapper86 p).rows[704]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row705 : (publicBatchWrapper86 p).rows[705]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row706 : (publicBatchWrapper86 p).rows[706]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row707 : (publicBatchWrapper86 p).rows[707]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row708 : (publicBatchWrapper86 p).rows[708]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row709 : (publicBatchWrapper86 p).rows[709]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row710 : (publicBatchWrapper86 p).rows[710]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row711 : (publicBatchWrapper86 p).rows[711]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row712 : (publicBatchWrapper86 p).rows[712]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row713 : (publicBatchWrapper86 p).rows[713]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row714 : (publicBatchWrapper86 p).rows[714]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row715 : (publicBatchWrapper86 p).rows[715]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row716 : (publicBatchWrapper86 p).rows[716]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row717 : (publicBatchWrapper86 p).rows[717]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row718 : (publicBatchWrapper86 p).rows[718]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row719 : (publicBatchWrapper86 p).rows[719]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row720 : (publicBatchWrapper86 p).rows[720]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row721 : (publicBatchWrapper86 p).rows[721]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row722 : (publicBatchWrapper86 p).rows[722]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row723 : (publicBatchWrapper86 p).rows[723]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row724 : (publicBatchWrapper86 p).rows[724]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row725 : (publicBatchWrapper86 p).rows[725]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row726 : (publicBatchWrapper86 p).rows[726]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row727 : (publicBatchWrapper86 p).rows[727]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row728 : (publicBatchWrapper86 p).rows[728]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row729 : (publicBatchWrapper86 p).rows[729]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row730 : (publicBatchWrapper86 p).rows[730]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row731 : (publicBatchWrapper86 p).rows[731]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row732 : (publicBatchWrapper86 p).rows[732]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row733 : (publicBatchWrapper86 p).rows[733]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row734 : (publicBatchWrapper86 p).rows[734]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row735 : (publicBatchWrapper86 p).rows[735]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row736 : (publicBatchWrapper86 p).rows[736]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row737 : (publicBatchWrapper86 p).rows[737]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row738 : (publicBatchWrapper86 p).rows[738]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row739 : (publicBatchWrapper86 p).rows[739]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row740 : (publicBatchWrapper86 p).rows[740]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row741 : (publicBatchWrapper86 p).rows[741]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row742 : (publicBatchWrapper86 p).rows[742]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row743 : (publicBatchWrapper86 p).rows[743]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row744 : (publicBatchWrapper86 p).rows[744]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row745 : (publicBatchWrapper86 p).rows[745]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row746 : (publicBatchWrapper86 p).rows[746]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row747 : (publicBatchWrapper86 p).rows[747]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row748 : (publicBatchWrapper86 p).rows[748]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row749 : (publicBatchWrapper86 p).rows[749]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row750 : (publicBatchWrapper86 p).rows[750]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row751 : (publicBatchWrapper86 p).rows[751]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row752 : (publicBatchWrapper86 p).rows[752]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row753 : (publicBatchWrapper86 p).rows[753]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row754 : (publicBatchWrapper86 p).rows[754]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row755 : (publicBatchWrapper86 p).rows[755]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row756 : (publicBatchWrapper86 p).rows[756]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row757 : (publicBatchWrapper86 p).rows[757]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row758 : (publicBatchWrapper86 p).rows[758]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row759 : (publicBatchWrapper86 p).rows[759]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row760 : (publicBatchWrapper86 p).rows[760]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row761 : (publicBatchWrapper86 p).rows[761]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row762 : (publicBatchWrapper86 p).rows[762]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row763 : (publicBatchWrapper86 p).rows[763]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row764 : (publicBatchWrapper86 p).rows[764]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row765 : (publicBatchWrapper86 p).rows[765]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row766 : (publicBatchWrapper86 p).rows[766]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row767 : (publicBatchWrapper86 p).rows[767]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row768 : (publicBatchWrapper86 p).rows[768]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row769 : (publicBatchWrapper86 p).rows[769]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row770 : (publicBatchWrapper86 p).rows[770]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row771 : (publicBatchWrapper86 p).rows[771]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row772 : (publicBatchWrapper86 p).rows[772]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row773 : (publicBatchWrapper86 p).rows[773]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row774 : (publicBatchWrapper86 p).rows[774]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row775 : (publicBatchWrapper86 p).rows[775]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row776 : (publicBatchWrapper86 p).rows[776]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row777 : (publicBatchWrapper86 p).rows[777]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row778 : (publicBatchWrapper86 p).rows[778]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row779 : (publicBatchWrapper86 p).rows[779]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row780 : (publicBatchWrapper86 p).rows[780]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row781 : (publicBatchWrapper86 p).rows[781]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row782 : (publicBatchWrapper86 p).rows[782]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row783 : (publicBatchWrapper86 p).rows[783]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row784 : (publicBatchWrapper86 p).rows[784]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row785 : (publicBatchWrapper86 p).rows[785]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row786 : (publicBatchWrapper86 p).rows[786]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row787 : (publicBatchWrapper86 p).rows[787]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row788 : (publicBatchWrapper86 p).rows[788]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row789 : (publicBatchWrapper86 p).rows[789]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row790 : (publicBatchWrapper86 p).rows[790]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row791 : (publicBatchWrapper86 p).rows[791]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row792 : (publicBatchWrapper86 p).rows[792]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row793 : (publicBatchWrapper86 p).rows[793]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row794 : (publicBatchWrapper86 p).rows[794]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row795 : (publicBatchWrapper86 p).rows[795]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row796 : (publicBatchWrapper86 p).rows[796]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row797 : (publicBatchWrapper86 p).rows[797]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row798 : (publicBatchWrapper86 p).rows[798]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row799 : (publicBatchWrapper86 p).rows[799]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row800 : (publicBatchWrapper86 p).rows[800]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row801 : (publicBatchWrapper86 p).rows[801]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row802 : (publicBatchWrapper86 p).rows[802]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row803 : (publicBatchWrapper86 p).rows[803]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row804 : (publicBatchWrapper86 p).rows[804]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row805 : (publicBatchWrapper86 p).rows[805]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row806 : (publicBatchWrapper86 p).rows[806]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row807 : (publicBatchWrapper86 p).rows[807]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row808 : (publicBatchWrapper86 p).rows[808]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row809 : (publicBatchWrapper86 p).rows[809]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row810 : (publicBatchWrapper86 p).rows[810]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row811 : (publicBatchWrapper86 p).rows[811]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row812 : (publicBatchWrapper86 p).rows[812]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row813 : (publicBatchWrapper86 p).rows[813]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row814 : (publicBatchWrapper86 p).rows[814]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row815 : (publicBatchWrapper86 p).rows[815]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row816 : (publicBatchWrapper86 p).rows[816]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row817 : (publicBatchWrapper86 p).rows[817]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row818 : (publicBatchWrapper86 p).rows[818]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row819 : (publicBatchWrapper86 p).rows[819]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row820 : (publicBatchWrapper86 p).rows[820]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row821 : (publicBatchWrapper86 p).rows[821]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row822 : (publicBatchWrapper86 p).rows[822]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row823 : (publicBatchWrapper86 p).rows[823]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row824 : (publicBatchWrapper86 p).rows[824]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row825 : (publicBatchWrapper86 p).rows[825]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row826 : (publicBatchWrapper86 p).rows[826]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row827 : (publicBatchWrapper86 p).rows[827]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row828 : (publicBatchWrapper86 p).rows[828]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row829 : (publicBatchWrapper86 p).rows[829]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row830 : (publicBatchWrapper86 p).rows[830]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row831 : (publicBatchWrapper86 p).rows[831]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row832 : (publicBatchWrapper86 p).rows[832]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row833 : (publicBatchWrapper86 p).rows[833]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row834 : (publicBatchWrapper86 p).rows[834]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row835 : (publicBatchWrapper86 p).rows[835]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row836 : (publicBatchWrapper86 p).rows[836]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row837 : (publicBatchWrapper86 p).rows[837]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row838 : (publicBatchWrapper86 p).rows[838]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row839 : (publicBatchWrapper86 p).rows[839]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row840 : (publicBatchWrapper86 p).rows[840]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row841 : (publicBatchWrapper86 p).rows[841]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row842 : (publicBatchWrapper86 p).rows[842]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row843 : (publicBatchWrapper86 p).rows[843]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row844 : (publicBatchWrapper86 p).rows[844]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row845 : (publicBatchWrapper86 p).rows[845]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row846 : (publicBatchWrapper86 p).rows[846]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row847 : (publicBatchWrapper86 p).rows[847]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row848 : (publicBatchWrapper86 p).rows[848]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row849 : (publicBatchWrapper86 p).rows[849]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row850 : (publicBatchWrapper86 p).rows[850]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row851 : (publicBatchWrapper86 p).rows[851]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row852 : (publicBatchWrapper86 p).rows[852]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row853 : (publicBatchWrapper86 p).rows[853]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row854 : (publicBatchWrapper86 p).rows[854]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row855 : (publicBatchWrapper86 p).rows[855]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row856 : (publicBatchWrapper86 p).rows[856]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row857 : (publicBatchWrapper86 p).rows[857]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row858 : (publicBatchWrapper86 p).rows[858]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row859 : (publicBatchWrapper86 p).rows[859]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row860 : (publicBatchWrapper86 p).rows[860]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row861 : (publicBatchWrapper86 p).rows[861]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row862 : (publicBatchWrapper86 p).rows[862]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row863 : (publicBatchWrapper86 p).rows[863]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row864 : (publicBatchWrapper86 p).rows[864]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row865 : (publicBatchWrapper86 p).rows[865]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row866 : (publicBatchWrapper86 p).rows[866]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row867 : (publicBatchWrapper86 p).rows[867]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row868 : (publicBatchWrapper86 p).rows[868]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row869 : (publicBatchWrapper86 p).rows[869]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row870 : (publicBatchWrapper86 p).rows[870]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row871 : (publicBatchWrapper86 p).rows[871]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row872 : (publicBatchWrapper86 p).rows[872]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row873 : (publicBatchWrapper86 p).rows[873]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row874 : (publicBatchWrapper86 p).rows[874]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row875 : (publicBatchWrapper86 p).rows[875]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row876 : (publicBatchWrapper86 p).rows[876]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row877 : (publicBatchWrapper86 p).rows[877]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row878 : (publicBatchWrapper86 p).rows[878]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row879 : (publicBatchWrapper86 p).rows[879]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row880 : (publicBatchWrapper86 p).rows[880]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row881 : (publicBatchWrapper86 p).rows[881]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row882 : (publicBatchWrapper86 p).rows[882]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row883 : (publicBatchWrapper86 p).rows[883]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row884 : (publicBatchWrapper86 p).rows[884]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row885 : (publicBatchWrapper86 p).rows[885]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row886 : (publicBatchWrapper86 p).rows[886]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row887 : (publicBatchWrapper86 p).rows[887]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row888 : (publicBatchWrapper86 p).rows[888]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row889 : (publicBatchWrapper86 p).rows[889]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row890 : (publicBatchWrapper86 p).rows[890]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row891 : (publicBatchWrapper86 p).rows[891]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row892 : (publicBatchWrapper86 p).rows[892]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row893 : (publicBatchWrapper86 p).rows[893]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row894 : (publicBatchWrapper86 p).rows[894]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row895 : (publicBatchWrapper86 p).rows[895]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row896 : (publicBatchWrapper86 p).rows[896]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row897 : (publicBatchWrapper86 p).rows[897]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row898 : (publicBatchWrapper86 p).rows[898]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row899 : (publicBatchWrapper86 p).rows[899]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row900 : (publicBatchWrapper86 p).rows[900]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row901 : (publicBatchWrapper86 p).rows[901]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row902 : (publicBatchWrapper86 p).rows[902]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row903 : (publicBatchWrapper86 p).rows[903]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row904 : (publicBatchWrapper86 p).rows[904]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row905 : (publicBatchWrapper86 p).rows[905]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row906 : (publicBatchWrapper86 p).rows[906]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row907 : (publicBatchWrapper86 p).rows[907]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row908 : (publicBatchWrapper86 p).rows[908]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row909 : (publicBatchWrapper86 p).rows[909]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row910 : (publicBatchWrapper86 p).rows[910]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row911 : (publicBatchWrapper86 p).rows[911]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row912 : (publicBatchWrapper86 p).rows[912]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row913 : (publicBatchWrapper86 p).rows[913]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row914 : (publicBatchWrapper86 p).rows[914]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row915 : (publicBatchWrapper86 p).rows[915]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row916 : (publicBatchWrapper86 p).rows[916]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row917 : (publicBatchWrapper86 p).rows[917]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row918 : (publicBatchWrapper86 p).rows[918]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row919 : (publicBatchWrapper86 p).rows[919]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row920 : (publicBatchWrapper86 p).rows[920]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row921 : (publicBatchWrapper86 p).rows[921]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row922 : (publicBatchWrapper86 p).rows[922]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row923 : (publicBatchWrapper86 p).rows[923]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row924 : (publicBatchWrapper86 p).rows[924]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row925 : (publicBatchWrapper86 p).rows[925]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row926 : (publicBatchWrapper86 p).rows[926]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row927 : (publicBatchWrapper86 p).rows[927]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row928 : (publicBatchWrapper86 p).rows[928]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row929 : (publicBatchWrapper86 p).rows[929]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row930 : (publicBatchWrapper86 p).rows[930]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row931 : (publicBatchWrapper86 p).rows[931]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row932 : (publicBatchWrapper86 p).rows[932]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row933 : (publicBatchWrapper86 p).rows[933]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row934 : (publicBatchWrapper86 p).rows[934]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row935 : (publicBatchWrapper86 p).rows[935]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row936 : (publicBatchWrapper86 p).rows[936]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row937 : (publicBatchWrapper86 p).rows[937]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row938 : (publicBatchWrapper86 p).rows[938]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row939 : (publicBatchWrapper86 p).rows[939]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row940 : (publicBatchWrapper86 p).rows[940]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row941 : (publicBatchWrapper86 p).rows[941]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row942 : (publicBatchWrapper86 p).rows[942]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row943 : (publicBatchWrapper86 p).rows[943]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row944 : (publicBatchWrapper86 p).rows[944]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row945 : (publicBatchWrapper86 p).rows[945]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row946 : (publicBatchWrapper86 p).rows[946]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row947 : (publicBatchWrapper86 p).rows[947]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row948 : (publicBatchWrapper86 p).rows[948]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row949 : (publicBatchWrapper86 p).rows[949]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row950 : (publicBatchWrapper86 p).rows[950]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row951 : (publicBatchWrapper86 p).rows[951]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row952 : (publicBatchWrapper86 p).rows[952]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row953 : (publicBatchWrapper86 p).rows[953]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row954 : (publicBatchWrapper86 p).rows[954]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row955 : (publicBatchWrapper86 p).rows[955]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row956 : (publicBatchWrapper86 p).rows[956]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row957 : (publicBatchWrapper86 p).rows[957]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row958 : (publicBatchWrapper86 p).rows[958]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row959 : (publicBatchWrapper86 p).rows[959]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row960 : (publicBatchWrapper86 p).rows[960]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row961 : (publicBatchWrapper86 p).rows[961]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row962 : (publicBatchWrapper86 p).rows[962]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row963 : (publicBatchWrapper86 p).rows[963]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row964 : (publicBatchWrapper86 p).rows[964]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row965 : (publicBatchWrapper86 p).rows[965]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row966 : (publicBatchWrapper86 p).rows[966]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row967 : (publicBatchWrapper86 p).rows[967]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row968 : (publicBatchWrapper86 p).rows[968]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row969 : (publicBatchWrapper86 p).rows[969]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row970 : (publicBatchWrapper86 p).rows[970]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row971 : (publicBatchWrapper86 p).rows[971]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row972 : (publicBatchWrapper86 p).rows[972]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row973 : (publicBatchWrapper86 p).rows[973]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row974 : (publicBatchWrapper86 p).rows[974]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row975 : (publicBatchWrapper86 p).rows[975]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row976 : (publicBatchWrapper86 p).rows[976]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_row977 : (publicBatchWrapper86 p).rows[977]? = some ⟨.arithmetic 20, [1, 0]⟩ := rfl
+
+theorem publicBatchWrapper86_consts (a : Assignment p) (h : Satisfies (publicBatchWrapper86 p) a) :
+    (a (.virt 17213) = 32 ∧ a (.virt 17902) = 2752 ∧ a (.virt 200) = 0 ∧ a (.virt 201) = 1) := by
+  have hconst := h.2.2
+  simp only [publicBatchWrapper86, List.forall_mem_cons, List.not_mem_nil, false_implies, implies_true, and_true] at hconst
+  obtain ⟨k0, k1, k2, k3⟩ := hconst
+  exact ⟨k0, k1, k2, k3⟩
 
 end Plonky2Spec.Generated

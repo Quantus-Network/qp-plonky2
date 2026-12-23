@@ -2,7 +2,7 @@ import Plonky2Bridge.Generated.PublicWrapper86.Fwd
 
 namespace Plonky2Bridge.PublicWrapper86
 
-open Plonky2Spec (bselect band bnot bor scanStep)
+open Plonky2Spec (band bnot Digest4)
 open Plonky2Spec.Wiring
 open Plonky2Spec.Generated
 open Plonky2Spec.Poseidon2 (St)
