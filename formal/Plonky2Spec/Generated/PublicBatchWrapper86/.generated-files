@@ -2,7 +2,6 @@ Circuit.lean
 CopyData.lean
 CopyData0.lean
 CopyData1.lean
-CopyData2.lean
 CopyLemma.lean
 CopyLemma0.lean
 CopyLemma1.lean
@@ -23,9 +22,6 @@ Fact13.lean
 Fact14.lean
 Fact15.lean
 Fact16.lean
-Fact17.lean
-Fact18.lean
-Fact19.lean
 Fact2.lean
 Fact3.lean
 Fact4.lean

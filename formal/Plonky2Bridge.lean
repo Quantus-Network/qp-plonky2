@@ -501,17 +501,11 @@ theorem private_batch_end_to_end (perm : St p → St p) (hpg : WormholeSpec.gold
 
 /-! ## Public-batch forwarding across `.val`
 
-  The public-batch wrapper forwards each inner's exit slots and nullifiers through
-  `mul(not(is_dummy_i), ·)`. Read through `.val`, that is exactly `forwardedSlots` /
-  `forwardedNullifiers` — a `map` of the per-element mask, with the flag decoding
-  `isDummyInner`. -/
-
-/-- The zeroing multiplication mask `bnot d * x` on a scalar, read through `.val`. -/
-theorem val_mul_mask {is_dummy x : ZMod p} (hb : IsBool is_dummy) :
-    (bnot is_dummy * x).val = if is_dummy = 1 then 0 else x.val := by
-  rcases hb with h0 | h1
-  · rw [h0]; simp [bnot]
-  · rw [h1]; simp [bnot]
+  The public-batch wrapper forwards each inner's exit-slot destination accounts and
+  nullifiers through `mul(not(is_dummy_i), ·)`, and forwards exit-slot amounts verbatim
+  (every valid dummy inner has zero exit amounts via `RPrivateBatch`). Read through `.val`,
+  that is `forwardedSlots` / `forwardedNullifiers` — a `map` of the per-element mask, with
+  the flag decoding `isDummyInner`. -/
 
 /-- The zeroing multiplication mask `bnot d * x_i` on a digest, read through `.val`. -/
 theorem valDigest_mul_mask {is_dummy : ZMod p} {x : Digest4 p} (hb : IsBool is_dummy) :
@@ -527,33 +521,43 @@ abbrev SlotF (p : ℕ) := ZMod p × Digest4 p
 /-- Read a field slot back as a spec `ExitSlot`. -/
 def valSlot (s : SlotF p) : ExitSlot := ⟨s.1.val, valDigest s.2⟩
 
-/-- The public-batch forwarding mask on one slot: `bnot d * ·` on every limb. -/
+/-- The public-batch forwarding mask on one slot: amount forwarded verbatim, destination
+    account masked by `bnot d * ·`. -/
 def maskSlot (d : ZMod p) (s : SlotF p) : SlotF p :=
-  (bnot d * s.1, fun j => bnot d * s.2 j)
+  (s.1, fun j => bnot d * s.2 j)
 
-theorem valSlot_maskSlot {d : ZMod p} (hb : IsBool d) (s : SlotF p) :
+theorem valSlot_maskSlot {d : ZMod p} (hb : IsBool d) {s : SlotF p}
+    (hdummy : d = 1 → s.1.val = 0) :
     valSlot (maskSlot d s) = if d = 1 then ⟨0, Digest.zero⟩ else valSlot s := by
   unfold valSlot maskSlot
-  rw [val_mul_mask hb, valDigest_mul_mask hb]
-  by_cases h1 : d = 1 <;> simp [h1]
+  rw [valDigest_mul_mask hb]
+  by_cases h1 : d = 1
+  · simp [h1, hdummy h1]
+  · simp [h1]
 
-/-- **Forwarded exit slots.** An inner's slot region, masked by its (correct, boolean) dummy
-    flag and read through `.val`, is `forwardedSlots`. -/
+/-- **Forwarded exit slots.** An inner's slot region, with destination accounts masked by
+    its (correct, boolean) dummy flag and amounts forwarded verbatim, read through `.val`,
+    is `forwardedSlots` whenever dummy inners carry zero exit amounts. -/
 theorem forwardedSlots_val_bridge {d : ZMod p} {o : PrivateBatchOutput} (slots : List (SlotF p))
     (hb : IsBool d) (hd : d = 1 ↔ isDummyInner o)
-    (hdec : slots.map valSlot = o.exitSlots) :
+    (hdec : slots.map valSlot = o.exitSlots)
+    (hdummyAmt : isDummyInner o → ∀ e ∈ o.exitSlots, e.amount = 0) :
     (slots.map (maskSlot d)).map valSlot = forwardedSlots o := by
   unfold forwardedSlots
   rw [← hdec, List.map_map, List.map_map]
   by_cases h1 : d = 1
-  · rw [if_pos (hd.mp h1)]
+  · have hdo : isDummyInner o := hd.mp h1
+    rw [if_pos hdo]
     apply List.map_congr_left
-    intro s _
-    simp only [Function.comp, valSlot_maskSlot hb, if_pos h1]
+    intro s hs
+    have hs0 : s.1.val = 0 := by
+      have hm : valSlot s ∈ o.exitSlots := hdec ▸ List.mem_map_of_mem hs
+      exact hdummyAmt hdo (valSlot s) hm
+    simp only [Function.comp, valSlot_maskSlot hb (fun _ => hs0), if_pos h1]
   · rw [if_neg (fun hh => h1 (hd.mpr hh))]
     apply List.map_congr_left
     intro s _
-    simp only [Function.comp, valSlot_maskSlot hb, if_neg h1]
+    simp only [Function.comp, valSlot_maskSlot hb (fun h => absurd h h1), if_neg h1]
 
 /-- **Forwarded nullifiers.** Same for the nullifier region. -/
 theorem forwardedNullifiers_val_bridge {d : ZMod p} {o : PrivateBatchOutput}

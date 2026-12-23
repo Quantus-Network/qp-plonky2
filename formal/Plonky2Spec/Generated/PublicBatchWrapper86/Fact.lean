@@ -20,6 +20,3 @@ import Plonky2Spec.Generated.PublicBatchWrapper86.Fact13
 import Plonky2Spec.Generated.PublicBatchWrapper86.Fact14
 import Plonky2Spec.Generated.PublicBatchWrapper86.Fact15
 import Plonky2Spec.Generated.PublicBatchWrapper86.Fact16
-import Plonky2Spec.Generated.PublicBatchWrapper86.Fact17
-import Plonky2Spec.Generated.PublicBatchWrapper86.Fact18
-import Plonky2Spec.Generated.PublicBatchWrapper86.Fact19

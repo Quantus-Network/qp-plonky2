@@ -85,16 +85,17 @@ fn wrapper_trace_shape() {
         assert_eq!(count(|f| matches!(f, Fact::Select { .. })), 0);
         // Per inner: 7 `sub(field_i, ref)` differences.
         assert_eq!(count(|f| matches!(f, Fact::Sub { .. })), n * 7);
-        // Per inner: 7 consistency muls + forwarded slot/nullifier muls, plus 7 all-dummy zeroing muls.
+        // Per inner: 7 consistency muls + slot account / nullifier muls (amounts forwarded verbatim),
+        // plus 7 all-dummy zeroing muls.
         assert_eq!(
             count(|f| matches!(f, Fact::Mul { .. })),
-            7 * n + 7 + n * (slots * 5 + nulls * 4)
+            7 * n + 7 + n * (slots * 4 + nulls * 4)
         );
         // Per inner: slot-count pin + 7 consistency zero pins, plus 7 all-dummy zero pins.
         assert_eq!(count(|f| matches!(f, Fact::Connect { .. })), 8 * n + 7);
         assert_eq!(count(|f| matches!(f, Fact::Poseidon2 { .. })), 0);
         assert_eq!(count(|f| matches!(f, Fact::RangeCheck { .. })), 0);
-        assert_eq!(t.calls.len(), 31 * n + 13 + n * slots * 5 + n * nulls * 4);
+        assert_eq!(t.calls.len(), 31 * n + 13 + n * slots * 4 + n * nulls * 4);
         assert!(t.calls.len() > FACT_GROUP, "decode theorem is grouped");
 
         let shape = Shape::read(&t).expect("the trace has the wrapper's call structure");
@@ -152,7 +153,7 @@ fn shape_rejects_perturbed_traces() {
     let mut short = wrapper(2);
     short.calls.pop();
     let err = Shape::read(&short).unwrap_err();
-    assert!(err.contains("expected 111 gadget calls"), "{err}");
+    assert!(err.contains("expected 107 gadget calls"), "{err}");
     // Reorder the public inputs: the output layout check fires.
     let mut pis = wrapper(2);
     pis.ex.public_inputs.swap(4, 5);

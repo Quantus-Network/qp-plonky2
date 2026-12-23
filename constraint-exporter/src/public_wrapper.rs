@@ -68,7 +68,8 @@ struct Inner {
     fee_chk: MulZeroCheck,
     block_chk: [MulZeroCheck; 4],
     number_chk: MulZeroCheck,
-    /// Masked forwards, one `mul` per limb.
+    /// Masked forwards: 4 `mul` calls per exit slot (destination account limbs; amount is
+    /// forwarded verbatim) and 4 `mul` calls per nullifier.
     slot_fwd: Vec<usize>,
     null_fwd: Vec<usize>,
 }
@@ -217,7 +218,7 @@ impl Shape {
         }
 
         let calls = &t.calls;
-        let expected_calls = 31 * n + 13 + 5 * slots_per_inner * n + 4 * nulls_per_inner * n;
+        let expected_calls = 31 * n + 13 + 4 * slots_per_inner * n + 4 * nulls_per_inner * n;
         if calls.len() != expected_calls {
             return Err(format!(
                 "expected {expected_calls} gadget calls for n_inner={n}, leaves={leaves}; trace has {}",
@@ -449,37 +450,42 @@ impl Shape {
         ];
         let zero_number = check_zero_ref(zbase + 12, number_ref, "number")?;
 
-        // Masked forwards.
+        // Masked forwards: exit-slot amounts are forwarded verbatim; destination account limbs
+        // and nullifier limbs are masked by `is_real_i`.
         let mut public_inputs: Vec<Target> = aggregator_address.to_vec();
         public_inputs.extend([asset_ref, fee_ref]);
         public_inputs.extend(block_ref);
         public_inputs.extend([number_ref, total]);
         let fwd_start = 31 * n + 13;
-        let slot_limbs = slots_per_inner * layout::EXIT_SLOT_LEN;
+        let slot_account_limbs = slots_per_inner * 4;
         for i in 0..n {
-            let base = fwd_start + slot_limbs * i;
+            let base = fwd_start + slot_account_limbs * i;
             let r = real(i);
-            for k in 0..slot_limbs {
-                match *fact(base + k) {
-                    Fact::Mul { x, y, out }
-                        if x == r && y == inners[i].pis[layout::HEADER_LEN + k] =>
-                    {
-                        public_inputs.push(out);
-                        inners[i].slot_fwd.push(base + k);
-                    }
-                    ref f => {
-                        return Err(format!(
-                            "call {}: expected slot forward {k} of inner {i}, got {f:?}",
-                            base + k
-                        ))
+            for s_idx in 0..slots_per_inner {
+                let slot_base = layout::HEADER_LEN + layout::EXIT_SLOT_LEN * s_idx;
+                public_inputs.push(inners[i].pis[slot_base]);
+                for j in 0..4 {
+                    let call_idx = base + 4 * s_idx + j;
+                    match *fact(call_idx) {
+                        Fact::Mul { x, y, out }
+                            if x == r && y == inners[i].pis[slot_base + 1 + j] =>
+                        {
+                            public_inputs.push(out);
+                            inners[i].slot_fwd.push(call_idx);
+                        }
+                        ref f => {
+                            return Err(format!(
+                                "call {call_idx}: expected slot account forward ({s_idx}, {j}) of inner {i}, got {f:?}"
+                            ))
+                        }
                     }
                 }
             }
         }
         let null_limbs = nulls_per_inner * 4;
-        let nulls_start = layout::HEADER_LEN + slot_limbs;
+        let nulls_start = layout::HEADER_LEN + slots_per_inner * layout::EXIT_SLOT_LEN;
         for i in 0..n {
-            let base = fwd_start + slot_limbs * n + null_limbs * i;
+            let base = fwd_start + slot_account_limbs * n + null_limbs * i;
             let r = real(i);
             for k in 0..null_limbs {
                 match *fact(base + k) {
@@ -598,7 +604,7 @@ pub fn render(shape: &Shape) -> String {
     w!("open Plonky2Spec.Generated");
     w!("open Plonky2Spec.Poseidon2 (St)");
     w!("open WormholeSpec (Digest Felt PrivateBatchOutput PublicBatchOutput ExitSlot RandomOracle RPublicBatch");
-    w!("  RPrivateBatch RPublicBatch_totalExitSlots)");
+    w!("  RPrivateBatch RPublicBatch_totalExitSlots isDummyInner)");
     w!("");
     w!("variable {{p : ℕ}} [Fact p.Prime]");
     w!("");
@@ -718,17 +724,19 @@ pub fn render(shape: &Shape) -> String {
     let slot_lits: Vec<String> = inners
         .iter()
         .map(|inner| {
-            let wires: Vec<Target> = inner.slot_fwd.iter().map(|&k| shape.out(k)).collect();
-            let slots: Vec<String> = wires
-                .chunks(layout::EXIT_SLOT_LEN)
-                .map(|c| {
+            let acct_wires: Vec<Target> = inner.slot_fwd.iter().map(|&k| shape.out(k)).collect();
+            let slots: Vec<String> = acct_wires
+                .chunks(4)
+                .enumerate()
+                .map(|(s_idx, c)| {
+                    let amt = inner.pis[layout::HEADER_LEN + layout::EXIT_SLOT_LEN * s_idx];
                     format!(
                         "⟨{}, ⟨{}, {}, {}, {}⟩⟩",
+                        v(amt),
                         v(c[0]),
                         v(c[1]),
                         v(c[2]),
-                        v(c[3]),
-                        v(c[4])
+                        v(c[3])
                     )
                 })
                 .collect();
@@ -1193,7 +1201,8 @@ pub fn render(shape: &Shape) -> String {
     w!("    aggregator address and the aggregated output; the oracle is irrelevant (the wrapper");
     w!("    hashes nothing). -/");
     w!("theorem sound (ro : RandomOracle) (hpg : WormholeSpec.goldilocks ≤ p)");
-    w!("    (a : Assignment p) (h : Satisfies ({circuit} p) a) :");
+    w!("    (a : Assignment p) (h : Satisfies ({circuit} p) a)");
+    w!("    (hdummyAmt : ∀ o ∈ inners a, isDummyInner o → ∀ e ∈ o.exitSlots, e.amount = 0) :");
     w!("    RPublicBatch ro (inners a) (addr a) (out a) := by");
     w!("  {obtain}");
     w!("  refine public_batch_val ro (rows a) (k := {s}) (blockRef := blockRef a) rfl");
@@ -1202,6 +1211,7 @@ pub fn render(shape: &Shape) -> String {
     w!("    (assetAll a h) (feeAll a h) (blockAll a h) (numberAll a h)");
     w!("    (zeroAsset a h) (zeroFee a h) (zeroBlock a h) (zeroNumber a h)");
     w!("    (exitFwd a h) (nullFwd a h) (shapeAll a) (countAll a h hpg) ?_");
+    w!("    (fun t ht => hdummyAmt t.2 (List.mem_map_of_mem ht))");
     let total_value = n * s;
     w!("  show ({}).val = {n} * {s}", a(shape.total));
     w!("  rw [ktot]");
@@ -1260,13 +1270,18 @@ pub fn render(shape: &Shape) -> String {
     w!("    RPublicBatch (spongeRO perm) (inners a) (addr a) (out a)");
     w!("      ∧ (out a).totalExitSlots = ((inners a).map fun o => o.exitSlots.length).sum");
     w!("      ∧ ∀ o ∈ inners a, ∃ leaves us, RPrivateBatch (spongeRO perm) leaves us o := by");
-    w!("  have hR := sound (spongeRO perm) hpg a h");
-    w!("  refine ⟨hR, RPublicBatch_totalExitSlots hR, ?_⟩");
-    w!("  intro o ho");
-    w!("  rw [show inners a = List.ofFn (inner a) from rfl] at ho");
-    w!("  obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ho");
-    w!("  rw [inner_eq]");
-    w!("  exact Wrapper{leaves}.accepted_sound perm hpg hgw hgl (hacc i)");
+    w!("  have hinner : ∀ o ∈ inners a, ∃ leaves us, RPrivateBatch (spongeRO perm) leaves us o := by");
+    w!("    intro o ho");
+    w!("    rw [show inners a = List.ofFn (inner a) from rfl] at ho");
+    w!("    obtain ⟨i, rfl⟩ := List.mem_ofFn.mp ho");
+    w!("    rw [inner_eq]");
+    w!("    exact Wrapper{leaves}.accepted_sound perm hpg hgw hgl (hacc i)");
+    w!("  have hdummyAmt : ∀ o ∈ inners a, isDummyInner o → ∀ e ∈ o.exitSlots, e.amount = 0 := by");
+    w!("    intro o ho hd");
+    w!("    obtain ⟨leaves, us, hpriv⟩ := hinner o ho");
+    w!("    exact dummy_inner_exit_amounts_zero hpriv hd");
+    w!("  have hR := sound (spongeRO perm) hpg a h hdummyAmt");
+    w!("  exact ⟨hR, RPublicBatch_totalExitSlots hR, hinner⟩");
     w!("");
     w!("end Plonky2Bridge.PublicWrapper{n}");
     o
